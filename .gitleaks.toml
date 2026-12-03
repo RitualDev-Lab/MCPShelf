@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Public IndexNow host verification key hosted at site/mcpshelf8c3e2a9f4b1d7e05a92c6f18.txt"
+regexes = [
+  "mcpshelf8c3e2a9f4b1d7e05a92c6f18"
+]
