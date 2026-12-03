@@ -43,5 +43,117 @@ jobs:
       - name: Run Test Suite
         run: npm test
 
+      - name: Build REST API
+        run: npm run build:api
+
       - name: Test Build Pipeline
         run: npm run build:site && npm run build:seo
+
+  python-sdk:
+    name: Python SDK Tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+
+      - name: Run Python SDK unit tests
+        env:
+          PYTHONPATH: sdks/python/src
+        run: python -B -m unittest discover -s sdks/python/tests -v
+
+  live-mcp-e2e-and-coverage:
+    name: Live MCP, Browser E2E & Coverage Gate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.0.0
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build API, Site & SEO
+        run: npm run build:api && npm run build:site && npm run build:seo
+
+      - name: Run Test Suite with Coverage Threshold
+        run: >-
+          npx tsx --test --experimental-test-coverage
+          --test-coverage-lines=50 --test-coverage-exclude="tests/**"
+          tests/*.test.ts
+
+      - name: Verify Live MCP Server Stdio Handshake
+        run: |
+          node --input-type=module -e '
+            import assert from "node:assert/strict";
+            import { spawn } from "node:child_process";
+            const child = spawn("node", ["bin/mcp.js"], { stdio: ["pipe", "pipe", "pipe"] });
+            let out = "";
+            child.stdout.on("data", (d) => { out += d.toString(); });
+            child.stdin.write(JSON.stringify({
+              jsonrpc: "2.0", id: 1, method: "initialize",
+              params: { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "ci-probe", version: "1.0.0" } }
+            }) + "\n");
+            child.stdin.write(JSON.stringify({ jsonrpc: "2.0", id: 2, method: "tools/list", params: {} }) + "\n");
+            await new Promise((r) => setTimeout(r, 1500));
+            child.kill();
+            assert.match(out, /"id":1/);
+            assert.match(out, /search_mcp_servers/);
+          '
+
+      - name: Run Headless Chromium Site E2E Smoke
+        run: |
+          npm install --prefix /tmp/e2e --no-save playwright && /tmp/e2e/node_modules/.bin/playwright install chromium
+          npx --yes serve site -l 4173 &
+          SITE_PID=$!
+          trap "kill $SITE_PID 2>/dev/null || true" EXIT
+          sleep 2
+          NODE_PATH=/tmp/e2e/node_modules node --input-type=module -e '
+            import assert from "node:assert/strict";
+            import { chromium } from "playwright";
+            const browser = await chromium.launch();
+            const page = await browser.newPage();
+            const errors = [];
+            page.on("pageerror", (e) => errors.push(e.message));
+            await page.goto("http://127.0.0.1:4173/index.html", { waitUntil: "networkidle" });
+            assert.ok((await page.locator("#searchInput, input[type=search]").count()) >= 1);
+            await page.goto("http://127.0.0.1:4173/submit.html", { waitUntil: "domcontentloaded" });
+            assert.deepEqual(errors, []);
+            await browser.close();
+          '
+
+  security:
+    name: Supply-Chain & Secret Scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Run OSV Dependency Vulnerability Scan
+        run: |
+          curl -sSfL -o /tmp/osv-scanner https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_linux_amd64
+          chmod +x /tmp/osv-scanner
+          /tmp/osv-scanner scan source -r .
+
+      - name: Run Gitleaks Secret Scan
+        run: |
+          curl -sSfL -o /tmp/gitleaks.tar.gz https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          tar -xzf /tmp/gitleaks.tar.gz -C /tmp gitleaks
+          /tmp/gitleaks detect --source . --redact --no-banner

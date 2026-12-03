@@ -106,14 +106,26 @@ describe('📰 Weekly AI Agent Digest & Feed Generation Suite', () => {
 describe('🌐 REST API Digest & Subscription Suite', () => {
   let server: http.Server;
   const PORT = 4096;
+  const subscribersPath = path.resolve(__dirname, '..', 'data', 'subscribers.json');
+  let subscribersExisted = false;
+  let subscribersSnapshot = '';
 
   before(async () => {
+    subscribersExisted = fs.existsSync(subscribersPath);
+    if (subscribersExisted) {
+      subscribersSnapshot = fs.readFileSync(subscribersPath, 'utf-8');
+    }
     server = createApiServer();
     await new Promise<void>(resolve => server.listen(PORT, resolve));
   });
 
   after(async () => {
     await new Promise<void>(resolve => server.close(() => resolve()));
+    if (subscribersExisted) {
+      fs.writeFileSync(subscribersPath, subscribersSnapshot, 'utf-8');
+    } else if (fs.existsSync(subscribersPath)) {
+      fs.unlinkSync(subscribersPath);
+    }
   });
 
   it('GET /api/v1/digest returns JSON feed with items', async () => {

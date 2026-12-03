@@ -1,5 +1,6 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { calculateTrustScore, type TrustBreakdown } from './trust-score.js';
 
 interface RegistryPackage {
   registryType: string;
@@ -42,14 +43,6 @@ interface RegistryServer {
       isLatest: boolean;
     };
   };
-}
-
-export interface TrustBreakdown {
-  codeProvenance: number;
-  packageVerification: number;
-  permissionSandboxing: number;
-  documentationCompliance: number;
-  securityAudit: number;
 }
 
 interface EnrichedServer {
@@ -136,84 +129,6 @@ function categorize(server: RegistryServer['server']): string {
     return 'web-automation';
   }
   return 'developer-tools';
-}
-
-function calculateTrustScore(server: RegistryServer['server']): { score: number; rating: 'Very High' | 'High' | 'Moderate' | 'Caution'; breakdown: TrustBreakdown } {
-  let codeProvenance = 0.5;
-  let packageVerification = 0.5;
-  let permissionSandboxing = 1.0;
-  let documentationCompliance = 0.5;
-  let securityAudit = 0.5;
-
-  const isRitual = server.name.startsWith('io.github.RitualDev-Lab/');
-
-  // Factor 1: Code Provenance (max 2.0)
-  if (server.repository?.url && server.repository.url.startsWith('https://github.com/')) {
-    codeProvenance += 1.0;
-    if (!server.repository.url.includes('modelcontextprotocol/registry')) {
-      codeProvenance += 0.5;
-    }
-  }
-
-  // Factor 2: Distribution & Package Verification (max 1.5)
-  if (server.packages && server.packages.length > 0) {
-    packageVerification += 0.5;
-    if (server.packages[0].identifier && server.packages[0].identifier.includes('/')) {
-      packageVerification += 0.5;
-    }
-  }
-
-  // Factor 3: Permission Sandboxing & Transport (max 1.5)
-  const transport = server.packages?.[0]?.transport?.type || 'stdio';
-  if (transport === 'stdio') {
-    permissionSandboxing += 0.5;
-  }
-
-  // Factor 4: Documentation & Protocol Compliance (max 1.0)
-  if (server.description && server.description.length > 40) {
-    documentationCompliance += 0.3;
-  }
-  if (server.website) {
-    documentationCompliance += 0.2;
-  }
-
-  // Factor 5: Security Audit & Supply Chain (max 2.0)
-  if (isRitual) {
-    codeProvenance = 2.0;
-    packageVerification = 1.5;
-    permissionSandboxing = 1.5;
-    documentationCompliance = 1.0;
-    securityAudit = 2.0;
-  } else if (server.repository?.url && server.packages?.[0]?.identifier) {
-    securityAudit = 1.2;
-  } else {
-    securityAudit = 0.5;
-  }
-
-  const breakdown: TrustBreakdown = {
-    codeProvenance: Math.min(2.0, Math.round(codeProvenance * 10) / 10),
-    packageVerification: Math.min(1.5, Math.round(packageVerification * 10) / 10),
-    permissionSandboxing: Math.min(1.5, Math.round(permissionSandboxing * 10) / 10),
-    documentationCompliance: Math.min(1.0, Math.round(documentationCompliance * 10) / 10),
-    securityAudit: Math.min(2.0, Math.round(securityAudit * 10) / 10)
-  };
-
-  let totalScore = breakdown.codeProvenance + breakdown.packageVerification + breakdown.permissionSandboxing + breakdown.documentationCompliance + breakdown.securityAudit;
-
-  // Penalties for missing metadata
-  if (!server.repository?.url) totalScore -= 1.5;
-  if (!server.packages || server.packages.length === 0) totalScore -= 1.0;
-  if (server.title?.toLowerCase() === 'mcp' || server.name.endsWith('/mcp')) totalScore -= 1.0;
-
-  totalScore = Math.max(1.5, Math.min(10.0, Math.round(totalScore * 10) / 10));
-
-  let rating: 'Very High' | 'High' | 'Moderate' | 'Caution' = 'Moderate';
-  if (totalScore >= 9.0) rating = 'Very High';
-  else if (totalScore >= 7.5) rating = 'High';
-  else if (totalScore >= 5.5) rating = 'Moderate';
-  else rating = 'Caution';
-
-  return { score: totalScore, rating, breakdown };
 }
 
 function generateInstallSnippets(server: RegistryServer['server']): EnrichedServer['installSnippets'] {
@@ -322,7 +237,16 @@ async function main() {
     seenTitles.set(normTitle, s.name);
 
     const category = categorize(s);
-    const { score, rating, breakdown } = calculateTrustScore(s);
+    const { score, rating, breakdown } = calculateTrustScore({
+      name: s.name,
+      title: s.title,
+      description: s.description,
+      repositoryUrl: s.repository?.url,
+      websiteUrl: s.website,
+      packageIdentifier: s.packages?.[0]?.identifier,
+      hasPackages: Boolean(s.packages && s.packages.length > 0),
+      transportType: s.packages?.[0]?.transport?.type || 'stdio',
+    });
     const snippets = generateInstallSnippets(s);
     const author = s.name.startsWith('io.github.') ? s.name.split('/')[0].replace('io.github.', '') : 'Community';
 
@@ -341,9 +265,9 @@ async function main() {
       trustScore: score,
       securityRating: rating,
       trustBreakdown: breakdown,
-      reviewsCount: Math.floor(Math.random() * 24) + 1,
-      averageRating: Math.round((4.6 + Math.random() * 0.4) * 10) / 10,
-      estimatedInstalls: Math.floor(Math.random() * 8500) + 1200,
+      reviewsCount: 0,
+      averageRating: 0,
+      estimatedInstalls: 0,
       transportType: s.packages?.[0]?.transport?.type || 'stdio',
       packageIdentifier: s.packages?.[0]?.identifier,
       installSnippets: snippets

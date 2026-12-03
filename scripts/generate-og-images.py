@@ -23,14 +23,63 @@ OG_DIR = SITE_DIR / "og"
 
 W, H = 1200, 630
 
-# Load Windows system fonts
-FONT_DIR = Path("C:/Windows/Fonts")
-font_title = ImageFont.truetype(str(FONT_DIR / "segoeuib.ttf"), 44)
-font_brand = ImageFont.truetype(str(FONT_DIR / "segoeuib.ttf"), 26)
-font_meta = ImageFont.truetype(str(FONT_DIR / "segoeui.ttf"), 20)
-font_desc = ImageFont.truetype(str(FONT_DIR / "segoeui.ttf"), 24)
-font_code = ImageFont.truetype(str(FONT_DIR / "consolab.ttf"), 22)
-font_pill = ImageFont.truetype(str(FONT_DIR / "segoeuib.ttf"), 16)
+def load_font(candidates: list[str], size: int) -> ImageFont.ImageFont:
+    for candidate in candidates:
+        path = Path(candidate)
+        if path.is_absolute() and not path.exists():
+            continue
+        try:
+            return ImageFont.truetype(str(candidate), size)
+        except OSError:
+            continue
+    try:
+        return ImageFont.load_default(size=size)
+    except TypeError:
+        return ImageFont.load_default()
+
+
+BOLD_SANS_FONTS = [
+    "C:/Windows/Fonts/segoeuib.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/TTF/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
+    "/usr/share/fonts/liberation/LiberationSans-Bold.ttf",
+    "DejaVuSans-Bold.ttf",
+    "LiberationSans-Bold.ttf",
+]
+
+REGULAR_SANS_FONTS = [
+    "C:/Windows/Fonts/segoeui.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "/usr/share/fonts/dejavu/DejaVuSans.ttf",
+    "/usr/share/fonts/TTF/DejaVuSans.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+    "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
+    "/usr/share/fonts/liberation/LiberationSans-Regular.ttf",
+    "DejaVuSans.ttf",
+    "LiberationSans-Regular.ttf",
+]
+
+BOLD_MONO_FONTS = [
+    "C:/Windows/Fonts/consolab.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+    "/usr/share/fonts/dejavu/DejaVuSansMono-Bold.ttf",
+    "/usr/share/fonts/TTF/DejaVuSansMono-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation2/LiberationMono-Bold.ttf",
+    "/usr/share/fonts/liberation/LiberationMono-Bold.ttf",
+    "DejaVuSansMono-Bold.ttf",
+    "LiberationMono-Bold.ttf",
+]
+
+font_title = load_font(BOLD_SANS_FONTS, 44)
+font_brand = load_font(BOLD_SANS_FONTS, 26)
+font_meta = load_font(REGULAR_SANS_FONTS, 20)
+font_desc = load_font(REGULAR_SANS_FONTS, 24)
+font_code = load_font(BOLD_MONO_FONTS, 22)
+font_pill = load_font(BOLD_SANS_FONTS, 16)
 
 def slugify(text: str) -> str:
     return re.sub(r"[^a-zA-Z0-9_-]", "-", text).lower()
@@ -211,7 +260,7 @@ def main():
             print(f"    ... rendered {count}/{len(catalog)} cards")
 
     elapsed = time.time() - start_time
-    print(f"✨ [MCPShelf OG] Successfully generated {count + 3} OpenGraph preview cards in {elapsed:.2f}s!")
+    print(f"✨ [MCPShelf OG] Successfully generated {count + 4} OpenGraph preview cards in {elapsed:.2f}s!")
 
 if __name__ == "__main__":
     main()

@@ -123,9 +123,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.043Z",
+      "introspectedAt": "2026-12-03T02:52:18.935Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": {
       "serverId": "io.github.RitualDev-Lab/agentshield",
       "tier": "hero",
@@ -255,9 +256,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.044Z",
+      "introspectedAt": "2026-12-03T02:52:18.937Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": {
       "serverId": "io.github.RitualDev-Lab/dbshield",
       "tier": "spotlight",
@@ -372,9 +374,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.044Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -497,9 +500,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.044Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -606,9 +610,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": {
       "serverId": "io.github.RitualDev-Lab/mcp-monetize",
       "tier": "spotlight",
@@ -738,9 +743,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": {
       "serverId": "io.github.RitualDev-Lab/mcpshelf",
       "tier": "hero",
@@ -854,9 +860,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -963,9 +970,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -1087,9 +1095,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -1175,9 +1184,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -1284,9 +1294,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -1372,9 +1383,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -1460,9 +1472,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 158,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 158,
     "boost": null
   },
   {
@@ -1554,9 +1567,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.045Z",
+      "introspectedAt": "2026-12-03T02:52:18.938Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -1663,9 +1677,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.939Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -1751,9 +1766,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.939Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -1839,9 +1855,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.942Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -1927,9 +1944,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.942Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -2036,9 +2054,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -2124,9 +2143,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -2212,9 +2232,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -2301,9 +2322,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 151,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 151,
     "boost": null
   },
   {
@@ -2389,9 +2411,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -2477,9 +2500,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -2565,9 +2589,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -2653,9 +2678,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -2742,9 +2768,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -2830,9 +2857,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -2918,9 +2946,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -3006,9 +3035,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -3094,9 +3124,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -3182,9 +3213,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -3270,9 +3302,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -3379,9 +3412,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -3467,9 +3501,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -3555,9 +3590,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -3643,9 +3679,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -3732,9 +3769,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -3820,9 +3858,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 161,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 161,
     "boost": null
   },
   {
@@ -3908,9 +3947,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -3996,9 +4036,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 150,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 150,
     "boost": null
   },
   {
@@ -4098,9 +4139,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -4187,9 +4229,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -4275,9 +4318,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -4393,9 +4437,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -4481,9 +4526,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -4569,9 +4615,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -4657,9 +4704,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -4745,9 +4793,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.046Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -4833,9 +4882,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -4922,9 +4972,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -5010,9 +5061,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -5098,9 +5150,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -5186,9 +5239,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 193,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 193,
     "boost": null
   },
   {
@@ -5274,9 +5328,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 192,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.943Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 192,
     "boost": null
   },
   {
@@ -5362,9 +5417,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 184,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 184,
     "boost": null
   },
   {
@@ -5450,9 +5506,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 191,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 191,
     "boost": null
   },
   {
@@ -5538,9 +5595,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 190,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 190,
     "boost": null
   },
   {
@@ -5625,9 +5683,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 190,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 190,
     "boost": null
   },
   {
@@ -5713,9 +5772,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 191,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 191,
     "boost": null
   },
   {
@@ -5801,9 +5861,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 192,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 192,
     "boost": null
   },
   {
@@ -5889,9 +5950,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 190,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 190,
     "boost": null
   },
   {
@@ -5977,9 +6039,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 185,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 185,
     "boost": null
   },
   {
@@ -6065,9 +6128,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -6153,9 +6217,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -6241,9 +6306,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -6329,9 +6395,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 155,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 155,
     "boost": null
   },
   {
@@ -6417,9 +6484,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -6505,9 +6573,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -6593,9 +6662,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -6681,9 +6751,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 154,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 154,
     "boost": null
   },
   {
@@ -6769,9 +6840,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -6857,9 +6929,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -6945,9 +7018,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -7033,9 +7107,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -7121,9 +7196,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -7209,9 +7285,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 160,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 160,
     "boost": null
   },
   {
@@ -7297,9 +7374,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -7385,9 +7463,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -7502,9 +7581,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -7590,9 +7670,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -7678,9 +7759,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -7766,9 +7848,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -7855,9 +7938,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 157,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 157,
     "boost": null
   },
   {
@@ -7943,9 +8027,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -8032,9 +8117,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -8121,9 +8207,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -8231,9 +8318,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -8320,9 +8408,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -8409,9 +8498,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 150,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 150,
     "boost": null
   },
   {
@@ -8498,9 +8588,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 150,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 150,
     "boost": null
   },
   {
@@ -8587,9 +8678,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -8676,9 +8768,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -8765,9 +8858,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -8854,9 +8948,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 150,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 150,
     "boost": null
   },
   {
@@ -8943,9 +9038,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -9032,9 +9128,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.047Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -9121,9 +9218,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -9210,9 +9308,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -9299,9 +9398,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.944Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -9388,9 +9488,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -9477,9 +9578,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -9565,9 +9667,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -9653,9 +9756,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -9741,9 +9845,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -9829,9 +9934,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 157,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 157,
     "boost": null
   },
   {
@@ -9917,9 +10023,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -10005,9 +10112,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 149,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 149,
     "boost": null
   },
   {
@@ -10093,9 +10201,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -10181,9 +10290,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -10269,9 +10379,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 150,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 150,
     "boost": null
   },
   {
@@ -10357,9 +10468,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -10445,9 +10557,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -10534,9 +10647,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -10643,9 +10757,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -10731,9 +10846,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -10849,9 +10965,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -10937,9 +11054,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -11025,9 +11143,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 166,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 166,
     "boost": null
   },
   {
@@ -11113,9 +11232,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 163,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 163,
     "boost": null
   },
   {
@@ -11201,9 +11321,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 161,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 161,
     "boost": null
   },
   {
@@ -11289,9 +11410,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -11377,9 +11499,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -11465,9 +11588,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -11553,9 +11677,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -11641,9 +11766,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -11729,9 +11855,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 150,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 150,
     "boost": null
   },
   {
@@ -11817,9 +11944,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -11905,9 +12033,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -11993,9 +12122,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -12081,9 +12211,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -12169,9 +12300,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -12257,9 +12389,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 154,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 154,
     "boost": null
   },
   {
@@ -12345,9 +12478,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -12433,9 +12567,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -12521,9 +12656,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 149,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 149,
     "boost": null
   },
   {
@@ -12609,9 +12745,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -12697,9 +12834,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -12785,9 +12923,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -12873,9 +13012,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -12961,9 +13101,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -13064,9 +13205,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -13152,9 +13294,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 157,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 157,
     "boost": null
   },
   {
@@ -13240,9 +13383,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -13328,9 +13472,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -13416,9 +13561,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -13504,9 +13650,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 160,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 160,
     "boost": null
   },
   {
@@ -13592,9 +13739,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -13680,9 +13828,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -13769,9 +13918,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -13857,9 +14007,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.048Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -13945,9 +14096,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -14063,9 +14215,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -14166,9 +14319,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.945Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -14269,9 +14423,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -14358,9 +14513,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -14447,9 +14603,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -14535,9 +14692,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -14623,9 +14781,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -14711,9 +14870,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -14799,9 +14959,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -14887,9 +15048,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -14975,9 +15137,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -15063,9 +15226,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -15151,9 +15315,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 133,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 133,
     "boost": null
   },
   {
@@ -15239,9 +15404,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -15334,9 +15500,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -15422,9 +15589,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 149,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 149,
     "boost": null
   },
   {
@@ -15510,9 +15678,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 158,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 158,
     "boost": null
   },
   {
@@ -15598,9 +15767,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -15707,9 +15877,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -15795,9 +15966,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 168,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 168,
     "boost": null
   },
   {
@@ -15883,9 +16055,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -15971,9 +16144,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 155,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 155,
     "boost": null
   },
   {
@@ -16059,9 +16233,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -16148,9 +16323,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -16257,9 +16433,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -16345,9 +16522,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -16433,9 +16611,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -16521,9 +16700,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -16609,9 +16789,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -16697,9 +16878,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -16806,9 +16988,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -16924,9 +17107,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -17012,9 +17196,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -17100,9 +17285,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -17209,9 +17395,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -17297,9 +17484,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 154,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 154,
     "boost": null
   },
   {
@@ -17385,9 +17573,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -17494,9 +17683,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -17582,9 +17772,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -17670,9 +17861,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -17758,9 +17950,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -17861,9 +18054,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -17949,9 +18143,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -18037,9 +18232,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -18125,9 +18321,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -18213,9 +18410,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -18322,9 +18520,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -18431,9 +18630,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -18519,9 +18719,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -18607,9 +18808,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 133,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 133,
     "boost": null
   },
   {
@@ -18695,9 +18897,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -18783,9 +18986,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -18892,9 +19096,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.946Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -18980,9 +19185,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -19068,9 +19274,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.049Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -19155,9 +19362,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -19244,9 +19452,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -19332,9 +19541,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -19420,9 +19630,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -19508,9 +19719,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -19596,9 +19808,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -19685,9 +19898,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -19794,9 +20008,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -19882,9 +20097,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -19970,9 +20186,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -20088,9 +20305,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -20176,9 +20394,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -20269,9 +20488,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -20357,9 +20577,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -20445,9 +20666,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -20554,9 +20776,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -20643,9 +20866,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 133,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 133,
     "boost": null
   },
   {
@@ -20730,9 +20954,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 156,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 156,
     "boost": null
   },
   {
@@ -20818,9 +21043,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -20906,9 +21132,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -21015,9 +21242,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -21103,9 +21331,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -21191,9 +21420,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -21279,9 +21509,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -21388,9 +21619,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -21476,9 +21708,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -21579,9 +21812,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -21667,9 +21901,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -21755,9 +21990,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -21842,9 +22078,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -21930,9 +22167,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -22018,9 +22256,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -22106,9 +22345,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -22194,9 +22434,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 151,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 151,
     "boost": null
   },
   {
@@ -22282,9 +22523,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -22370,9 +22612,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -22458,9 +22701,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -22546,9 +22790,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -22648,9 +22893,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -22736,9 +22982,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -22824,9 +23071,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -22917,9 +23165,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -23005,9 +23254,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -23123,9 +23373,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -23211,9 +23462,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -23299,9 +23551,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -23387,9 +23640,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -23475,9 +23729,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 154,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.947Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 154,
     "boost": null
   },
   {
@@ -23563,9 +23818,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -23651,9 +23907,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -23739,9 +23996,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -23827,9 +24085,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -23915,9 +24174,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -24003,9 +24263,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -24091,9 +24352,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -24179,9 +24441,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -24267,9 +24530,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -24355,9 +24619,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.050Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -24443,9 +24708,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -24531,9 +24797,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 133,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 133,
     "boost": null
   },
   {
@@ -24619,9 +24886,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -24728,9 +24996,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -24816,9 +25085,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -24904,9 +25174,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -25022,9 +25293,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -25110,9 +25382,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -25198,9 +25471,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -25286,9 +25560,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -25374,9 +25649,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 161,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 161,
     "boost": null
   },
   {
@@ -25476,9 +25752,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -25585,9 +25862,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -25673,9 +25951,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -25761,9 +26040,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -25849,9 +26129,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -25937,9 +26218,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -26046,9 +26328,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -26134,9 +26417,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -26222,9 +26506,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 147,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 147,
     "boost": null
   },
   {
@@ -26310,9 +26595,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -26399,9 +26685,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -26487,9 +26774,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -26590,9 +26878,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -26678,9 +26967,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -26766,9 +27056,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.051Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -26869,9 +27160,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.052Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -26978,9 +27270,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.052Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -27066,9 +27359,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 133,
-      "introspectedAt": "2026-12-03T00:13:23.052Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 133,
     "boost": null
   },
   {
@@ -27154,9 +27448,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.052Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -27242,9 +27537,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 154,
-      "introspectedAt": "2026-12-03T00:13:23.052Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 154,
     "boost": null
   },
   {
@@ -27351,9 +27647,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.052Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -27439,9 +27736,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -27542,9 +27840,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -27630,9 +27929,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -27718,9 +28018,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -27827,9 +28128,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -27916,9 +28218,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 133,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 133,
     "boost": null
   },
   {
@@ -28005,9 +28308,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -28093,9 +28397,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -28181,9 +28486,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -28269,9 +28575,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -28378,9 +28685,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -28480,9 +28788,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -28568,9 +28877,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -28656,9 +28966,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -28744,9 +29055,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -28832,9 +29144,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -28920,9 +29233,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -29009,9 +29323,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -29097,9 +29412,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.948Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -29185,9 +29501,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -29273,9 +29590,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 157,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 157,
     "boost": null
   },
   {
@@ -29361,9 +29679,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -29450,9 +29769,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -29538,9 +29858,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -29626,9 +29947,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 153,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 153,
     "boost": null
   },
   {
@@ -29714,9 +30036,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -29802,9 +30125,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -29890,9 +30214,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -29978,9 +30303,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -30066,9 +30392,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -30155,9 +30482,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -30244,9 +30572,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -30333,9 +30662,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -30421,9 +30751,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 156,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 156,
     "boost": null
   },
   {
@@ -30509,9 +30840,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 154,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 154,
     "boost": null
   },
   {
@@ -30598,9 +30930,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -30687,9 +31020,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -30775,9 +31109,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 178,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 178,
     "boost": null
   },
   {
@@ -30863,9 +31198,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -30951,9 +31287,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -31039,9 +31376,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -31148,9 +31486,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -31236,9 +31575,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 159,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 159,
     "boost": null
   },
   {
@@ -31324,9 +31664,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -31427,9 +31768,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -31529,9 +31871,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -31617,9 +31960,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -31705,9 +32049,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -31793,9 +32138,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -31882,9 +32228,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -31971,9 +32318,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -32080,9 +32428,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -32182,9 +32531,10 @@
         }
       ],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -32291,9 +32641,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.053Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -32379,9 +32730,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -32467,9 +32819,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -32555,9 +32908,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -32643,9 +32997,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   },
   {
@@ -32746,9 +33101,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -32855,9 +33211,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -32943,9 +33300,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -33031,9 +33389,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -33140,9 +33499,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -33249,9 +33609,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -33337,9 +33698,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -33425,9 +33787,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 173,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 173,
     "boost": null
   },
   {
@@ -33513,9 +33876,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -33601,9 +33965,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -33689,9 +34054,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 153,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 153,
     "boost": null
   },
   {
@@ -33777,9 +34143,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -33865,9 +34232,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -33953,9 +34321,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -34041,9 +34410,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -34130,9 +34500,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -34218,9 +34589,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.949Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -34306,9 +34678,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -34394,9 +34767,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -34482,9 +34856,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -34570,9 +34945,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 141,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 141,
     "boost": null
   },
   {
@@ -34658,9 +35034,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -34746,9 +35123,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -34855,9 +35233,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -34943,9 +35322,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -35031,9 +35411,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -35139,9 +35520,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -35227,9 +35609,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 136,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 136,
     "boost": null
   },
   {
@@ -35315,9 +35698,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -35403,9 +35787,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 144,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 144,
     "boost": null
   },
   {
@@ -35491,9 +35876,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -35579,9 +35965,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -35667,9 +36054,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -35755,9 +36143,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 166,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 166,
     "boost": null
   },
   {
@@ -35843,9 +36232,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -35931,9 +36321,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -36040,9 +36431,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -36128,9 +36520,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -36216,9 +36609,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 176,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 176,
     "boost": null
   },
   {
@@ -36305,9 +36699,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 145,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 145,
     "boost": null
   },
   {
@@ -36393,9 +36788,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -36481,9 +36877,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -36569,9 +36966,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -36678,9 +37076,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -36767,9 +37166,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -36855,9 +37255,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 139,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 139,
     "boost": null
   },
   {
@@ -36943,9 +37344,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -37031,9 +37433,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -37149,9 +37552,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -37237,9 +37641,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 148,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 148,
     "boost": null
   },
   {
@@ -37325,9 +37730,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.054Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -37413,9 +37819,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -37501,9 +37908,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -37589,9 +37997,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 154,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 154,
     "boost": null
   },
   {
@@ -37708,9 +38117,10 @@
         }
       ],
       "tokenFootprint": 284,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 284,
     "boost": null
   },
   {
@@ -37797,9 +38207,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -37885,9 +38296,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 177,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 177,
     "boost": null
   },
   {
@@ -37973,9 +38385,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -38061,9 +38474,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 140,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 140,
     "boost": null
   },
   {
@@ -38149,9 +38563,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 138,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 138,
     "boost": null
   },
   {
@@ -38258,9 +38673,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -38346,9 +38762,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 156,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 156,
     "boost": null
   },
   {
@@ -38455,9 +38872,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -38543,9 +38961,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -38631,9 +39050,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 146,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 146,
     "boost": null
   },
   {
@@ -38719,9 +39139,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 135,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 135,
     "boost": null
   },
   {
@@ -38808,9 +39229,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 134,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 134,
     "boost": null
   },
   {
@@ -38896,9 +39318,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -38984,9 +39407,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 143,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 143,
     "boost": null
   },
   {
@@ -39093,9 +39517,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 209,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 209,
     "boost": null
   },
   {
@@ -39181,9 +39606,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 142,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 142,
     "boost": null
   },
   {
@@ -39283,9 +39709,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 183,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 183,
     "boost": null
   },
   {
@@ -39371,9 +39798,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 152,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 152,
     "boost": null
   },
   {
@@ -39459,9 +39887,10 @@
       "prompts": [],
       "resources": [],
       "tokenFootprint": 137,
-      "introspectedAt": "2026-12-03T00:13:23.055Z",
+      "introspectedAt": "2026-12-03T02:52:18.950Z",
       "introspectionMethod": "synthetic_archetype"
     },
+    "tokenFootprint": 137,
     "boost": null
   }
 ]

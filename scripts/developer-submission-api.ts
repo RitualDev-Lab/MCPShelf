@@ -7,8 +7,15 @@
  */
 
 import * as http from 'node:http';
-import * as fs from 'node:fs';
 import * as path from 'node:path';
+import {
+  ApiGatewayAuthenticator,
+  BodyTooLargeError,
+  SlidingRateLimiter,
+  readRequestBodyWithCap,
+} from './api-security.js';
+import { createConfiguredRegistryStateStore } from './state-store.js';
+import { calculateTrustScore } from './trust-score.js';
 
 const PORT = process.env.PORT || 4000;
 
@@ -40,15 +47,17 @@ export function validateSubmission(payload: SubmissionPayload): { valid: boolean
 
   if (payload.target === 'mcpshelf') {
     if (!item.category) item.category = 'developer-tools';
-    let trustScore = 4.0;
-    if (item.repositoryUrl && item.repositoryUrl.startsWith('https://github.com/')) trustScore += 2.2;
-    if (item.packageIdentifier) {
-      trustScore += 1.8;
-      if (item.packageIdentifier.includes('/')) trustScore += 0.8;
-    }
-    if (item.description && item.description.length > 40) trustScore += 0.7;
-    trustScore = Math.min(10.0, Math.round(trustScore * 10) / 10);
-    return { valid: true, trustScore };
+    const { score } = calculateTrustScore({
+      name: item.name,
+      title: item.title,
+      description: item.description,
+      repositoryUrl: item.repositoryUrl,
+      websiteUrl: item.websiteUrl,
+      packageIdentifier: item.packageIdentifier,
+      hasPackages: Boolean(item.packageIdentifier),
+      transportType: item.transportType || 'stdio',
+    });
+    return { valid: true, trustScore: score };
   }
 
   if (payload.target === 'devshelf') {
@@ -62,7 +71,15 @@ export function validateSubmission(payload: SubmissionPayload): { valid: boolean
 }
 
 export function startApiServer() {
-  const server = http.createServer((req, res) => {
+  const stateStore = createConfiguredRegistryStateStore({
+    seedPaths: {
+      submissions: path.resolve(process.cwd(), 'data', 'submissions.json'),
+    },
+  });
+  const authenticator = new ApiGatewayAuthenticator();
+  const rateLimiter = new SlidingRateLimiter();
+
+  const server = http.createServer(async (req, res) => {
     // CORS
     res.setHeader('Access-Control-Allow-Origin', '*');
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
@@ -74,59 +91,84 @@ export function startApiServer() {
       return;
     }
 
+    const clientIp = req.socket.remoteAddress || 'local';
+    const rl = rateLimiter.check(clientIp);
+    if (!rl.allowed) {
+      res.writeHead(429, { 'Content-Type': 'application/json', 'Retry-After': String(rl.retryAfterSeconds) });
+      res.end(JSON.stringify({ success: false, error: 'Too many requests' }));
+      return;
+    }
+
     if (req.url === '/api/v1/health' && req.method === 'GET') {
       res.writeHead(200, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify({ status: 'healthy', service: 'RitualDev Submission Gateway' }));
+      res.end(JSON.stringify({ status: 'healthy', service: 'RitualDev Submission Gateway', stateBackend: stateStore.backend }));
       return;
     }
 
     if (req.url === '/api/v1/submit' && req.method === 'POST') {
+      const auth = authenticator.authenticate(req);
+      if (!auth.authenticated) {
+        res.writeHead(401, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ success: false, error: auth.error || 'Unauthorized' }));
+        return;
+      }
+      if (!auth.roles.some((r) => r === 'admin' || r === 'developer')) {
+        res.writeHead(403, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ success: false, error: 'Forbidden: insufficient role permissions' }));
+        return;
+      }
+
       let body = '';
-      req.on('data', chunk => { body += chunk; });
-      req.on('end', () => {
-        try {
-          const payload = JSON.parse(body) as SubmissionPayload;
-          const validation = validateSubmission(payload);
-
-          if (!validation.valid) {
-            res.writeHead(400, { 'Content-Type': 'application/json' });
-            res.end(JSON.stringify({ success: false, error: validation.error }));
-            return;
-          }
-
-          const submissionId = `sub_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
-          const submissionRecord = {
-            id: submissionId,
-            target: payload.target,
-            submittedAt: new Date().toISOString(),
-            status: 'queued',
-            trustScore: validation.trustScore,
-            item: payload.item
-          };
-
-          // Save submission
-          const submissionsFile = path.resolve(process.cwd(), 'data', 'submissions.json');
-          let existing: any[] = [];
-          if (fs.existsSync(submissionsFile)) {
-            try { existing = JSON.parse(fs.readFileSync(submissionsFile, 'utf-8')); } catch {}
-          }
-          existing.push(submissionRecord);
-          fs.writeFileSync(submissionsFile, JSON.stringify(existing, null, 2));
-
-          res.writeHead(201, { 'Content-Type': 'application/json' });
-          res.end(JSON.stringify({
-            success: true,
-            submissionId,
-            target: payload.target,
-            status: 'queued',
-            trustScore: validation.trustScore,
-            message: `Successfully validated and queued for ${payload.target}. It will be included in the next automated sync.`
-          }));
-        } catch (err) {
-          res.writeHead(400, { 'Content-Type': 'application/json' });
-          res.end(JSON.stringify({ success: false, error: 'Invalid JSON payload' }));
+      try {
+        body = await readRequestBodyWithCap(req, 64 * 1024);
+      } catch (err) {
+        if (err instanceof BodyTooLargeError) {
+          res.writeHead(413, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ success: false, error: err.message }));
+          return;
         }
-      });
+        res.writeHead(400, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ success: false, error: 'Invalid request body' }));
+        return;
+      }
+
+      try {
+        const payload = JSON.parse(body) as SubmissionPayload;
+        const validation = validateSubmission(payload);
+
+        if (!validation.valid) {
+          res.writeHead(400, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify({ success: false, error: validation.error }));
+          return;
+        }
+
+        const submissionId = `sub_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
+        const submissionRecord = {
+          id: submissionId,
+          target: payload.target,
+          submittedAt: new Date().toISOString(),
+          status: 'queued',
+          trustScore: validation.trustScore,
+          item: payload.item
+        };
+
+        const existing = await stateStore.getJson<any[]>('submissions', []);
+        existing.push(submissionRecord);
+        await stateStore.setJson('submissions', existing);
+
+        res.writeHead(201, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({
+          success: true,
+          submissionId,
+          target: payload.target,
+          status: 'queued',
+          trustScore: validation.trustScore,
+          message: `Successfully validated and queued for ${payload.target}. It will be included in the next automated sync.`
+        }));
+      } catch {
+        res.writeHead(400, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ success: false, error: 'Invalid JSON payload' }));
+      }
       return;
     }
 

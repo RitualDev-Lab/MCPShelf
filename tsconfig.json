@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "scripts",
+    "outDir": "dist",
+    "strict": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": ["node"]
+  },
+  "include": [
+    "scripts/rest-api.ts",
+    "scripts/dodo-webhook.ts",
+    "scripts/state-store.ts",
+    "scripts/api-security.ts",
+    "scripts/observability.ts"
+  ]
+}

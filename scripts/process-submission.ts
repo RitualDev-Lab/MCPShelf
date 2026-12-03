@@ -3,6 +3,7 @@ import path from 'node:path';
 import { scanSecurityRisks } from './security-scanner.js';
 import { synthesizeCapabilitiesForServer, estimateTokenFootprint } from './introspect-server.js';
 import { slugify } from './generate-badges.js';
+import { calculateTrustScore } from './trust-score.js';
 
 interface RawSubmission {
   serverId?: string;
@@ -123,16 +124,24 @@ export function processSubmissionData(issueBody: string): { server: any; slug: s
 
   const secScan = scanSecurityRisks(partialServer);
   const caps = synthesizeCapabilitiesForServer(partialServer);
-  const footprint = estimateTokenFootprint(caps.tools);
+  const footprint = estimateTokenFootprint({
+    tools: caps.tools,
+    prompts: caps.prompts,
+    resources: caps.resources
+  });
 
-  // Trust score evaluation based on rubric
-  let codeProvenance = repositoryUrl.startsWith('https://github.com/') ? 2.5 : 1.5;
-  let packageVerification = packageId.includes('/') ? 2.0 : 1.5;
-  let permissionSandboxing = secScan.riskTier === 'Low' ? 2.0 : (secScan.riskTier === 'Moderate' ? 1.5 : 1.0);
-  let documentationCompliance = description.length > 50 ? 1.5 : 1.0;
-  let securityAudit = 2.0;
-
-  const totalScore = Math.min(10.0, Math.round((codeProvenance + packageVerification + permissionSandboxing + documentationCompliance + securityAudit) * 10) / 10);
+  const trustEval = calculateTrustScore({
+    name: serverId,
+    title,
+    description,
+    repositoryUrl,
+    websiteUrl: parsedJson?.websiteUrl || '',
+    packageIdentifier: packageId,
+    hasPackages: Boolean(packageId),
+    transportType: secScan.transportType,
+    riskTier: secScan.riskTier,
+  });
+  const totalScore = trustEval.score;
 
   const shortName = (serverId.split('/').pop() || 'server').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
   const runtimeCmd = secScan.runtime === 'uvx' ? 'uvx' : (secScan.runtime === 'docker' ? 'docker' : (secScan.runtime === 'python' ? 'python' : 'npx'));
@@ -183,23 +192,17 @@ export function processSubmissionData(issueBody: string): { server: any; slug: s
     isOfficialLatest: true,
     publishedAt: new Date().toISOString(),
     trustScore: totalScore,
-    securityRating: secScan.riskTier === 'Low' ? 'High' : (secScan.riskTier === 'Moderate' ? 'Moderate' : 'Under Review'),
+    securityRating: trustEval.rating,
     riskTier: secScan.riskTier,
     safetyBadges: secScan.safetyBadges,
     safetyFlags: secScan.safetyFlags,
     envVars: secScan.envVars,
     capabilities: caps,
     tokenFootprint: footprint,
-    trustBreakdown: {
-      codeProvenance,
-      packageVerification,
-      permissionSandboxing,
-      documentationCompliance,
-      securityAudit
-    },
-    reviewsCount: 1,
-    averageRating: 5.0,
-    estimatedInstalls: 10,
+    trustBreakdown: trustEval.breakdown,
+    reviewsCount: 0,
+    averageRating: 0,
+    estimatedInstalls: 0,
     transportType: secScan.transportType,
     runtime: secScan.runtime,
     packageIdentifier: packageId,

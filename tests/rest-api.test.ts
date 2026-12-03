@@ -1,20 +1,34 @@
 import { test, describe, before, after } from 'node:test';
 import assert from 'node:assert';
+import * as fs from 'node:fs';
 import * as http from 'node:http';
+import * as path from 'node:path';
 import { createApiServer } from '../scripts/rest-api.ts';
 
 describe('Unified REST API Suite (MCPShelf & DevShelf)', () => {
   let server: http.Server;
   const TEST_PORT = 4999;
   const BASE_URL = `http://localhost:${TEST_PORT}`;
+  const submissionsPath = path.resolve(process.cwd(), 'data', 'submissions.json');
+  let submissionsExisted = false;
+  let submissionsSnapshot = '';
 
   before(async () => {
+    submissionsExisted = fs.existsSync(submissionsPath);
+    if (submissionsExisted) {
+      submissionsSnapshot = fs.readFileSync(submissionsPath, 'utf-8');
+    }
     server = createApiServer();
     await new Promise<void>((resolve) => server.listen(TEST_PORT, () => resolve()));
   });
 
   after(async () => {
     await new Promise<void>((resolve) => server.close(() => resolve()));
+    if (submissionsExisted) {
+      fs.writeFileSync(submissionsPath, submissionsSnapshot, 'utf-8');
+    } else if (fs.existsSync(submissionsPath)) {
+      fs.unlinkSync(submissionsPath);
+    }
   });
 
   test('GET /api/v1/health returns health and stats for both platforms', async () => {

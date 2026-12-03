@@ -152,18 +152,28 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
   } else if (command === 'serve-api' || command === 'api') {
     const portArg = args.find(a => a.startsWith('--port='))?.split('=')[1];
     const port = Number(portArg) || Number(process.env.PORT) || 4000;
-    
-    import('../scripts/rest-api.ts').then(mod => {
-      mod.startApiServer(port);
-    }).catch(async () => {
-      // Fallback if running from compiled/bundled package
-      const { startApiServer } = await import('../scripts/rest-api.js').catch(() => ({ startApiServer: null }));
-      if (startApiServer) {
-        startApiServer(port);
-      } else {
-        console.error('Could not start REST API server.');
+
+    const distApiPath = path.join(__dirname, '..', 'dist', 'rest-api.js');
+    const devApiPath = path.join(__dirname, '..', 'scripts', 'rest-api.ts');
+
+    (async () => {
+      try {
+        if (fs.existsSync(distApiPath)) {
+          const mod = await import('../dist/rest-api.js');
+          mod.startApiServer(port);
+          return;
+        }
+        if (fs.existsSync(devApiPath)) {
+          const mod = await import('../scripts/rest-api.ts');
+          mod.startApiServer(port);
+          return;
+        }
+        throw new Error('REST API entrypoint not found in dist/rest-api.js or scripts/rest-api.ts');
+      } catch (err) {
+        console.error(`Could not start REST API server: ${err?.message || err}`);
+        process.exit(1);
       }
-    });
+    })();
   } else if (command === 'submit') {
     const filePath = args[1];
     const targetArg = args.find(a => a.startsWith('--target='))?.split('=')[1] || 'mcpshelf';

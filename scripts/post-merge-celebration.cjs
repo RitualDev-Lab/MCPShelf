@@ -85,9 +85,9 @@ module.exports = async function postMergeCelebration({ github, context }) {
     '### 📢 Share with the Community',
     `Help other developers discover your tools: **[Share on Twitter / X](${tweetUrl})**`,
     '',
-    '### ⚡ Boost Developer Installs',
-    'Want to feature your server on the homepage banner, top of search, and weekly AI newsletter?',
-    'Check out our self-serve developer boost tiers at [mcp.ritualdev.in/boost.html](https://mcp.ritualdev.in/boost.html).',
+    '### 🎁 14-Day Free Category Spotlight + Install Tracking',
+    `We track outbound developer clicks and install snippet copies for **${serverTitle}** and include newly launched MCP servers in a **free 14-day Spotlight trial** so you can see real traction first!`,
+    'After 14 days, lock in **Spotlight ($19/mo)** or **Verified Partner ($99/yr)** anytime at [mcp.ritualdev.in/boost.html](https://mcp.ritualdev.in/boost.html).',
     '',
     'Thank you for contributing to the open AI agent ecosystem! 🤖✨'
   ].join('\n');

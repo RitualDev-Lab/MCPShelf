@@ -11,7 +11,37 @@ import * as http from 'node:http';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  ApiGatewayAuthenticator,
+  type ApiKeyEntry,
+  BodyTooLargeError,
+  type GatewayRole,
+  SlidingRateLimiter,
+  readRequestBodyWithCap,
+} from './api-security.js';
 import { DodoWebhookProcessor, SPONSORS_FILE, DODO_PRODUCTS, type BoostTier } from './dodo-webhook.js';
+import { type RegistryStateStore, createConfiguredRegistryStateStore } from './state-store.js';
+import {
+  OtlpHttpExporter,
+  PrometheusMetrics,
+  extractOrCreateRequestId,
+} from './observability.js';
+import { calculateTrustScore } from './trust-score.js';
+import { getMcpAnalyticsSummary, recordMcpAnalyticsEvent } from './analytics.js';
+import { buildMcpFounderOutreach } from './spotlight-trial.js';
+
+export interface ApiGatewayOptions {
+  stateStore?: RegistryStateStore;
+  requireAuth?: boolean;
+  apiKeys?: ApiKeyEntry[];
+  hmacSecret?: string;
+  rateLimitMax?: number;
+  rateLimitWindowMs?: number;
+  maxBodyBytes?: number;
+  maxWebhookBodyBytes?: number;
+  otelTracesEndpoint?: string;
+  dependencyChecks?: Array<{ name: string; check: () => Promise<boolean> }>;
+}
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -105,15 +135,17 @@ export function validateSubmission(payload: SubmissionPayload): { valid: boolean
 
   if (payload.target === 'mcpshelf') {
     if (!item.category) item.category = 'developer-tools';
-    let trustScore = 4.0;
-    if (item.repositoryUrl && item.repositoryUrl.startsWith('https://github.com/')) trustScore += 2.2;
-    if (item.packageIdentifier) {
-      trustScore += 1.8;
-      if (item.packageIdentifier.includes('/')) trustScore += 0.8;
-    }
-    if (item.description && item.description.length > 40) trustScore += 0.7;
-    trustScore = Math.min(10.0, Math.round(trustScore * 10) / 10);
-    return { valid: true, trustScore };
+    const { score } = calculateTrustScore({
+      name: item.name,
+      title: item.title,
+      description: item.description,
+      repositoryUrl: item.repositoryUrl,
+      websiteUrl: item.websiteUrl,
+      packageIdentifier: item.packageIdentifier,
+      hasPackages: Boolean(item.packageIdentifier),
+      transportType: item.transportType || 'stdio',
+    });
+    return { valid: true, trustScore: score };
   }
 
   if (payload.target === 'devshelf') {
@@ -126,16 +158,62 @@ export function validateSubmission(payload: SubmissionPayload): { valid: boolean
   return { valid: false, error: 'Unknown validation state' };
 }
 
-export function createApiServer() {
+export function createApiServer(options: ApiGatewayOptions = {}) {
   const mcpCatalog = loadMcpCatalog();
   const devTools = loadDevShelfTools();
-  const dodoProcessor = new DodoWebhookProcessor();
+  const stateStore =
+    options.stateStore ??
+    createConfiguredRegistryStateStore({
+      seedPaths: {
+        sponsors: SPONSORS_FILE,
+        submissions: SUBMISSIONS_FILE,
+        subscribers: SUBSCRIBERS_FILE,
+      },
+    });
+  const dodoProcessor = new DodoWebhookProcessor({ stateStore });
+  const authenticator = new ApiGatewayAuthenticator({
+    requireAuth: options.requireAuth,
+    apiKeys: options.apiKeys,
+    hmacSecret: options.hmacSecret,
+  });
+  const rateLimiter = new SlidingRateLimiter({
+    maxRequests: options.rateLimitMax,
+    windowMs: options.rateLimitWindowMs,
+  });
+  const maxBodyBytes = options.maxBodyBytes ?? Number(process.env.MCPSHELF_MAX_BODY_BYTES || 64 * 1024);
+  const maxWebhookBodyBytes = options.maxWebhookBodyBytes ?? 256 * 1024;
+  const metrics = new PrometheusMetrics();
+  const otlp = new OtlpHttpExporter({
+    serviceName: 'mcpshelf-gateway',
+    tracesEndpoint: options.otelTracesEndpoint,
+  });
 
-  const server = http.createServer((req, res) => {
+  const server = http.createServer(async (req, res) => {
+    const parsedUrl = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
+    const pathname = parsedUrl.pathname;
+    const query = parsedUrl.searchParams;
+    const requestId = extractOrCreateRequestId(req);
+    const span = otlp.startSpan(`${req.method || 'GET'} ${pathname}`, req.headers.traceparent);
+    span.setAttribute('http.method', req.method || 'GET');
+    span.setAttribute('http.target', pathname);
+    span.setAttribute('request.id', requestId);
+
+    res.setHeader('X-Request-Id', requestId);
+    res.setHeader('traceparent', span.traceparent);
+    res.once('finish', () => {
+      metrics.inc('mcpshelf_http_requests_total', {
+        method: req.method || 'GET',
+        path: pathname,
+        status: String(res.statusCode || 200),
+      });
+      span.setAttribute('http.status_code', res.statusCode || 200);
+      void span.end(res.statusCode >= 500 ? 2 : 1);
+    });
+
     // CORS headers
     res.setHeader('Access-Control-Allow-Origin', '*');
-    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
-    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, x-api-key');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PATCH, DELETE, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, x-api-key, x-request-id, traceparent');
 
     if (req.method === 'OPTIONS') {
       res.writeHead(204);
@@ -143,22 +221,65 @@ export function createApiServer() {
       return;
     }
 
-    const parsedUrl = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
-    const pathname = parsedUrl.pathname;
-    const query = parsedUrl.searchParams;
-
     // Helper JSON response
     const sendJson = (statusCode: number, data: any) => {
       res.writeHead(statusCode, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify(data, null, 2));
     };
 
-    // 1. Health check & Registry Stats
-    if (pathname === '/api/v1/health' && req.method === 'GET') {
+    // Sliding-window rate limit check (skipped only if explicitly unlimited via <= 0)
+    if (options.rateLimitMax === undefined || options.rateLimitMax > 0) {
+      const clientIp =
+        (typeof req.headers['x-forwarded-for'] === 'string' && req.headers['x-forwarded-for'].split(',')[0].trim()) ||
+        req.socket.remoteAddress ||
+        'local';
+      const rl = rateLimiter.check(clientIp);
+      res.setHeader('X-RateLimit-Limit', String(rl.limit));
+      res.setHeader('X-RateLimit-Remaining', String(rl.remaining));
+      if (!rl.allowed) {
+        res.setHeader('Retry-After', String(rl.retryAfterSeconds));
+        return sendJson(429, { success: false, error: 'Too many requests. Rate limit exceeded.' });
+      }
+    }
+
+    const requireAuthorizedRole = (allowed: GatewayRole[]): boolean => {
+      const auth = authenticator.authenticate(req);
+      if (!auth.authenticated) {
+        sendJson(401, { success: false, error: auth.error || 'Unauthorized' });
+        return false;
+      }
+      if (!auth.roles.some((r) => allowed.includes(r))) {
+        sendJson(403, {
+          success: false,
+          error: `Forbidden: requires role in [${allowed.join(', ')}]`,
+        });
+        return false;
+      }
+      return true;
+    };
+
+    const readSafeBody = async (cap = maxBodyBytes): Promise<string | null> => {
+      try {
+        return await readRequestBodyWithCap(req, cap);
+      } catch (err) {
+        if (err instanceof BodyTooLargeError) {
+          sendJson(413, { success: false, error: err.message });
+          return null;
+        }
+        sendJson(400, { success: false, error: 'Failed to read request body' });
+        return null;
+      }
+    };
+
+    // 1. Health check, readiness probe & Prometheus metrics
+    if ((pathname === '/api/v1/health' || pathname === '/healthz') && req.method === 'GET') {
       return sendJson(200, {
         status: 'healthy',
         service: 'MCPShelf & DevShelf Unified REST Gateway',
         version: '1.0.0',
+        requestId,
+        stateBackend: stateStore.backend,
+        authRequired: authenticator.requireAuth,
         platforms: ['mcpshelf', 'devshelf'],
         stats: {
           mcpServers: mcpCatalog.length,
@@ -180,6 +301,39 @@ export function createApiServer() {
           submitDevTool: 'POST /api/v1/devshelf/submit'
         }
       });
+    }
+
+    if (pathname === '/readyz' && req.method === 'GET') {
+      const dependencies: Record<string, boolean> = {};
+      let ready = mcpCatalog.length >= 0;
+      try {
+        await stateStore.getJson('sponsors', []);
+        dependencies.stateStore = true;
+      } catch {
+        dependencies.stateStore = false;
+        ready = false;
+      }
+      for (const dep of options.dependencyChecks || []) {
+        try {
+          dependencies[dep.name] = await dep.check();
+        } catch {
+          dependencies[dep.name] = false;
+        }
+        if (!dependencies[dep.name]) ready = false;
+      }
+      return sendJson(ready ? 200 : 503, {
+        status: ready ? 'ready' : 'not_ready',
+        service: 'mcpshelf-gateway',
+        requestId,
+        dependencies,
+      });
+    }
+
+    if (pathname === '/metrics' && req.method === 'GET') {
+      metrics.inc('mcpshelf_metrics_scrapes_total');
+      res.writeHead(200, { 'Content-Type': 'text/plain; version=0.0.4; charset=utf-8' });
+      res.end(metrics.toPrometheus());
+      return;
     }
 
     // 2. Query MCP Servers (MCPShelf)
@@ -258,6 +412,39 @@ export function createApiServer() {
       return sendJson(200, target);
     }
 
+    // 5b. Admin/Auditor view & moderation of persisted submissions
+    if (pathname === '/api/v1/submissions' && req.method === 'GET') {
+      if (!requireAuthorizedRole(['admin', 'security_auditor'])) return;
+      const existing = await stateStore.getJson<any[]>('submissions', []);
+      return sendJson(200, { count: existing.length, submissions: existing });
+    }
+
+    const submissionPatchMatch = pathname.match(/^\/api\/v1\/submissions\/([^/]+)$/);
+    if (submissionPatchMatch && (req.method === 'PATCH' || req.method === 'DELETE')) {
+      if (!requireAuthorizedRole(['admin'])) return;
+      const subId = decodeURIComponent(submissionPatchMatch[1]);
+      const existing = await stateStore.getJson<any[]>('submissions', []);
+      const idx = existing.findIndex((s) => s.id === subId);
+      if (idx === -1) {
+        return sendJson(404, { success: false, error: `Submission "${subId}" not found` });
+      }
+      if (req.method === 'DELETE') {
+        existing.splice(idx, 1);
+        await stateStore.setJson('submissions', existing);
+        return sendJson(200, { success: true, deleted: subId });
+      }
+      const body = await readSafeBody();
+      if (body === null) return;
+      try {
+        const patch = JSON.parse(body || '{}');
+        existing[idx] = { ...existing[idx], ...patch, id: subId, updatedAt: new Date().toISOString() };
+        await stateStore.setJson('submissions', existing);
+        return sendJson(200, { success: true, submission: existing[idx] });
+      } catch (err: any) {
+        return sendJson(400, { success: false, error: `Invalid JSON body: ${err.message}` });
+      }
+    }
+
     // 6. Unified Developer Submissions (POST /api/v1/submit or dedicated endpoints)
     const isSubmitEndpoint =
       (pathname === '/api/v1/submit' ||
@@ -266,114 +453,103 @@ export function createApiServer() {
       req.method === 'POST';
 
     if (isSubmitEndpoint) {
-      let body = '';
-      req.on('data', chunk => { body += chunk; });
-      req.on('end', () => {
-        try {
-          const payload = JSON.parse(body) as SubmissionPayload;
+      if (!requireAuthorizedRole(['admin', 'developer'])) return;
+      const body = await readSafeBody();
+      if (body === null) return;
+      try {
+        const payload = JSON.parse(body) as SubmissionPayload;
 
-          // Override target if route is explicit
-          if (pathname === '/api/v1/mcpshelf/submit') payload.target = 'mcpshelf';
-          if (pathname === '/api/v1/devshelf/submit') payload.target = 'devshelf';
+        // Override target if route is explicit
+        if (pathname === '/api/v1/mcpshelf/submit') payload.target = 'mcpshelf';
+        if (pathname === '/api/v1/devshelf/submit') payload.target = 'devshelf';
 
-          const validation = validateSubmission(payload);
-          if (!validation.valid) {
-            return sendJson(400, { success: false, error: validation.error });
-          }
-
-          const submissionId = `sub_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
-          const submissionRecord = {
-            id: submissionId,
-            target: payload.target,
-            submittedAt: new Date().toISOString(),
-            status: 'queued',
-            trustScore: validation.trustScore,
-            item: payload.item
-          };
-
-          // Save submission to data/submissions.json
-          let existing: any[] = [];
-          if (fs.existsSync(SUBMISSIONS_FILE)) {
-            try { existing = JSON.parse(fs.readFileSync(SUBMISSIONS_FILE, 'utf-8')); } catch {}
-          }
-          existing.push(submissionRecord);
-          fs.writeFileSync(SUBMISSIONS_FILE, JSON.stringify(existing, null, 2));
-
-          return sendJson(201, {
-            success: true,
-            submissionId,
-            target: payload.target,
-            status: 'queued',
-            trustScore: validation.trustScore,
-            message: `Successfully validated and queued for ${payload.target}. It will be included in the registry upon automated CI verification.`
-          });
-        } catch (err: any) {
-          return sendJson(400, { success: false, error: `Invalid JSON body: ${err.message}` });
+        const validation = validateSubmission(payload);
+        if (!validation.valid) {
+          return sendJson(400, { success: false, error: validation.error });
         }
-      });
-      return;
+
+        const submissionId = `sub_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
+        const submissionRecord = {
+          id: submissionId,
+          target: payload.target,
+          submittedAt: new Date().toISOString(),
+          status: 'queued',
+          trustScore: validation.trustScore,
+          item: payload.item
+        };
+
+        const existing = await stateStore.getJson<any[]>('submissions', []);
+        existing.push(submissionRecord);
+        await stateStore.setJson('submissions', existing);
+
+        return sendJson(201, {
+          success: true,
+          submissionId,
+          target: payload.target,
+          status: 'queued',
+          trustScore: validation.trustScore,
+          message: `Successfully validated and queued for ${payload.target}. It will be included in the registry upon automated CI verification.`
+        });
+      } catch (err: any) {
+        return sendJson(400, { success: false, error: `Invalid JSON body: ${err.message}` });
+      }
     }
 
     // 7. Sponsors & Placement Boosts (GET /api/v1/sponsors or /api/v1/boosts)
     if ((pathname === '/api/v1/sponsors' || pathname === '/api/v1/boosts') && req.method === 'GET') {
-      const sponsorsData = dodoProcessor.loadSponsors();
+      const sponsorsData = await dodoProcessor.loadSponsorsAsync();
       return sendJson(200, sponsorsData);
     }
 
     // 7b. Create Dodo Boost Checkout Session (POST /api/v1/boosts/checkout)
     if (pathname === '/api/v1/boosts/checkout' && req.method === 'POST') {
-      let body = '';
-      req.on('data', chunk => { body += chunk; });
-      req.on('end', () => {
-        try {
-          const payload = JSON.parse(body || '{}');
-          const serverId = (payload.serverId || payload.server_id || '').trim();
-          const tierRaw = (payload.tier || 'spotlight').toLowerCase().trim();
-          const customerEmail = (payload.email || payload.customerEmail || '').trim();
-          const returnUrl = payload.returnUrl || 'https://mcp.ritualdev.in/boost.html?success=true';
+      if (!requireAuthorizedRole(['admin', 'developer'])) return;
+      const body = await readSafeBody();
+      if (body === null) return;
+      try {
+        const payload = JSON.parse(body || '{}');
+        const serverId = (payload.serverId || payload.server_id || '').trim();
+        const tierRaw = (payload.tier || 'spotlight').toLowerCase().trim();
+        const customerEmail = (payload.email || payload.customerEmail || '').trim();
+        const returnUrl = payload.returnUrl || 'https://mcp.ritualdev.in/boost.html?success=true';
 
-          if (!serverId) {
-            return sendJson(400, { success: false, error: 'serverId is required to initiate a boost checkout' });
-          }
-
-          if (!['spotlight', 'hero', 'partner'].includes(tierRaw)) {
-            return sendJson(400, { success: false, error: 'tier must be one of: spotlight, hero, partner' });
-          }
-
-          const tier = tierRaw as BoostTier;
-          const product = DODO_PRODUCTS[tier];
-          const checkoutUrl = `${product.url}?quantity=1&metadata.serverId=${encodeURIComponent(serverId)}&metadata.tier=${tier}${customerEmail ? `&email=${encodeURIComponent(customerEmail)}` : ''}&return_url=${encodeURIComponent(returnUrl)}`;
-
-          return sendJson(200, {
-            success: true,
-            serverId,
-            tier,
-            productId: product.productId,
-            priceUSD: product.priceUSD,
-            checkoutUrl,
-            message: `Checkout session generated for ${product.name} on server "${serverId}". Redirecting to Dodo Payments.`
-          });
-        } catch (err: any) {
-          return sendJson(400, { success: false, error: `Invalid JSON body: ${err.message}` });
+        if (!serverId) {
+          return sendJson(400, { success: false, error: 'serverId is required to initiate a boost checkout' });
         }
-      });
-      return;
+
+        if (!['spotlight', 'hero', 'partner'].includes(tierRaw)) {
+          return sendJson(400, { success: false, error: 'tier must be one of: spotlight, hero, partner' });
+        }
+
+        const tier = tierRaw as BoostTier;
+        const product = DODO_PRODUCTS[tier];
+        const checkoutUrl = `${product.url}?quantity=1&metadata.serverId=${encodeURIComponent(serverId)}&metadata.tier=${tier}${customerEmail ? `&email=${encodeURIComponent(customerEmail)}` : ''}&return_url=${encodeURIComponent(returnUrl)}`;
+
+        return sendJson(200, {
+          success: true,
+          serverId,
+          tier,
+          productId: product.productId,
+          priceUSD: product.priceUSD,
+          checkoutUrl,
+          message: `Checkout session generated for ${product.name} on server "${serverId}". Redirecting to Dodo Payments.`
+        });
+      } catch (err: any) {
+        return sendJson(400, { success: false, error: `Invalid JSON body: ${err.message}` });
+      }
     }
 
     // 8. Automated Dodo Payments Webhook (POST /api/v1/webhooks/dodo)
     if (pathname === '/api/v1/webhooks/dodo' && req.method === 'POST') {
-      let rawBody = '';
-      req.on('data', chunk => { rawBody += chunk; });
-      req.on('end', async () => {
-        const sigHeader =
-          (req.headers['webhook-signature'] as string) ||
-          (req.headers['x-dodo-signature'] as string) ||
-          (req.headers['signature'] as string);
+      const rawBody = await readSafeBody(maxWebhookBodyBytes);
+      if (rawBody === null) return;
+      const sigHeader =
+        (req.headers['webhook-signature'] as string) ||
+        (req.headers['x-dodo-signature'] as string) ||
+        (req.headers['signature'] as string);
 
-        const result = await dodoProcessor.handleWebhook(rawBody, sigHeader);
-        return sendJson(result.statusCode, result);
-      });
-      return;
+      const result = await dodoProcessor.handleWebhook(rawBody, sigHeader);
+      return sendJson(result.statusCode, result);
     }
 
     // 9. Weekly Digest Feed (GET /api/v1/digest or /api/v1/feed)
@@ -391,49 +567,88 @@ export function createApiServer() {
       });
     }
 
+    // 9b. Admin/Auditor view of persisted subscribers
+    if (pathname === '/api/v1/subscribers' && req.method === 'GET') {
+      if (!requireAuthorizedRole(['admin', 'security_auditor'])) return;
+      const subscribers = await stateStore.getJson<any[]>('subscribers', []);
+      return sendJson(200, { count: subscribers.length, subscribers });
+    }
+
     // 10. Newsletter Subscription (POST /api/v1/subscribe)
     if (pathname === '/api/v1/subscribe' && req.method === 'POST') {
-      let body = '';
-      req.on('data', chunk => { body += chunk; });
-      req.on('end', () => {
-        try {
-          const payload = JSON.parse(body);
-          const email = (payload.email || '').trim().toLowerCase();
-          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            return sendJson(400, { success: false, error: 'Valid email address is required' });
-          }
-
-          let subscribers: any[] = [];
-          if (fs.existsSync(SUBSCRIBERS_FILE)) {
-            try { subscribers = JSON.parse(fs.readFileSync(SUBSCRIBERS_FILE, 'utf-8')); } catch {}
-          }
-
-          const existing = subscribers.find(s => s.email?.toLowerCase() === email);
-          if (existing) {
-            return sendJson(200, { success: true, message: 'You are already subscribed to Weekly AI Agent Digest!' });
-          }
-
-          subscribers.push({
-            email,
-            subscribedAt: new Date().toISOString(),
-            source: payload.source || 'api',
-            status: 'active'
-          });
-
-          // Atomic write
-          const tmp = `${SUBSCRIBERS_FILE}.${Date.now()}.${Math.random().toString(36).substring(2, 7)}.tmp`;
-          fs.writeFileSync(tmp, JSON.stringify(subscribers, null, 2), 'utf-8');
-          fs.renameSync(tmp, SUBSCRIBERS_FILE);
-
-          return sendJson(201, {
-            success: true,
-            message: 'Successfully subscribed to Weekly AI Agent Digest! Check your inbox every Friday.'
-          });
-        } catch (err: any) {
-          return sendJson(400, { success: false, error: `Invalid JSON body: ${err.message}` });
+      if (!requireAuthorizedRole(['admin', 'developer'])) return;
+      const body = await readSafeBody();
+      if (body === null) return;
+      try {
+        const payload = JSON.parse(body);
+        const email = (payload.email || '').trim().toLowerCase();
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          return sendJson(400, { success: false, error: 'Valid email address is required' });
         }
+
+        const subscribers = await stateStore.getJson<any[]>('subscribers', []);
+        const existing = subscribers.find(s => s.email?.toLowerCase() === email);
+        if (existing) {
+          return sendJson(200, { success: true, message: 'You are already subscribed to Weekly AI Agent Digest!' });
+        }
+
+        subscribers.push({
+          email,
+          subscribedAt: new Date().toISOString(),
+          source: payload.source || 'api',
+          status: 'active'
+        });
+        await stateStore.setJson('subscribers', subscribers);
+
+        return sendJson(201, {
+          success: true,
+          message: 'Successfully subscribed to Weekly AI Agent Digest! Check your inbox every Friday.'
+        });
+      } catch (err: any) {
+        return sendJson(400, { success: false, error: `Invalid JSON body: ${err.message}` });
+      }
+    }
+
+    // 11. Outbound Click, Pageview & Install Telemetry (POST /api/v1/analytics/event & GET /api/v1/analytics/summary)
+    if (pathname === '/api/v1/analytics/event' && req.method === 'POST') {
+      const body = await readSafeBody(Math.min(maxBodyBytes, 4096));
+      if (body === null) return;
+      try {
+        const payload = JSON.parse(body || '{}') as Record<string, unknown>;
+        const out = await recordMcpAnalyticsEvent(stateStore, payload);
+        if (!out.accepted) {
+          return sendJson(400, { success: false, error: out.error });
+        }
+        return sendJson(202, { success: true, record: out.record });
+      } catch (err: any) {
+        return sendJson(400, { success: false, error: `Invalid JSON payload: ${err.message}` });
+      }
+    }
+
+    if (pathname === '/api/v1/analytics/summary' && req.method === 'GET') {
+      if (!requireAuthorizedRole(['admin', 'security_auditor', 'developer'])) return;
+      const serverId = query.get('serverId') || query.get('slug') || undefined;
+      const summary = await getMcpAnalyticsSummary(stateStore, serverId);
+      return sendJson(200, { success: true, ...summary });
+    }
+
+    if (pathname === '/api/v1/analytics/outreach' && req.method === 'GET') {
+      if (!requireAuthorizedRole(['admin', 'security_auditor'])) return;
+      const serverId = query.get('serverId') || query.get('slug') || '';
+      const serverTitle = query.get('title') || serverId;
+      if (!serverId) {
+        return sendJson(400, { success: false, error: 'serverId query parameter is required' });
+      }
+      const summary = await getMcpAnalyticsSummary(stateStore, serverId);
+      const item = summary.servers[0];
+      const outreach = buildMcpFounderOutreach({
+        serverId,
+        serverTitle: item?.title || serverTitle,
+        outboundClicks: item?.outboundClicks ?? 0,
+        installCopies: item?.installCopies ?? 0,
+        pageviews: item?.pageviews ?? 0,
       });
-      return;
+      return sendJson(200, { success: true, metrics: item || null, outreach });
     }
 
     return sendJson(404, {
@@ -473,6 +688,6 @@ export function startApiServer(port = PORT) {
   return server;
 }
 
-if (process.argv[1]?.endsWith('rest-api.ts')) {
+if (process.argv[1]?.endsWith('rest-api.ts') || process.argv[1]?.endsWith('rest-api.js')) {
   startApiServer();
 }

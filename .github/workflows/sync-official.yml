@@ -12,12 +12,23 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: write
     steps:
+      - name: Generate GitHub App Token (if configured)
+        id: app-token
+        if: vars.APP_ID != '' && secrets.APP_PRIVATE_KEY != ''
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ vars.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+
       - name: Checkout Repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ steps.app-token.outputs.token || secrets.BOT_PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
 
       - name: Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.0.0
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 22
 
@@ -33,14 +44,19 @@ jobs:
       - name: Run Integrity Tests
         run: npm test
 
-      - name: Commit and Push Changes
+      - name: Open Pull Request for Official Registry Sync
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.BOT_PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "MCPShelf Bot"
+          git config --global user.email "bot@mcpshelf.local"
           git add data/ shelf/ site/
           if git diff --staged --quiet; then
             echo "No updates to MCP catalog."
           else
+            BRANCH="sync/official-registry-$(date +%Y%m%d%H%M)"
+            git checkout -b "$BRANCH"
             git commit -m "chore(sync): nightly sync with official modelcontextprotocol/registry"
-            git push origin main
+            git push origin "$BRANCH" --force
+            gh pr create --title "chore(sync): nightly sync with official MCP registry" --body "Automated nightly sync with official modelcontextprotocol/registry." --head "$BRANCH" --base main
           fi

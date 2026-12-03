@@ -17,7 +17,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-agentshield",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "DBShield Database Guardrail & Sandboxing MCP Server",
@@ -37,7 +37,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-dbshield",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "DevShelf Developer Directory & Tool Discovery MCP Server",
@@ -57,7 +57,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-devshelf",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "FinePrint AI Legal Risk & Contract Audit MCP Server",
@@ -77,7 +77,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-fineprint",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "MCP Monetize - Drop-in Billing & Capability Token Engine",
@@ -97,7 +97,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-mcp-monetize",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "MCPShelf Model Context Protocol Registry, Search & Security Auditor",
@@ -117,7 +117,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-mcpshelf",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "MockForge AI Relational Mock Database & Fixture Generator",
@@ -137,7 +137,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-mockforge",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "SkillPrism MCP Context Optimizer & Tool Search Proxy",
@@ -157,7 +157,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-skillprism",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "WebSecAuditor AI Cybersecurity & Vulnerability Auditor",
@@ -177,7 +177,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-web-sec-auditor",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "Achromat Machine Operational Memory",
@@ -197,7 +197,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-achromat-mcp-server",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "agent-bev",
@@ -217,7 +217,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agent-bev-bev-door",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentTrust — Identity & Trust for A2A Agents",
@@ -237,7 +237,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agenttrust-mcp-server",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Agentops",
@@ -257,7 +257,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-agentops",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Bestiary",
@@ -277,7 +277,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-bestiary",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Browser Workflow",
@@ -297,7 +297,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-browser-workflow",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Compose",
@@ -317,7 +317,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-compose",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Edge Finance",
@@ -337,7 +337,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-edge-finance",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Edge Market",
@@ -357,7 +357,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-edge-market",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Locale",
@@ -377,7 +377,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-locale",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Matchpoint",
@@ -397,7 +397,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-matchpoint",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Mediakit",
@@ -417,7 +417,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-mediakit",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Model Router",
@@ -437,7 +437,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-model-router",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Prooflayer",
@@ -457,7 +457,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-prooflayer",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Retail",
@@ -477,7 +477,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-retail",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Rollforge",
@@ -497,7 +497,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-rollforge",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Statline",
@@ -517,7 +517,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-statline",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Synthforge",
@@ -537,7 +537,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-synthforge",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Web Probe",
@@ -557,7 +557,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-web-probe",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "AgentUtility Wordmint",
@@ -577,7 +577,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-wordmint",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "Anki MCP Server",
@@ -597,7 +597,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-ankimcp-anki-mcp-server",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "bolthub Marketplace",
@@ -617,7 +617,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-bolthub-registry",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "computeback",
@@ -637,7 +637,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-autonomad-computeback",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "contextlayer-mcp",
@@ -657,7 +657,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-autoblocks-contextlayer-mcp",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "EXTREMELY agency",
@@ -677,7 +677,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "agency-extremely-agency",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "Fabric Verify",
@@ -697,7 +697,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-augmentev-fabric-verify",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "Harness",
@@ -717,7 +717,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-autonomous-harness-harness",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "Reasonbook",
@@ -737,7 +737,7 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-aquex-reasonbook",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
     "name": "spotdb",
@@ -757,6 +757,6 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-aliengiraffe-spotdb",
-    "sourceOrigin": "MCPShelf Registry"
+    "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]

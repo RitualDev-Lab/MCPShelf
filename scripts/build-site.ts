@@ -4,7 +4,9 @@ import { publishRegistryAndSync } from './sync-to-devshelf.js';
 import { generateAllBadges } from './generate-badges.js';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { generateDigestFiles } from './generate-digest.js';
+import { writeMcpOutboundTrackerFile } from './analytics.js';
 
 interface EnrichedServer {
   id: string;
@@ -87,6 +89,25 @@ function getCapabilities(server: any): Array<{ icon: string; label: string }> {
   return caps;
 }
 
+export function resolveTokenFootprint(server: any, fallback = 140): number {
+  if (!server) return fallback;
+  const direct = server.tokenFootprint;
+  if (typeof direct === 'number' && Number.isFinite(direct)) {
+    return direct;
+  }
+  if (direct && typeof direct.totalTokensEstimated === 'number' && Number.isFinite(direct.totalTokensEstimated)) {
+    return direct.totalTokensEstimated;
+  }
+  const nested = server.capabilities?.tokenFootprint;
+  if (typeof nested === 'number' && Number.isFinite(nested)) {
+    return nested;
+  }
+  if (nested && typeof nested.totalTokensEstimated === 'number' && Number.isFinite(nested.totalTokensEstimated)) {
+    return nested.totalTokensEstimated;
+  }
+  return fallback;
+}
+
 function slugify(id: string): string {
   return id.replace(/[^a-zA-Z0-9_-]/g, '-').toLowerCase();
 }
@@ -124,6 +145,8 @@ async function main() {
       ? (s as any).capabilities
       : synthesizeCapabilitiesForServer(s);
 
+    const tokenFootprint = resolveTokenFootprint({ ...s, capabilities: caps }, caps.tokenFootprint || 140);
+
     return {
       ...s,
       runtime: sec.runtime,
@@ -133,6 +156,7 @@ async function main() {
       safetyBadges: sec.safetyBadges,
       riskTier: sec.riskTier,
       capabilities: caps,
+      tokenFootprint,
       boost: boostMap.get(s.id) || null
     };
   });
@@ -179,6 +203,9 @@ async function main() {
 
   // Generate Embeddable SVG Badges
   generateAllBadges();
+
+  // Write Privacy-Safe Outbound Click & Install Telemetry Script
+  writeMcpOutboundTrackerFile(siteDir);
 
   // Publish static versioned registry v1 endpoints and cross-sync DevShelf
   await publishRegistryAndSync();
@@ -842,7 +869,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
                   🛡️ ${server.riskTier || 'Low'}
                 </span>
                 <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 flex items-center gap-1" title="Estimated Context Token Footprint per turn">
-                  🪙 ~${server.capabilities?.tokenFootprint || 120} ctx tokens
+                  🪙 ~${resolveTokenFootprint(server, 120)} ctx tokens
                 </span>
                 <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-400" title="Required Environment Variables">
                   ${server.envVars && server.envVars.length > 0 ? `🔑 ${server.envVars.length} Key${server.envVars.length > 1 ? 's' : ''}` : '🛡️ 0 Keys'}
@@ -2027,7 +2054,14 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         );
       }
 
-      const totalTokens = (s.tokenFootprint && s.tokenFootprint.totalTokensEstimated) || 140;
+      const rawFootprint = s.tokenFootprint !== undefined && s.tokenFootprint !== null
+        ? s.tokenFootprint
+        : (s.capabilities && s.capabilities.tokenFootprint);
+      const totalTokens = typeof rawFootprint === 'number' && Number.isFinite(rawFootprint)
+        ? rawFootprint
+        : ((rawFootprint && typeof rawFootprint.totalTokensEstimated === 'number' && Number.isFinite(rawFootprint.totalTokensEstimated))
+          ? rawFootprint.totalTokensEstimated
+          : 140);
       const tokEl = document.getElementById('drawerTokens');
       if (tokEl) tokEl.textContent = '🪙 ~' + totalTokens + ' tokens';
 
@@ -2378,6 +2412,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       triggerFilter(true);
     });
   </script>
+  <script src="outbound-tracker.js" defer></script>
 </body>
 </html>`;
 }
@@ -2721,11 +2756,12 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
       window.location.href = \`https://checkout.dodopayments.com/buy/\${productId}?\${q.toString()}\`;
     }
   </script>
+  <script src="outbound-tracker.js" defer></script>
 </body>
 </html>`;
 }
 
-function generateSubmitHtml(categories: Category[]): string {
+export function generateSubmitHtml(categories: Category[]): string {
   return `<!DOCTYPE html>
 <html lang="en" class="dark bg-[#07090e] text-slate-100" style="background-color: #07090e !important; color: #f1f5f9 !important;">
 <head>
@@ -2830,40 +2866,231 @@ function generateSubmitHtml(categories: Category[]): string {
     <p class="text-sm text-slate-400 mb-8">Register your Model Context Protocol server. Submissions are synchronized with both MCPShelf and the official MCP Registry.</p>
 
     <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
-      <div class="space-y-4">
+      <form id="submit-form" class="space-y-4" novalidate>
         <div>
-          <label class="block text-xs font-bold text-slate-300 mb-1">Server Name (Namespace / Identifier)</label>
-          <input type="text" placeholder="e.g. io.github.my-org/my-mcp-server" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white">
+          <label for="server-name" class="block text-xs font-bold text-slate-300 mb-1">Server Name (Namespace / Identifier) *</label>
+          <input id="server-name" name="name" type="text" required placeholder="e.g. io.github.my-org/my-mcp-server" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-emerald-400 transition">
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-300 mb-1">Title & One-line Description</label>
-          <input type="text" placeholder="e.g. PostgreSQL Query Guardrail & Sandboxing Engine" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white">
+          <label for="server-title" class="block text-xs font-bold text-slate-300 mb-1">Human-Readable Title *</label>
+          <input id="server-title" name="title" type="text" required placeholder="e.g. PostgreSQL Query Guardrail & Sandboxing Engine" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-emerald-400 transition">
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-300 mb-1">GitHub Repository URL</label>
-          <input type="url" placeholder="https://github.com/my-org/my-mcp-server" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white">
+          <label for="server-description" class="block text-xs font-bold text-slate-300 mb-1">Description *</label>
+          <textarea id="server-description" name="description" rows="3" required placeholder="Describe what your MCP server does and which tools it exposes to AI agents..." class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-emerald-400 transition"></textarea>
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-300 mb-1">Category</label>
-          <select class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white">
-            ${categories.map(c => `<option value="${c.id}">${c.name}</option>`).join('')}
+          <label for="server-repo" class="block text-xs font-bold text-slate-300 mb-1">GitHub Repository URL *</label>
+          <input id="server-repo" name="repositoryUrl" type="url" required placeholder="https://github.com/my-org/my-mcp-server" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-emerald-400 transition">
+        </div>
+        <div>
+          <label for="server-category" class="block text-xs font-bold text-slate-300 mb-1">Category *</label>
+          <select id="server-category" name="category" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-emerald-400 transition">
+            ${categories.map(c => `<option value="${escapeHtml(c.id)}">${escapeHtml(c.name)}</option>`).join('')}
           </select>
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-300 mb-1">server.json Manifest</label>
-          <textarea rows="6" placeholder="Paste your official server.json here..." class="w-full px-3 py-2 bg-slate-950 font-mono border border-slate-700 rounded-lg text-xs text-emerald-400"></textarea>
+          <label for="server-manifest" class="block text-xs font-bold text-slate-300 mb-1">server.json Manifest (optional JSON)</label>
+          <textarea id="server-manifest" name="serverJson" rows="6" placeholder="Paste your official server.json here..." class="w-full px-3 py-2 bg-slate-950 font-mono border border-slate-700 rounded-lg text-xs text-emerald-400 focus:outline-none focus:border-emerald-400 transition"></textarea>
         </div>
-        <button class="w-full py-2.5 rounded-xl font-bold text-xs bg-emerald-500 hover:bg-emerald-400 text-black transition">
-          Submit via GitHub Pull Request &rarr;
+        <div id="submit-status" class="hidden rounded-xl p-4 text-xs" role="status" aria-live="polite"></div>
+        <button id="submit-btn" type="submit" class="w-full py-2.5 rounded-xl font-bold text-xs bg-emerald-500 hover:bg-emerald-400 text-black transition cursor-pointer">
+          Submit MCP Server &rarr;
         </button>
-      </div>
+      </form>
     </div>
   </main>
+
+  <script>
+    (function () {
+      const form = document.getElementById('submit-form');
+      const statusEl = document.getElementById('submit-status');
+      const submitBtn = document.getElementById('submit-btn');
+
+      const ISSUE_CATEGORY_MAP = {
+        'security': 'Security & Privacy',
+        'ai-agents': 'AI Agents & Orchestration',
+        'databases': 'Databases & Cache',
+        'developer-tools': 'Developer Tools & Utilities',
+        'monetization': 'Monetization & Billing',
+        'cloud-infra': 'Cloud Infrastructure & DevOps',
+        'productivity': 'Productivity & Automation',
+        'web-automation': 'Web Automation & Scraping'
+      };
+
+      function showStatus(kind, titleText, detailText, issueUrl) {
+        statusEl.classList.remove('hidden');
+        statusEl.innerHTML = '';
+
+        const palette = kind === 'success'
+          ? 'bg-emerald-950/60 border border-emerald-500/40 text-emerald-300'
+          : (kind === 'fallback'
+            ? 'bg-amber-950/60 border border-amber-500/40 text-amber-200'
+            : 'bg-rose-950/60 border border-rose-500/40 text-rose-300');
+        statusEl.className = 'rounded-xl p-4 text-xs space-y-2 ' + palette;
+
+        const heading = document.createElement('p');
+        heading.className = 'font-bold';
+        heading.textContent = titleText;
+        statusEl.appendChild(heading);
+
+        if (detailText) {
+          const detail = document.createElement('p');
+          detail.className = 'opacity-90 leading-relaxed';
+          detail.textContent = detailText;
+          statusEl.appendChild(detail);
+        }
+
+        if (issueUrl) {
+          const link = document.createElement('a');
+          link.id = 'submit-issue-link';
+          link.href = issueUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.className = 'inline-flex items-center gap-1.5 mt-1 px-3.5 py-2 rounded-lg font-bold bg-amber-400 hover:bg-amber-300 text-black transition';
+          link.textContent = 'Open Pre-filled GitHub Submission Issue →';
+          statusEl.appendChild(link);
+        }
+      }
+
+      function buildGitHubIssueUrl(fields) {
+        const params = new URLSearchParams();
+        params.set('template', 'mcp_server_submission.yml');
+        params.set('labels', 'submission,triage');
+        params.set('title', '[Submission]: ' + fields.name);
+        params.set('server_id', fields.name);
+        params.set('description', fields.title ? (fields.title + '\\n\\n' + fields.description) : fields.description);
+        params.set('category', ISSUE_CATEGORY_MAP[fields.category] || 'Developer Tools & Utilities');
+        params.set('repository', fields.repositoryUrl);
+        if (fields.manifestRaw) {
+          params.set('server_json', fields.manifestRaw);
+        }
+        return 'https://github.com/RitualDev-Lab/MCPShelf/issues/new?' + params.toString();
+      }
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById('server-name').value.trim();
+        const title = document.getElementById('server-title').value.trim();
+        const description = document.getElementById('server-description').value.trim();
+        const repositoryUrl = document.getElementById('server-repo').value.trim();
+        const category = document.getElementById('server-category').value;
+        const manifestRaw = document.getElementById('server-manifest').value.trim();
+
+        if (!name || name.length < 2) {
+          showStatus('error', 'Validation Error', 'Please enter a valid Server Name / Identifier (e.g. io.github.my-org/my-mcp-server).');
+          document.getElementById('server-name').focus();
+          return;
+        }
+        if (!title) {
+          showStatus('error', 'Validation Error', 'Please provide a human-readable title for your MCP server.');
+          document.getElementById('server-title').focus();
+          return;
+        }
+        if (!description || description.length < 10) {
+          showStatus('error', 'Validation Error', 'Please provide a description of at least 10 characters explaining what your MCP server does.');
+          document.getElementById('server-description').focus();
+          return;
+        }
+
+        let parsedRepoUrl = null;
+        try {
+          parsedRepoUrl = new URL(repositoryUrl);
+        } catch {
+          parsedRepoUrl = null;
+        }
+        if (!parsedRepoUrl || (parsedRepoUrl.protocol !== 'https:' && parsedRepoUrl.protocol !== 'http:')) {
+          showStatus('error', 'Validation Error', 'Please enter a valid HTTP or HTTPS GitHub repository URL.');
+          document.getElementById('server-repo').focus();
+          return;
+        }
+
+        let parsedManifest = null;
+        if (manifestRaw) {
+          try {
+            parsedManifest = JSON.parse(manifestRaw);
+            if (!parsedManifest || typeof parsedManifest !== 'object' || Array.isArray(parsedManifest)) {
+              throw new Error('Manifest must be a JSON object.');
+            }
+          } catch (err) {
+            showStatus('error', 'Invalid server.json Manifest', 'JSON parse error: ' + err.message);
+            document.getElementById('server-manifest').focus();
+            return;
+          }
+        }
+
+        const packageIdentifier = (parsedManifest && Array.isArray(parsedManifest.packages) && parsedManifest.packages[0] && parsedManifest.packages[0].identifier)
+          ? parsedManifest.packages[0].identifier
+          : (name.startsWith('@') ? name : undefined);
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+        statusEl.classList.add('hidden');
+
+        try {
+          const res = await fetch('/api/v1/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              target: 'mcpshelf',
+              item: {
+                name,
+                title,
+                description,
+                repositoryUrl,
+                category,
+                ...(packageIdentifier ? { packageIdentifier } : {}),
+                ...(parsedManifest ? { serverJson: parsedManifest } : {})
+              }
+            })
+          });
+
+          let data = null;
+          try {
+            data = await res.json();
+          } catch {
+            data = null;
+          }
+
+          if (res.ok && data && data.success) {
+            showStatus(
+              'success',
+              '✅ Submission Queued (' + data.submissionId + ')',
+              (data.message || 'Your MCP server has been queued for automated CI verification.') + (data.trustScore !== undefined ? ' Initial Trust Score: ' + data.trustScore + '/10.' : '')
+            );
+            form.reset();
+          } else if (data && data.error) {
+            showStatus('error', 'Submission Rejected', data.error);
+          } else {
+            const issueUrl = buildGitHubIssueUrl({ name, title, description, repositoryUrl, category, manifestRaw });
+            showStatus(
+              'fallback',
+              'Static Hosting Detected — Complete via GitHub Issue',
+              'The live /api/v1/submit endpoint is not active on static Pages hosting (HTTP ' + res.status + '). Click below to open a pre-filled GitHub Issue that triggers our automated PR bot.',
+              issueUrl
+            );
+          }
+        } catch (err) {
+          const issueUrl = buildGitHubIssueUrl({ name, title, description, repositoryUrl, category, manifestRaw });
+          showStatus(
+            'fallback',
+            'API Unreachable — Complete via GitHub Issue',
+            'Could not reach /api/v1/submit (' + (err && err.message ? err.message : 'network error') + '). You can still submit immediately via our pre-filled GitHub Issue pipeline:',
+            issueUrl
+          );
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Submit MCP Server →';
+        }
+      });
+    })();
+  </script>
 </body>
 </html>`;
 }
 
-function generateServerDetailHtml(server: any, categories: Category[], catalog: any[] = []): string {
+export function generateServerDetailHtml(server: any, categories: Category[], catalog: any[] = []): string {
   const slug = slugify(server.id);
   const caps = getCapabilities(server);
   const related = catalog.filter((s: any) => s.category === server.category && s.id !== server.id).slice(0, 3);
@@ -2948,7 +3175,7 @@ function generateServerDetailHtml(server: any, categories: Category[], catalog: 
   const tools = server.capabilities?.tools || [];
   const prompts = server.capabilities?.prompts || [];
   const resources = server.capabilities?.resources || [];
-  const totalTokens = server.tokenFootprint?.totalTokensEstimated || 140;
+  const totalTokens = resolveTokenFootprint(server, 140);
 
   return `<!DOCTYPE html>
 <html lang="en" class="dark bg-[#07090e] text-slate-100" style="background-color: #07090e !important; color: #f1f5f9 !important;">
@@ -3597,10 +3824,18 @@ function generateServerDetailHtml(server: any, categories: Category[], catalog: 
       });
     }
   </script>
+  <script src="../outbound-tracker.js" defer></script>
 </body>
 </html>`;
 }
-main().catch(err => {
-  console.error(err);
-  process.exit(1);
-});
+const isDirectRun = Boolean(
+  process.argv[1] &&
+  path.resolve(process.argv[1]).toLowerCase() === fileURLToPath(import.meta.url).toLowerCase()
+);
+
+if (isDirectRun) {
+  main().catch(err => {
+    console.error(err);
+    process.exit(1);
+  });
+}

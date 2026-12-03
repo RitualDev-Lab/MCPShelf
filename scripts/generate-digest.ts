@@ -519,22 +519,29 @@ ${rssItemsXml}
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, source: 'digest-web' })
         });
-        const data = await res.json();
+        let data = null;
+        try {
+          data = await res.json();
+        } catch {
+          data = null;
+        }
         msg.classList.remove('hidden');
 
-        if (res.ok && data.success) {
+        if (res.ok && data && data.success) {
           msg.className = 'mt-3 text-xs font-semibold text-emerald-400';
           msg.innerText = '🎉 ' + (data.message || 'Subscribed successfully! Welcome to Weekly AI Agent Digest.');
           form.reset();
+        } else if (data && data.error) {
+          msg.className = 'mt-3 text-xs font-semibold text-amber-400';
+          msg.innerText = '⚠️ ' + data.error;
         } else {
           msg.className = 'mt-3 text-xs font-semibold text-amber-400';
-          msg.innerText = '⚠️ ' + (data.error || 'Subscription failed. Please check your email and try again.');
+          msg.innerHTML = '⚠️ Newsletter subscription API is unavailable on static hosting (HTTP ' + res.status + '). Subscribe directly via <a href="/feed.xml" class="underline text-orange-400 hover:text-orange-300">RSS Feed</a> or <a href="/feed.json" class="underline text-emerald-400 hover:text-emerald-300">JSON Feed</a>.';
         }
       } catch (err) {
         msg.classList.remove('hidden');
-        msg.className = 'mt-3 text-xs font-semibold text-emerald-400';
-        msg.innerText = '🎉 Thank you! You will receive next Friday\\'s edition.';
-        form.reset();
+        msg.className = 'mt-3 text-xs font-semibold text-rose-400';
+        msg.innerHTML = '⚠️ Could not reach the subscription API. Please try again later or subscribe via <a href="/feed.xml" class="underline text-orange-400 hover:text-orange-300">RSS Feed</a> or <a href="/feed.json" class="underline text-emerald-400 hover:text-emerald-300">JSON Feed</a>.';
       } finally {
         btn.disabled = false;
         btn.innerText = 'Subscribe Free';

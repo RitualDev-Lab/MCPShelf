@@ -8,17 +8,9 @@ import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { scanSecurityRisks } from './security-scanner.js';
 import { synthesizeCapabilitiesForServer } from './introspect-server.js';
+import { signRegistryManifest, type SignedRegistryManifest } from './registry-manifest.js';
 
-export interface VersionedRegistryManifest {
-  $schema: string;
-  version: string;
-  apiVersion: string;
-  updatedAt: string;
-  totalServers: number;
-  categories: string[];
-  semanticTags: string[];
-  servers: any[];
-}
+export type VersionedRegistryManifest = SignedRegistryManifest;
 
 export function generateVersionedRegistry(catalog: any[], version = '1.3.0'): VersionedRegistryManifest {
   const semanticTags = [
@@ -106,11 +98,14 @@ export function transformMcpToDevShelf(server: any): any {
   const binCmd = runtime === 'uvx' ? 'uvx' : 'npx -y';
   const pkgId = server.packageIdentifier || server.id;
 
+  const rawDesc = String(server.description || 'Verified Model Context Protocol server integration.').trim();
+  const clampedDesc = rawDesc.length > 300 ? `${rawDesc.slice(0, 297).trimEnd()}...` : rawDesc.padEnd(10, '.');
+
   return {
     name: server.title || server.name,
     repo: server.repositoryUrl || `https://github.com/${server.author || 'modelcontextprotocol'}/${server.name.split('/').pop()}`,
     category: 'AI Coding & MCP',
-    description: server.description,
+    description: clampedDesc,
     language: runtime === 'uvx' ? 'Python / uvx' : 'TypeScript / Node.js',
     license: 'Open Source / FOSS',
     featured: server.trustScore >= 9.0,
@@ -119,7 +114,7 @@ export function transformMcpToDevShelf(server: any): any {
     statusTags,
     shelfCategory: 'ai-tools',
     id: slug,
-    sourceOrigin: 'MCPShelf Registry'
+    sourceOrigin: 'MCPShelf Signed Registry'
   };
 }
 
@@ -136,8 +131,12 @@ export async function publishRegistryAndSync() {
   const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
   console.log(`📦 [Cross-Sync] Processing ${catalog.length} MCP servers...`);
 
-  // 1. Generate versioned static registry
-  const v1Registry = generateVersionedRegistry(catalog);
+  // 1. Generate & optionally sign versioned static registry
+  const baseRegistry = generateVersionedRegistry(catalog);
+  const signingKeyPem = process.env.MCPSHELF_MANIFEST_SIGNING_KEY_PEM;
+  const v1Registry = signingKeyPem
+    ? signRegistryManifest(baseRegistry, signingKeyPem)
+    : baseRegistry;
 
   // Write site/v1/servers.json & site/v1/registry.json
   const v1Dir = path.join(siteDir, 'v1');

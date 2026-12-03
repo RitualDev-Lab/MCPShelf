@@ -36,6 +36,10 @@ jobs:
       - name: Build Web Application
         run: npm run build:site && npm run build:seo
 
+      - name: Submit IndexNow URLs
+        run: npm run indexnow
+        continue-on-error: true
+
       - name: Setup Pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 

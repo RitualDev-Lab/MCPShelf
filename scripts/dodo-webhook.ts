@@ -14,6 +14,7 @@ import * as crypto from 'node:crypto';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { type RegistryStateStore, createConfiguredRegistryStateStore } from './state-store.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -135,16 +136,25 @@ export class DodoWebhookProcessor {
   private processedEvents: Set<string> = new Set();
   private static readonly MAX_EVENT_CACHE = 5000;
   private sponsorsPath: string;
+  private hasExplicitSponsorsPath: boolean;
   private catalogPath: string;
   private webhookSecret?: string;
+  private stateStore?: RegistryStateStore;
 
   constructor(options?: {
     sponsorsPath?: string;
     catalogPath?: string;
     webhookSecret?: string;
+    stateStore?: RegistryStateStore;
   }) {
+    this.hasExplicitSponsorsPath = Boolean(options?.sponsorsPath);
     this.sponsorsPath = options?.sponsorsPath || SPONSORS_FILE;
     this.catalogPath = options?.catalogPath || CATALOG_FILE;
+    this.stateStore =
+      options?.stateStore ??
+      (this.hasExplicitSponsorsPath
+        ? undefined
+        : createConfiguredRegistryStateStore({ seedPaths: { sponsors: SPONSORS_FILE } }));
     this.webhookSecret =
       options?.webhookSecret ||
       process.env.DODO_WEBHOOK_SECRET ||
@@ -295,6 +305,21 @@ export class DodoWebhookProcessor {
     fs.renameSync(tmpFile, this.sponsorsPath);
   }
 
+  public async loadSponsorsAsync(): Promise<SponsorsData> {
+    if (this.stateStore) {
+      return this.stateStore.getJson<SponsorsData>('sponsors', this.loadSponsors());
+    }
+    return this.loadSponsors();
+  }
+
+  public async saveSponsorsAsync(data: SponsorsData): Promise<void> {
+    if (this.stateStore) {
+      await this.stateStore.setJson('sponsors', data);
+      return;
+    }
+    this.saveSponsorsAtomically(data);
+  }
+
   /**
    * Process incoming Dodo webhook
    */
@@ -377,7 +402,7 @@ export class DodoWebhookProcessor {
       : 'spotlight';
 
     // 5. Handle Event Types
-    const sponsors = this.loadSponsors();
+    const sponsors = await this.loadSponsorsAsync();
 
     if (eventType === 'payment.succeeded' || eventType === 'subscription.active' || eventType === 'subscription.renewed') {
       const durationMonths = meta.durationMonths ? Math.max(1, Number(meta.durationMonths)) : 1;
@@ -422,8 +447,8 @@ export class DodoWebhookProcessor {
         });
       }
 
-      // Persist atomically
-      this.saveSponsorsAtomically(sponsors);
+      // Persist through configured StateStore (or explicit test file path)
+      await this.saveSponsorsAsync(sponsors);
 
       return {
         success: true,
@@ -442,7 +467,7 @@ export class DodoWebhookProcessor {
       sponsors.activeBoosts = sponsors.activeBoosts.filter(b => b.serverId.toLowerCase() !== serverId.toLowerCase());
 
       if (sponsors.activeBoosts.length !== initialCount) {
-        this.saveSponsorsAtomically(sponsors);
+        await this.saveSponsorsAsync(sponsors);
       }
 
       return {
