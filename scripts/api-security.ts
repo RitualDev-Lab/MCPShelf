@@ -96,14 +96,13 @@ export class ApiGatewayAuthenticator {
   public authenticate(req: http.IncomingMessage): AuthResult {
     const authHeader = req.headers.authorization;
     const xApiKey = req.headers['x-api-key'];
-    let token = '';
-    if (typeof authHeader === 'string' && authHeader.toLowerCase().startsWith('bearer ')) {
-      token = authHeader.slice(7).trim();
-    } else if (typeof xApiKey === 'string' && xApiKey.trim()) {
-      token = xApiKey.trim();
-    }
+    const bearerJwt =
+      typeof authHeader === 'string' && authHeader.toLowerCase().startsWith('bearer ')
+        ? authHeader.slice(7).trim()
+        : '';
+    const rawCredential = bearerJwt || (typeof xApiKey === 'string' && xApiKey.trim() ? xApiKey.trim() : '');
 
-    if (!token) {
+    if (!rawCredential) {
       if (!this.requireAuth) {
         return { authenticated: true, roles: ['developer', 'admin', 'security_auditor'] };
       }
@@ -111,7 +110,7 @@ export class ApiGatewayAuthenticator {
     }
 
     for (const entry of this.keys) {
-      if (entry.key && ApiGatewayAuthenticator.timingSafeEquals(token, entry.key)) {
+      if (entry.key && ApiGatewayAuthenticator.timingSafeEquals(rawCredential, entry.key)) {
         return {
           authenticated: true,
           roles: entry.roles,
@@ -121,8 +120,8 @@ export class ApiGatewayAuthenticator {
       }
     }
 
-    if (this.hmacSecret && token.split('.').length === 3) {
-      const [hdrB64, payB64, sigB64] = token.split('.');
+    if (this.hmacSecret && bearerJwt && bearerJwt.split('.').length === 3) {
+      const [hdrB64, payB64, sigB64] = bearerJwt.split('.');
       try {
         const hdr = JSON.parse(Buffer.from(hdrB64, 'base64url').toString('utf-8')) as { alg?: string };
         if (hdr.alg === 'HS256') {
