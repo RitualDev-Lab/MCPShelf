@@ -85,9 +85,11 @@ export class ApiGatewayAuthenticator {
     return [];
   }
 
+  private static readonly COMPARE_SALT = crypto.randomBytes(16);
+
   private static timingSafeEquals(a: string, b: string): boolean {
-    const da = crypto.createHash('sha256').update(a, 'utf8').digest();
-    const db = crypto.createHash('sha256').update(b, 'utf8').digest();
+    const da = crypto.scryptSync(a, ApiGatewayAuthenticator.COMPARE_SALT, 32);
+    const db = crypto.scryptSync(b, ApiGatewayAuthenticator.COMPARE_SALT, 32);
     return crypto.timingSafeEqual(da, db);
   }
 

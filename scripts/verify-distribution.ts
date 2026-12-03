@@ -21,7 +21,13 @@ export function auditMcpShelfDistribution(
   const issues: string[] = [];
   const siteDir = path.join(rootDir, 'site');
   const allUrls = Object.values(DODO_PRODUCTS).map((p) => p.url);
-  const sandboxCheckoutUrls = allUrls.filter((u) => u.includes('test.checkout.dodopayments.com'));
+  const sandboxCheckoutUrls = allUrls.filter((u) => {
+    try {
+      return new URL(u).hostname === 'test.checkout.dodopayments.com';
+    } catch {
+      return false;
+    }
+  });
   const liveCheckoutUrls = allUrls.filter((u) => u.startsWith('https://checkout.dodopayments.com/buy/'));
 
   if (liveCheckoutUrls.length === 0) issues.push('No live Dodo checkout URLs configured in DODO_PRODUCTS');
