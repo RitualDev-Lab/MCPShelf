@@ -97,16 +97,42 @@ export function validateMcpAnalyticsEvent(payload: Record<string, unknown>): {
   };
 }
 
+const BADGE_REFERRAL_HOSTS = new Set([
+  'github.com',
+  'gist.github.com',
+  'gitlab.com',
+  'raw.githubusercontent.com',
+]);
+
 function isBadgeReferralSource(referrer?: string, sourcePath?: string): boolean {
-  const ref = (referrer || '').toLowerCase();
-  const src = (sourcePath || '').toLowerCase();
-  return (
-    ref.includes('github.com') ||
-    ref.includes('githubusercontent.com') ||
-    ref.includes('gitlab.com') ||
-    src.includes('ref=badge') ||
-    src.includes('utm_source=github')
-  );
+  if (referrer) {
+    try {
+      const parsed = new URL(referrer.includes('://') ? referrer : `https://${referrer}`);
+      const host = parsed.hostname.toLowerCase();
+      if (
+        BADGE_REFERRAL_HOSTS.has(host) ||
+        host.endsWith('.github.com') ||
+        host.endsWith('.gitlab.com')
+      ) {
+        return true;
+      }
+    } catch {
+      // ignore malformed referrer
+    }
+  }
+  if (sourcePath) {
+    try {
+      const parsedSource = new URL(sourcePath, 'https://mcp.ritualdev.in');
+      const refParam = parsedSource.searchParams.get('ref')?.toLowerCase();
+      const utmSource = parsedSource.searchParams.get('utm_source')?.toLowerCase();
+      if (refParam === 'badge' || utmSource === 'github') {
+        return true;
+      }
+    } catch {
+      // ignore malformed path
+    }
+  }
+  return false;
 }
 
 export async function recordMcpAnalyticsEvent(

@@ -156,6 +156,43 @@ const ANALYTICS_EVENTS = new Set([
   'badge_copy',
   'claim_click',
 ]);
+const BADGE_REFERRAL_HOSTS = new Set([
+  'github.com',
+  'gist.github.com',
+  'gitlab.com',
+  'raw.githubusercontent.com',
+]);
+
+function isBadgeReferralSource(referrer?: string, sourcePath?: string): boolean {
+  if (referrer) {
+    try {
+      const parsed = new URL(referrer.includes('://') ? referrer : `https://${referrer}`);
+      const host = parsed.hostname.toLowerCase();
+      if (
+        BADGE_REFERRAL_HOSTS.has(host) ||
+        host.endsWith('.github.com') ||
+        host.endsWith('.gitlab.com')
+      ) {
+        return true;
+      }
+    } catch {
+      // ignore malformed referrer
+    }
+  }
+  if (sourcePath) {
+    try {
+      const parsedSource = new URL(sourcePath, 'https://mcp.ritualdev.in');
+      const refParam = parsedSource.searchParams.get('ref')?.toLowerCase();
+      const utmSource = parsedSource.searchParams.get('utm_source')?.toLowerCase();
+      if (refParam === 'badge' || utmSource === 'github') {
+        return true;
+      }
+    } catch {
+      // ignore malformed path
+    }
+  }
+  return false;
+}
 const encoder = new TextEncoder();
 
 class BodyTooLargeError extends Error {
@@ -1182,15 +1219,7 @@ export function createWorkerHandler() {
           }
           if (ev.event === 'pageview') {
             existing.pageviews += 1;
-            const refLower = (ev.referrer || '').toLowerCase();
-            const srcLower = (ev.sourcePath || '').toLowerCase();
-            if (
-              refLower.includes('github.com') ||
-              refLower.includes('githubusercontent.com') ||
-              refLower.includes('gitlab.com') ||
-              srcLower.includes('ref=badge') ||
-              srcLower.includes('utm_source=github')
-            ) {
+            if (isBadgeReferralSource(ev.referrer, ev.sourcePath)) {
               existing.badgeReferrals = (existing.badgeReferrals ?? 0) + 1;
             }
           } else if (ev.event === 'outbound_click') {
