@@ -162,7 +162,7 @@ async function main() {
     };
   });
 
-  fs.writeFileSync(path.join(siteDir, 'data.json'), JSON.stringify(enrichedCatalog, null, 2));
+  fs.writeFileSync(path.join(siteDir, 'data.json'), JSON.stringify(enrichedCatalog));
   console.log(`  💾 Wrote site/data.json (${enrichedCatalog.length} servers)`);
 
   // Build Homepage (index.html)
@@ -214,8 +214,19 @@ async function main() {
   console.log('✅ [MCPShelf SSG] Build complete!');
 }
 
+function sortTrendingServers(servers: any[]): any[] {
+  return [...servers].sort((a, b) => {
+    const boostWeightA = a.boost?.tier === 'hero' ? 3 : a.boost?.tier === 'spotlight' ? 2 : 0;
+    const boostWeightB = b.boost?.tier === 'hero' ? 3 : b.boost?.tier === 'spotlight' ? 2 : 0;
+    if (boostWeightA !== boostWeightB) return boostWeightB - boostWeightA;
+    return b.trustScore - a.trustScore;
+  });
+}
+
 function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts: BoostInfo[]): string {
   const heroBoosts = catalog.filter(c => c.boost?.tier === 'hero' || c.boost?.tier === 'spotlight');
+  const initialTrending = sortTrendingServers(catalog);
+  const initialSlice = initialTrending.slice(0, 24);
 
   // Category counts
   const categoryCounts: Record<string, number> = { all: catalog.length };
@@ -392,20 +403,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
   }
   </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: { 50: '#eef2ff', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca' },
-            dark: { 950: '#07090e', 900: '#0b0f19', 850: '#111726', 800: '#1b2336', 700: '#2d3748' }
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="/css/tailwind.min.css">
   <style>
     html, body {
       background-color: #07090e !important;
@@ -505,7 +503,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         <a href="/submit.html" class="inline-flex items-center px-3.5 py-1.5 text-xs font-bold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white transition shadow-lg shadow-indigo-600/20">
           + Submit MCP
         </a>
-        <a href="https://github.com/RitualDev-Lab/MCPShelf" target="_blank" class="p-1.5 text-slate-400 hover:text-white transition" title="GitHub">
+        <a href="https://github.com/RitualDev-Lab/MCPShelf" target="_blank" class="p-1.5 text-slate-400 hover:text-white transition" title="GitHub" aria-label="MCPShelf on GitHub">
           <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
         </a>
       </div>
@@ -517,7 +515,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 mb-5 shadow-sm">
       <span class="text-indigo-400">✦</span>
       <span>Universal Model Context Protocol (MCP) Ecosystem</span>
-      <span class="text-slate-600">•</span>
+      <span class="text-slate-400">•</span>
       <span class="text-slate-400">Daily Sync</span>
     </div>
     
@@ -607,7 +605,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         </div>
         <div class="flex items-center gap-3 text-[11px] font-mono text-slate-400">
           <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Stdio IPC Active</span>
-          <span class="text-slate-600 hidden md:inline">|</span>
+          <span class="text-slate-400 hidden md:inline">|</span>
           <span class="text-indigo-400 font-semibold hidden md:inline">&lt;0.5ms Omnisearch Latency</span>
         </div>
       </div>
@@ -616,7 +614,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 items-center relative">
         <!-- Node 1: AI Clients (Agent Hosts) -->
         <div class="space-y-2.5">
-          <div class="text-[11px] font-mono uppercase tracking-wider text-slate-500 font-semibold mb-1 flex items-center gap-1.5">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 font-semibold mb-1 flex items-center gap-1.5">
             <span>💻</span> AI Host Clients
           </div>
           <div class="p-3 rounded-xl bg-slate-900/90 border border-white/[0.06] hover:border-indigo-500/40 transition flex items-center justify-between group">
@@ -624,7 +622,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <span class="text-base text-amber-400">✦</span>
               <div>
                 <div class="text-xs font-bold text-white group-hover:text-indigo-300 transition">Claude Desktop</div>
-                <div class="text-[10px] text-slate-500 font-mono">claude_desktop_config.json</div>
+                <div class="text-[10px] text-slate-400 font-mono">claude_desktop_config.json</div>
               </div>
             </div>
             <span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-mono">Ready</span>
@@ -634,7 +632,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <span class="text-base text-cyan-400">⚡</span>
               <div>
                 <div class="text-xs font-bold text-white group-hover:text-cyan-300 transition">Cursor IDE</div>
-                <div class="text-[10px] text-slate-500 font-mono">~/.cursor/mcp.json</div>
+                <div class="text-[10px] text-slate-400 font-mono">~/.cursor/mcp.json</div>
               </div>
             </div>
             <span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-mono">Ready</span>
@@ -644,7 +642,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <span class="text-base text-teal-400">🌊</span>
               <div>
                 <div class="text-xs font-bold text-white group-hover:text-teal-300 transition">Windsurf / Zed</div>
-                <div class="text-[10px] text-slate-500 font-mono">stdio subprocess</div>
+                <div class="text-[10px] text-slate-400 font-mono">stdio subprocess</div>
               </div>
             </div>
             <span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-mono">Ready</span>
@@ -673,7 +671,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
 
         <!-- Node 3: Live MCP Capability Matrix (Tools, DB, Sandbox) -->
         <div class="space-y-2.5">
-          <div class="text-[11px] font-mono uppercase tracking-wider text-slate-500 font-semibold mb-1 flex items-center gap-1.5">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 font-semibold mb-1 flex items-center gap-1.5">
             <span>🛡️</span> Production Capabilities
           </div>
           <div class="p-3 rounded-xl bg-slate-900/90 border border-white/[0.06] hover:border-indigo-500/40 transition flex items-center justify-between">
@@ -681,7 +679,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <span class="text-base">🗄️</span>
               <div>
                 <div class="text-xs font-bold text-white">Database & Storage</div>
-                <div class="text-[10px] text-slate-500">PostgreSQL, SQLite, Vector DB</div>
+                <div class="text-[10px] text-slate-400">PostgreSQL, SQLite, Vector DB</div>
               </div>
             </div>
             <span class="text-[10px] font-mono text-slate-400">34 tools</span>
@@ -691,7 +689,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <span class="text-base">🛡️</span>
               <div>
                 <div class="text-xs font-bold text-white">Security & Guardrails</div>
-                <div class="text-[10px] text-slate-500">DBShield, Prompt Defense, Sandboxes</div>
+                <div class="text-[10px] text-slate-400">DBShield, Prompt Defense, Sandboxes</div>
               </div>
             </div>
             <span class="text-[10px] font-mono text-slate-400">18 tools</span>
@@ -701,7 +699,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <span class="text-base">🌐</span>
               <div>
                 <div class="text-xs font-bold text-white">Browser & Scraping</div>
-                <div class="text-[10px] text-slate-500">Puppeteer, Playwright, DOM Agents</div>
+                <div class="text-[10px] text-slate-400">Puppeteer, Playwright, DOM Agents</div>
               </div>
             </div>
             <span class="text-[10px] font-mono text-slate-400">42 tools</span>
@@ -718,15 +716,17 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
           </svg>
         </div>
+        <label for="searchInput" class="sr-only">Search MCP servers</label>
         <input
           type="text"
           id="searchInput"
+          aria-label="Search MCP servers"
           placeholder="Search ${catalog.length}+ servers by keyword, title, tag, or author (e.g. postgres, secret, dodo, github, puppeteer)..."
           class="w-full pl-12 pr-28 py-4 bg-slate-900/90 border-2 border-slate-700/80 hover:border-slate-600 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/20 rounded-2xl text-white placeholder-slate-400 text-sm sm:text-base shadow-2xl transition-all duration-200 outline-none"
         />
         <!-- Clear Button & Keyboard Badge -->
         <div class="absolute inset-y-0 right-0 pr-3.5 flex items-center space-x-2">
-          <button id="searchClearBtn" onclick="clearSearch()" class="hidden text-slate-400 hover:text-white p-1 rounded-full hover:bg-slate-800 transition">
+          <button id="searchClearBtn" onclick="clearSearch()" aria-label="Clear search" class="hidden text-slate-400 hover:text-white p-1 rounded-full hover:bg-slate-800 transition">
             ✕
           </button>
           <kbd class="hidden sm:inline-flex items-center px-2 py-1 text-[11px] font-mono text-slate-400 bg-slate-800/80 rounded-lg border border-slate-700 shadow-inner">
@@ -755,14 +755,14 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       
       <!-- Left Filters: Client & Security -->
       <div class="flex flex-wrap items-center gap-2">
-        <span class="text-slate-500 font-semibold text-[11px]">Client:</span>
+        <span class="text-slate-400 font-semibold text-[11px]">Client:</span>
         <button onclick="filterClient('all')" data-client="all" class="client-pill active px-2.5 py-1 rounded-lg bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">All</button>
         <button onclick="filterClient('claude')" data-client="claude" class="client-pill px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 border border-slate-800">Claude</button>
         <button onclick="filterClient('cursor')" data-client="cursor" class="client-pill px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 border border-slate-800">Cursor</button>
         <button onclick="filterClient('windsurf')" data-client="windsurf" class="client-pill px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 border border-slate-800">Windsurf</button>
         <button onclick="filterClient('zed')" data-client="zed" class="client-pill px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 border border-slate-800">Zed</button>
         
-        <span class="text-slate-500 font-semibold text-[11px] ml-2">Trust:</span>
+        <span class="text-slate-400 font-semibold text-[11px] ml-2">Trust:</span>
         <button onclick="filterSecurity('all')" data-sec="all" class="sec-pill active px-2.5 py-1 rounded-lg bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">All</button>
         <button onclick="filterSecurity('gold')" data-sec="gold" class="sec-pill px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-400 border border-slate-800">🛡️ 9.5+ Gold</button>
       </div>
@@ -770,8 +770,8 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       <!-- Right Sort & View Controls -->
       <div class="flex items-center gap-3">
         <div class="flex items-center gap-1.5">
-          <span class="text-slate-500 text-[11px]">Sort:</span>
-          <select id="sortSelect" onchange="triggerFilter()" class="bg-slate-900 border border-slate-800 rounded-lg px-2.5 py-1 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
+          <label for="sortSelect" class="text-slate-400 text-[11px]">Sort:</label>
+          <select id="sortSelect" aria-label="Sort MCP servers" onchange="triggerFilter()" class="bg-slate-900 border border-slate-800 rounded-lg px-2.5 py-1 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
             <option value="trending">🔥 Promoted & Trending</option>
             <option value="trust">🛡️ Highest Trust Score</option>
             <option value="installs">📈 Most Installs</option>
@@ -782,10 +782,10 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
 
         <!-- View Switcher -->
         <div class="flex items-center bg-slate-900 rounded-lg border border-slate-800 p-0.5">
-          <button onclick="setViewMode('grid')" id="viewGridBtn" class="p-1 rounded text-emerald-400 bg-slate-800" title="Grid View">
+          <button onclick="setViewMode('grid')" id="viewGridBtn" class="p-1 rounded text-emerald-400 bg-slate-800" title="Grid View" aria-label="Grid View">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
           </button>
-          <button onclick="setViewMode('table')" id="viewTableBtn" class="p-1 rounded text-slate-500 hover:text-white" title="Table View">
+          <button onclick="setViewMode('table')" id="viewTableBtn" class="p-1 rounded text-slate-400 hover:text-white" title="Table View" aria-label="Table View">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/></svg>
           </button>
         </div>
@@ -796,7 +796,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
   <!-- Filter Summary Bar -->
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 flex items-center justify-between">
     <div class="flex items-center gap-2">
-      <span class="text-sm font-bold text-white" id="filterSummaryTitle">All Verified Servers</span>
+      <h2 class="text-sm font-bold text-white" id="filterSummaryTitle">All Verified Servers</h2>
       <span id="resultCount" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
         ${catalog.length} servers
       </span>
@@ -809,7 +809,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
   <!-- Cards Grid Container -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-28">
     <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-      ${catalog.map(server => {
+      ${initialSlice.map(server => {
         const slug = slugify(server.id);
         const boost = server.boost;
         const caps = getCapabilities(server);
@@ -891,7 +891,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             <!-- Card Action Footer -->
             <div class="pt-3.5 border-t border-slate-800/80">
               <div class="text-[11px] text-slate-400 flex items-center justify-between mb-3">
-                <span class="flex items-center gap-1">★ ${server.averageRating} <span class="text-slate-500">(${server.reviewsCount})</span></span>
+                <span class="flex items-center gap-1">★ ${server.averageRating} <span class="text-slate-400">(${server.reviewsCount})</span></span>
                 <span class="text-slate-400 font-medium">${server.estimatedInstalls.toLocaleString()} installs</span>
                 <span class="font-mono text-[10px] text-slate-400">${server.capabilities?.tools?.length || 2} tools</span>
               </div>
@@ -909,10 +909,10 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
                   <span>+</span>
                   <span>Stack</span>
                 </button>
-                <button onclick="quickCopyTerminal('${escapeHtml(server.installSnippets?.terminal || `npx -y ${server.packageIdentifier || server.id}`)}', event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command">
+                <button onclick="quickCopyTerminal('${escapeHtml(server.installSnippets?.terminal || `npx -y ${server.packageIdentifier || server.id}`)}', event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ${escapeHtml(server.title)}">
                   📋
                 </button>
-                <a href="/servers/${slug}.html" class="p-1.5 text-xs text-slate-400 hover:text-indigo-400 rounded-lg hover:bg-white/[0.04] transition" title="View Full Documentation">
+                <a href="/servers/${slug}.html" class="p-1.5 text-xs text-slate-400 hover:text-indigo-400 rounded-lg hover:bg-white/[0.04] transition" title="View Full Documentation" aria-label="View documentation for ${escapeHtml(server.title)}">
                   &rarr;
                 </a>
               </div>
@@ -926,14 +926,14 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     <!-- Progressive Pagination & Infinite Scroll Bar -->
     <div id="loadMoreContainer" class="mt-12 text-center max-w-md mx-auto">
       <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
-        <span id="paginationSummary">Showing 24 of ${catalog.length} servers</span>
+        <span id="paginationSummary">Showing ${initialSlice.length} of ${catalog.length} servers</span>
         <span class="text-indigo-400 font-medium flex items-center gap-1">
           <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
           Scroll down for more
         </span>
       </div>
       <div class="w-full bg-slate-800/80 rounded-full h-1.5 overflow-hidden mb-5">
-        <div id="paginationProgress" class="bg-gradient-to-r from-indigo-500 to-indigo-400 h-1.5 rounded-full transition-all duration-300" style="width: 6%;"></div>
+        <div id="paginationProgress" class="bg-gradient-to-r from-indigo-500 to-indigo-400 h-1.5 rounded-full w-full transition-transform duration-300" style="transform: scaleX(${(initialSlice.length / Math.max(1, catalog.length)).toFixed(4)}); transform-origin: left;"></div>
       </div>
       <button onclick="loadMoreServers()" id="loadMoreBtn" class="px-6 py-2.5 rounded-xl text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 hover:border-slate-600 transition shadow flex items-center justify-center gap-2 mx-auto group">
         <span>Load More Servers</span>
@@ -1131,7 +1131,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             </div>
             <div>
               <div class="bg-black/70 rounded-xl p-3 border border-white/[0.06] font-mono text-xs text-slate-300 mb-3 overflow-x-auto">
-                <div class="text-slate-500 mb-1"># Zero-install interactive explorer</div>
+                <div class="text-slate-400 mb-1"># Zero-install interactive explorer</div>
                 <div class="text-indigo-300 font-semibold">npx @ritualdev-lab/mcpshelf explore</div>
               </div>
               <div class="flex items-center justify-between pt-2 border-t border-white/[0.06]">
@@ -1163,9 +1163,9 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             </div>
             <div>
               <div class="bg-black/70 rounded-xl p-3 border border-white/[0.06] font-mono text-xs text-slate-300 mb-3 overflow-x-auto">
-                <div class="text-slate-500 mb-1"># Install from PyPI</div>
+                <div class="text-slate-400 mb-1"># Install from PyPI</div>
                 <div class="text-cyan-300 font-semibold mb-1">pip install mcpshelf</div>
-                <div class="text-slate-500">mcpshelf search database</div>
+                <div class="text-slate-400">mcpshelf search database</div>
               </div>
               <div class="flex items-center justify-between pt-2 border-t border-white/[0.06]">
                 <a href="https://pypi.org/project/mcpshelf/" target="_blank" class="text-xs text-slate-400 hover:text-white transition flex items-center gap-1 font-mono">
@@ -1340,7 +1340,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <strong id="bundleTokenCount" class="text-emerald-400 font-mono text-sm">0 tokens</strong>
               <span id="bundleTokenPercent" class="text-[11px] text-slate-400 font-mono">(~0.0% of 200k)</span>
             </div>
-            <p class="text-[11px] text-slate-500">Live token overhead loaded into your LLM context window each conversation turn</p>
+            <p class="text-[11px] text-slate-400">Live token overhead loaded into your LLM context window each conversation turn</p>
           </div>
         </div>
         <span id="bundleTokenBadge" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
@@ -1504,9 +1504,9 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
   </button>
 
   <!-- Footer -->
-  <footer class="border-t border-slate-800 bg-dark-950 py-12 text-center text-xs text-slate-500">
+  <footer class="border-t border-slate-800 bg-dark-950 py-12 text-center text-xs text-slate-400">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>&copy; 2026 MCPShelf. Open-source under Apache-2.0. Built with ⚡ by <a href="https://ritualdev.in" class="text-brand-400 hover:underline">RitualDev Lab</a>.</p>
+      <p>&copy; 2026 MCPShelf. Open-source under Apache-2.0. Built with ⚡ by <a href="https://ritualdev.in" class="text-indigo-300 underline hover:text-indigo-200">RitualDev Lab</a>.</p>
       <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
         <a href="#compatibility" class="hover:text-emerald-400">Compatibility Matrix</a>
         <a href="#faq" class="hover:text-emerald-400">FAQ</a>
@@ -1525,7 +1525,9 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
 
   <!-- Embedded In-Memory Catalog for Instant Search -->
   <script>
-    const CATALOG = ${JSON.stringify(catalog)};
+    let CATALOG = ${JSON.stringify(initialSlice)};
+    let catalogLoaded = false;
+    let catalogLoadPromise = null;
     let activeCategory = 'all';
     let activeClient = 'all';
     let activeSecurity = 'all';
@@ -1537,6 +1539,39 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     let currentFilteredList = CATALOG;
     let displayLimit = 24;
     const PAGE_SIZE = 24;
+    const cardCache = new Map();
+
+    async function ensureFullCatalog() {
+      if (catalogLoaded) return CATALOG;
+      if (!catalogLoadPromise) {
+        catalogLoadPromise = fetch('/data.json')
+          .then(res => (res.ok ? res.json() : []))
+          .then(data => {
+            if (Array.isArray(data) && data.length > 0) {
+              data.sort((a, b) => {
+                const boostWeightA = a.boost?.tier === 'hero' ? 3 : a.boost?.tier === 'spotlight' ? 2 : 0;
+                const boostWeightB = b.boost?.tier === 'hero' ? 3 : b.boost?.tier === 'spotlight' ? 2 : 0;
+                if (boostWeightA !== boostWeightB) return boostWeightB - boostWeightA;
+                return b.trustScore - a.trustScore;
+              });
+              CATALOG = data;
+              catalogLoaded = true;
+              if (
+                !searchInput.value.trim() &&
+                activeCategory === 'all' &&
+                activeClient === 'all' &&
+                activeSecurity === 'all' &&
+                document.getElementById('sortSelect').value === 'trending'
+              ) {
+                currentFilteredList = CATALOG;
+              }
+            }
+            return CATALOG;
+          })
+          .catch(() => CATALOG);
+      }
+      return catalogLoadPromise;
+    }
 
     // DOM Elements
     const searchInput = document.getElementById('searchInput');
@@ -1640,11 +1675,11 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
 
       if (mode === 'grid') {
         gridBtn.className = 'p-1 rounded text-emerald-400 bg-slate-800';
-        tableBtn.className = 'p-1 rounded text-slate-500 hover:text-white';
+        tableBtn.className = 'p-1 rounded text-slate-400 hover:text-white';
         cardsGrid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5';
       } else {
         tableBtn.className = 'p-1 rounded text-emerald-400 bg-slate-800';
-        gridBtn.className = 'p-1 rounded text-slate-500 hover:text-white';
+        gridBtn.className = 'p-1 rounded text-slate-400 hover:text-white';
         cardsGrid.className = 'grid grid-cols-1 gap-3';
       }
     }
@@ -1671,7 +1706,8 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     }
 
     // Comprehensive Multi-Field Search & Filter Engine
-    function triggerFilter(resetPaging = true) {
+    async function triggerFilter(resetPaging = true) {
+      await ensureFullCatalog();
       if (resetPaging) {
         displayLimit = PAGE_SIZE;
       }
@@ -1742,21 +1778,135 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       renderVisibleSlice();
     }
 
+    function slugifyClient(id) {
+      return String(id || '').replace(/[^a-zA-Z0-9_-]/g, '-').toLowerCase();
+    }
+
+    function getClientCapabilities(server) {
+      const caps = [];
+      const text = ((server.title || '') + ' ' + (server.description || '') + ' ' + (server.category || '') + ' ' + (server.id || '')).toLowerCase();
+      if (text.includes('database') || text.includes('sql') || text.includes('storage') || text.includes('postgres') || text.includes('mongo') || text.includes('sqlite') || text.includes('redis') || text.includes('db') || server.category === 'databases') {
+        caps.push({ icon: '🗄️', label: 'Database' });
+      }
+      if (text.includes('file') || text.includes('filesystem') || text.includes('dir') || text.includes('ast') || text.includes('code') || text.includes('git') || text.includes('repo')) {
+        caps.push({ icon: '📁', label: 'Filesystem' });
+      }
+      if (text.includes('web') || text.includes('http') || text.includes('browser') || text.includes('scrape') || text.includes('api') || text.includes('network') || text.includes('fetch') || text.includes('url') || server.category === 'web-automation') {
+        caps.push({ icon: '🌐', label: 'Network' });
+      }
+      if (text.includes('exec') || text.includes('process') || text.includes('terminal') || text.includes('shell') || text.includes('command') || text.includes('docker') || text.includes('cli')) {
+        caps.push({ icon: '⚙️', label: 'Process' });
+      }
+      if (server.trustScore >= 9.0) {
+        caps.push({ icon: '🔒', label: 'Sandboxed' });
+      }
+      return caps;
+    }
+
+    function resolveClientTokenFootprint(server) {
+      if (!server) return 120;
+      const direct = server.tokenFootprint;
+      if (typeof direct === 'number' && Number.isFinite(direct)) return direct;
+      if (direct && typeof direct.totalTokensEstimated === 'number' && Number.isFinite(direct.totalTokensEstimated)) return direct.totalTokensEstimated;
+      const nested = server.capabilities && server.capabilities.tokenFootprint;
+      if (typeof nested === 'number' && Number.isFinite(nested)) return nested;
+      if (nested && typeof nested.totalTokensEstimated === 'number' && Number.isFinite(nested.totalTokensEstimated)) return nested.totalTokensEstimated;
+      return 120;
+    }
+
+    function createServerCardElement(server) {
+      const slug = slugifyClient(server.id);
+      const boost = server.boost;
+      const caps = getClientCapabilities(server);
+      const tokens = resolveClientTokenFootprint(server);
+      const safeId = escapeHtml(server.id);
+      const safeTitle = escapeHtml(server.title);
+      const isRitual = server.name && server.name.startsWith('io.github.RitualDev-Lab/');
+      const trustClass = server.trustScore >= 9.0 ? 'text-emerald-400 bg-emerald-500/10 border-emerald-500/25' : 'text-amber-300 bg-amber-500/10 border-amber-500/25';
+      const riskClass = server.riskTier === 'High' ? 'bg-red-500/10 border-red-500/30 text-red-400' : server.riskTier === 'Elevated' ? 'bg-amber-500/10 border-amber-500/30 text-amber-300' : 'bg-emerald-500/10 border-emerald-500/25 text-emerald-300';
+      const envCount = server.envVars && server.envVars.length > 0 ? server.envVars.length : 0;
+      const envLabel = envCount > 0 ? ('🔑 ' + envCount + ' Key' + (envCount > 1 ? 's' : '')) : '🛡️ 0 Keys';
+      const toolCount = (server.capabilities && server.capabilities.tools && server.capabilities.tools.length) || 2;
+      const terminalCmd = (server.installSnippets && server.installSnippets.terminal) || ('npx -y ' + (server.packageIdentifier || server.id));
+      const inStack = selectedStack.has(server.id);
+
+      const el = document.createElement('div');
+      el.className = 'server-card glass-card rounded-2xl p-5 hover:border-emerald-500/40 transition-all flex flex-col justify-between relative group';
+      el.id = 'card-' + server.id;
+      el.dataset.id = server.id;
+      el.dataset.title = String(server.title || '').toLowerCase();
+      el.dataset.desc = String(server.description || '').toLowerCase();
+      el.dataset.cat = server.category || '';
+      el.dataset.author = String(server.author || '').toLowerCase();
+      el.dataset.pkg = String(server.packageIdentifier || '').toLowerCase();
+      el.dataset.trust = String(server.trustScore);
+      el.dataset.installs = String(server.estimatedInstalls || 0);
+      el.dataset.rating = String(server.averageRating || 0);
+      el.dataset.boost = boost ? boost.tier : 'none';
+
+      el.innerHTML =
+        '<div>' +
+          '<div class="flex items-center justify-between mb-3 gap-2">' +
+            '<span class="text-[11px] font-semibold text-emerald-400 px-2.5 py-0.5 rounded-lg bg-emerald-500/10 border border-emerald-500/20 truncate">' + escapeHtml(server.category) + '</span>' +
+            '<div class="flex items-center gap-1.5 shrink-0">' +
+              (boost ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-500 text-black shadow">⭐ ' + escapeHtml(boost.badge || 'Featured') + '</span>' : '') +
+              '<span class="text-xs font-bold ' + trustClass + ' px-2 py-0.5 rounded-lg border flex items-center gap-1">🛡️ ' + server.trustScore + '/10</span>' +
+            '</div>' +
+          '</div>' +
+          '<h3 class="text-base font-bold text-white mb-1.5 flex items-center gap-1.5 group-hover:text-emerald-400 transition-colors">' +
+            '<a href="/servers/' + slug + '.html" class="line-clamp-1">' + safeTitle + '</a>' +
+            (isRitual ? '<span title="RitualDev Lab Verified" class="text-emerald-400 text-xs">✓</span>' : '') +
+          '</h3>' +
+          '<p class="text-xs text-slate-400 mb-3.5 line-clamp-2 leading-relaxed card-desc">' + escapeHtml(server.description) + '</p>' +
+          '<div class="flex flex-wrap items-center gap-1.5 mb-3">' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-500/10 border border-indigo-500/25 text-indigo-300 flex items-center gap-1" title="Transport Type">⚡ ' + escapeHtml(server.transportType || 'stdio') + '</span>' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-purple-500/10 border border-purple-500/25 text-purple-300 flex items-center gap-1" title="Runtime Requirement">📦 ' + escapeHtml(server.runtime || 'npx') + '</span>' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded ' + riskClass + ' flex items-center gap-1" title="Security &amp; Sandbox Privilege Risk Tier">🛡️ ' + escapeHtml(server.riskTier || 'Low') + '</span>' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 flex items-center gap-1" title="Estimated Context Token Footprint per turn">🪙 ~' + tokens + ' ctx tokens</span>' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-400" title="Required Environment Variables">' + envLabel + '</span>' +
+          '</div>' +
+          '<div class="flex flex-wrap gap-1.5 mb-4">' +
+            caps.map(function (c) {
+              return '<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300 flex items-center gap-1"><span>' + c.icon + '</span><span>' + escapeHtml(c.label) + '</span></span>';
+            }).join('') +
+          '</div>' +
+        '</div>' +
+        '<div class="pt-3.5 border-t border-slate-800/80">' +
+          '<div class="text-[11px] text-slate-400 flex items-center justify-between mb-3">' +
+            '<span class="flex items-center gap-1">★ ' + server.averageRating + ' <span class="text-slate-400">(' + server.reviewsCount + ')</span></span>' +
+            '<span class="text-slate-400 font-medium">' + Number(server.estimatedInstalls || 0).toLocaleString() + ' installs</span>' +
+            '<span class="font-mono text-[10px] text-slate-400">' + toolCount + ' tools</span>' +
+          '</div>' +
+          '<div class="flex items-center gap-1.5">' +
+            '<button onclick="openInstallModal(\'' + safeId + '\')" class="flex-1 py-1.5 px-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-1" title="1-Click Client Configuration"><span>⚡</span><span>Install</span></button>' +
+            '<button onclick="openSchemaDrawer(\'' + safeId + '\')" class="py-1.5 px-2 text-xs font-semibold rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 transition flex items-center gap-1" title="Inspect Exposed Tools, Prompts &amp; Parameters"><span>🛠️</span><span>Schema</span></button>' +
+            '<button onclick="toggleStack(\'' + safeId + '\')" id="stack-btn-' + safeId + '" class="' + (inStack ? 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-emerald-500 text-black border border-emerald-400 transition flex items-center gap-1' : 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition flex items-center gap-1') + '" title="Add to Multi-Server Stack">' + (inStack ? '<span>✓</span> <span>In Stack</span>' : '<span>+</span><span>Stack</span>') + '</button>' +
+            '<button onclick="quickCopyTerminal(\'' + escapeHtml(terminalCmd) + '\', event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ' + safeTitle + '">📋</button>' +
+            '<a href="/servers/' + slug + '.html" class="p-1.5 text-xs text-slate-400 hover:text-indigo-400 rounded-lg hover:bg-white/[0.04] transition" title="View Full Documentation" aria-label="View documentation for ' + safeTitle + '">&rarr;</a>' +
+          '</div>' +
+        '</div>';
+      return el;
+    }
+
     function renderVisibleSlice() {
-      const cardMap = new Map();
-      document.querySelectorAll('.server-card').forEach(el => {
-        cardMap.set(el.dataset.id, el);
-        el.style.display = 'none';
-      });
+      if (cardCache.size === 0) {
+        document.querySelectorAll('.server-card').forEach(el => {
+          cardCache.set(el.dataset.id, el);
+        });
+      }
 
       const slice = currentFilteredList.slice(0, displayLimit);
+      const fragment = document.createDocumentFragment();
       slice.forEach(server => {
-        const el = cardMap.get(server.id);
-        if (el) {
-          el.style.display = 'flex';
-          cardsGrid.appendChild(el);
+        let el = cardCache.get(server.id);
+        if (!el) {
+          el = createServerCardElement(server);
+          cardCache.set(server.id, el);
         }
+        el.style.display = 'flex';
+        fragment.appendChild(el);
       });
+      cardsGrid.replaceChildren(fragment);
 
       const showingCount = Math.min(slice.length, currentFilteredList.length);
       const totalCount = currentFilteredList.length;
@@ -1772,8 +1922,8 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
           paginationSummary.textContent = 'Showing ' + showingCount + ' of ' + totalCount + ' servers';
         }
         if (paginationProgress) {
-          const pct = totalCount > 0 ? (showingCount / totalCount) * 100 : 100;
-          paginationProgress.style.width = pct + '%';
+          const ratio = totalCount > 0 ? Math.min(1, showingCount / totalCount) : 1;
+          paginationProgress.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
         }
       }
 
@@ -1781,7 +1931,8 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       syncUrlState();
     }
 
-    function loadMoreServers() {
+    async function loadMoreServers() {
+      await ensureFullCatalog();
       if (displayLimit < currentFilteredList.length) {
         displayLimit += PAGE_SIZE;
         renderVisibleSlice();
@@ -2082,12 +2233,12 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
           return '<div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 text-xs">' +
             '<div class="flex items-center justify-between mb-1">' +
               '<span class="font-mono font-bold text-emerald-400">' + escapeHtml(t.name) + '</span>' +
-              '<span class="text-[10px] text-slate-500 font-mono">tool</span>' +
+              '<span class="text-[10px] text-slate-400 font-mono">tool</span>' +
             '</div>' +
             '<p class="text-slate-300 text-xs mb-3 leading-relaxed">' + escapeHtml(t.description || 'No description provided') + '</p>' +
             (params.length > 0 ? (
               '<div class="bg-slate-950 rounded-lg p-2.5 border border-slate-800/80 text-[11px]">' +
-                '<span class="text-slate-500 font-mono block mb-1">Parameters:</span>' +
+                '<span class="text-slate-400 font-mono block mb-1">Parameters:</span>' +
                 '<div class="flex flex-wrap gap-1.5">' +
                   params.map(p => {
                     const isReq = t.inputSchema.required && t.inputSchema.required.includes(p);
@@ -2098,7 +2249,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
                   }).join('') +
                 '</div>' +
               '</div>'
-            ) : '<span class="text-[11px] text-slate-500 font-mono">No input parameters required</span>') +
+            ) : '<span class="text-[11px] text-slate-400 font-mono">No input parameters required</span>') +
           '</div>';
         }).join('');
       } else {
@@ -2124,7 +2275,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         resourcesPane.innerHTML = resources.map(res => {
           return '<div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 text-xs">' +
             '<span class="font-mono font-bold text-cyan-400 block mb-1">' + escapeHtml(res.name || res.uri) + '</span>' +
-            '<span class="text-[10px] font-mono text-slate-500 block mb-1">' + escapeHtml(res.uri) + '</span>' +
+            '<span class="text-[10px] font-mono text-slate-400 block mb-1">' + escapeHtml(res.uri) + '</span>' +
             '<p class="text-slate-300 text-xs">' + escapeHtml(res.description || '') + '</p>' +
           '</div>';
         }).join('');
@@ -2375,7 +2526,11 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     }
 
     // Restore URL State upon initial load
-    window.addEventListener('DOMContentLoaded', () => {
+    window.addEventListener('DOMContentLoaded', async () => {
+      document.querySelectorAll('.server-card').forEach(el => {
+        cardCache.set(el.dataset.id, el);
+      });
+
       const urlParams = new URLSearchParams(window.location.search);
       const q = urlParams.get('q');
       const cat = urlParams.get('cat');
@@ -2383,6 +2538,17 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const sec = urlParams.get('sec');
       const sort = urlParams.get('sort');
       const stack = urlParams.get('stack');
+
+      if (q || cat || client || sec || sort || stack) {
+        await ensureFullCatalog();
+      } else {
+        searchInput.addEventListener('focus', () => { ensureFullCatalog(); }, { once: true });
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(() => { ensureFullCatalog(); }, { timeout: 2000 });
+        } else {
+          setTimeout(() => { ensureFullCatalog(); }, 1000);
+        }
+      }
 
       if (q) {
         searchInput.value = q;
@@ -2409,8 +2575,9 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         updateStackUI();
       }
 
-      // Initial render of first slice
-      triggerFilter(true);
+      if (q || sort || (stack && !cat && !client && !sec)) {
+        await triggerFilter(true);
+      }
     });
   </script>
   <script src="outbound-tracker.js" defer></script>
@@ -2515,7 +2682,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
     }
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/tailwind.min.css">
   <style>
     html, body {
       background-color: #07090e !important;
@@ -2718,7 +2885,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
               </div>
               <p class="text-[11px] text-slate-400">\${b.customCallout || 'Active MCPShelf Sponsorship'}</p>
             </div>
-            <span class="text-[10px] text-slate-500 font-mono whitespace-nowrap ml-2">Exp: \${new Date(b.expiresAt).toLocaleDateString()}</span>
+            <span class="text-[10px] text-slate-400 font-mono whitespace-nowrap ml-2">Exp: \${new Date(b.expiresAt).toLocaleDateString()}</span>
           </div>
         \`).join('');
       })
@@ -2867,7 +3034,7 @@ export function generateSubmitHtml(categories: Category[]): string {
     }
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/tailwind.min.css">
   <style>
     html, body {
       background-color: #07090e !important;
@@ -3384,7 +3551,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
   }
   </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/tailwind.min.css">
   <style>
     html, body {
       background-color: #07090e !important;
@@ -3480,12 +3647,12 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
 
       <!-- Stat Cards Grid -->
       <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 p-4 rounded-xl bg-slate-950/60 border border-slate-800 text-xs mb-8">
-        <div><span class="text-slate-500 block mb-1">Rating</span> <strong class="text-white text-sm">★ ${server.averageRating} (${server.reviewsCount})</strong></div>
-        <div><span class="text-slate-500 block mb-1">Installs</span> <strong class="text-white text-sm">${server.estimatedInstalls.toLocaleString()}</strong></div>
-        <div><span class="text-slate-500 block mb-1">Transport</span> <strong class="text-white text-sm font-mono uppercase">${server.transportType || 'stdio'}</strong></div>
-        <div><span class="text-slate-500 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">${server.runtime || 'npx'}</strong></div>
-        <div><span class="text-slate-500 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~${totalTokens} tok</strong></div>
-        <div><span class="text-slate-500 block mb-1">Risk Tier</span> <strong class="text-sm ${riskTier === 'Low' ? 'text-emerald-400' : 'text-amber-400'}">${riskTier}</strong></div>
+        <div><span class="text-slate-400 block mb-1">Rating</span> <strong class="text-white text-sm">★ ${server.averageRating} (${server.reviewsCount})</strong></div>
+        <div><span class="text-slate-400 block mb-1">Installs</span> <strong class="text-white text-sm">${server.estimatedInstalls.toLocaleString()}</strong></div>
+        <div><span class="text-slate-400 block mb-1">Transport</span> <strong class="text-white text-sm font-mono uppercase">${server.transportType || 'stdio'}</strong></div>
+        <div><span class="text-slate-400 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">${server.runtime || 'npx'}</strong></div>
+        <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~${totalTokens} tok</strong></div>
+        <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm ${riskTier === 'Low' ? 'text-emerald-400' : 'text-amber-400'}">${riskTier}</strong></div>
       </div>
 
       <!-- Multi-Factor Security Audit Breakdown -->
@@ -3493,7 +3660,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         <div class="flex items-center justify-between mb-4">
           <div class="flex items-center space-x-2">
             <span class="text-base">🛡️</span>
-            <h3 class="text-sm font-bold text-white tracking-tight">Verified Trust Score Breakdown</h3>
+            <h2 class="text-sm font-bold text-white tracking-tight">Verified Trust Score Breakdown</h2>
           </div>
           <a href="https://github.com/RitualDev-Lab/MCPShelf/blob/main/TRUST_SCORE.md" target="_blank" class="text-[11px] font-semibold text-emerald-400 hover:text-emerald-300 transition">
             Scoring Rubric &rarr;
@@ -3539,7 +3706,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         </div>
         <div class="flex items-center justify-between text-[11px] text-slate-400 pt-2 border-t border-slate-800/60">
           <span>Automated AST & Privilege Scan: <strong class="text-emerald-400">${server.trustBreakdown?.securityAudit ?? 2.0} / 2.0 pts</strong></span>
-          <span class="font-mono text-slate-500">Audit Status: ${server.securityRating || 'Audited'}</span>
+          <span class="font-mono text-slate-400">Audit Status: ${server.securityRating || 'Audited'}</span>
         </div>
       </div>
 
@@ -3584,7 +3751,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
               <img src="/api/v1/badges/verified/${slug}.svg" alt="Verified on MCPShelf" class="h-6" />
             </div>
             <div class="relative mt-2">
-              <input type="text" readonly value="[![Verified on MCPShelf](https://mcp.ritualdev.in/api/v1/badges/verified/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-verified-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <input type="text" readonly aria-label="Verified on MCPShelf badge markdown" value="[![Verified on MCPShelf](https://mcp.ritualdev.in/api/v1/badges/verified/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-verified-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
               <button type="button" onclick="copyBadgeSnippet('badge-verified-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
             </div>
           </div>
@@ -3596,7 +3763,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
               <img src="/api/v1/badges/trust/${slug}.svg" alt="Trust Score ${server.trustScore}/10" class="h-6" />
             </div>
             <div class="relative mt-2">
-              <input type="text" readonly value="[![Trust Score: ${server.trustScore}/10](https://mcp.ritualdev.in/api/v1/badges/trust/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-trust-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <input type="text" readonly aria-label="Live Trust Score badge markdown" value="[![Trust Score: ${server.trustScore}/10](https://mcp.ritualdev.in/api/v1/badges/trust/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-trust-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
               <button type="button" onclick="copyBadgeSnippet('badge-trust-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
             </div>
           </div>
@@ -3625,6 +3792,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
                   type="text"
                   id="env-input-${ev.name}"
                   data-env-key="${ev.name}"
+                  aria-label="${escapeHtml(ev.name)}"
                   placeholder="Paste ${ev.name} value"
                   oninput="updateDetailConfigs()"
                   class="bg-slate-950 border border-slate-700 text-white rounded-lg px-3 py-1.5 text-xs font-mono focus:border-indigo-500 focus:outline-none w-full sm:w-64"
@@ -3693,12 +3861,12 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
                 <div class="p-3 rounded-xl bg-slate-900/70 border border-slate-800/90 text-xs">
                   <div class="flex items-center justify-between mb-1">
                     <span class="font-mono font-bold text-emerald-400">${escapeHtml(tool.name)}</span>
-                    <span class="text-[10px] text-slate-500 font-mono">tool</span>
+                    <span class="text-[10px] text-slate-400 font-mono">tool</span>
                   </div>
                   <p class="text-slate-300 text-xs mb-2 leading-relaxed">${escapeHtml(tool.description || 'No description provided.')}</p>
                   ${paramKeys.length > 0 ? `
                     <div class="bg-slate-950/90 rounded-lg p-2 border border-slate-800/80 text-[11px]">
-                      <span class="text-slate-500 font-mono block mb-1">Parameters:</span>
+                      <span class="text-slate-400 font-mono block mb-1">Parameters:</span>
                       <div class="flex flex-wrap gap-1.5">
                         ${paramKeys.map((pk: string) => {
                           const isReq = tool.inputSchema?.required?.includes(pk);
@@ -3709,7 +3877,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
                         }).join('')}
                       </div>
                     </div>
-                  ` : '<span class="text-[11px] text-slate-500 font-mono">No input parameters required</span>'}
+                  ` : '<span class="text-[11px] text-slate-400 font-mono">No input parameters required</span>'}
                 </div>
               `;
             }).join('')}

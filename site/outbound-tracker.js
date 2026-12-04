@@ -8,9 +8,6 @@
   if (!rawEndpoint) {
     try { rawEndpoint = localStorage.getItem('mcpshelf_analytics_endpoint') || ''; } catch (e) {}
   }
-  if (!rawEndpoint && window.location && window.location.hostname === 'mcp.ritualdev.in') {
-    rawEndpoint = 'https://api.ritualdev.in/api/v1/analytics/event';
-  }
   var endpoint = '';
   if (rawEndpoint && typeof rawEndpoint === 'string') {
     try {

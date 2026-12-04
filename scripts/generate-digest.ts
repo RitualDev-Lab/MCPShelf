@@ -332,7 +332,7 @@ ${rssItemsXml}
     ]
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/tailwind.min.css">
   <style>
     html, body {
       background-color: #07090e !important;
@@ -402,7 +402,7 @@ ${rssItemsXml}
           </button>
         </form>
         <div id="sub-msg" class="hidden mt-3 text-xs font-semibold"></div>
-        <div class="mt-3 flex items-center justify-between text-[11px] text-slate-500">
+        <div class="mt-3 flex items-center justify-between text-[11px] text-slate-400">
           <span>🔒 Zero spam • 1 email per week • Unsubscribe anytime</span>
           <a href="/feed.xml" class="text-orange-400 hover:underline">Or via RSS &rarr;</a>
         </div>
@@ -478,7 +478,7 @@ ${rssItemsXml}
     </div>
   </main>
 
-  <footer class="border-t border-slate-800 mt-20 py-8 text-center text-xs text-slate-500">
+  <footer class="border-t border-slate-800 mt-20 py-8 text-center text-xs text-slate-400">
     <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div>© 2026 MCPShelf • Curated with ⚡ by <a href="https://github.com/RitualDev-Lab" class="text-emerald-400 hover:underline">RitualDev Lab</a></div>
       <div class="flex items-center space-x-4">

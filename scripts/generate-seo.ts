@@ -89,8 +89,8 @@ Allow: /
 # Discovery Standards & Sitemaps
 Sitemap: https://mcp.ritualdev.in/sitemap.xml
 Sitemap: https://mcp.ritualdev.in/feed.xml
-LLMs-Txt: https://mcp.ritualdev.in/llms.txt
-LLMs-Full-Txt: https://mcp.ritualdev.in/llms-full.txt
+# LLMs-Txt: https://mcp.ritualdev.in/llms.txt
+# LLMs-Full-Txt: https://mcp.ritualdev.in/llms-full.txt
 `;
   fs.writeFileSync(path.join(siteDir, 'robots.txt'), robotsTxt);
   console.log('  🤖 Wrote site/robots.txt (Universal search + AI engine allowances)');

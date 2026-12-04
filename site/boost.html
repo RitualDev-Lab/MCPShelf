@@ -94,7 +94,7 @@
     }
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/tailwind.min.css">
   <style>
     html, body {
       background-color: #07090e !important;
@@ -297,7 +297,7 @@
               </div>
               <p class="text-[11px] text-slate-400">${b.customCallout || 'Active MCPShelf Sponsorship'}</p>
             </div>
-            <span class="text-[10px] text-slate-500 font-mono whitespace-nowrap ml-2">Exp: ${new Date(b.expiresAt).toLocaleDateString()}</span>
+            <span class="text-[10px] text-slate-400 font-mono whitespace-nowrap ml-2">Exp: ${new Date(b.expiresAt).toLocaleDateString()}</span>
           </div>
         `).join('');
       })

@@ -59,12 +59,13 @@
     "build:api": "tsc",
     "indexnow": "tsx scripts/submit-indexnow.ts",
     "prepack": "npm run build:api",
-    "build": "npm run build:api && npm run build:site && npm run build:badges && npm run build:seo && npm run build:digest && npm run build:og",
+    "build": "npm run build:api && npm run build:css && npm run build:site && npm run build:badges && npm run build:seo && npm run build:digest && npm run build:og",
     "api": "tsx scripts/rest-api.ts",
     "test": "tsx scripts/verify-version-sync.ts && tsx scripts/run-tests.ts",
     "dev": "tsx scripts/build-site.ts && npx serve site -l 3000"
   },
   "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
     "@types/node": "^26.6.6",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",

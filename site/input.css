@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@source "../scripts/build-site.ts";
+@source "../scripts/generate-digest.ts";
+@source "./index.html";
+@source "./boost.html";
+@source "./submit.html";
+@source "./digest.html";
+@source "./servers/*.html";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-50: #eef2ff;
+  --color-brand-400: #818cf8;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+  --color-dark-950: #07090e;
+  --color-dark-900: #0b0f19;
+  --color-dark-850: #111726;
+  --color-dark-800: #1b2336;
+  --color-dark-700: #2d3748;
+}
