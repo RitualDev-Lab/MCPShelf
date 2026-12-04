@@ -116,25 +116,57 @@ jobs:
 
       - name: Run Headless Chromium Site E2E Smoke
         run: |
-          npm install --prefix /tmp/e2e --no-save playwright && /tmp/e2e/node_modules/.bin/playwright install chromium
-          npx --yes serve site -l 4173 &
-          SITE_PID=$!
-          trap "kill $SITE_PID 2>/dev/null || true" EXIT
-          sleep 2
-          NODE_PATH=/tmp/e2e/node_modules node --input-type=module -e '
+          npm ci --prefix tests/e2e --ignore-scripts
+          ./tests/e2e/node_modules/.bin/playwright install chromium
+          node --input-type=module -e '
             import assert from "node:assert/strict";
+            import fs from "node:fs";
+            import http from "node:http";
+            import path from "node:path";
             import { createRequire } from "node:module";
-            const require = createRequire("/tmp/e2e/package.json");
+
+            const siteRoot = path.resolve("site");
+            const mimeTypes = {
+              ".html": "text/html; charset=utf-8",
+              ".js": "application/javascript; charset=utf-8",
+              ".css": "text/css; charset=utf-8",
+              ".json": "application/json; charset=utf-8",
+              ".svg": "image/svg+xml",
+              ".png": "image/png",
+              ".ico": "image/x-icon",
+              ".xml": "application/xml; charset=utf-8",
+              ".txt": "text/plain; charset=utf-8"
+            };
+            const server = http.createServer((req, res) => {
+              const reqPath = decodeURIComponent((req.url || "/").split("?")[0]);
+              const rel = reqPath === "/" ? "index.html" : reqPath.replace(/^\/+/, "");
+              const filePath = path.resolve(siteRoot, rel);
+              if (!filePath.startsWith(siteRoot) || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
+                res.writeHead(404);
+                res.end("Not found");
+                return;
+              }
+              const ext = path.extname(filePath).toLowerCase();
+              res.writeHead(200, { "Content-Type": mimeTypes[ext] || "application/octet-stream" });
+              fs.createReadStream(filePath).pipe(res);
+            });
+            await new Promise((resolve) => server.listen(4173, "127.0.0.1", resolve));
+
+            const require = createRequire(path.resolve("tests/e2e/package.json"));
             const { chromium } = require("playwright");
             const browser = await chromium.launch();
-            const page = await browser.newPage();
-            const errors = [];
-            page.on("pageerror", (e) => errors.push(e.message));
-            await page.goto("http://127.0.0.1:4173/index.html", { waitUntil: "networkidle" });
-            assert.ok((await page.locator("#searchInput, input[type=search]").count()) >= 1);
-            await page.goto("http://127.0.0.1:4173/submit.html", { waitUntil: "domcontentloaded" });
-            assert.deepEqual(errors, []);
-            await browser.close();
+            try {
+              const page = await browser.newPage();
+              const errors = [];
+              page.on("pageerror", (e) => errors.push(e.message));
+              await page.goto("http://127.0.0.1:4173/index.html", { waitUntil: "networkidle" });
+              assert.ok((await page.locator("#searchInput, input[type=search]").count()) >= 1);
+              await page.goto("http://127.0.0.1:4173/submit.html", { waitUntil: "domcontentloaded" });
+              assert.deepEqual(errors, []);
+            } finally {
+              await browser.close();
+              await new Promise((resolve) => server.close(resolve));
+            }
           '
 
   security:

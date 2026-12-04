@@ -50,15 +50,17 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
   if (command === 'explore' || command === 'tui') {
     launchExplorer(catalog);
   } else if (command === 'search') {
-    const query = (args[1] || '').toLowerCase().trim();
-    if (!query) {
+    const query = args.slice(1).filter(a => !a.startsWith('--')).join(' ').toLowerCase().trim();
+    const tokens = query.split(/\s+/).filter(Boolean);
+    if (tokens.length === 0) {
       console.log('Usage: mcpshelf search <query>');
       process.exit(1);
     }
 
-    const matches = catalog.filter(s =>
-      `${s.id} ${s.title} ${s.description}`.toLowerCase().includes(query)
-    );
+    const matches = catalog.filter(s => {
+      const text = `${s.id} ${s.name || ''} ${s.title} ${s.description} ${s.category || ''} ${s.author || ''}`.toLowerCase();
+      return tokens.every(tok => text.includes(tok));
+    });
 
     console.log(`\n🔍 Found ${matches.length} matching MCP server(s) for "${query}":\n`);
     for (const s of matches.slice(0, 10)) {
@@ -175,28 +177,118 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       }
     })();
   } else if (command === 'submit') {
-    const filePath = args[1];
-    const targetArg = args.find(a => a.startsWith('--target='))?.split('=')[1] || 'mcpshelf';
+    const filePath = args.slice(1).find(a => !a.startsWith('--'));
+    const explicitTarget = args.find(a => a.startsWith('--target='))?.split('=')[1];
+    const apiUrlArg = args.find(a => a.startsWith('--api-url='))?.slice('--api-url='.length);
+    const apiKeyArg = args.find(a => a.startsWith('--api-key='))?.slice('--api-key='.length);
+    const dryRun = args.includes('--dry-run');
 
     if (!filePath || !fs.existsSync(filePath)) {
-      console.log('Usage: mcpshelf submit <path/to/manifest.json> [--target=mcpshelf|devshelf]');
+      console.log('Usage: mcpshelf submit <path/to/manifest.json> [--target=mcpshelf|devshelf] [--api-url=<url>] [--api-key=<key>] [--dry-run]');
       process.exit(1);
     }
 
-    console.log(`\n📤 Validating and submitting ${filePath} for [${targetArg}]...`);
-    try {
-      const content = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
-      const itemName = content.name || content.id || content.title;
-      if (!itemName) {
-        throw new Error('Manifest must have a "name" or "id" field');
+    const apiBaseUrl = (apiUrlArg || process.env.MCPSHELF_API_URL || 'https://api.ritualdev.in').replace(/\/+$/, '');
+    const apiKey = apiKeyArg || process.env.MCPSHELF_API_KEY || '';
+
+    (async () => {
+      try {
+        const raw = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+        const target = explicitTarget || raw.target || 'mcpshelf';
+        if (!['mcpshelf', 'devshelf'].includes(target)) {
+          throw new Error('target must be either "mcpshelf" or "devshelf"');
+        }
+
+        const sourceItem = (raw.item && typeof raw.item === 'object' && !Array.isArray(raw.item)) ? raw.item : raw;
+        const itemName = String(sourceItem.name || sourceItem.id || sourceItem.title || '').trim();
+        const itemDesc = String(sourceItem.description || '').trim();
+        if (!itemName || !itemDesc) {
+          throw new Error('Manifest must include non-empty "name" and "description" fields');
+        }
+
+        const item = {
+          name: itemName,
+          ...(sourceItem.title ? { title: String(sourceItem.title).trim() } : {}),
+          description: itemDesc,
+          category: String(sourceItem.category || 'developer-tools').trim(),
+          ...(sourceItem.repositoryUrl || sourceItem.repository?.url
+            ? { repositoryUrl: String(sourceItem.repositoryUrl || sourceItem.repository?.url).trim() }
+            : {}),
+          ...(sourceItem.websiteUrl || sourceItem.website
+            ? { websiteUrl: String(sourceItem.websiteUrl || sourceItem.website).trim() }
+            : {}),
+          ...(sourceItem.packageIdentifier || sourceItem.packages?.[0]?.identifier
+            ? { packageIdentifier: String(sourceItem.packageIdentifier || sourceItem.packages?.[0]?.identifier).trim() }
+            : {}),
+          ...(sourceItem.transportType || sourceItem.packages?.[0]?.transport?.type
+            ? { transportType: String(sourceItem.transportType || sourceItem.packages?.[0]?.transport?.type).trim() }
+            : {}),
+        };
+
+        for (const urlField of ['repositoryUrl', 'websiteUrl']) {
+          if (item[urlField]) {
+            let parsed;
+            try {
+              parsed = new URL(item[urlField]);
+            } catch {
+              throw new Error(`Invalid URL in ${urlField}: ${item[urlField]}`);
+            }
+            if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+              throw new Error(`${urlField} must use http or https protocol`);
+            }
+          }
+        }
+
+        if (target === 'devshelf' && !item.websiteUrl && !item.repositoryUrl) {
+          throw new Error('DevShelf submissions require websiteUrl or repositoryUrl');
+        }
+
+        const payload = { target, item };
+        console.log(`\n📤 Validating ${filePath} for [${target}]...`);
+        console.log(`✅ Valid manifest: ${item.name}`);
+
+        if (dryRun) {
+          console.log('🧪 Dry-run mode enabled: skipping network submission.');
+          console.log(JSON.stringify(payload, null, 2));
+          return;
+        }
+
+        console.log(`🌐 Submitting to ${apiBaseUrl}/api/v1/submit...`);
+        const headers = {
+          'Content-Type': 'application/json',
+          ...(apiKey ? { 'x-api-key': apiKey } : {}),
+        };
+        const res = await fetch(`${apiBaseUrl}/api/v1/submit`, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify(payload),
+          signal: AbortSignal.timeout(15_000),
+        });
+
+        let data = null;
+        try {
+          data = await res.json();
+        } catch {
+          data = null;
+        }
+
+        if (!res.ok || !data?.success) {
+          const reason = data?.error || `HTTP ${res.status} ${res.statusText}`;
+          throw new Error(`Submission API rejected request: ${reason}`);
+        }
+
+        console.log(`🎉 Successfully queued! Submission ID: ${data.submissionId}`);
+        if (data.trustScore !== undefined) {
+          console.log(`🛡️ Initial Trust Score: ${data.trustScore}/10`);
+        }
+        if (data.message) {
+          console.log(`ℹ️  ${data.message}`);
+        }
+      } catch (err) {
+        console.error(`\x1b[31mSubmission Error: ${err?.message || err}\x1b[0m`);
+        process.exit(1);
       }
-      console.log(`✅ Valid manifest: ${itemName}`);
-      console.log(`🌐 Submitting to ${targetArg.toUpperCase()} ingestion pipeline...`);
-      console.log(`🎉 Successfully queued! Submission ID: sub_${Date.now()}_${Math.random().toString(36).substring(2, 6)}`);
-    } catch (err) {
-      console.error(`\x1b[31mValidation Error: ${err.message}\x1b[0m`);
-      process.exit(1);
-    }
+    })();
   } else {
     console.log(`
 ⚡ \x1b[1mMCPShelf CLI\x1b[0m - Open MCP Registry & Marketplace (https://mcp.ritualdev.in)
@@ -207,7 +299,7 @@ Usage:
   mcpshelf search <query>             Search verified MCP servers
   mcpshelf install <serverId>         Get 1-click install snippets (Claude / Cursor / Windsurf / Zed / VS Code)
   mcpshelf audit <serverId>           Run trust score & granular audit breakdown
-  mcpshelf submit <file.json>         Submit to MCPShelf or DevShelf (--target=mcpshelf|devshelf)
+  mcpshelf submit <file.json>         Submit to MCPShelf or DevShelf (--target, --api-url, --api-key, --dry-run)
   mcpshelf serve-api [--port=4000]    Launch unified REST API for MCPShelf & DevShelf
   mcpshelf --version                  Print installed version
   mcpshelf --help                     Show this help message

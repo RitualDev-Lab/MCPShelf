@@ -118,18 +118,18 @@ export function buildMcpFounderOutreach(input: {
     quantity: '1',
     product_type: 'digital',
     shipping_required: 'false',
-    metadata_serverId: input.serverId,
-    metadata_tier: 'spotlight',
-    redirect_url: `https://mcp.ritualdev.in/boost.html?success=true&server=${encodeURIComponent(input.serverId)}`,
+    'metadata.serverId': input.serverId,
+    'metadata.tier': 'spotlight',
+    return_url: `https://mcp.ritualdev.in/boost.html?success=true&server=${encodeURIComponent(input.serverId)}`,
   });
 
   const qPartner = new URLSearchParams({
     quantity: '1',
     product_type: 'digital',
     shipping_required: 'false',
-    metadata_serverId: input.serverId,
-    metadata_tier: 'partner_annual',
-    redirect_url: `https://mcp.ritualdev.in/boost.html?success=true&server=${encodeURIComponent(input.serverId)}`,
+    'metadata.serverId': input.serverId,
+    'metadata.tier': 'partner',
+    return_url: `https://mcp.ritualdev.in/boost.html?success=true&server=${encodeURIComponent(input.serverId)}`,
   });
 
   const spotlightCheckoutUrl = `${DODO_PRODUCTS.spotlight.url}?${qSpotlight.toString()}`;

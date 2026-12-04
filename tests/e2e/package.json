@@ -1,0 +1,8 @@
+{
+  "name": "mcpshelf-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

@@ -2723,7 +2723,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
       })
       .catch(() => {});
 
-    function handleBoostCheckout(tier, productId) {
+    async function handleBoostCheckout(tier, productId) {
       const serverInput = document.getElementById('serverInput');
       const emailInput = document.getElementById('emailInput');
       const errorMsg = document.getElementById('serverError');
@@ -2742,17 +2742,44 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
 
       const email = emailInput ? emailInput.value.trim().toLowerCase() : '';
       const redirectUrl = window.location.origin + '/boost.html?success=true&server=' + encodeURIComponent(serverId);
+      const apiBase = window.MCPSHELF_API_BASE || (window.location.hostname === 'mcp.ritualdev.in' ? 'https://api.ritualdev.in' : '');
+
+      if (apiBase || window.location.protocol.startsWith('http')) {
+        try {
+          const res = await fetch(apiBase + '/api/v1/boosts/checkout', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              serverId: serverId.slice(0, 120),
+              tier,
+              ...(email ? { email } : {}),
+              returnUrl: redirectUrl,
+            }),
+          });
+          if (res.ok) {
+            const session = await res.json();
+            if (session && session.checkoutUrl) {
+              const target = new URL(session.checkoutUrl);
+              if (target.protocol === 'https:' && target.hostname === 'checkout.dodopayments.com') {
+                window.location.href = target.toString();
+                return;
+              }
+            }
+          }
+        } catch (e) {}
+      }
+
       const q = new URLSearchParams();
       q.set('quantity', '1');
       q.set('product_type', 'digital');
       q.set('shipping_required', 'false');
-      q.set('metadata_serverId', serverId.slice(0, 120));
-      q.set('metadata_tier', tier);
+      q.set('metadata.serverId', serverId.slice(0, 120));
+      q.set('metadata.tier', tier);
       if (email) {
         q.set('email', email);
         q.set('customer_email', email);
       }
-      q.set('redirect_url', redirectUrl);
+      q.set('return_url', redirectUrl);
       window.location.href = \`https://checkout.dodopayments.com/buy/\${productId}?\${q.toString()}\`;
     }
   </script>
@@ -3030,7 +3057,8 @@ export function generateSubmitHtml(categories: Category[]): string {
         statusEl.classList.add('hidden');
 
         try {
-          const res = await fetch('/api/v1/submit', {
+          const apiBase = window.MCPSHELF_API_BASE || (window.location.hostname === 'mcp.ritualdev.in' ? 'https://api.ritualdev.in' : '');
+          const res = await fetch(apiBase + '/api/v1/submit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({

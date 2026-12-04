@@ -123,8 +123,50 @@ const PRODUCT_TIER_MAP: Record<string, BoostTier> = {
   pdt_partner_mcp: 'partner',
   spotlight: 'spotlight',
   hero: 'hero',
-  partner: 'partner'
+  partner: 'partner',
+  partner_annual: 'partner',
+  'partner-annual': 'partner',
+  enterprise_partner: 'partner'
 };
+
+export function normalizeBoostTier(rawTier?: unknown, productId?: string): BoostTier {
+  const normalized = typeof rawTier === 'string' ? rawTier.toLowerCase().trim() : '';
+  if (normalized === 'spotlight' || normalized === 'hero' || normalized === 'partner') {
+    return normalized;
+  }
+  if (normalized && PRODUCT_TIER_MAP[normalized]) {
+    return PRODUCT_TIER_MAP[normalized];
+  }
+  if (productId && PRODUCT_TIER_MAP[productId]) {
+    return PRODUCT_TIER_MAP[productId];
+  }
+  return 'spotlight';
+}
+
+export function normalizeWebhookMetadata(data: DodoWebhookPayload['data']): {
+  serverId?: string;
+  tier: BoostTier;
+} {
+  const safeData = (data || {}) as Record<string, any>;
+  const meta = (safeData.metadata || {}) as Record<string, any>;
+  const customerMeta = (safeData.customer?.metadata || {}) as Record<string, any>;
+
+  const serverIdRaw =
+    meta.serverId ||
+    meta.server_id ||
+    meta.metadata_serverId ||
+    meta.id ||
+    safeData.metadata_serverId ||
+    customerMeta.serverId ||
+    customerMeta.server_id ||
+    customerMeta.metadata_serverId;
+
+  const serverId = typeof serverIdRaw === 'string' ? serverIdRaw.trim() : undefined;
+  const rawTier = meta.tier || meta.metadata_tier || safeData.metadata_tier || customerMeta.tier || customerMeta.metadata_tier;
+  const tier = normalizeBoostTier(rawTier, typeof safeData.product_id === 'string' ? safeData.product_id : undefined);
+
+  return { serverId: serverId || undefined, tier };
+}
 
 const DEFAULT_BADGES: Record<BoostTier, string> = {
   spotlight: 'Promoted',
@@ -168,7 +210,8 @@ export class DodoWebhookProcessor {
   public verifySignature(
     rawBody: string,
     signatureHeader: string | undefined,
-    overrideSecret?: string
+    overrideSecret?: string,
+    headers?: Record<string, string | undefined>
   ): { valid: boolean; error?: string } {
     const secret = overrideSecret || this.webhookSecret;
 
@@ -187,19 +230,70 @@ export class DodoWebhookProcessor {
       };
     }
 
-    let signatureToCompare = signatureHeader.trim();
-    let timestamp: number | null = null;
+    const trimmedSig = signatureHeader.trim();
+    const webhookId = headers?.['webhook-id']?.trim();
+    const webhookTimestampRaw = headers?.['webhook-timestamp']?.trim();
 
-    // Check if header follows standard webhook format "t=...,v1=..."
-    if (signatureHeader.includes('v1=') && signatureHeader.includes('t=')) {
-      const parts = signatureHeader.split(',');
+    // Standard Webhooks format: "v1,<base64>" (space-delimited list) with webhook-id + webhook-timestamp
+    if (trimmedSig.includes('v1,') && !trimmedSig.includes('t=')) {
+      const tsNum = webhookTimestampRaw ? parseInt(webhookTimestampRaw, 10) : NaN;
+      if (!webhookId || !webhookTimestampRaw || isNaN(tsNum)) {
+        return {
+          valid: false,
+          error: 'Missing webhook-id or webhook-timestamp header for Standard Webhooks verification'
+        };
+      }
+
+      const now = Math.floor(Date.now() / 1000);
+      if (Math.abs(now - tsNum) > 300) {
+        return {
+          valid: false,
+          error: 'Webhook timestamp tolerance exceeded (replay protection)'
+        };
+      }
+
+      const keyBytes = secret.startsWith('whsec_') && /^[A-Za-z0-9+/=]+$/.test(secret.slice(6))
+        ? Buffer.from(secret.slice(6), 'base64')
+        : Buffer.from(secret, 'utf-8');
+      const signedContent = `${webhookId}.${webhookTimestampRaw}.${rawBody}`;
+      const expectedB64 = crypto.createHmac('sha256', keyBytes).update(signedContent).digest('base64');
+      const expectedBuf = Buffer.from(expectedB64, 'utf-8');
+
+      const candidates = trimmedSig.split(/\s+/);
+      for (const candidate of candidates) {
+        if (!candidate.startsWith('v1,')) continue;
+        const providedBuf = Buffer.from(candidate.slice(3), 'utf-8');
+        if (providedBuf.length === expectedBuf.length && crypto.timingSafeEqual(providedBuf, expectedBuf)) {
+          return { valid: true };
+        }
+      }
+
+      return {
+        valid: false,
+        error: 'Invalid Dodo Payments signature'
+      };
+    }
+
+    let signatureToCompare = trimmedSig;
+    let timestamp: number | null = null;
+    let timestampToken: string | null = null;
+
+    // Check if header follows "t=...,v1=..." format
+    if (trimmedSig.includes('v1=') && trimmedSig.includes('t=')) {
+      const parts = trimmedSig.split(',');
       for (const part of parts) {
-        const [k, v] = part.trim().split('=');
-        if (k === 't') timestamp = parseInt(v, 10);
+        const eqIdx = part.indexOf('=');
+        if (eqIdx === -1) continue;
+        const k = part.slice(0, eqIdx).trim();
+        const v = part.slice(eqIdx + 1).trim();
+        if (k === 't') {
+          timestampToken = v;
+          timestamp = parseInt(v, 10);
+        }
         if (k === 'v1') signatureToCompare = v;
       }
 
-      if (timestamp && !isNaN(timestamp)) {
+      if (timestamp !== null && !isNaN(timestamp)) {
         const now = Math.floor(Date.now() / 1000);
         const tolerance = 300; // 5-minute replay tolerance
         if (Math.abs(now - timestamp) > tolerance) {
@@ -210,15 +304,23 @@ export class DodoWebhookProcessor {
         }
       }
     } else {
-      signatureToCompare = signatureHeader.replace(/^sha256=/, '').trim();
+      signatureToCompare = trimmedSig.replace(/^sha256=/, '').trim();
     }
 
     try {
-      const computedHex = crypto.createHmac('sha256', secret).update(rawBody).digest('hex');
       const sigBuf = Buffer.from(signatureToCompare, 'hex');
-      const compBuf = Buffer.from(computedHex, 'hex');
+      const candidates = [rawBody];
+      if (timestampToken) {
+        candidates.push(`${timestampToken}.${rawBody}`);
+      }
 
-      if (sigBuf.length !== compBuf.length || !crypto.timingSafeEqual(sigBuf, compBuf)) {
+      const matched = candidates.some((signedBody) => {
+        const computedHex = crypto.createHmac('sha256', secret).update(signedBody).digest('hex');
+        const compBuf = Buffer.from(computedHex, 'hex');
+        return sigBuf.length === compBuf.length && crypto.timingSafeEqual(sigBuf, compBuf);
+      });
+
+      if (!matched) {
         return {
           valid: false,
           error: 'Invalid Dodo Payments signature'
@@ -235,11 +337,26 @@ export class DodoWebhookProcessor {
   }
 
   /**
-   * Deduplicate events to prevent replay attacks
+   * Deduplicate events to prevent replay attacks (persisted via stateStore when configured)
    */
-  private recordEvent(eventId: string): boolean {
+  private async recordEvent(eventId: string): Promise<boolean> {
     if (this.processedEvents.has(eventId)) {
       return false; // Already processed
+    }
+
+    if (this.stateStore) {
+      const stored = await this.stateStore.getJson<{ events?: string[] }>('dodo_processed_events', {
+        events: []
+      });
+      const persistedList = Array.isArray(stored?.events) ? stored.events : [];
+      for (const id of persistedList) {
+        if (!this.processedEvents.has(id)) {
+          this.processedEvents.add(id);
+        }
+      }
+      if (this.processedEvents.has(eventId)) {
+        return false;
+      }
     }
 
     if (this.processedEvents.size >= DodoWebhookProcessor.MAX_EVENT_CACHE) {
@@ -250,6 +367,15 @@ export class DodoWebhookProcessor {
     }
 
     this.processedEvents.add(eventId);
+
+    if (this.stateStore) {
+      const events = Array.from(this.processedEvents).slice(-DodoWebhookProcessor.MAX_EVENT_CACHE);
+      await this.stateStore.setJson('dodo_processed_events', {
+        events,
+        updatedAt: new Date().toISOString()
+      });
+    }
+
     return true;
   }
 
@@ -326,11 +452,11 @@ export class DodoWebhookProcessor {
   public async handleWebhook(
     rawBody: string,
     signatureHeader?: string,
-    options?: { skipSignature?: boolean }
+    options?: { skipSignature?: boolean; headers?: Record<string, string | undefined> }
   ): Promise<WebhookResult> {
     // 1. Signature Verification
     if (!options?.skipSignature) {
-      const sigCheck = this.verifySignature(rawBody, signatureHeader);
+      const sigCheck = this.verifySignature(rawBody, signatureHeader, undefined, options?.headers);
       if (!sigCheck.valid) {
         const isMissingSecret = sigCheck.error?.includes('not configured');
         return {
@@ -360,11 +486,12 @@ export class DodoWebhookProcessor {
     const eventId =
       payload.id ||
       payload.event_id ||
+      options?.headers?.['webhook-id']?.trim() ||
       data.payment_id ||
       data.subscription_id;
 
     if (eventId) {
-      const isNew = this.recordEvent(eventId);
+      const isNew = await this.recordEvent(eventId);
       if (!isNew) {
         return {
           success: false,
@@ -375,15 +502,9 @@ export class DodoWebhookProcessor {
       }
     }
 
-    // 4. Extract Server ID & Tier
+    // 4. Extract Server ID & Tier (normalized across metadata.serverId and metadata_serverId)
     const meta = data.metadata || {};
-    const customerMeta = data.customer?.metadata || {};
-    const serverId =
-      meta.serverId ||
-      meta.server_id ||
-      meta.id ||
-      customerMeta.serverId ||
-      customerMeta.server_id;
+    const { serverId, tier } = normalizeWebhookMetadata(data);
 
     if (!serverId) {
       return {
@@ -393,13 +514,6 @@ export class DodoWebhookProcessor {
         error: 'Missing required "serverId" in checkout metadata'
       };
     }
-
-    // Determine Tier from metadata or product ID
-    const productId = data.product_id || '';
-    const tierRaw = meta.tier || PRODUCT_TIER_MAP[productId] || 'spotlight';
-    const tier: BoostTier = ['spotlight', 'hero', 'partner'].includes(tierRaw)
-      ? (tierRaw as BoostTier)
-      : 'spotlight';
 
     // 5. Handle Event Types
     const sponsors = await this.loadSponsorsAsync();

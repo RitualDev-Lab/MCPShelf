@@ -266,7 +266,8 @@
         statusEl.classList.add('hidden');
 
         try {
-          const res = await fetch('/api/v1/submit', {
+          const apiBase = window.MCPSHELF_API_BASE || (window.location.hostname === 'mcp.ritualdev.in' ? 'https://api.ritualdev.in' : '');
+          const res = await fetch(apiBase + '/api/v1/submit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({

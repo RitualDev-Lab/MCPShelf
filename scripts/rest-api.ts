@@ -508,8 +508,9 @@ export function createApiServer(options: ApiGatewayOptions = {}) {
       if (body === null) return;
       try {
         const payload = JSON.parse(body || '{}');
-        const serverId = (payload.serverId || payload.server_id || '').trim();
-        const tierRaw = (payload.tier || 'spotlight').toLowerCase().trim();
+        const serverId = (payload.serverId || payload.server_id || payload.metadata_serverId || '').trim();
+        const rawTier = (payload.tier || 'spotlight').toLowerCase().trim();
+        const tierRaw = rawTier === 'partner_annual' || rawTier === 'partner-annual' ? 'partner' : rawTier;
         const customerEmail = (payload.email || payload.customerEmail || '').trim();
         const returnUrl = payload.returnUrl || 'https://mcp.ritualdev.in/boost.html?success=true';
 
@@ -548,7 +549,12 @@ export function createApiServer(options: ApiGatewayOptions = {}) {
         (req.headers['x-dodo-signature'] as string) ||
         (req.headers['signature'] as string);
 
-      const result = await dodoProcessor.handleWebhook(rawBody, sigHeader);
+      const result = await dodoProcessor.handleWebhook(rawBody, sigHeader, {
+        headers: {
+          'webhook-id': req.headers['webhook-id'] as string | undefined,
+          'webhook-timestamp': req.headers['webhook-timestamp'] as string | undefined,
+        },
+      });
       return sendJson(result.statusCode, result);
     }
 

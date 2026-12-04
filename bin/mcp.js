@@ -5,300 +5,317 @@
  * Enables AI coding assistants (Claude Desktop, Cursor, Antigravity, Windsurf, Zed)
  * to discover, audit, recommend, and configure 400+ verified MCP servers.
  *
- * Spec: Model Context Protocol (JSON-RPC 2.0 stdio transport)
+ * Powered by @modelcontextprotocol/sdk (McpServer + StdioServerTransport).
  */
 
 import fs from 'node:fs';
 import path from 'node:path';
-import readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
+import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
+import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
+import { z } from 'zod';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// Load bundled catalog
-function loadCatalog() {
+export function getPackageVersion() {
+  try {
+    const pkgPath = path.join(__dirname, '..', 'package.json');
+    if (fs.existsSync(pkgPath)) {
+      const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf-8'));
+      if (pkg?.version) return String(pkg.version);
+    }
+  } catch {
+    // fallback below
+  }
+  return '1.3.0';
+}
+
+export function loadCatalog() {
   try {
     const catalogPath = path.join(__dirname, '..', 'data', 'catalog.json');
     if (fs.existsSync(catalogPath)) {
       return JSON.parse(fs.readFileSync(catalogPath, 'utf-8'));
     }
-  } catch (err) {
+  } catch {
     // fallback
   }
   return [];
 }
 
-const catalog = loadCatalog();
+export function searchMcpCatalog(catalog, { query = '', category = 'all', limit = 5 } = {}) {
+  const tokens = String(query || '')
+    .toLowerCase()
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  const cat = String(category || 'all').toLowerCase().trim();
+  const safeLimit = Math.min(50, Math.max(1, Number(limit) || 5));
 
-// Tool Definitions
-const TOOLS = [
-  {
-    name: 'search_mcp_servers',
-    description: 'Search 400+ verified Model Context Protocol (MCP) servers by keywords, capability, or category (security, databases, developer-tools, ai-agents, etc.).',
-    inputSchema: {
-      type: 'object',
-      properties: {
-        query: {
-          type: 'string',
-          description: 'Search terms (e.g. "secret redaction", "postgres guardrail", "billing", "github")'
-        },
-        category: {
-          type: 'string',
-          enum: ['security', 'databases', 'developer-tools', 'monetization', 'ai-agents', 'cloud-infra', 'productivity', 'web-automation', 'all'],
-          description: 'Optional category filter'
-        },
-        limit: {
-          type: 'number',
-          description: 'Maximum number of results to return (default: 5)'
-        }
-      },
-      required: ['query']
+  const scored = [];
+  for (const s of catalog) {
+    if (cat && cat !== 'all' && String(s.category || '').toLowerCase() !== cat) {
+      continue;
     }
-  },
-  {
-    name: 'get_mcp_server',
-    description: 'Get full details, security score, repository URL, and installation instructions for a specific MCP server by its ID.',
-    inputSchema: {
-      type: 'object',
-      properties: {
-        serverId: {
-          type: 'string',
-          description: 'The unique server identifier (e.g. "io.github.RitualDev-Lab/agentshield" or "io.github.RitualDev-Lab/dbshield")'
-        }
-      },
-      required: ['serverId']
+
+    const idAndTitle = `${s.id || ''} ${s.name || ''} ${s.title || ''}`.toLowerCase();
+    const haystack = `${idAndTitle} ${s.description || ''} ${s.category || ''} ${s.author || ''} ${s.packageIdentifier || ''}`.toLowerCase();
+
+    if (tokens.length > 0 && !tokens.every((tok) => haystack.includes(tok))) {
+      continue;
     }
-  },
-  {
-    name: 'get_install_config',
-    description: 'Generate 1-click drop-in JSON configuration for Claude Desktop, Cursor (~/.cursor/mcp.json), or Windsurf for any MCP server.',
-    inputSchema: {
-      type: 'object',
-      properties: {
-        serverId: {
-          type: 'string',
-          description: 'The unique server identifier'
-        },
-        client: {
-          type: 'string',
-          enum: ['claude', 'cursor', 'windsurf', 'terminal'],
-          description: 'Target AI client'
-        }
-      },
-      required: ['serverId', 'client']
+
+    let relevance = 0;
+    const joined = tokens.join(' ');
+    if (joined && (String(s.id || '').toLowerCase() === joined || String(s.title || '').toLowerCase() === joined)) {
+      relevance += 100;
     }
-  },
-  {
-    name: 'audit_mcp_security',
-    description: 'Retrieve the verified security audit report, trust score (0-10), and risk assessment for an MCP server before installation.',
-    inputSchema: {
-      type: 'object',
-      properties: {
-        serverId: {
-          type: 'string',
-          description: 'The unique server identifier'
-        }
-      },
-      required: ['serverId']
+    for (const tok of tokens) {
+      if (idAndTitle.includes(tok)) relevance += 10;
     }
-  }
-];
-
-// Execute Tools
-function handleToolCall(name, args) {
-  if (name === 'search_mcp_servers') {
-    const q = (args.query || '').toLowerCase().trim();
-    const cat = args.category || 'all';
-    const limit = args.limit || 5;
-
-    const matches = catalog.filter(s => {
-      const matchesCat = cat === 'all' || s.category === cat;
-      const text = `${s.id} ${s.title} ${s.description} ${s.author}`.toLowerCase();
-      const matchesQuery = text.includes(q);
-      return matchesCat && matchesQuery;
-    });
-
-    const results = matches.slice(0, limit).map(s => ({
-      id: s.id,
-      title: s.title,
-      description: s.description,
-      category: s.category,
-      trustScore: s.trustScore,
-      rating: s.averageRating,
-      installs: s.estimatedInstalls,
-      author: s.author,
-      npxCommand: s.installSnippets.terminal
-    }));
-
-    return {
-      content: [
-        {
-          type: 'text',
-          text: JSON.stringify({ count: results.length, totalMatched: matches.length, results }, null, 2)
-        }
-      ]
-    };
+    scored.push({ server: s, relevance });
   }
 
-  if (name === 'get_mcp_server') {
-    const target = catalog.find(s => s.id === args.serverId || s.id.toLowerCase().includes(args.serverId.toLowerCase()));
-    if (!target) {
-      return {
-        isError: true,
-        content: [{ type: 'text', text: `Server not found: ${args.serverId}` }]
-      };
-    }
+  scored.sort((a, b) => {
+    if (b.relevance !== a.relevance) return b.relevance - a.relevance;
+    const trustDiff = (Number(b.server.trustScore) || 0) - (Number(a.server.trustScore) || 0);
+    if (trustDiff !== 0) return trustDiff;
+    return (Number(b.server.estimatedInstalls) || 0) - (Number(a.server.estimatedInstalls) || 0);
+  });
 
-    return {
-      content: [
-        {
-          type: 'text',
-          text: JSON.stringify(target, null, 2)
-        }
-      ]
-    };
-  }
-
-  if (name === 'get_install_config') {
-    const target = catalog.find(s => s.id === args.serverId || s.id.toLowerCase().includes(args.serverId.toLowerCase()));
-    if (!target) {
-      return {
-        isError: true,
-        content: [{ type: 'text', text: `Server not found: ${args.serverId}` }]
-      };
-    }
-
-    const client = args.client || 'claude';
-    let snippet = target.installSnippets.claudeDesktop;
-    let targetPath = 'claude_desktop_config.json';
-
-    if (client === 'cursor') {
-      snippet = target.installSnippets.cursorMcp;
-      targetPath = '~/.cursor/mcp.json';
-    } else if (client === 'windsurf') {
-      snippet = target.installSnippets.windsurf;
-      targetPath = '~/.codeium/windsurf/mcp_config.json';
-    } else if (client === 'terminal') {
-      snippet = target.installSnippets.terminal;
-      targetPath = 'terminal command';
-    }
-
-    return {
-      content: [
-        {
-          type: 'text',
-          text: JSON.stringify({ serverId: target.id, client, targetPath, configuration: snippet }, null, 2)
-        }
-      ]
-    };
-  }
-
-  if (name === 'audit_mcp_security') {
-    const target = catalog.find(s => s.id === args.serverId || s.id.toLowerCase().includes(args.serverId.toLowerCase()));
-    if (!target) {
-      return {
-        isError: true,
-        content: [{ type: 'text', text: `Server not found: ${args.serverId}` }]
-      };
-    }
-
-    const audit = {
-      serverId: target.id,
-      trustScore: target.trustScore,
-      securityRating: target.securityRating,
-      provenance: target.repositoryUrl ? 'Verified GitHub Repository' : 'Unverified',
-      sandboxCompatibility: target.trustScore >= 9.0 ? 'Compatible with OS Landlock / Seatbelt' : 'Standard Stdio',
-      recommendation: target.trustScore >= 8.0 ? 'SAFE TO INSTALL' : 'REVIEW PERMISSIONS CAREFULLY'
-    };
-
-    return {
-      content: [
-        {
-          type: 'text',
-          text: JSON.stringify(audit, null, 2)
-        }
-      ]
-    };
-  }
+  const results = scored.slice(0, safeLimit).map(({ server: s }) => ({
+    id: s.id,
+    title: s.title,
+    description: s.description,
+    category: s.category,
+    trustScore: s.trustScore,
+    rating: s.averageRating,
+    installs: s.estimatedInstalls,
+    author: s.author,
+    npxCommand: s.installSnippets?.terminal,
+  }));
 
   return {
-    isError: true,
-    content: [{ type: 'text', text: `Unknown tool: ${name}` }]
+    count: results.length,
+    totalMatched: scored.length,
+    results,
   };
 }
 
-// JSON-RPC stdio transport loop
-const rl = readline.createInterface({
-  input: process.stdin,
-  output: process.stdout,
-  terminal: false
-});
+function findServerById(catalog, serverId) {
+  const needle = String(serverId || '').trim().toLowerCase();
+  if (!needle) return undefined;
+  return (
+    catalog.find((s) => String(s.id || '').toLowerCase() === needle) ||
+    catalog.find((s) => String(s.id || '').toLowerCase().endsWith(`/${needle}`)) ||
+    catalog.find((s) => String(s.id || '').toLowerCase().includes(needle))
+  );
+}
 
-rl.on('line', line => {
-  if (!line.trim()) return;
-  try {
-    const request = JSON.parse(line);
-    const { id, method, params } = request;
+export function buildInstallConfigForClient(target, client = 'claude') {
+  const shortName = String(target.name || target.id?.split('/').pop() || 'mcp-server')
+    .toLowerCase()
+    .replace(/[^a-z0-9_-]/g, '-');
+  const pkg = target.packageIdentifier || target.id;
 
-    if (method === 'initialize') {
-      const response = {
-        jsonrpc: '2.0',
-        id,
-        result: {
-          protocolVersion: '2024-11-05',
-          capabilities: {
-            tools: {}
-          },
-          serverInfo: {
-            name: 'io.github.RitualDev-Lab/mcpshelf',
-            version: '1.0.0'
-          }
-        }
-      };
-      process.stdout.write(JSON.stringify(response) + '\n');
-      return;
-    }
-
-    if (method === 'tools/list') {
-      const response = {
-        jsonrpc: '2.0',
-        id,
-        result: {
-          tools: TOOLS
-        }
-      };
-      process.stdout.write(JSON.stringify(response) + '\n');
-      return;
-    }
-
-    if (method === 'tools/call') {
-      const { name, arguments: toolArgs } = params;
-      const result = handleToolCall(name, toolArgs || {});
-      const response = {
-        jsonrpc: '2.0',
-        id,
-        result
-      };
-      process.stdout.write(JSON.stringify(response) + '\n');
-      return;
-    }
-
-    if (method === 'notifications/initialized') {
-      return;
-    }
-
-    // Default unsupported method response
-    process.stdout.write(JSON.stringify({
-      jsonrpc: '2.0',
-      id,
-      error: { code: -32601, message: `Method not found: ${method}` }
-    }) + '\n');
-  } catch (err) {
-    process.stdout.write(JSON.stringify({
-      jsonrpc: '2.0',
-      id: null,
-      error: { code: -32700, message: 'Parse error', data: String(err) }
-    }) + '\n');
+  if (client === 'cursor') {
+    return {
+      targetPath: '~/.cursor/mcp.json',
+      configuration: target.installSnippets?.cursorMcp,
+    };
   }
-});
+  if (client === 'windsurf') {
+    return {
+      targetPath: '~/.codeium/windsurf/mcp_config.json',
+      configuration: target.installSnippets?.windsurf,
+    };
+  }
+  if (client === 'zed') {
+    return {
+      targetPath: '~/.config/zed/settings.json',
+      configuration: {
+        context_servers: {
+          [shortName]: {
+            command: {
+              env: {},
+              path: 'npx',
+              args: ['-y', pkg],
+            },
+          },
+        },
+      },
+    };
+  }
+  if (client === 'vscode') {
+    return {
+      targetPath: '.vscode/mcp.json',
+      configuration: {
+        mcpServers: {
+          [shortName]: {
+            command: 'npx',
+            args: ['-y', pkg],
+          },
+        },
+      },
+    };
+  }
+  if (client === 'terminal') {
+    return {
+      targetPath: 'terminal command',
+      configuration: target.installSnippets?.terminal || `npx -y ${pkg}`,
+    };
+  }
+  return {
+    targetPath: 'claude_desktop_config.json',
+    configuration: target.installSnippets?.claudeDesktop,
+  };
+}
+
+export function createMcpshelfMcpServer(catalog = loadCatalog(), version = getPackageVersion()) {
+  const server = new McpServer({
+    name: 'io.github.RitualDev-Lab/mcpshelf',
+    version,
+  });
+
+  server.registerTool(
+    'search_mcp_servers',
+    {
+      description:
+        'Search 400+ verified Model Context Protocol (MCP) servers by keywords, capability, or category (security, databases, developer-tools, ai-agents, etc.).',
+      inputSchema: {
+        query: z.string().describe('Search terms (e.g. "secret redaction", "postgres guardrail", "billing", "github")'),
+        category: z
+          .enum([
+            'security',
+            'databases',
+            'developer-tools',
+            'monetization',
+            'ai-agents',
+            'cloud-infra',
+            'productivity',
+            'web-automation',
+            'all',
+          ])
+          .optional()
+          .describe('Optional category filter'),
+        limit: z.number().min(1).max(50).optional().describe('Maximum number of results to return (default: 5)'),
+      },
+    },
+    async (args) => {
+      const searchResult = searchMcpCatalog(catalog, args);
+      return {
+        content: [
+          {
+            type: 'text',
+            text: JSON.stringify(searchResult, null, 2),
+          },
+        ],
+      };
+    },
+  );
+
+  server.registerTool(
+    'get_mcp_server',
+    {
+      description:
+        'Get full details, security score, repository URL, and installation instructions for a specific MCP server by its ID.',
+      inputSchema: {
+        serverId: z
+          .string()
+          .describe('The unique server identifier (e.g. "io.github.RitualDev-Lab/agentshield" or "io.github.RitualDev-Lab/dbshield")'),
+      },
+    },
+    async ({ serverId }) => {
+      const target = findServerById(catalog, serverId);
+      if (!target) {
+        return {
+          isError: true,
+          content: [{ type: 'text', text: `Server not found: ${serverId}` }],
+        };
+      }
+      return {
+        content: [{ type: 'text', text: JSON.stringify(target, null, 2) }],
+      };
+    },
+  );
+
+  server.registerTool(
+    'get_install_config',
+    {
+      description:
+        'Generate 1-click drop-in JSON configuration for Claude Desktop, Cursor (~/.cursor/mcp.json), Windsurf, Zed, or VS Code for any MCP server.',
+      inputSchema: {
+        serverId: z.string().describe('The unique server identifier'),
+        client: z
+          .enum(['claude', 'cursor', 'windsurf', 'zed', 'vscode', 'terminal'])
+          .describe('Target AI client'),
+      },
+    },
+    async ({ serverId, client }) => {
+      const target = findServerById(catalog, serverId);
+      if (!target) {
+        return {
+          isError: true,
+          content: [{ type: 'text', text: `Server not found: ${serverId}` }],
+        };
+      }
+      const { targetPath, configuration } = buildInstallConfigForClient(target, client);
+      return {
+        content: [
+          {
+            type: 'text',
+            text: JSON.stringify({ serverId: target.id, client, targetPath, configuration }, null, 2),
+          },
+        ],
+      };
+    },
+  );
+
+  server.registerTool(
+    'audit_mcp_security',
+    {
+      description:
+        'Retrieve the verified security audit report, trust score (0-10), and risk assessment for an MCP server before installation.',
+      inputSchema: {
+        serverId: z.string().describe('The unique server identifier'),
+      },
+    },
+    async ({ serverId }) => {
+      const target = findServerById(catalog, serverId);
+      if (!target) {
+        return {
+          isError: true,
+          content: [{ type: 'text', text: `Server not found: ${serverId}` }],
+        };
+      }
+      const audit = {
+        serverId: target.id,
+        trustScore: target.trustScore,
+        securityRating: target.securityRating,
+        trustBreakdown: target.trustBreakdown || null,
+        provenance: target.repositoryUrl ? 'Verified GitHub Repository' : 'Unverified',
+        sandboxCompatibility: target.trustScore >= 9.0 ? 'Compatible with OS Landlock / Seatbelt' : 'Standard Stdio',
+        recommendation: target.trustScore >= 8.0 ? 'SAFE TO INSTALL' : 'REVIEW PERMISSIONS CAREFULLY',
+      };
+      return {
+        content: [{ type: 'text', text: JSON.stringify(audit, null, 2) }],
+      };
+    },
+  );
+
+  return server;
+}
+
+export async function startMcpServer() {
+  const server = createMcpshelfMcpServer();
+  const transport = new StdioServerTransport();
+  await server.connect(transport);
+  return server;
+}
+
+if (process.env.MCPSHELF_MCP_NO_AUTOSTART !== '1') {
+  startMcpServer().catch((err) => {
+    process.stderr.write(`[mcpshelf-mcp] Fatal startup error: ${err?.message || err}\n`);
+    process.exit(1);
+  });
+}

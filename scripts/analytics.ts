@@ -167,16 +167,31 @@ export async function getMcpAnalyticsSummary(
   return { totals, servers, updatedAt: state.updatedAt };
 }
 
-export function buildMcpOutboundTrackerScript(): string {
+export function buildMcpOutboundTrackerScript(
+  defaultEndpoint = process.env.MCPSHELF_ANALYTICS_ENDPOINT || '',
+): string {
+  const escapedDefault = JSON.stringify(defaultEndpoint);
   return `(function () {
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
   if (window.__MCPSHELF_TRACKER_READY) return;
   window.__MCPSHELF_TRACKER_READY = true;
 
   var STORAGE_KEY = 'mcpshelf_analytics_v1';
-  var endpoint = window.MCPSHELF_ANALYTICS_ENDPOINT || '';
-  if (!endpoint) {
-    try { endpoint = localStorage.getItem('mcpshelf_analytics_endpoint') || ''; } catch (e) {}
+  var rawEndpoint = window.MCPSHELF_ANALYTICS_ENDPOINT || ${escapedDefault} || '';
+  if (!rawEndpoint) {
+    try { rawEndpoint = localStorage.getItem('mcpshelf_analytics_endpoint') || ''; } catch (e) {}
+  }
+  if (!rawEndpoint && window.location && window.location.hostname === 'mcp.ritualdev.in') {
+    rawEndpoint = 'https://api.ritualdev.in/api/v1/analytics/event';
+  }
+  var endpoint = '';
+  if (rawEndpoint && typeof rawEndpoint === 'string') {
+    try {
+      var epUrl = new URL(rawEndpoint, window.location.origin);
+      if (epUrl.protocol === 'https:' || epUrl.protocol === 'http:') {
+        endpoint = epUrl.toString();
+      }
+    } catch (e) {}
   }
 
   function deriveServerSlug() {
@@ -266,8 +281,8 @@ export function buildMcpOutboundTrackerScript(): string {
 `;
 }
 
-export function writeMcpOutboundTrackerFile(siteDir: string): string {
+export function writeMcpOutboundTrackerFile(siteDir: string, defaultEndpoint?: string): string {
   const outPath = path.join(siteDir, 'outbound-tracker.js');
-  fs.writeFileSync(outPath, buildMcpOutboundTrackerScript(), 'utf-8');
+  fs.writeFileSync(outPath, buildMcpOutboundTrackerScript(defaultEndpoint), 'utf-8');
   return outPath;
 }

@@ -4,9 +4,21 @@
   window.__MCPSHELF_TRACKER_READY = true;
 
   var STORAGE_KEY = 'mcpshelf_analytics_v1';
-  var endpoint = window.MCPSHELF_ANALYTICS_ENDPOINT || '';
-  if (!endpoint) {
-    try { endpoint = localStorage.getItem('mcpshelf_analytics_endpoint') || ''; } catch (e) {}
+  var rawEndpoint = window.MCPSHELF_ANALYTICS_ENDPOINT || "" || '';
+  if (!rawEndpoint) {
+    try { rawEndpoint = localStorage.getItem('mcpshelf_analytics_endpoint') || ''; } catch (e) {}
+  }
+  if (!rawEndpoint && window.location && window.location.hostname === 'mcp.ritualdev.in') {
+    rawEndpoint = 'https://api.ritualdev.in/api/v1/analytics/event';
+  }
+  var endpoint = '';
+  if (rawEndpoint && typeof rawEndpoint === 'string') {
+    try {
+      var epUrl = new URL(rawEndpoint, window.location.origin);
+      if (epUrl.protocol === 'https:' || epUrl.protocol === 'http:') {
+        endpoint = epUrl.toString();
+      }
+    } catch (e) {}
   }
 
   function deriveServerSlug() {
