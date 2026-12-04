@@ -2,7 +2,12 @@ import * as fs from 'node:fs';
 import * as path from 'node:path';
 import type { RegistryStateStore } from './state-store.js';
 
-export type McpAnalyticsEventType = 'pageview' | 'outbound_click' | 'install_copy';
+export type McpAnalyticsEventType =
+  | 'pageview'
+  | 'outbound_click'
+  | 'install_copy'
+  | 'badge_copy'
+  | 'claim_click';
 
 export interface McpAnalyticsEventInput {
   event: McpAnalyticsEventType;
@@ -10,6 +15,7 @@ export interface McpAnalyticsEventInput {
   title?: string;
   targetUrl?: string;
   sourcePath?: string;
+  referrer?: string;
   timestamp?: string;
 }
 
@@ -19,6 +25,9 @@ export interface ServerAnalyticsRecord {
   pageviews: number;
   outboundClicks: number;
   installCopies: number;
+  badgeCopies?: number;
+  claimClicks?: number;
+  badgeReferrals?: number;
   lastEventAt: string;
 }
 
@@ -32,6 +41,8 @@ const ALLOWED_EVENTS = new Set<McpAnalyticsEventType>([
   'pageview',
   'outbound_click',
   'install_copy',
+  'badge_copy',
+  'claim_click',
 ]);
 
 export function sanitizeServerId(raw: unknown): string {
@@ -63,7 +74,10 @@ export function validateMcpAnalyticsEvent(payload: Record<string, unknown>): {
 } {
   const event = String(payload.event || '').trim() as McpAnalyticsEventType;
   if (!ALLOWED_EVENTS.has(event)) {
-    return { valid: false, error: 'event must be one of: pageview, outbound_click, install_copy' };
+    return {
+      valid: false,
+      error: 'event must be one of: pageview, outbound_click, install_copy, badge_copy, claim_click',
+    };
   }
   const serverId = sanitizeServerId(payload.serverId || payload.slug || payload.title);
   if (!serverId) {
@@ -77,9 +91,22 @@ export function validateMcpAnalyticsEvent(payload: Record<string, unknown>): {
       title: payload.title ? String(payload.title).trim().slice(0, 140) : undefined,
       targetUrl: sanitizeHttpUrl(payload.targetUrl),
       sourcePath: payload.sourcePath ? String(payload.sourcePath).trim().slice(0, 200) : undefined,
+      referrer: payload.referrer ? String(payload.referrer).trim().slice(0, 240) : undefined,
       timestamp: new Date().toISOString(),
     },
   };
+}
+
+function isBadgeReferralSource(referrer?: string, sourcePath?: string): boolean {
+  const ref = (referrer || '').toLowerCase();
+  const src = (sourcePath || '').toLowerCase();
+  return (
+    ref.includes('github.com') ||
+    ref.includes('githubusercontent.com') ||
+    ref.includes('gitlab.com') ||
+    src.includes('ref=badge') ||
+    src.includes('utm_source=github')
+  );
 }
 
 export async function recordMcpAnalyticsEvent(
@@ -103,15 +130,29 @@ export async function recordMcpAnalyticsEvent(
     pageviews: 0,
     outboundClicks: 0,
     installCopies: 0,
+    badgeCopies: 0,
+    claimClicks: 0,
+    badgeReferrals: 0,
     lastEventAt: ev.timestamp || new Date().toISOString(),
   };
 
   if (ev.title && existing.title === existing.serverId) {
     existing.title = ev.title;
   }
-  if (ev.event === 'pageview') existing.pageviews += 1;
-  else if (ev.event === 'outbound_click') existing.outboundClicks += 1;
-  else if (ev.event === 'install_copy') existing.installCopies += 1;
+  if (ev.event === 'pageview') {
+    existing.pageviews += 1;
+    if (isBadgeReferralSource(ev.referrer, ev.sourcePath)) {
+      existing.badgeReferrals = (existing.badgeReferrals ?? 0) + 1;
+    }
+  } else if (ev.event === 'outbound_click') {
+    existing.outboundClicks += 1;
+  } else if (ev.event === 'install_copy') {
+    existing.installCopies += 1;
+  } else if (ev.event === 'badge_copy') {
+    existing.badgeCopies = (existing.badgeCopies ?? 0) + 1;
+  } else if (ev.event === 'claim_click') {
+    existing.claimClicks = (existing.claimClicks ?? 0) + 1;
+  }
 
   existing.lastEventAt = ev.timestamp || new Date().toISOString();
   state.servers[ev.serverId] = existing;
@@ -133,6 +174,9 @@ export async function getMcpAnalyticsSummary(
     pageviews: number;
     outboundClicks: number;
     installCopies: number;
+    badgeCopies: number;
+    claimClicks: number;
+    badgeReferrals: number;
     trackedServers: number;
   };
   servers: ServerAnalyticsRecord[];
@@ -159,9 +203,20 @@ export async function getMcpAnalyticsSummary(
       acc.pageviews += s.pageviews;
       acc.outboundClicks += s.outboundClicks;
       acc.installCopies += s.installCopies;
+      acc.badgeCopies += s.badgeCopies ?? 0;
+      acc.claimClicks += s.claimClicks ?? 0;
+      acc.badgeReferrals += s.badgeReferrals ?? 0;
       return acc;
     },
-    { pageviews: 0, outboundClicks: 0, installCopies: 0, trackedServers: servers.length },
+    {
+      pageviews: 0,
+      outboundClicks: 0,
+      installCopies: 0,
+      badgeCopies: 0,
+      claimClicks: 0,
+      badgeReferrals: 0,
+      trackedServers: servers.length,
+    },
   );
 
   return { totals, servers, updatedAt: state.updatedAt };
@@ -206,7 +261,13 @@ export function buildMcpOutboundTrackerScript(
       var raw = localStorage.getItem(STORAGE_KEY);
       var data = raw ? JSON.parse(raw) : { counts: {} };
       if (!data.counts[payload.serverId]) {
-        data.counts[payload.serverId] = { pageview: 0, outbound_click: 0, install_copy: 0 };
+        data.counts[payload.serverId] = {
+          pageview: 0,
+          outbound_click: 0,
+          install_copy: 0,
+          badge_copy: 0,
+          claim_click: 0
+        };
       }
       data.counts[payload.serverId][payload.event] = (data.counts[payload.serverId][payload.event] || 0) + 1;
       data.updatedAt = new Date().toISOString();
@@ -214,13 +275,14 @@ export function buildMcpOutboundTrackerScript(
     } catch (e) {}
   }
 
-  function emit(event, serverId, title, targetUrl) {
+  function emit(event, serverId, title, targetUrl, referrer) {
     var payload = {
       event: event,
       serverId: String(serverId || deriveServerSlug()).toLowerCase().slice(0, 140),
       title: title ? String(title).slice(0, 140) : undefined,
       targetUrl: targetUrl ? String(targetUrl).slice(0, 500) : undefined,
-      sourcePath: window.location.pathname || '/'
+      sourcePath: (window.location.pathname || '/') + (window.location.search || ''),
+      referrer: referrer ? String(referrer).slice(0, 240) : (document.referrer ? String(document.referrer).slice(0, 240) : undefined)
     };
     persistLocal(payload);
     if (!endpoint) return;
@@ -253,6 +315,9 @@ export function buildMcpOutboundTrackerScript(
       if (!href || href.startsWith('#')) return;
       var card = target.closest('[data-server-id], [data-id]');
       var serverId = target.getAttribute('data-server-id') || (card && (card.getAttribute('data-server-id') || card.getAttribute('data-id'))) || deriveServerSlug();
+      if (target.hasAttribute('data-claim-action')) {
+        emit('claim_click', serverId, target.getAttribute('data-claim-action') || document.title || '', href);
+      }
       if (/^(cursor|vscode):/i.test(href)) {
         emit('install_copy', serverId, document.title || '', href);
         return;
@@ -272,7 +337,11 @@ export function buildMcpOutboundTrackerScript(
 
     if (target.tagName === 'BUTTON') {
       var id = target.id || '';
-      if (target.hasAttribute('data-copy') || /copy/i.test(id) || /copy/i.test(target.getAttribute('onclick') || '')) {
+      var onclickCode = target.getAttribute('onclick') || '';
+      if (target.hasAttribute('data-copy-badge') || /copyBadgeSnippet/i.test(onclickCode)) {
+        return;
+      }
+      if (target.hasAttribute('data-copy') || /copy/i.test(id) || /copy/i.test(onclickCode)) {
         emit('install_copy', target.getAttribute('data-server-id') || deriveServerSlug(), document.title || '');
       }
     }

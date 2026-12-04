@@ -2,6 +2,7 @@
 > The Open Model Context Protocol (MCP) Registry, Marketplace & Security Directory
 
 [![CI](https://github.com/RitualDev-Lab/MCPShelf/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RitualDev-Lab/MCPShelf/actions/workflows/ci.yml)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Add_Your_MCP_Server_in_30s-brightgreen?style=flat-square&logo=github)](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/RitualDev-Lab/MCPShelf/badge)](https://securityscorecards.dev/viewer/?repo=github.com/RitualDev-Lab/MCPShelf)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/9834/badge)](https://www.bestpractices.dev/projects/9834)
 [![Live Registry](https://img.shields.io/badge/Live_Registry-mcp.ritualdev.in-22c55e.svg?style=flat-square&logo=googlechrome&logoColor=white)](https://mcp.ritualdev.in)
@@ -10,12 +11,17 @@
 [![Coverage](https://img.shields.io/badge/Coverage-100%25-brightgreen.svg?style=flat-square)](tests/)
 [![Trust Rubric](https://img.shields.io/badge/Trust_Rubric-5--Factor_Audited-emerald.svg?style=flat-square)](TRUST_SCORE.md)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Add_Your_MCP_in_5_Lines-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-v1.1.0-6366f1.svg?style=flat-square)](https://modelcontextprotocol.io)
 
-**MCPShelf** is an open-source, decentralized registry and web marketplace for **Model Context Protocol (MCP)** servers. Hosted live at **[mcp.ritualdev.in](https://mcp.ritualdev.in)**, it mirrors the official Model Context Protocol registry while providing instant fuzzy search, 1-click install snippets, verified multi-factor security audit scores, community ratings, and a self-serve creator boosting platform.
+**MCPShelf** is an open-source, decentralized registry and web marketplace for **Model Context Protocol (MCP)** servers. Hosted live at **[mcp.ritualdev.in](https://mcp.ritualdev.in)**, it mirrors the official Model Context Protocol registry while providing instant fuzzy search, 1-click install snippets, verified multi-factor security audit scores, community ratings, and a creator claim & badge loop.
 
-> **Built an MCP server?** Add it in **30 seconds** via a [5-line JSON PR (`data/community/<slug>.json`)](CONTRIBUTING.md) or the [no-code Issue wizard](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml) (`server.json` is optional). Every merged listing gets a 5-factor Trust Score badge, 1-click Cursor/Claude/VS Code installs, **free 14-day Spotlight eligibility**, and automatic sync to **[DevShelf](https://devshelf.ritualdev.in)**.
+> **🚀 Built an MCP server? Add it in 30 seconds — unlock 4 creator launch perks free:**
+> 1. **Free 14-Day Category Spotlight** — pinned visibility automatically triggered on merge or when you claim & embed the badge
+> 2. **Verified Trust Score Badge** — embeddable live SVG for your GitHub `README.md`
+> 3. **X / LinkedIn Launch Shoutout** — pre-filled launch cards + Weekly AI Agent Digest feature (5,200+ subscribers)
+> 4. **Live Click & Install Analytics** — real-time outbound click, badge referral & install copy telemetry via `cloudflare/worker.ts` + auto-sync to **[DevShelf](https://devshelf.ritualdev.in)**
+>
+> 👉 [**Add Your MCP Server in 30s**](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml) · [**5-Line JSON PR (`data/community/`)**](CONTRIBUTING.md) · [**Already Listed? Claim & Copy Badge**](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml)
 
 ---
 
@@ -43,56 +49,33 @@
 
 ---
 
-## 🚀 1-Click Quickstart Example
+## 🤖 Submit or Claim Your MCP Server (30-Second Loop)
 
-Try the 45-second disaster-prevention demos locally in one command:
+No need to touch compiled `data/catalog.json` or rebuild 400+ HTML files under `site/`:
 
-```bash
-npx @ritualdev-lab/agentshield demo   # Blocks .env exfil & redacts Stripe keys live
-npx @ritualdev-lab/dbshield demo      # Blocks DROP TABLE / PII leaks & dispatches Slack [Approve / Reject]
-```
+### Option A: 30-Second No-Code GitHub Issue Form
+1. Go to **[New Issue &rarr; Submit an MCP Server](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml)** (or [mcp.ritualdev.in/submit.html](https://mcp.ritualdev.in/submit.html)).
+2. Paste your server identifier, title, short description, repo URL, category, and optional `npx`/`uvx` command (`server.json` is **optional**).
+3. Our **MCPShelf Bot** validates capabilities, evaluates the 5-factor Trust Score, and opens a tiny `data/community/<slug>.json` PR with you credited as **Co-Author**.
 
-Install the **AgentShield** security firewall into Claude Desktop:
+### Option B: 5-Line Community Drop-In PR (`data/community/<slug>.json`)
+Add one tiny JSON file at `data/community/<your-server>.json` (see [CONTRIBUTING.md](CONTRIBUTING.md)) — CI validates only your file and GitHub Pages builds the web pages, SVG badges, and feeds automatically on merge!
 
-```json
-{
-  "mcpServers": {
-    "agentshield": {
-      "command": "npx",
-      "args": ["-y", "@ritualdev-lab/agentshield"]
-    }
-  }
-}
-```
+### What Unlocks Automatically When You Claim or Merge:
+- 🚀 **Free 14-Day Category Spotlight**: Highlighted placement in `mcp.ritualdev.in` search and category views for 14 days at \$0.
+- 🏷️ **Verified & Trust Score SVG Badges**: Ready-to-paste README badges pointing to `https://mcp.ritualdev.in/servers/<slug>.html`.
+- 📣 **X / LinkedIn Launch Shoutout + Weekly Outreach**: Automated share links on merge plus weekly click/install digests.
+- 📊 **Live Click & Install Analytics**: Outbound click, badge referral & install copy telemetry via `cloudflare/worker.ts`.
+- 🔗 **Automatic DevShelf Cross-Sync**: Verified servers sync automatically to [DevShelf](https://github.com/RitualDev-Lab/DevShelf) via `cross-sync-devshelf.yml`.
 
-Or install **DBShield** database guardrail into Cursor:
-
-```json
-{
-  "mcpServers": {
-    "dbshield": {
-      "command": "npx",
-      "args": ["-y", "@ritualdev-lab/dbshield"],
-      "env": {
-        "DBSHIELD_DIALECT": "sqlite"
-      }
-    }
-  }
-}
-```
-
-### 🏢 Team Rollout / AI Agent Security & SOC 2 Audit Setup ($299–$999/team)
-
-Auditing your company's **Cursor, Claude Code, Copilot, and MCP servers** for **SOC 2, HIPAA, PCI-DSS v4.0, GDPR, or EU AI Act** compliance?
-
-- **Turnkey Team Rollout ($299–$999/team):** Org-wide AgentShield + DBShield + MCPShelf Allowlist configuration, Slack/Teams Two-Man SQL Approvals, SIEM streaming, and custom signed **SOC 2 / HIPAA / PCI-DSS / GDPR / EU AI Act PDF evidence packs**.
-- 👉 [**Book Team Rollout / SOC 2 Audit Setup (`security@ritualdev.in`)**](mailto:security@ritualdev.in?subject=MCPShelf%20%2B%20AgentShield%20%2B%20DBShield%20Team%20Rollout%20%26%20SOC%202%20Setup) &nbsp;·&nbsp; [**AgentShield Team Plans**](https://agentshield.ritualdev.in/#pricing) &nbsp;·&nbsp; [**DBShield Enterprise**](https://github.com/RitualDev-Lab/DBShield#-team-rollout--ai-agent-security--soc-2-audit-setup-299999team)
+- 🌱 Want starter code/docs/security tasks? Check **[Good First Issues](https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue)**!
+- 🏷️ Already listed? Every server page (`https://mcp.ritualdev.in/servers/<slug>.html`) has a **"Are you the creator? Claim / Fix Trust Score / Copy Verified Badge"** box — or open **[Claim / Update Listed MCP Server](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml)**!
 
 ---
 
 ## 🏷️ Embed Verification Badges in your GitHub README
 
-Building an open-source Model Context Protocol server? Showcase official verification, trust rating, and 1-click install capabilities directly on your repository using our live vector SVG badges:
+Every server page at `https://mcp.ritualdev.in/servers/<server-slug>.html` includes 1-click copyable badges and a pre-filled Claim/Update box. Paste either SVG badge into your own `README.md` to showcase official verification and drive referral traffic back to `mcp.ritualdev.in`:
 
 ### 1. Verified on MCPShelf Badge
 ```markdown
@@ -112,23 +95,6 @@ Building an open-source Model Context Protocol server? Showcase official verific
 [![Zero-Leak Audited](https://mcp.ritualdev.in/api/v1/badges/zero-leak.svg)](https://mcp.ritualdev.in)
 [![Claude & Cursor Ready](https://mcp.ritualdev.in/api/v1/badges/mcp-ready.svg)](https://mcp.ritualdev.in)
 ```
-
----
-
-## 🤖 Submit Your MCP Server (No-Code Issue OR 5-Line JSON PR)
-
-No need to touch compiled `data/catalog.json` or rebuild 400+ HTML files under `site/`:
-
-### Option A: 2-Minute No-Code GitHub Issue Form
-1. Go to **[New Issue &rarr; Submit an MCP Server](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml)** (or [mcp.ritualdev.in/submit.html](https://mcp.ritualdev.in/submit.html)).
-2. Paste your server identifier, title, short description, repo URL, category, and optional `npx`/`uvx` command (`server.json` is **optional**).
-3. Our **MCPShelf Bot** validates capabilities, evaluates the 5-factor Trust Score, and opens a tiny `data/community/<slug>.json` PR with you credited as **Co-Author**.
-
-### Option B: 5-Line Community Drop-In PR (`data/community/<slug>.json`)
-Add one tiny JSON file at `data/community/<your-server>.json` (see [CONTRIBUTING.md](CONTRIBUTING.md)) — CI validates only your file and GitHub Pages builds the web pages, SVG badges, and feeds automatically on merge!
-
-- 🌱 Want starter code/docs/security tasks? Check **[Good First Issues](https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue)**!
-- 🏷️ Already listed? **[Claim your listing & README Trust badge](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml)**!
 
 ---
 
@@ -265,6 +231,53 @@ curl -X POST https://mcp.ritualdev.in/api/v1/submit \
     }
   }'
 ```
+
+---
+
+## 🛡️ Production Guardrails & Team Compliance (AgentShield + DBShield)
+
+Try the 45-second disaster-prevention demos locally in one command:
+
+```bash
+npx @ritualdev-lab/agentshield demo   # Blocks .env exfil & redacts Stripe keys live
+npx @ritualdev-lab/dbshield demo      # Blocks DROP TABLE / PII leaks & dispatches Slack [Approve / Reject]
+```
+
+Install the **AgentShield** security firewall into Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "agentshield": {
+      "command": "npx",
+      "args": ["-y", "@ritualdev-lab/agentshield"]
+    }
+  }
+}
+```
+
+Or install **DBShield** database guardrail into Cursor:
+
+```json
+{
+  "mcpServers": {
+    "dbshield": {
+      "command": "npx",
+      "args": ["-y", "@ritualdev-lab/dbshield"],
+      "env": {
+        "DBSHIELD_DIALECT": "sqlite"
+      }
+    }
+  }
+}
+```
+
+### 🏢 Team Rollout / AI Agent Security & SOC 2 Audit Setup (\$299–\$999/team)
+
+Auditing your company's **Cursor, Claude Code, Copilot, and MCP servers** for **SOC 2, HIPAA, PCI-DSS v4.0, GDPR, or EU AI Act** compliance?
+
+- **Turnkey Team Rollout (\$299–\$999/team):** Org-wide AgentShield + DBShield + MCPShelf Allowlist configuration, Slack/Teams Two-Man SQL Approvals, SIEM streaming, and custom signed **SOC 2 / HIPAA / PCI-DSS / GDPR / EU AI Act PDF evidence packs**.
+- 👉 [**Book Team Rollout / SOC 2 Audit Setup (`security@ritualdev.in`)**](mailto:security@ritualdev.in?subject=MCPShelf%20%2B%20AgentShield%20%2B%20DBShield%20Team%20Rollout%20%26%20SOC%202%20Setup) &nbsp;·&nbsp; [**AgentShield Team Plans**](https://agentshield.ritualdev.in/#pricing) &nbsp;·&nbsp; [**DBShield Enterprise**](https://github.com/RitualDev-Lab/DBShield#-team-rollout--ai-agent-security--soc-2-audit-setup-299999team)
 
 ---
 

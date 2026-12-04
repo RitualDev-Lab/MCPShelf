@@ -3200,6 +3200,35 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
 
   const terminalSnippet = runtimeCmd === 'npx' ? ('npx -y ' + pkgId) : (runtimeCmd === 'uvx' ? ('uvx ' + pkgId) : (runtimeCmd + ' ' + pkgId));
 
+  // Creator Claim, Pre-Filled Issue/PR & Social Shoutout Links
+  const serverPageUrl = `https://mcp.ritualdev.in/servers/${slug}.html`;
+  const cleanRepoUrl = server.repositoryUrl ? String(server.repositoryUrl).replace(/#.*$/, '') : '';
+  const claimIssueUrl =
+    'https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml' +
+    '&title=' + encodeURIComponent(`[Claim / Update]: ${server.title}`) +
+    '&server_id=' + encodeURIComponent(server.id) +
+    '&requested_updates=' + encodeURIComponent(
+      `Claim maintainer ownership / update install snippet or metadata to improve Trust Score (currently ${server.trustScore}/10) and activate Free 14-Day Spotlight.`
+    ) +
+    (cleanRepoUrl ? '&badge_repo_url=' + encodeURIComponent(`${cleanRepoUrl}#readme`) : '');
+  const dropinTemplateJson = JSON.stringify(
+    {
+      id: server.id,
+      name: server.title,
+      description: server.description,
+      repo: cleanRepoUrl || server.websiteUrl || '',
+      category: server.category,
+      installCommand: terminalSnippet,
+    },
+    null,
+    2,
+  );
+  const claimPrUrl =
+    `https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=${encodeURIComponent(`${slug}.json`)}&value=${encodeURIComponent(dropinTemplateJson)}`;
+  const shareText = `${server.title} is listed on @RitualDev's MCPShelf with a ${server.trustScore}/10 Security Trust Score & 1-click Cursor/Claude install!`;
+  const shareXUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(serverPageUrl)}`;
+  const shareLinkedInUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(serverPageUrl)}`;
+
   // 1-Click Deep Links
   const cursorDeepLink = 'cursor://anysphere.cursor-deeplink/mcp/install?name=' + encodeURIComponent(shortName) + '&config=' + encodeURIComponent(cursorSnippet);
   const vscodeDeepLink = 'vscode:mcp/install?name=' + encodeURIComponent(shortName) + '&config=' + encodeURIComponent(vscodeSnippet);
@@ -3514,6 +3543,66 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         </div>
       </div>
 
+      <!-- Creator Claim, Fix Trust Score & Copy Verified Badge Loop -->
+      <div id="creator-claim-box" class="mb-8 p-5 rounded-2xl bg-gradient-to-br from-emerald-950/35 via-slate-950/85 to-indigo-950/30 border border-emerald-500/30 shadow-lg shadow-emerald-950/20">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div class="flex items-center space-x-2">
+            <span class="text-base">🏷️</span>
+            <h3 class="text-sm sm:text-base font-bold text-white tracking-tight">Are you the creator of ${escapeHtml(server.title)}? Claim / Fix Trust Score / Copy Verified Badge</h3>
+          </div>
+          <span class="text-[11px] font-mono text-emerald-300 bg-emerald-500/15 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">
+            Free 14-Day Spotlight + Live Analytics
+          </span>
+        </div>
+        <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+          Paste the <strong class="text-emerald-300">Verified on MCPShelf</strong> badge into your GitHub README or claim your listing to trigger a <strong class="text-white">Free 14-Day Category Spotlight</strong>, X/LinkedIn shoutout, and live click &amp; install analytics. Every README reader becomes a referral backlink to <code class="text-emerald-300">mcp.ritualdev.in</code>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-2.5 mb-5">
+          <a href="${claimIssueUrl}" target="_blank" rel="noopener noreferrer" data-claim-action="claim_issue" data-server-id="${escapeHtml(server.id)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black transition shadow-sm">
+            <span>🛡️ Claim / Fix Trust Score (${server.trustScore}/10)</span>
+          </a>
+          <a href="${claimPrUrl}" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="${escapeHtml(server.id)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
+            <span>⚡ Edit 5-Line Drop-In PR</span>
+          </a>
+          <button type="button" onclick="copyBadgeSnippet('badge-verified-${slug}', this)" data-copy-badge="verified" data-server-id="${escapeHtml(server.id)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border border-indigo-500/40 transition">
+            <span>📋 Copy Verified Badge Markdown</span>
+          </button>
+          <a href="${shareXUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 text-xs font-semibold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
+            <span>𝕏 Share</span>
+          </a>
+          <a href="${shareLinkedInUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 text-xs font-semibold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
+            <span>in Share</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Verified Badge -->
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-slate-300">Verified on MCPShelf Badge</span>
+              <img src="/api/v1/badges/verified/${slug}.svg" alt="Verified on MCPShelf" class="h-6" />
+            </div>
+            <div class="relative mt-2">
+              <input type="text" readonly value="[![Verified on MCPShelf](https://mcp.ritualdev.in/api/v1/badges/verified/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-verified-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <button type="button" onclick="copyBadgeSnippet('badge-verified-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
+            </div>
+          </div>
+
+          <!-- Trust Score Badge -->
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-slate-300">Live Trust Score Badge</span>
+              <img src="/api/v1/badges/trust/${slug}.svg" alt="Trust Score ${server.trustScore}/10" class="h-6" />
+            </div>
+            <div class="relative mt-2">
+              <input type="text" readonly value="[![Trust Score: ${server.trustScore}/10](https://mcp.ritualdev.in/api/v1/badges/trust/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-trust-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <button type="button" onclick="copyBadgeSnippet('badge-trust-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Environment Variables Setup (If required) -->
       ${server.envVars && server.envVars.length > 0 ? `
         <div class="mb-8 p-5 rounded-2xl bg-indigo-950/20 border border-indigo-500/20">
@@ -3641,50 +3730,10 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         </details>
       </div>
 
-      <!-- Embed Badges in your GitHub README -->
-      <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
-        <div class="flex items-center justify-between mb-3">
-          <div class="flex items-center space-x-2">
-            <span class="text-base">🏷️</span>
-            <h3 class="text-sm font-bold text-white tracking-tight">Embed Badges in your GitHub README</h3>
-          </div>
-          <span class="text-[11px] font-mono text-emerald-400 bg-emerald-950/60 border border-emerald-800/60 px-2.5 py-0.5 rounded">
-            Live Vector SVG
-          </span>
-        </div>
-        <p class="text-xs text-slate-400 mb-4">Showcase verified status, live trust rating, and 1-click install capabilities to developers visiting your GitHub repository.</p>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <!-- Verified Badge -->
-          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-xs font-semibold text-slate-300">Verified Badge</span>
-              <img src="/api/v1/badges/verified/${slug}.svg" alt="Verified on MCPShelf" class="h-6" />
-            </div>
-            <div class="relative mt-2">
-              <input type="text" readonly value="[![Verified on MCPShelf](https://mcp.ritualdev.in/api/v1/badges/verified/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-verified-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
-              <button onclick="copyBadgeSnippet('badge-verified-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
-            </div>
-          </div>
-
-          <!-- Trust Score Badge -->
-          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-xs font-semibold text-slate-300">Trust Score Badge</span>
-              <img src="/api/v1/badges/trust/${slug}.svg" alt="Trust Score ${server.trustScore}/10" class="h-6" />
-            </div>
-            <div class="relative mt-2">
-              <input type="text" readonly value="[![Trust Score: ${server.trustScore}/10](https://mcp.ritualdev.in/api/v1/badges/trust/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-trust-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
-              <button onclick="copyBadgeSnippet('badge-trust-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-800">
         ${server.repositoryUrl ? `<a href="${server.repositoryUrl}" target="_blank" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">View GitHub Repository &rarr;</a>` : ''}
         <a href="/boost.html" class="px-4 py-2 text-xs font-bold rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 border border-amber-500/30 transition">🚀 Boost This Server</a>
-        <a href="/submit.html" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">Submit Update</a>
+        <a href="${claimIssueUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">🏷️ Claim / Fix Metadata</a>
       </div>
     </article>
 
@@ -3828,9 +3877,12 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
       if (vBtn) vBtn.href = vscodeDeepLink;
     }
 
-        function copyBadgeSnippet(inputId, btn) {
+    function copyBadgeSnippet(inputId, btn) {
       const input = document.getElementById(inputId);
       if (!input) return;
+      if (window.mcpshelfTrack) {
+        window.mcpshelfTrack('badge_copy', ${JSON.stringify(server.id)}, inputId, 'https://mcp.ritualdev.in/servers/${slug}.html');
+      }
       navigator.clipboard.writeText(input.value).then(function() {
         const orig = btn.textContent;
         btn.textContent = 'Copied! ✓';

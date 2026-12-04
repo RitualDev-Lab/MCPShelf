@@ -48,6 +48,14 @@ jobs:
         run: |
           npx tsx scripts/process-submission.ts --dropin
 
+      - name: Activate Free 14-Day Category Spotlight
+        if: steps.process.outputs.server_id != ''
+        env:
+          SERVER_ID: ${{ steps.process.outputs.server_id }}
+          SERVER_TITLE: ${{ steps.process.outputs.server_title }}
+        run: |
+          npx tsx scripts/claim-spotlight-loop.ts --activate-server
+
       - name: Validate & Introspect Submission
         run: |
           npx tsx scripts/validate-and-introspect-pr.ts
@@ -62,7 +70,7 @@ jobs:
         run: |
           git config --global user.name "MCPShelf Bot"
           git config --global user.email "bot@mcpshelf.local"
-          git add data/community/ data/submissions.json
+          git add data/community/ data/submissions.json data/sponsors.json
           if git diff --cached --quiet; then
             echo "has_changes=false" >> $GITHUB_OUTPUT
             echo "No changes produced from submission."

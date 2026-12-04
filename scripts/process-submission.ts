@@ -192,7 +192,10 @@ async function main() {
 
   // Set GitHub Actions output if in GHA environment
   if (process.env.GITHUB_OUTPUT) {
-    fs.appendFileSync(process.env.GITHUB_OUTPUT, `server_slug=${slug}\nserver_title=${server.title}\n`);
+    fs.appendFileSync(
+      process.env.GITHUB_OUTPUT,
+      `server_id=${server.id}\nserver_slug=${slug}\nserver_title=${server.title}\n`,
+    );
   }
 }
 

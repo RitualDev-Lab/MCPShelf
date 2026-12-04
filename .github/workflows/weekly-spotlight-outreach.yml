@@ -1,0 +1,66 @@
+name: Weekly Spotlight Outreach & Trial Prune Loop
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions: read-all
+
+jobs:
+  weekly-outreach:
+    name: Prune Expired 14-Day Spotlights & Build Outreach Report
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Generate GitHub App Token (if configured)
+        id: app-token
+        if: vars.APP_ID != '' && secrets.APP_PRIVATE_KEY != ''
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ vars.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ steps.app-token.outputs.token || secrets.BOT_PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Weekly Spotlight Prune & Founder Outreach Report
+        env:
+          MCPSHELF_ANALYTICS_SUMMARY_URL: ${{ vars.MCPSHELF_ANALYTICS_SUMMARY_URL || 'https://api.ritualdev.in/api/v1/analytics/summary' }}
+          MCPSHELF_API_TOKEN: ${{ secrets.MCPSHELF_API_TOKEN }}
+        run: |
+          npx tsx scripts/claim-spotlight-loop.ts --weekly-outreach
+
+      - name: Open Cleanup PR (if expired trials were pruned)
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.BOT_PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        run: |
+          git config --global user.name "MCPShelf Bot"
+          git config --global user.email "bot@mcpshelf.local"
+          git add data/sponsors.json
+          if git diff --cached --quiet; then
+            echo "No expired 14-day trials to prune."
+          else
+            BRANCH_NAME="chore/prune-expired-spotlights-$(date +%Y%m%d)"
+            git checkout -b "$BRANCH_NAME"
+            git commit -m "chore(spotlight): prune expired 14-day trial spotlights"
+            git push origin "$BRANCH_NAME" --force
+            gh pr create \
+              --title "chore(spotlight): prune expired 14-day trial spotlights" \
+              --body "Automated weekly cleanup of expired 14-day trial entries from data/sponsors.json." \
+              --head "$BRANCH_NAME" \
+              --base "main"
+          fi

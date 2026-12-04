@@ -34,7 +34,7 @@ jobs:
         run: npm ci
 
       - name: Build Web Application
-        run: npm run build:site && npm run build:seo
+        run: npm run build:site && npm run build:badges && npm run build:seo
 
       - name: Submit IndexNow URLs
         run: npm run indexnow

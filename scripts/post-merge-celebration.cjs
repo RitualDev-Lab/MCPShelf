@@ -25,6 +25,19 @@ module.exports = async function postMergeCelebration({ github, context }) {
       pull_request_number: prNumber
     });
 
+    const communityFiles = filesList.data.filter((f) => /^data\/community\/.+\.json$/i.test(f.filename));
+    for (const file of communityFiles) {
+      if (!file.patch) continue;
+      const idMatch = file.patch.match(/\+\s*"id":\s*"([^"]+)"/);
+      const titleMatch = file.patch.match(/\+\s*"(?:title|name)":\s*"([^"]+)"/);
+      const fallbackId = file.filename.replace(/^data\/community\//i, '').replace(/\.json$/i, '');
+      const id = idMatch?.[1] || fallbackId;
+      addedItems.push({
+        id,
+        title: titleMatch?.[1] || id,
+      });
+    }
+
     const catalogFile = filesList.data.find(f => f.filename === 'data/catalog.json');
     if (catalogFile && catalogFile.patch) {
       const idMatches = [...catalogFile.patch.matchAll(/\+\s*"id":\s*"([^"]+)"/g)];
@@ -57,6 +70,7 @@ module.exports = async function postMergeCelebration({ github, context }) {
     `Excited to share that ${serverTitle} is now officially verified on @RitualDev's MCPShelf — the open Model Context Protocol registry with 1-click install for Cursor & Claude Desktop! ⚡\n\n${serverPageUrl}`
   );
   const tweetUrl = `https://twitter.com/intent/tweet?text=${tweetText}`;
+  const linkedInUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(serverPageUrl)}`;
 
   const commentBody = [
     `# 🚀 Congratulations @${contributor}! Your MCP Server is officially LIVE! 🎉`,
@@ -83,7 +97,7 @@ module.exports = async function postMergeCelebration({ github, context }) {
     '---',
     '',
     '### 📢 Share with the Community',
-    `Help other developers discover your tools: **[Share on Twitter / X](${tweetUrl})**`,
+    `Help other developers discover your tools: **[Share on X / Twitter](${tweetUrl})** · **[Share on LinkedIn](${linkedInUrl})**`,
     '',
     '### 🎁 14-Day Free Category Spotlight + Install Tracking',
     `We track outbound developer clicks and install snippet copies for **${serverTitle}** and include newly launched MCP servers in a **free 14-day Spotlight trial** so you can see real traction first!`,

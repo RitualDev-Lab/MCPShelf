@@ -33,7 +33,13 @@
       var raw = localStorage.getItem(STORAGE_KEY);
       var data = raw ? JSON.parse(raw) : { counts: {} };
       if (!data.counts[payload.serverId]) {
-        data.counts[payload.serverId] = { pageview: 0, outbound_click: 0, install_copy: 0 };
+        data.counts[payload.serverId] = {
+          pageview: 0,
+          outbound_click: 0,
+          install_copy: 0,
+          badge_copy: 0,
+          claim_click: 0
+        };
       }
       data.counts[payload.serverId][payload.event] = (data.counts[payload.serverId][payload.event] || 0) + 1;
       data.updatedAt = new Date().toISOString();
@@ -41,13 +47,14 @@
     } catch (e) {}
   }
 
-  function emit(event, serverId, title, targetUrl) {
+  function emit(event, serverId, title, targetUrl, referrer) {
     var payload = {
       event: event,
       serverId: String(serverId || deriveServerSlug()).toLowerCase().slice(0, 140),
       title: title ? String(title).slice(0, 140) : undefined,
       targetUrl: targetUrl ? String(targetUrl).slice(0, 500) : undefined,
-      sourcePath: window.location.pathname || '/'
+      sourcePath: (window.location.pathname || '/') + (window.location.search || ''),
+      referrer: referrer ? String(referrer).slice(0, 240) : (document.referrer ? String(document.referrer).slice(0, 240) : undefined)
     };
     persistLocal(payload);
     if (!endpoint) return;
@@ -80,6 +87,9 @@
       if (!href || href.startsWith('#')) return;
       var card = target.closest('[data-server-id], [data-id]');
       var serverId = target.getAttribute('data-server-id') || (card && (card.getAttribute('data-server-id') || card.getAttribute('data-id'))) || deriveServerSlug();
+      if (target.hasAttribute('data-claim-action')) {
+        emit('claim_click', serverId, target.getAttribute('data-claim-action') || document.title || '', href);
+      }
       if (/^(cursor|vscode):/i.test(href)) {
         emit('install_copy', serverId, document.title || '', href);
         return;
@@ -99,7 +109,11 @@
 
     if (target.tagName === 'BUTTON') {
       var id = target.id || '';
-      if (target.hasAttribute('data-copy') || /copy/i.test(id) || /copy/i.test(target.getAttribute('onclick') || '')) {
+      var onclickCode = target.getAttribute('onclick') || '';
+      if (target.hasAttribute('data-copy-badge') || /copyBadgeSnippet/i.test(onclickCode)) {
+        return;
+      }
+      if (target.hasAttribute('data-copy') || /copy/i.test(id) || /copy/i.test(onclickCode)) {
         emit('install_copy', target.getAttribute('data-server-id') || deriveServerSlug(), document.title || '');
       }
     }

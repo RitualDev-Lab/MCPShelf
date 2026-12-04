@@ -307,6 +307,66 @@
         </div>
       </div>
 
+      <!-- Creator Claim, Fix Trust Score & Copy Verified Badge Loop -->
+      <div id="creator-claim-box" class="mb-8 p-5 rounded-2xl bg-gradient-to-br from-emerald-950/35 via-slate-950/85 to-indigo-950/30 border border-emerald-500/30 shadow-lg shadow-emerald-950/20">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div class="flex items-center space-x-2">
+            <span class="text-base">🏷️</span>
+            <h3 class="text-sm sm:text-base font-bold text-white tracking-tight">Are you the creator of apitree — AI-Native API Marketplace? Claim / Fix Trust Score / Copy Verified Badge</h3>
+          </div>
+          <span class="text-[11px] font-mono text-emerald-300 bg-emerald-500/15 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">
+            Free 14-Day Spotlight + Live Analytics
+          </span>
+        </div>
+        <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+          Paste the <strong class="text-emerald-300">Verified on MCPShelf</strong> badge into your GitHub README or claim your listing to trigger a <strong class="text-white">Free 14-Day Category Spotlight</strong>, X/LinkedIn shoutout, and live click &amp; install analytics. Every README reader becomes a referral backlink to <code class="text-emerald-300">mcp.ritualdev.in</code>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-2.5 mb-5">
+          <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml&title=%5BClaim%20%2F%20Update%5D%3A%20apitree%20%E2%80%94%20AI-Native%20API%20Marketplace&server_id=ai.apitree%2Fapitree&requested_updates=Claim%20maintainer%20ownership%20%2F%20update%20install%20snippet%20or%20metadata%20to%20improve%20Trust%20Score%20(currently%201.5%2F10)%20and%20activate%20Free%2014-Day%20Spotlight." target="_blank" rel="noopener noreferrer" data-claim-action="claim_issue" data-server-id="ai.apitree/apitree" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black transition shadow-sm">
+            <span>🛡️ Claim / Fix Trust Score (1.5/10)</span>
+          </a>
+          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=ai-apitree-apitree.json&value=%7B%0A%20%20%22id%22%3A%20%22ai.apitree%2Fapitree%22%2C%0A%20%20%22name%22%3A%20%22apitree%20%E2%80%94%20AI-Native%20API%20Marketplace%22%2C%0A%20%20%22description%22%3A%20%22Connect%20your%20AI%20agent%20to%20the%20apitree%20API%20marketplace.%22%2C%0A%20%20%22repo%22%3A%20%22%22%2C%0A%20%20%22category%22%3A%20%22ai-agents%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20ai.apitree%2Fapitree%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="ai.apitree/apitree" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
+            <span>⚡ Edit 5-Line Drop-In PR</span>
+          </a>
+          <button type="button" onclick="copyBadgeSnippet('badge-verified-ai-apitree-apitree', this)" data-copy-badge="verified" data-server-id="ai.apitree/apitree" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border border-indigo-500/40 transition">
+            <span>📋 Copy Verified Badge Markdown</span>
+          </button>
+          <a href="https://twitter.com/intent/tweet?text=apitree%20%E2%80%94%20AI-Native%20API%20Marketplace%20is%20listed%20on%20%40RitualDev's%20MCPShelf%20with%20a%201.5%2F10%20Security%20Trust%20Score%20%26%201-click%20Cursor%2FClaude%20install!&url=https%3A%2F%2Fmcp.ritualdev.in%2Fservers%2Fai-apitree-apitree.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 text-xs font-semibold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
+            <span>𝕏 Share</span>
+          </a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmcp.ritualdev.in%2Fservers%2Fai-apitree-apitree.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 text-xs font-semibold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
+            <span>in Share</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Verified Badge -->
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-slate-300">Verified on MCPShelf Badge</span>
+              <img src="/api/v1/badges/verified/ai-apitree-apitree.svg" alt="Verified on MCPShelf" class="h-6" />
+            </div>
+            <div class="relative mt-2">
+              <input type="text" readonly value="[![Verified on MCPShelf](https://mcp.ritualdev.in/api/v1/badges/verified/ai-apitree-apitree.svg)](https://mcp.ritualdev.in/servers/ai-apitree-apitree.html)" id="badge-verified-ai-apitree-apitree" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <button type="button" onclick="copyBadgeSnippet('badge-verified-ai-apitree-apitree', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
+            </div>
+          </div>
+
+          <!-- Trust Score Badge -->
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-slate-300">Live Trust Score Badge</span>
+              <img src="/api/v1/badges/trust/ai-apitree-apitree.svg" alt="Trust Score 1.5/10" class="h-6" />
+            </div>
+            <div class="relative mt-2">
+              <input type="text" readonly value="[![Trust Score: 1.5/10](https://mcp.ritualdev.in/api/v1/badges/trust/ai-apitree-apitree.svg)](https://mcp.ritualdev.in/servers/ai-apitree-apitree.html)" id="badge-trust-ai-apitree-apitree" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <button type="button" onclick="copyBadgeSnippet('badge-trust-ai-apitree-apitree', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Environment Variables Setup (If required) -->
       
 
@@ -447,56 +507,16 @@
   &quot;prompts&quot;: [],
   &quot;resources&quot;: [],
   &quot;tokenFootprint&quot;: 149,
-  &quot;introspectedAt&quot;: &quot;2026-12-04T05:19:43.037Z&quot;,
+  &quot;introspectedAt&quot;: &quot;2026-12-04T10:31:58.923Z&quot;,
   &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
 }</pre>
         </details>
       </div>
 
-      <!-- Embed Badges in your GitHub README -->
-      <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
-        <div class="flex items-center justify-between mb-3">
-          <div class="flex items-center space-x-2">
-            <span class="text-base">🏷️</span>
-            <h3 class="text-sm font-bold text-white tracking-tight">Embed Badges in your GitHub README</h3>
-          </div>
-          <span class="text-[11px] font-mono text-emerald-400 bg-emerald-950/60 border border-emerald-800/60 px-2.5 py-0.5 rounded">
-            Live Vector SVG
-          </span>
-        </div>
-        <p class="text-xs text-slate-400 mb-4">Showcase verified status, live trust rating, and 1-click install capabilities to developers visiting your GitHub repository.</p>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <!-- Verified Badge -->
-          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-xs font-semibold text-slate-300">Verified Badge</span>
-              <img src="/api/v1/badges/verified/ai-apitree-apitree.svg" alt="Verified on MCPShelf" class="h-6" />
-            </div>
-            <div class="relative mt-2">
-              <input type="text" readonly value="[![Verified on MCPShelf](https://mcp.ritualdev.in/api/v1/badges/verified/ai-apitree-apitree.svg)](https://mcp.ritualdev.in/servers/ai-apitree-apitree.html)" id="badge-verified-ai-apitree-apitree" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
-              <button onclick="copyBadgeSnippet('badge-verified-ai-apitree-apitree', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
-            </div>
-          </div>
-
-          <!-- Trust Score Badge -->
-          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-xs font-semibold text-slate-300">Trust Score Badge</span>
-              <img src="/api/v1/badges/trust/ai-apitree-apitree.svg" alt="Trust Score 1.5/10" class="h-6" />
-            </div>
-            <div class="relative mt-2">
-              <input type="text" readonly value="[![Trust Score: 1.5/10](https://mcp.ritualdev.in/api/v1/badges/trust/ai-apitree-apitree.svg)](https://mcp.ritualdev.in/servers/ai-apitree-apitree.html)" id="badge-trust-ai-apitree-apitree" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
-              <button onclick="copyBadgeSnippet('badge-trust-ai-apitree-apitree', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-800">
         
         <a href="/boost.html" class="px-4 py-2 text-xs font-bold rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 border border-amber-500/30 transition">🚀 Boost This Server</a>
-        <a href="/submit.html" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">Submit Update</a>
+        <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml&title=%5BClaim%20%2F%20Update%5D%3A%20apitree%20%E2%80%94%20AI-Native%20API%20Marketplace&server_id=ai.apitree%2Fapitree&requested_updates=Claim%20maintainer%20ownership%20%2F%20update%20install%20snippet%20or%20metadata%20to%20improve%20Trust%20Score%20(currently%201.5%2F10)%20and%20activate%20Free%2014-Day%20Spotlight." target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">🏷️ Claim / Fix Metadata</a>
       </div>
     </article>
 
@@ -662,9 +682,12 @@
       if (vBtn) vBtn.href = vscodeDeepLink;
     }
 
-        function copyBadgeSnippet(inputId, btn) {
+    function copyBadgeSnippet(inputId, btn) {
       const input = document.getElementById(inputId);
       if (!input) return;
+      if (window.mcpshelfTrack) {
+        window.mcpshelfTrack('badge_copy', "ai.apitree/apitree", inputId, 'https://mcp.ritualdev.in/servers/ai-apitree-apitree.html');
+      }
       navigator.clipboard.writeText(input.value).then(function() {
         const orig = btn.textContent;
         btn.textContent = 'Copied! ✓';

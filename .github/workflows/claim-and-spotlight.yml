@@ -1,0 +1,99 @@
+name: Creator Claim, Badge & 14-Day Spotlight Loop
+
+on:
+  issues:
+    types: [opened]
+
+permissions: read-all
+
+jobs:
+  claim-spotlight:
+    name: Process Claim & Activate 14-Day Spotlight
+    if: >
+      contains(github.event.issue.labels.*.name, 'claim') ||
+      startsWith(github.event.issue.title, '[Claim')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Generate GitHub App Token (if configured)
+        id: app-token
+        if: vars.APP_ID != '' && secrets.APP_PRIVATE_KEY != ''
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ vars.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ steps.app-token.outputs.token || secrets.BOT_PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Process Claim & Grant Free 14-Day Spotlight
+        id: claim
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          USER_LOGIN: ${{ github.event.issue.user.login }}
+        run: |
+          npx tsx scripts/claim-spotlight-loop.ts --activate-claim
+
+      - name: Open Spotlight PR (if data/sponsors.json changed)
+        id: spotlight-pr
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.BOT_PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          USER_LOGIN: ${{ github.event.issue.user.login }}
+          USER_ID: ${{ github.event.issue.user.id }}
+          SERVER_TITLE: ${{ steps.claim.outputs.server_title }}
+        run: |
+          git config --global user.name "MCPShelf Bot"
+          git config --global user.email "bot@mcpshelf.local"
+          git add data/sponsors.json
+          if git diff --cached --quiet; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          else
+            BRANCH_NAME="spotlight/claim-${ISSUE_NUM}"
+            git checkout -b "$BRANCH_NAME"
+            git commit -m "feat(spotlight): activate 14-day free spotlight for claim #${ISSUE_NUM}
+
+          Co-authored-by: ${USER_LOGIN} <${USER_ID}+${USER_LOGIN}@users.noreply.github.com>"
+            git push origin "$BRANCH_NAME" --force
+            PR_URL=$(gh pr create \
+              --title "feat(spotlight): activate 14-day spotlight for ${SERVER_TITLE} (#${ISSUE_NUM})" \
+              --body "Activates the Free 14-Day Category Spotlight requested in #${ISSUE_NUM} by @${USER_LOGIN}." \
+              --head "$BRANCH_NAME" \
+              --base "main" \
+              --label "claim")
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+            echo "pr_url=${PR_URL}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Comment Badges, X/LinkedIn Shoutouts & Spotlight Status
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          COMMENT_BODY: ${{ steps.claim.outputs.comment_body }}
+          SPOTLIGHT_PR_URL: ${{ steps.spotlight-pr.outputs.pr_url }}
+        with:
+          github-token: ${{ steps.app-token.outputs.token || secrets.BOT_PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          script: |
+            const prLine = process.env.SPOTLIGHT_PR_URL
+              ? `\n\n📌 **Spotlight Activation PR**: ${process.env.SPOTLIGHT_PR_URL}`
+              : '';
+            const body = (process.env.COMMENT_BODY || 'Thanks for claiming your MCPShelf listing!') + prLine;
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });

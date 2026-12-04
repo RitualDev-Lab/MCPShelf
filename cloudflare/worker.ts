@@ -78,17 +78,21 @@ interface AnalyticsRecord {
   pageviews: number;
   outboundClicks: number;
   installCopies: number;
+  badgeCopies?: number;
+  claimClicks?: number;
+  badgeReferrals?: number;
   lastEventAt: string;
 }
 
 interface AnalyticsState {
   servers: Record<string, AnalyticsRecord>;
   recentEvents: Array<{
-    event: 'pageview' | 'outbound_click' | 'install_copy';
+    event: 'pageview' | 'outbound_click' | 'install_copy' | 'badge_copy' | 'claim_click';
     serverId: string;
     title?: string;
     targetUrl?: string;
     sourcePath?: string;
+    referrer?: string;
     timestamp: string;
   }>;
   updatedAt: string;
@@ -145,7 +149,13 @@ const DEFAULT_ALLOWED_ORIGINS = new Set([
 ]);
 
 const MAX_EVENT_CACHE = 5000;
-const ANALYTICS_EVENTS = new Set(['pageview', 'outbound_click', 'install_copy']);
+const ANALYTICS_EVENTS = new Set([
+  'pageview',
+  'outbound_click',
+  'install_copy',
+  'badge_copy',
+  'claim_click',
+]);
 const encoder = new TextEncoder();
 
 class BodyTooLargeError extends Error {
@@ -1115,10 +1125,18 @@ export function createWorkerHandler() {
 
         try {
           const payload = JSON.parse(rawBody || '{}') as Record<string, unknown>;
-          const event = String(payload.event || '').trim() as 'pageview' | 'outbound_click' | 'install_copy';
+          const event = String(payload.event || '').trim() as
+            | 'pageview'
+            | 'outbound_click'
+            | 'install_copy'
+            | 'badge_copy'
+            | 'claim_click';
           if (!ANALYTICS_EVENTS.has(event)) {
             return jsonResponse(
-              { success: false, error: 'event must be one of: pageview, outbound_click, install_copy' },
+              {
+                success: false,
+                error: 'event must be one of: pageview, outbound_click, install_copy, badge_copy, claim_click',
+              },
               400,
               rlHeaders,
             );
@@ -1136,6 +1154,7 @@ export function createWorkerHandler() {
             title: payload.title ? String(payload.title).trim().slice(0, 140) : undefined,
             targetUrl: sanitizeHttpUrl(payload.targetUrl, true),
             sourcePath: payload.sourcePath ? String(payload.sourcePath).trim().slice(0, 200) : undefined,
+            referrer: payload.referrer ? String(payload.referrer).trim().slice(0, 240) : undefined,
             timestamp: nowIso,
           };
 
@@ -1152,15 +1171,37 @@ export function createWorkerHandler() {
             pageviews: 0,
             outboundClicks: 0,
             installCopies: 0,
+            badgeCopies: 0,
+            claimClicks: 0,
+            badgeReferrals: 0,
             lastEventAt: nowIso,
           };
 
           if (ev.title && existing.title === existing.serverId) {
             existing.title = ev.title;
           }
-          if (ev.event === 'pageview') existing.pageviews += 1;
-          else if (ev.event === 'outbound_click') existing.outboundClicks += 1;
-          else if (ev.event === 'install_copy') existing.installCopies += 1;
+          if (ev.event === 'pageview') {
+            existing.pageviews += 1;
+            const refLower = (ev.referrer || '').toLowerCase();
+            const srcLower = (ev.sourcePath || '').toLowerCase();
+            if (
+              refLower.includes('github.com') ||
+              refLower.includes('githubusercontent.com') ||
+              refLower.includes('gitlab.com') ||
+              srcLower.includes('ref=badge') ||
+              srcLower.includes('utm_source=github')
+            ) {
+              existing.badgeReferrals = (existing.badgeReferrals ?? 0) + 1;
+            }
+          } else if (ev.event === 'outbound_click') {
+            existing.outboundClicks += 1;
+          } else if (ev.event === 'install_copy') {
+            existing.installCopies += 1;
+          } else if (ev.event === 'badge_copy') {
+            existing.badgeCopies = (existing.badgeCopies ?? 0) + 1;
+          } else if (ev.event === 'claim_click') {
+            existing.claimClicks = (existing.claimClicks ?? 0) + 1;
+          }
 
           existing.lastEventAt = nowIso;
           state.servers[serverId] = existing;
@@ -1206,12 +1247,86 @@ export function createWorkerHandler() {
             acc.pageviews += s.pageviews;
             acc.outboundClicks += s.outboundClicks;
             acc.installCopies += s.installCopies;
+            acc.badgeCopies += s.badgeCopies ?? 0;
+            acc.claimClicks += s.claimClicks ?? 0;
+            acc.badgeReferrals += s.badgeReferrals ?? 0;
             return acc;
           },
-          { pageviews: 0, outboundClicks: 0, installCopies: 0, trackedServers: servers.length },
+          {
+            pageviews: 0,
+            outboundClicks: 0,
+            installCopies: 0,
+            badgeCopies: 0,
+            claimClicks: 0,
+            badgeReferrals: 0,
+            trackedServers: servers.length,
+          },
         );
 
         return jsonResponse({ success: true, totals, servers, updatedAt: state.updatedAt }, 200, rlHeaders);
+      }
+
+      if (pathname === '/api/v1/analytics/outreach' && request.method === 'GET') {
+        const auth = authenticateRequest(request, env);
+        if (!auth.authenticated) {
+          return jsonResponse({ success: false, error: auth.error || 'Unauthorized' }, 401, rlHeaders);
+        }
+        if (!auth.roles.some((r) => r === 'admin' || r === 'security_auditor')) {
+          return jsonResponse({ success: false, error: 'Forbidden' }, 403, rlHeaders);
+        }
+
+        const serverIdFilter = url.searchParams.get('serverId') || url.searchParams.get('slug') || '';
+        const cleanId = sanitizeServerId(serverIdFilter);
+        if (!cleanId) {
+          return jsonResponse({ success: false, error: 'serverId query parameter is required' }, 400, rlHeaders);
+        }
+
+        const analyticsKv = env.ANALYTICS_KV || env.SUBMISSIONS_KV;
+        const state = await getStateJson<AnalyticsState>(env, analyticsKv, 'outbound_analytics', {
+          servers: {},
+          recentEvents: [],
+          updatedAt: new Date().toISOString(),
+        });
+        const metrics = state.servers[cleanId] || null;
+        const label = url.searchParams.get('title') || metrics?.title || cleanId;
+        const outboundClicks = metrics?.outboundClicks ?? 0;
+        const installCopies = metrics?.installCopies ?? 0;
+        const pageviews = metrics?.pageviews ?? 0;
+        const badgeReferrals = metrics?.badgeReferrals ?? 0;
+
+        const qSpotlight = new URLSearchParams({
+          quantity: '1',
+          product_type: 'digital',
+          shipping_required: 'false',
+          'metadata.serverId': cleanId,
+          'metadata.tier': 'spotlight',
+          return_url: `https://mcp.ritualdev.in/boost.html?success=true&server=${encodeURIComponent(cleanId)}`,
+        });
+        const qPartner = new URLSearchParams({
+          quantity: '1',
+          product_type: 'digital',
+          shipping_required: 'false',
+          'metadata.serverId': cleanId,
+          'metadata.tier': 'partner',
+          return_url: `https://mcp.ritualdev.in/boost.html?success=true&server=${encodeURIComponent(cleanId)}`,
+        });
+        const spotlightCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjONLXnMYR9e2SUlYJt?${qSpotlight.toString()}`;
+        const partnerAnnualCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjOOBcC8F0W9hJ5K9xN?${qPartner.toString()}`;
+
+        return jsonResponse(
+          {
+            success: true,
+            metrics,
+            outreach: {
+              subject: `${label} on MCPShelf: ${outboundClicks} clicks & ${installCopies} installs`,
+              message: `Your MCPShelf listing for **${label}** drove **${outboundClicks} clicks** / **${installCopies} installs** (${pageviews} views, ${badgeReferrals} README badge referrals) during your 14-day Free Spotlight.\n\nWant to lock in the **Spotlight ($19/mo)** or **Verified Partner ($99/yr)** slot?\n- Category Spotlight ($19/mo): ${spotlightCheckoutUrl}\n- Verified Partner ($99/yr): ${partnerAnnualCheckoutUrl}`,
+              spotlightCheckoutUrl,
+              partnerAnnualCheckoutUrl,
+            },
+          },
+          200,
+          rlHeaders,
+        );
       }
 
       // 10. Submissions Read (Admin / Security Auditor)
@@ -1420,6 +1535,7 @@ export function createWorkerHandler() {
             'POST /api/v1/webhooks/dodo',
             'POST /api/v1/analytics/event',
             'GET /api/v1/analytics/summary',
+            'GET /api/v1/analytics/outreach',
             'POST /api/v1/submit',
           ],
         },
