@@ -33,7 +33,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install hash-pinned build & twine deps
-        run: python -m pip install --require-hashes -r sdks/python/requirements-build.txt
+        run: python -m pip install --no-deps --require-hashes -r sdks/python/requirements-build.txt
 
       - name: Run Python SDK smoke tests
         env:
