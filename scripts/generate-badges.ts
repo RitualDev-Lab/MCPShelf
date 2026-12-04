@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadMergedCatalog } from './community-dropins.js';
 
 export function escapeXml(str: string): string {
   return String(str || '')
@@ -170,12 +171,13 @@ export function generateMcpReadyBadgeSvg(): string {
 }
 
 export function generateAllBadges(): { count: number; outDir: string } {
-  const catalogPath = path.resolve(process.cwd(), 'data', 'catalog.json');
+  const dataDir = path.resolve(process.cwd(), 'data');
+  const catalogPath = path.join(dataDir, 'catalog.json');
   if (!fs.existsSync(catalogPath)) {
     throw new Error(`Catalog not found at ${catalogPath}`);
   }
 
-  const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  const catalog = loadMergedCatalog(dataDir);
   const badgesDir = path.resolve(process.cwd(), 'site', 'api', 'v1', 'badges');
   const verifiedDir = path.join(badgesDir, 'verified');
   const trustDir = path.join(badgesDir, 'trust');

@@ -9,6 +9,7 @@
 
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { loadMergedCatalog } from './community-dropins.js';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -66,7 +67,7 @@ export function generateDigestFiles() {
   const categoriesPath = path.join(dataDir, 'categories.json');
   const sponsorsPath = path.join(dataDir, 'sponsors.json');
 
-  const catalog: ServerRecord[] = JSON.parse(fs.readFileSync(catalogPath, 'utf-8'));
+  const catalog: ServerRecord[] = loadMergedCatalog<ServerRecord>(dataDir);
   const categories: Array<{ id: string; name: string; count?: number }> = JSON.parse(fs.readFileSync(categoriesPath, 'utf-8'));
   const sponsorsData = JSON.parse(fs.readFileSync(sponsorsPath, 'utf-8'));
   const activeBoosts: BoostInfo[] = sponsorsData.activeBoosts || [];

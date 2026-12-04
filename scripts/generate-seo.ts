@@ -1,5 +1,6 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { loadMergedCatalog } from './community-dropins.js';
 
 function slugify(id: string): string {
   return id.replace(/[^a-zA-Z0-9_-]/g, '-').toLowerCase();
@@ -21,7 +22,7 @@ async function main() {
 
   const dataDir = path.resolve(process.cwd(), 'data');
   const siteDir = path.resolve(process.cwd(), 'site');
-  const catalog = JSON.parse(fs.readFileSync(path.join(dataDir, 'catalog.json'), 'utf-8'));
+  const catalog = loadMergedCatalog(dataDir);
   const categories = JSON.parse(fs.readFileSync(path.join(dataDir, 'categories.json'), 'utf-8'));
 
   // Ensure GitHub Pages serves .well-known/* without Jekyll stripping

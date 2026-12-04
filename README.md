@@ -10,9 +10,12 @@
 [![Coverage](https://img.shields.io/badge/Coverage-100%25-brightgreen.svg?style=flat-square)](tests/)
 [![Trust Rubric](https://img.shields.io/badge/Trust_Rubric-5--Factor_Audited-emerald.svg?style=flat-square)](TRUST_SCORE.md)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Add_Your_MCP_in_5_Lines-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-v1.1.0-6366f1.svg?style=flat-square)](https://modelcontextprotocol.io)
 
 **MCPShelf** is an open-source, decentralized registry and web marketplace for **Model Context Protocol (MCP)** servers. Hosted live at **[mcp.ritualdev.in](https://mcp.ritualdev.in)**, it mirrors the official Model Context Protocol registry while providing instant fuzzy search, 1-click install snippets, verified multi-factor security audit scores, community ratings, and a self-serve creator boosting platform.
+
+> **Built an MCP server?** Add it in **30 seconds** via a [5-line JSON PR (`data/community/<slug>.json`)](CONTRIBUTING.md) or the [no-code Issue wizard](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml) (`server.json` is optional). Every merged listing gets a 5-factor Trust Score badge, 1-click Cursor/Claude/VS Code installs, **free 14-day Spotlight eligibility**, and automatic sync to **[DevShelf](https://devshelf.ritualdev.in)**.
 
 ---
 
@@ -112,17 +115,20 @@ Building an open-source Model Context Protocol server? Showcase official verific
 
 ---
 
-## 🤖 No-Code Submission Pipeline (GitHub Issue Form)
+## 🤖 Submit Your MCP Server (No-Code Issue OR 5-Line JSON PR)
 
-No need to clone or manually edit JSON files to get your MCP server listed:
+No need to touch compiled `data/catalog.json` or rebuild 400+ HTML files under `site/`:
 
-1. Go to **[New Issue &rarr; Submit an MCP Server](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml)**.
-2. Fill out the structured form with your server identifier, description, and `server.json` manifest.
-3. Our automated **MCPShelf Bot** triggers via GitHub Actions to:
-   - Run capability introspection (`tools`, `prompts`, `resources`, token footprint).
-   - Evaluate security privileges and assign a transparent Trust Score.
-   - Automatically open a clean Pull Request with you credited as **Co-Author**!
-4. Once merged, your server is immediately indexed across [mcp.ritualdev.in](https://mcp.ritualdev.in), RSS feeds, and the terminal CLI.
+### Option A: 2-Minute No-Code GitHub Issue Form
+1. Go to **[New Issue &rarr; Submit an MCP Server](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml)** (or [mcp.ritualdev.in/submit.html](https://mcp.ritualdev.in/submit.html)).
+2. Paste your server identifier, title, short description, repo URL, category, and optional `npx`/`uvx` command (`server.json` is **optional**).
+3. Our **MCPShelf Bot** validates capabilities, evaluates the 5-factor Trust Score, and opens a tiny `data/community/<slug>.json` PR with you credited as **Co-Author**.
+
+### Option B: 5-Line Community Drop-In PR (`data/community/<slug>.json`)
+Add one tiny JSON file at `data/community/<your-server>.json` (see [CONTRIBUTING.md](CONTRIBUTING.md)) — CI validates only your file and GitHub Pages builds the web pages, SVG badges, and feeds automatically on merge!
+
+- 🌱 Want starter code/docs/security tasks? Check **[Good First Issues](https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue)**!
+- 🏷️ Already listed? **[Claim your listing & README Trust badge](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml)**!
 
 ---
 
@@ -310,4 +316,4 @@ npm run dev
 
 ## 📜 License & Governance
 
-MCPShelf is open-source software licensed under the [Apache-2.0 License](LICENSE). Maintained by [RitualDev Lab](https://github.com/RitualDev-Lab).
+MCPShelf is open-source software licensed under the [Apache-2.0 License](LICENSE). Maintained by [RitualDev Lab](https://github.com/RitualDev-Lab). See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 Submit MCP Server via Web Portal
+    url: https://mcp.ritualdev.in/submit.html
+    about: Interactive web submission form with pre-filled GitHub fallback
+  - name: 🌱 Browse Good First Issues (Contributors Wanted)
+    url: https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue
+    about: Bite-sized starter tasks for code, config snippets, docs, and security audits
+  - name: 🔒 Security Vulnerability Disclosure
+    url: https://github.com/RitualDev-Lab/MCPShelf/blob/main/SECURITY.md
+    about: Responsible disclosure guidelines (or email security@ritualdev.in)

@@ -6,6 +6,7 @@
 
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { loadMergedCatalog } from './community-dropins.js';
 import { scanSecurityRisks } from './security-scanner.js';
 import { synthesizeCapabilitiesForServer } from './introspect-server.js';
 import { signRegistryManifest, type SignedRegistryManifest } from './registry-manifest.js';
@@ -128,7 +129,7 @@ export async function publishRegistryAndSync() {
     return;
   }
 
-  const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+  const catalog = loadMergedCatalog(dataDir);
   console.log(`📦 [Cross-Sync] Processing ${catalog.length} MCP servers...`);
 
   // 1. Generate & optionally sign versioned static registry

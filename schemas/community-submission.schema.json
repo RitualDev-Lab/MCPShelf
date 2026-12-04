@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mcp.ritualdev.in/schemas/community-submission.schema.json",
+  "title": "MCPShelf 5-Line Community Drop-In Submission",
+  "description": "Lightweight community MCP server drop-in JSON format for data/community/<slug>.json PRs. CI merges and enriches these entries into the catalog automatically without contributors needing to edit catalog.json or rebuild site/.",
+  "type": "object",
+  "required": ["title", "description", "repositoryUrl", "category"],
+  "anyOf": [
+    { "required": ["id"] },
+    { "required": ["name"] }
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 140,
+      "description": "Reverse-DNS identifier or npm/PyPI package name (e.g. 'io.github.org/my-server' or '@org/my-mcp')"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 140,
+      "description": "Alias for id when id is omitted"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 160,
+      "description": "Human-readable display name of the MCP server"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1000,
+      "description": "Concise explanation of what the MCP server does and the tools it exposes"
+    },
+    "repositoryUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "Public GitHub/GitLab/repository URL"
+    },
+    "category": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80,
+      "description": "One of: security, databases, developer-tools, monetization, ai-agents, cloud-infra, productivity, web-automation"
+    },
+    "installCommand": {
+      "type": "string",
+      "maxLength": 240,
+      "description": "Optional terminal launch command (e.g. 'npx -y @my-org/my-mcp' or 'uvx my-mcp')"
+    },
+    "packageIdentifier": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "websiteUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "version": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "license": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "serverJson": {
+      "type": "object",
+      "description": "Optional embedded Model Context Protocol server.json manifest"
+    }
+  }
+}

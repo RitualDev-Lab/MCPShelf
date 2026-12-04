@@ -33,10 +33,39 @@ export function getPackageVersion() {
 
 export function loadCatalog() {
   try {
-    const catalogPath = path.join(__dirname, '..', 'data', 'catalog.json');
-    if (fs.existsSync(catalogPath)) {
-      return JSON.parse(fs.readFileSync(catalogPath, 'utf-8'));
+    const dataDir = path.join(__dirname, '..', 'data');
+    const catalogPath = path.join(dataDir, 'catalog.json');
+    const catalog = fs.existsSync(catalogPath)
+      ? JSON.parse(fs.readFileSync(catalogPath, 'utf-8'))
+      : [];
+    const communityDir = path.join(dataDir, 'community');
+    if (fs.existsSync(communityDir)) {
+      const files = fs.readdirSync(communityDir).filter((f) => f.endsWith('.json')).sort();
+      for (const file of files) {
+        try {
+          const dropin = JSON.parse(fs.readFileSync(path.join(communityDir, file), 'utf-8'));
+          const id = String(dropin.id || dropin.name || '').trim();
+          if (!id || !dropin.title) continue;
+          const exists = catalog.some((s) => String(s.id || '').toLowerCase() === id.toLowerCase());
+          if (!exists) {
+            catalog.push({
+              id,
+              name: id,
+              title: dropin.title,
+              description: dropin.description || '',
+              category: dropin.category || 'developer-tools',
+              author: dropin.author || 'Community',
+              repositoryUrl: dropin.repositoryUrl || '',
+              trustScore: typeof dropin.trustScore === 'number' ? dropin.trustScore : 7.5,
+              installSnippets: dropin.installSnippets || (dropin.installCommand ? { terminal: dropin.installCommand } : {}),
+            });
+          }
+        } catch {
+          // ignore malformed dropin
+        }
+      }
     }
+    return catalog;
   } catch {
     // fallback
   }

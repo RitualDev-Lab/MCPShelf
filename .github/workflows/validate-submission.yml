@@ -5,6 +5,7 @@ on:
     paths:
       - 'shelf/**'
       - 'data/catalog.json'
+      - 'data/community/**'
       - 'data/submissions.json'
       - 'server.json'
   workflow_dispatch:

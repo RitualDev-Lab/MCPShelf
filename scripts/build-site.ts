@@ -7,6 +7,7 @@ import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { generateDigestFiles } from './generate-digest.js';
 import { writeMcpOutboundTrackerFile } from './analytics.js';
+import { loadMergedCatalog } from './community-dropins.js';
 
 interface EnrichedServer {
   id: string;
@@ -123,8 +124,8 @@ async function main() {
     fs.mkdirSync(serversDir, { recursive: true });
   }
 
-  // Load catalog, categories, sponsors
-  const catalog: EnrichedServer[] = JSON.parse(fs.readFileSync(path.join(dataDir, 'catalog.json'), 'utf-8'));
+  // Load catalog (including 5-line community drop-ins), categories, sponsors
+  const catalog: EnrichedServer[] = loadMergedCatalog<EnrichedServer>(dataDir);
   const categories: Category[] = JSON.parse(fs.readFileSync(path.join(dataDir, 'categories.json'), 'utf-8'));
   const sponsorsData = JSON.parse(fs.readFileSync(path.join(dataDir, 'sponsors.json'), 'utf-8'));
   const activeBoosts: BoostInfo[] = sponsorsData.activeBoosts || [];
@@ -2918,6 +2919,10 @@ export function generateSubmitHtml(categories: Category[]): string {
           </select>
         </div>
         <div>
+          <label for="server-install" class="block text-xs font-bold text-slate-300 mb-1">Install Command (optional &mdash; npx / uvx / docker)</label>
+          <input id="server-install" name="installCommand" type="text" placeholder="e.g. npx -y @my-org/my-mcp-server or uvx my-mcp-server" class="w-full px-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-emerald-400 transition">
+        </div>
+        <div>
           <label for="server-manifest" class="block text-xs font-bold text-slate-300 mb-1">server.json Manifest (optional JSON)</label>
           <textarea id="server-manifest" name="serverJson" rows="6" placeholder="Paste your official server.json here..." class="w-full px-3 py-2 bg-slate-950 font-mono border border-slate-700 rounded-lg text-xs text-emerald-400 focus:outline-none focus:border-emerald-400 transition"></textarea>
         </div>
@@ -2987,9 +2992,13 @@ export function generateSubmitHtml(categories: Category[]): string {
         params.set('labels', 'submission,triage');
         params.set('title', '[Submission]: ' + fields.name);
         params.set('server_id', fields.name);
+        params.set('title_field', fields.title);
         params.set('description', fields.title ? (fields.title + '\\n\\n' + fields.description) : fields.description);
         params.set('category', ISSUE_CATEGORY_MAP[fields.category] || 'Developer Tools & Utilities');
         params.set('repository', fields.repositoryUrl);
+        if (fields.installCommand) {
+          params.set('install_command', fields.installCommand);
+        }
         if (fields.manifestRaw) {
           params.set('server_json', fields.manifestRaw);
         }
@@ -3004,6 +3013,7 @@ export function generateSubmitHtml(categories: Category[]): string {
         const description = document.getElementById('server-description').value.trim();
         const repositoryUrl = document.getElementById('server-repo').value.trim();
         const category = document.getElementById('server-category').value;
+        const installCommand = (document.getElementById('server-install')?.value || '').trim();
         const manifestRaw = document.getElementById('server-manifest').value.trim();
 
         if (!name || name.length < 2) {
@@ -3070,6 +3080,7 @@ export function generateSubmitHtml(categories: Category[]): string {
                 repositoryUrl,
                 category,
                 ...(packageIdentifier ? { packageIdentifier } : {}),
+                ...(installCommand ? { installCommand } : {}),
                 ...(parsedManifest ? { serverJson: parsedManifest } : {})
               }
             })
@@ -3092,7 +3103,7 @@ export function generateSubmitHtml(categories: Category[]): string {
           } else if (data && data.error) {
             showStatus('error', 'Submission Rejected', data.error);
           } else {
-            const issueUrl = buildGitHubIssueUrl({ name, title, description, repositoryUrl, category, manifestRaw });
+            const issueUrl = buildGitHubIssueUrl({ name, title, description, repositoryUrl, category, installCommand, manifestRaw });
             showStatus(
               'fallback',
               'Static Hosting Detected — Complete via GitHub Issue',
@@ -3101,7 +3112,7 @@ export function generateSubmitHtml(categories: Category[]): string {
             );
           }
         } catch (err) {
-          const issueUrl = buildGitHubIssueUrl({ name, title, description, repositoryUrl, category, manifestRaw });
+          const issueUrl = buildGitHubIssueUrl({ name, title, description, repositoryUrl, category, installCommand, manifestRaw });
           showStatus(
             'fallback',
             'API Unreachable — Complete via GitHub Issue',

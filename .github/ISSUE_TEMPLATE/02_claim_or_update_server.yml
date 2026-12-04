@@ -1,0 +1,32 @@
+name: 🏷️ Claim or Update Listed MCP Server
+description: Claim maintainer ownership, improve a server's Trust Score metadata, or add install commands / README badge proof.
+title: "[Claim / Update]: <Server Name or ID>"
+labels: ["claim", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Maintain a server already indexed on **[mcp.ritualdev.in](https://mcp.ritualdev.in)**?
+        Use this form to claim your listing, update install instructions/category/website, fix environment variable hints, or request a **Free 14-Day Creator Spotlight**.
+  - type: input
+    id: server_id
+    attributes:
+      label: Listed Server Identifier or URL on mcp.ritualdev.in
+      placeholder: "e.g. io.github.my-org/my-mcp or https://mcp.ritualdev.in/servers/..."
+    validations:
+      required: true
+  - type: textarea
+    id: requested_updates
+    attributes:
+      label: Metadata / Install Snippet Updates
+      description: What should be updated (install command, website URL, env vars, description, category, or license)?
+    validations:
+      required: true
+  - type: input
+    id: badge_repo_url
+    attributes:
+      label: Maintainer Proof / README Trust Badge URL (optional)
+      description: Link to your repo README if you embedded the MCPShelf Verified/Trust badge (eligible for a free 14-day Spotlight!).
+      placeholder: "https://github.com/my-org/my-mcp#readme"
+    validations:
+      required: false

@@ -29,6 +29,7 @@ import {
 import { calculateTrustScore } from './trust-score.js';
 import { getMcpAnalyticsSummary, recordMcpAnalyticsEvent } from './analytics.js';
 import { buildMcpFounderOutreach } from './spotlight-trial.js';
+import { loadMergedCatalog } from './community-dropins.js';
 
 export interface ApiGatewayOptions {
   stateStore?: RegistryStateStore;
@@ -108,7 +109,7 @@ export interface SubmissionPayload {
 export function loadMcpCatalog(): ServerRecord[] {
   try {
     if (fs.existsSync(MCPSHELF_CATALOG)) {
-      return JSON.parse(fs.readFileSync(MCPSHELF_CATALOG, 'utf-8'));
+      return loadMergedCatalog<ServerRecord>(path.dirname(MCPSHELF_CATALOG));
     }
   } catch (err) {}
   return [];

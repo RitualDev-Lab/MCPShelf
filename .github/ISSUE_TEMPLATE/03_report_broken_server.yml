@@ -1,0 +1,29 @@
+name: 🔗 Report Broken Link or Unsafe Server
+description: Flag a 404 repository, broken npx/uvx command, stale listing, or undeclared credential/shell risk.
+title: "[Broken / Audit]: <Server Name or ID>"
+labels: ["bug", "security", "triage"]
+body:
+  - type: input
+    id: server_id
+    attributes:
+      label: Affected Server Name / Page URL
+      placeholder: "https://mcp.ritualdev.in/servers/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Issue Type
+      options:
+        - Repository / Homepage returns 404
+        - Broken npx / uvx / docker install command
+        - Wrong category or duplicate entry
+        - Undeclared shell / credential / network permission risk
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Expected Fix
+    validations:
+      required: true

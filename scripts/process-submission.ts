@@ -4,6 +4,7 @@ import { scanSecurityRisks } from './security-scanner.js';
 import { synthesizeCapabilitiesForServer, estimateTokenFootprint } from './introspect-server.js';
 import { slugify } from './generate-badges.js';
 import { calculateTrustScore } from './trust-score.js';
+import { extractAuthorFromRepoUrl, normalizeCategorySlug, normalizeCommunityDropin, parseInstallCommand } from './community-dropins.js';
 
 interface RawSubmission {
   serverId?: string;
@@ -66,7 +67,10 @@ function normalizeCategory(cat: string): string {
   return 'developer-tools';
 }
 
-export function processSubmissionData(issueBody: string): { server: any; slug: string } {
+export function processSubmissionData(
+  issueBody: string,
+  options: { dropinOnly?: boolean } = {},
+): { server: any; slug: string; dropinPath?: string } {
   const form = parseFormBody(issueBody);
 
   const rawServerId = form['server identifier / package name'] || form['server_id'] || form['identifier'] || '';
@@ -74,157 +78,76 @@ export function processSubmissionData(issueBody: string): { server: any; slug: s
   const rawDesc = form['detailed description'] || form['description'] || '';
   const rawCategory = form['category'] || 'developer-tools';
   const rawRepo = form['source code repository url'] || form['repository'] || form['repo'] || '';
-  const rawServerJson = form['official server.json manifest'] || form['server_json'] || '';
+  const rawInstallCmd =
+    form['install command (optional — npx / uvx / docker)'] ||
+    form['install command'] ||
+    form['install_command'] ||
+    '';
+  const rawServerJson =
+    form['official server.json manifest (optional)'] ||
+    form['official server.json manifest'] ||
+    form['server_json'] ||
+    '';
 
   const parsedJson = rawServerJson ? extractEmbeddedJson(rawServerJson) : null;
+  const normalizedCategory = normalizeCategorySlug(rawCategory || parsedJson?.category || 'developer-tools');
 
-  const serverId = (rawServerId || parsedJson?.name || rawTitle.toLowerCase().replace(/[^a-z0-9_-]/g, '-')).trim();
-  const title = (rawTitle || parsedJson?.title || serverId).trim();
-  const description = (rawDesc || parsedJson?.description || 'Model Context Protocol Server for autonomous AI workflows.').trim();
-  const category = normalizeCategory(rawCategory || parsedJson?.category);
-  const repositoryUrl = (rawRepo || parsedJson?.repositoryUrl || '').trim();
-
-  let author = 'Community';
-  if (repositoryUrl) {
-    try {
-      const parsedRepo = new URL(repositoryUrl);
-      if (parsedRepo.hostname === 'github.com') {
-        const parts = parsedRepo.pathname.split('/').filter(Boolean);
-        if (parts.length > 0) author = parts[0];
-      }
-    } catch {
-      // fallback if not a valid URL
-    }
-  }
-
-  // Package identifier & version
-  let packageId = '';
-  let version = '1.0.0';
-  if (parsedJson?.packages && Array.isArray(parsedJson.packages) && parsedJson.packages.length > 0) {
-    packageId = parsedJson.packages[0].identifier || '';
-    version = parsedJson.packages[0].version || '1.0.0';
-  } else if (parsedJson?.version) {
-    version = parsedJson.version;
-  }
-  if (!packageId) {
-    packageId = serverId.startsWith('@') ? serverId : (serverId.includes('/') ? serverId.split('/').pop()! : serverId);
-  }
-
-  // Security and capability scanning
-  const partialServer = {
-    id: serverId,
-    name: serverId,
-    title,
-    description,
-    category,
-    author,
-    repositoryUrl,
-    packageIdentifier: packageId
+  const dropinInput = {
+    id: (rawServerId || parsedJson?.name || rawTitle.toLowerCase().replace(/[^a-z0-9_-]/g, '-')).trim(),
+    title: (rawTitle || parsedJson?.title || rawServerId).trim(),
+    description: (rawDesc || parsedJson?.description || 'Model Context Protocol Server for autonomous AI workflows.').trim(),
+    category: normalizedCategory,
+    repositoryUrl: (rawRepo || parsedJson?.repositoryUrl || '').trim(),
+    ...(rawInstallCmd ? { installCommand: rawInstallCmd.trim() } : {}),
+    ...(parsedJson?.websiteUrl ? { websiteUrl: parsedJson.websiteUrl } : {}),
+    ...(parsedJson?.version ? { version: parsedJson.version } : {}),
+    ...(parsedJson ? { serverJson: parsedJson } : {}),
   };
 
-  const secScan = scanSecurityRisks(partialServer);
-  const caps = synthesizeCapabilitiesForServer(partialServer);
-  const footprint = estimateTokenFootprint({
-    tools: caps.tools,
-    prompts: caps.prompts,
-    resources: caps.resources
-  });
-
-  const trustEval = calculateTrustScore({
-    name: serverId,
-    title,
-    description,
-    repositoryUrl,
-    websiteUrl: parsedJson?.websiteUrl || '',
-    packageIdentifier: packageId,
-    hasPackages: Boolean(packageId),
-    transportType: secScan.transportType,
-    riskTier: secScan.riskTier,
-  });
-  const totalScore = trustEval.score;
-
-  const shortName = (serverId.split('/').pop() || 'server').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
-  const runtimeCmd = secScan.runtime === 'uvx' ? 'uvx' : (secScan.runtime === 'docker' ? 'docker' : (secScan.runtime === 'python' ? 'python' : 'npx'));
-  const runtimeArgs = runtimeCmd === 'npx' ? ['-y', packageId] : [packageId];
-
-  const defaultEnvObj: Record<string, string> = {};
-  for (const ev of secScan.envVars) {
-    defaultEnvObj[ev.name] = `<INSERT_${ev.name}>`;
+  const parsedInstall = parseInstallCommand(rawInstallCmd);
+  const author = extractAuthorFromRepoUrl(dropinInput.repositoryUrl);
+  const finalServer = normalizeCommunityDropin({ ...dropinInput, author });
+  const serverId = finalServer.id;
+  const title = finalServer.title;
+  const totalScore = finalServer.trustScore;
+  if (parsedInstall) {
+    finalServer.runtime = parsedInstall.runtimeCmd;
   }
-
-  const installSnippets = {
-    claudeDesktop: JSON.stringify({
-      mcpServers: {
-        [shortName]: {
-          command: runtimeCmd,
-          args: runtimeArgs,
-          ...(Object.keys(defaultEnvObj).length > 0 ? { env: defaultEnvObj } : {})
-        }
-      }
-    }, null, 2),
-    cursorMcp: JSON.stringify({
-      command: runtimeCmd,
-      args: runtimeArgs,
-      ...(Object.keys(defaultEnvObj).length > 0 ? { env: defaultEnvObj } : {})
-    }, null, 2),
-    windsurf: JSON.stringify({
-      mcpServers: {
-        [shortName]: {
-          command: runtimeCmd,
-          args: runtimeArgs,
-          ...(Object.keys(defaultEnvObj).length > 0 ? { env: defaultEnvObj } : {})
-        }
-      }
-    }, null, 2),
-    terminal: runtimeCmd === 'npx' ? `npx -y ${packageId}` : (runtimeCmd === 'uvx' ? `uvx ${packageId}` : `${runtimeCmd} ${packageId}`)
-  };
-
-  const finalServer = {
-    id: serverId,
-    name: serverId,
-    title,
-    description,
-    version,
-    category,
-    author,
-    repositoryUrl,
-    websiteUrl: parsedJson?.websiteUrl || '',
-    isOfficialLatest: true,
-    publishedAt: new Date().toISOString(),
-    trustScore: totalScore,
-    securityRating: trustEval.rating,
-    riskTier: secScan.riskTier,
-    safetyBadges: secScan.safetyBadges,
-    safetyFlags: secScan.safetyFlags,
-    envVars: secScan.envVars,
-    capabilities: caps,
-    tokenFootprint: footprint,
-    trustBreakdown: trustEval.breakdown,
-    reviewsCount: 0,
-    averageRating: 0,
-    estimatedInstalls: 0,
-    transportType: secScan.transportType,
-    runtime: secScan.runtime,
-    packageIdentifier: packageId,
-    installSnippets
-  };
 
   const slug = slugify(serverId);
+  let dropinPath: string | undefined;
 
-  // Upsert into data/catalog.json
-  const catalogPath = path.resolve(process.cwd(), 'data', 'catalog.json');
-  const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
-
-  const existingIdx = catalog.findIndex((s: any) => s.id === serverId || s.name === serverId);
-  if (existingIdx >= 0) {
-    catalog[existingIdx] = { ...catalog[existingIdx], ...finalServer };
-    console.log(`🔄 Updated existing server entry for ${serverId}`);
+  if (options.dropinOnly) {
+    const communityDir = path.resolve(process.cwd(), 'data', 'community');
+    fs.mkdirSync(communityDir, { recursive: true });
+    dropinPath = path.join(communityDir, `${slug}.json`);
+    const cleanDropin = {
+      id: dropinInput.id,
+      title: dropinInput.title,
+      description: dropinInput.description,
+      repositoryUrl: dropinInput.repositoryUrl,
+      category: dropinInput.category,
+      ...(dropinInput.installCommand ? { installCommand: dropinInput.installCommand } : {}),
+      ...(dropinInput.websiteUrl ? { websiteUrl: dropinInput.websiteUrl } : {}),
+      ...(dropinInput.serverJson ? { serverJson: dropinInput.serverJson } : {}),
+    };
+    fs.writeFileSync(dropinPath, JSON.stringify(cleanDropin, null, 2) + '\n', 'utf8');
   } else {
-    catalog.push(finalServer);
-    console.log(`✨ Added new server entry for ${serverId}`);
-  }
+    // Upsert into data/catalog.json
+    const catalogPath = path.resolve(process.cwd(), 'data', 'catalog.json');
+    const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 
-  fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+    const existingIdx = catalog.findIndex((s: any) => s.id === serverId || s.name === serverId);
+    if (existingIdx >= 0) {
+      catalog[existingIdx] = { ...catalog[existingIdx], ...finalServer };
+      console.log(`🔄 Updated existing server entry for ${serverId}`);
+    } else {
+      catalog.push(finalServer);
+      console.log(`✨ Added new server entry for ${serverId}`);
+    }
+
+    fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + '\n', 'utf8');
+  }
 
   // Audit log into data/submissions.json
   const submissionsPath = path.resolve(process.cwd(), 'data', 'submissions.json');
@@ -249,7 +172,7 @@ export function processSubmissionData(issueBody: string): { server: any; slug: s
 
   fs.writeFileSync(submissionsPath, JSON.stringify(submissions, null, 2) + '\n', 'utf8');
 
-  return { server: finalServer, slug };
+  return { server: finalServer, slug, dropinPath };
 }
 
 // Execution
@@ -260,8 +183,9 @@ async function main() {
     return;
   }
 
+  const dropinOnly = process.argv.includes('--dropin');
   console.log('🤖 [MCPShelf Pipeline] Processing community submission from issue...');
-  const { server, slug } = processSubmissionData(issueBody);
+  const { server, slug } = processSubmissionData(issueBody, { dropinOnly });
 
   console.log(`✅ Successfully processed submission for ${server.title} (${server.id})!`);
   console.log(`Slug: ${slug}`);

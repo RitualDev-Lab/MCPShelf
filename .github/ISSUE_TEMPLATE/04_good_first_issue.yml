@@ -1,0 +1,19 @@
+name: 🌱 Propose or Claim a Good First Issue
+description: Suggest or claim a starter task for client adapters, trust rubric checks, docs, or tests.
+title: "[Good First Issue]: <Short Task Title>"
+labels: ["good first issue", "help wanted"]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Area (e.g. client configs, CLI, tests, docs, accessibility)
+      placeholder: "Client install config adapter for Goose / Continue"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Task Scope & Acceptance Criteria
+      placeholder: "Files likely touched and how to verify (e.g. npm test)."
+    validations:
+      required: true

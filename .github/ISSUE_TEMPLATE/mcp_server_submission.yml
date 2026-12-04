@@ -54,11 +54,19 @@ body:
       placeholder: "https://github.com/my-org/my-mcp-server"
     validations:
       required: true
+  - type: input
+    id: install_command
+    attributes:
+      label: Install Command (optional — npx / uvx / docker)
+      description: Optional launch command for 1-click Cursor, Claude Desktop, Windsurf, Zed, and VS Code snippet generation.
+      placeholder: "e.g. npx -y @my-org/my-mcp-server or uvx my-mcp-server"
+    validations:
+      required: false
   - type: textarea
     id: server_json
     attributes:
-      label: Official server.json Manifest
-      description: Paste your official Model Context Protocol manifest.
+      label: Official server.json Manifest (optional)
+      description: Optional — only paste this if your repo already publishes a Model Context Protocol server.json manifest.
       render: json
       placeholder: |
         {
@@ -74,4 +82,4 @@ body:
           ]
         }
     validations:
-      required: true
+      required: false

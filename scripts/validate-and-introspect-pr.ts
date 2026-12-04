@@ -18,6 +18,7 @@ import {
 } from './introspect-server.js';
 import { scanSecurityRisks } from './security-scanner.js';
 import { calculateTrustScore } from './trust-score.js';
+import { normalizeCommunityDropin, validateCommunityDropin } from './community-dropins.js';
 
 const ROOT_DIR = process.cwd();
 const SCHEMA_PATH = path.resolve(ROOT_DIR, 'schemas', 'server.schema.json');
@@ -215,7 +216,7 @@ async function runCli() {
 
   const targetFiles = explicitFile
     ? [explicitFile]
-    : [...new Set(['server.json', ...getChangedFiles().filter((f) => f === 'server.json' || f.startsWith('shelf/') || f === 'data/catalog.json')])];
+    : [...new Set(['server.json', ...getChangedFiles().filter((f) => f === 'server.json' || f.startsWith('shelf/') || f === 'data/catalog.json' || (f.startsWith('data/community/') && f.endsWith('.json')))])];
 
   const allErrors: string[] = [];
   let introspectedSubject: Record<string, any> | null = null;
@@ -226,7 +227,16 @@ async function runCli() {
 
     const parsed = JSON.parse(fs.readFileSync(fullPath, 'utf-8'));
 
-    if (path.basename(relPath) === 'server.json' || parsed?.$schema?.includes('server.schema.json')) {
+    if (relPath.startsWith('data/community/') && relPath.endsWith('.json')) {
+      const check = validateCommunityDropin(parsed, relPath);
+      if (check.length > 0) {
+        allErrors.push(...check);
+      } else {
+        const normalized = normalizeCommunityDropin(parsed);
+        console.log(`✓ ${relPath}: valid 5-line community drop-in JSON (${normalized.id})`);
+        if (!introspectedSubject) introspectedSubject = normalized;
+      }
+    } else if (path.basename(relPath) === 'server.json' || parsed?.$schema?.includes('server.schema.json')) {
       const check = validateOfficialServerManifest(parsed);
       if (!check.valid) {
         allErrors.push(...check.errors.map((e) => `${relPath}: ${e}`));
