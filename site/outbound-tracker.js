@@ -65,23 +65,18 @@
 
     if (target.tagName === 'A') {
       var href = target.getAttribute('href') || '';
-      if (!href || href.startsWith('#')) return;
+      if (!href || href.startsWith('#') || href.startsWith('javascript:')) return;
       var card = target.closest('[data-server-id], [data-id]');
       var serverId = target.getAttribute('data-server-id') || (card && (card.getAttribute('data-server-id') || card.getAttribute('data-id'))) || deriveServerSlug();
-      if (href.startsWith('cursor://') || href.startsWith('vscode://')) {
+      if (href.startsWith('cursor://') || href.startsWith('vscode:')) {
         emit('install_copy', serverId, document.title || '', href);
         return;
       }
       if (/^https?:\/\//i.test(href)) {
         try {
           var parsed = new URL(href);
-          if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return;
           if (parsed.hostname === window.location.hostname) return;
-          if (
-            parsed.hostname === 'twitter.com' ||
-            parsed.hostname.endsWith('.twitter.com') ||
-            (parsed.hostname === 'x.com' && parsed.pathname.startsWith('/intent'))
-          ) return;
+          if (parsed.hostname.indexOf('twitter.com') !== -1 || parsed.hostname.indexOf('x.com/intent') !== -1) return;
           emit('outbound_click', serverId, target.textContent.trim(), href);
         } catch (e) {}
       }

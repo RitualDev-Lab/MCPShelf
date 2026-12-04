@@ -1,0 +1,53 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MCPShelf Registry Public API",
+    "description": "Read-only static JSON API for verified Model Context Protocol (MCP) servers, trust scores, and sponsor badges.",
+    "version": "1.3.0",
+    "license": {
+      "name": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://mcp.ritualdev.in",
+      "description": "Production MCPShelf Registry"
+    }
+  ],
+  "paths": {
+    "/api/v1/servers.json": {
+      "get": {
+        "summary": "List all audited MCP servers",
+        "operationId": "listMcpServers",
+        "responses": {
+          "200": {
+            "description": "Catalog of verified MCP servers"
+          }
+        }
+      }
+    },
+    "/api/v1/registry.json": {
+      "get": {
+        "summary": "Machine-readable registry index",
+        "operationId": "getRegistryIndex",
+        "responses": {
+          "200": {
+            "description": "Registry metadata and server entries"
+          }
+        }
+      }
+    },
+    "/api/v1/sponsors.json": {
+      "get": {
+        "summary": "Verified sponsor and spotlight ledger",
+        "operationId": "listSponsors",
+        "responses": {
+          "200": {
+            "description": "Active sponsored listings"
+          }
+        }
+      }
+    }
+  }
+}

@@ -13,12 +13,15 @@
 
 ## Machine-Readable Resources
 - **Full Catalog Context**: https://mcp.ritualdev.in/llms-full.txt (unabridged machine context of all servers)
+- **Compact LLM Index**: https://mcp.ritualdev.in/llms-small.txt
+- **OpenAPI 3.1 Spec**: https://mcp.ritualdev.in/openapi.json
 - **RSS 2.0 Weekly Digest**: https://mcp.ritualdev.in/feed.xml
 - **JSON Feed 1.1**: https://mcp.ritualdev.in/feed.json
 - **Web Edition Digest**: https://mcp.ritualdev.in/digest.html
-- **REST API Health**: https://mcp.ritualdev.in/api/v1/health
-- **REST API Server Search**: https://mcp.ritualdev.in/api/v1/servers?q={keyword}
-- **Developer Server Submission**: https://mcp.ritualdev.in/api/v1/submit
+- **Public Servers API**: https://mcp.ritualdev.in/api/v1/servers.json
+- **Registry Index API**: https://mcp.ritualdev.in/api/v1/registry.json
+- **Sponsors JSON**: https://mcp.ritualdev.in/api/v1/sponsors.json
+- **DevShelf Sibling Catalog (634+ Tools)**: https://devshelf.ritualdev.in/api/v1/tools.json
 
 ## Supported Clients & Quick Install Syntax
 - **Claude Desktop** (`claude_desktop_config.json` under `mcpServers`):

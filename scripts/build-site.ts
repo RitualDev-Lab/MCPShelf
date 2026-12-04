@@ -1107,7 +1107,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             Built for Terminal-First Hackers, Python Agents & Stdio MCP Hosts
           </h2>
           <p class="text-sm sm:text-base text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            Query, audit, and install across ${catalog.length}+ Model Context Protocol servers and 570+ DevShelf tools using our official package ecosystem.
+            Query, audit, and install across ${catalog.length}+ Model Context Protocol servers and 634+ DevShelf tools using our official package ecosystem.
           </p>
         </div>
 
@@ -2768,6 +2768,7 @@ export function generateSubmitHtml(categories: Category[]): string {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Submit MCP Server - MCPShelf Registry</title>
+  <meta name="description" content="Submit your open-source Model Context Protocol (MCP) server to MCPShelf for automated security scoring, schema verification, and global directory indexing.">
   <link rel="canonical" href="https://mcp.ritualdev.in/submit.html">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
@@ -3222,7 +3223,6 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
   <meta name="twitter:image:alt" content="Preview of ${escapeHtml(server.title)} on MCPShelf">
 
   <!-- SEO, GEO & AEO Meta Directives -->
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="geo.region" content="GLOBAL">
@@ -3242,13 +3242,6 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
     "description": ${JSON.stringify(server.description)},
     "softwareVersion": ${JSON.stringify(server.version || "1.0.0")},
     "url": "https://mcp.ritualdev.in/servers/${slug}.html",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": ${server.averageRating || 4.8},
-      "reviewCount": ${server.reviewsCount || 10},
-      "bestRating": 5,
-      "worstRating": 1
-    },
     "offers": {
       "@type": "Offer",
       "price": "0",

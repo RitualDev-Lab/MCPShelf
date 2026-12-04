@@ -1,0 +1,23 @@
+# MCPShelf (Compact)
+> Verified Model Context Protocol (MCP) Registry & Agent Stack Builder (429+ servers).
+
+Canonical URL: https://mcp.ritualdev.in/
+Repository: https://github.com/RitualDev-Lab/MCPShelf
+Install CLI / MCP: npx @ritualdev-lab/mcpshelf
+Full Context: https://mcp.ritualdev.in/llms-full.txt
+Servers JSON: https://mcp.ritualdev.in/api/v1/servers.json
+OpenAPI Spec: https://mcp.ritualdev.in/openapi.json
+
+## Top Audited Servers
+- [AgentShield Enterprise Zero-Leak Secret Defense & Kernel Sandbox](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-agentshield.html): Enterprise Zero-Leak Secret Defense & Kernel Sandbox for Autonomous AI Agents (8/10)
+- [DBShield Database Guardrail & Sandboxing MCP Server](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-dbshield.html): Safety-first Database Guardrail & Sandboxing MCP Server for AI Coding Agents (8/10)
+- [DevShelf Developer Directory & Tool Discovery MCP Server](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-devshelf.html): Discover 570+ developer tools, free APIs, AI agents, and open-source libraries. (8/10)
+- [FinePrint AI Legal Risk & Contract Audit MCP Server](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-fineprint.html): Zero-cost in-memory legal terms, API policy & NDA scanner for autonomous coding agents (8/10)
+- [MCP Monetize - Drop-in Billing & Capability Token Engine](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mcp-monetize.html): Drop-in billing, paywalls, and capability token middleware for MCP servers. (8/10)
+- [MCPShelf Model Context Protocol Registry, Search & Security Auditor](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mcpshelf.html): Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents. (8/10)
+- [MockForge AI Relational Mock Database & Fixture Generator](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mockforge.html): Zero-cost relational mock DB and synthetic fixture generator with Kahn DAG integrity for AI agents (8/10)
+- [SkillPrism MCP Context Optimizer & Tool Search Proxy](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-skillprism.html): Progressive Skill Disclosure, Semantic Tool Search & Context Optimizer for AI Agents (8/10)
+- [WebSecAuditor AI Cybersecurity & Vulnerability Auditor](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-web-sec-auditor.html): Enterprise-grade AI vulnerability auditor for web applications, APIs, and codebases. (8/10)
+- [Achromat Machine Operational Memory](https://mcp.ritualdev.in/servers/ai-achromat-mcp-server.html): Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool. (7/10)
+- [agent-bev](https://mcp.ritualdev.in/servers/ai-agent-bev-bev-door.html): The world's largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only. (7/10)
+- [AgentTrust — Identity & Trust for A2A Agents](https://mcp.ritualdev.in/servers/ai-agenttrust-mcp-server.html): Identity, trust, and A2A orchestration for autonomous AI agents. Official A2A partner. (7/10)

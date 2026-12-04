@@ -24,6 +24,9 @@ async function main() {
   const catalog = JSON.parse(fs.readFileSync(path.join(dataDir, 'catalog.json'), 'utf-8'));
   const categories = JSON.parse(fs.readFileSync(path.join(dataDir, 'categories.json'), 'utf-8'));
 
+  // Ensure GitHub Pages serves .well-known/* without Jekyll stripping
+  fs.writeFileSync(path.join(siteDir, '.nojekyll'), '');
+
   // Ensure directories exist
   const wellKnownDir = path.join(siteDir, '.well-known');
   if (!fs.existsSync(wellKnownDir)) {
@@ -109,12 +112,15 @@ LLMs-Full-Txt: https://mcp.ritualdev.in/llms-full.txt
 
 ## Machine-Readable Resources
 - **Full Catalog Context**: https://mcp.ritualdev.in/llms-full.txt (unabridged machine context of all servers)
+- **Compact LLM Index**: https://mcp.ritualdev.in/llms-small.txt
+- **OpenAPI 3.1 Spec**: https://mcp.ritualdev.in/openapi.json
 - **RSS 2.0 Weekly Digest**: https://mcp.ritualdev.in/feed.xml
 - **JSON Feed 1.1**: https://mcp.ritualdev.in/feed.json
 - **Web Edition Digest**: https://mcp.ritualdev.in/digest.html
-- **REST API Health**: https://mcp.ritualdev.in/api/v1/health
-- **REST API Server Search**: https://mcp.ritualdev.in/api/v1/servers?q={keyword}
-- **Developer Server Submission**: https://mcp.ritualdev.in/api/v1/submit
+- **Public Servers API**: https://mcp.ritualdev.in/api/v1/servers.json
+- **Registry Index API**: https://mcp.ritualdev.in/api/v1/registry.json
+- **Sponsors JSON**: https://mcp.ritualdev.in/api/v1/sponsors.json
+- **DevShelf Sibling Catalog (634+ Tools)**: https://devshelf.ritualdev.in/api/v1/tools.json
 
 ## Supported Clients & Quick Install Syntax
 - **Claude Desktop** (\`claude_desktop_config.json\` under \`mcpServers\`):
@@ -155,7 +161,61 @@ For full, unabridged schemas, install configs, and permission details for all ${
 
   fs.writeFileSync(path.join(siteDir, 'llms.txt'), llmsTxt);
   fs.writeFileSync(path.join(wellKnownDir, 'llms.txt'), llmsTxt);
-  console.log('  📄 Wrote site/llms.txt and site/.well-known/llms.txt');
+  fs.writeFileSync(path.join(process.cwd(), 'llms.txt'), llmsTxt);
+
+  const topServers = [...catalog].sort((a: any, b: any) => (b.trustScore || 0) - (a.trustScore || 0)).slice(0, 12);
+  const llmsSmallTxt = `# MCPShelf (Compact)
+> Verified Model Context Protocol (MCP) Registry & Agent Stack Builder (${catalog.length}+ servers).
+
+Canonical URL: https://mcp.ritualdev.in/
+Repository: https://github.com/RitualDev-Lab/MCPShelf
+Install CLI / MCP: npx @ritualdev-lab/mcpshelf
+Full Context: https://mcp.ritualdev.in/llms-full.txt
+Servers JSON: https://mcp.ritualdev.in/api/v1/servers.json
+OpenAPI Spec: https://mcp.ritualdev.in/openapi.json
+
+## Top Audited Servers
+${topServers.map((s: any) => `- [${s.title}](https://mcp.ritualdev.in/servers/${slugify(s.id)}.html): ${s.description} (${s.trustScore}/10)`).join('\n')}
+`;
+  fs.writeFileSync(path.join(siteDir, 'llms-small.txt'), llmsSmallTxt);
+  console.log('  📄 Wrote site/llms.txt, site/.well-known/llms.txt, site/llms-small.txt, and root llms.txt');
+
+  const pkgMeta = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'package.json'), 'utf-8'));
+  const openApiSpec = {
+    openapi: '3.1.0',
+    info: {
+      title: 'MCPShelf Registry Public API',
+      description: 'Read-only static JSON API for verified Model Context Protocol (MCP) servers, trust scores, and sponsor badges.',
+      version: pkgMeta.version || '1.3.0',
+      license: { name: 'Apache-2.0', url: 'https://www.apache.org/licenses/LICENSE-2.0' }
+    },
+    servers: [{ url: 'https://mcp.ritualdev.in', description: 'Production MCPShelf Registry' }],
+    paths: {
+      '/api/v1/servers.json': {
+        get: {
+          summary: 'List all audited MCP servers',
+          operationId: 'listMcpServers',
+          responses: { '200': { description: 'Catalog of verified MCP servers' } }
+        }
+      },
+      '/api/v1/registry.json': {
+        get: {
+          summary: 'Machine-readable registry index',
+          operationId: 'getRegistryIndex',
+          responses: { '200': { description: 'Registry metadata and server entries' } }
+        }
+      },
+      '/api/v1/sponsors.json': {
+        get: {
+          summary: 'Verified sponsor and spotlight ledger',
+          operationId: 'listSponsors',
+          responses: { '200': { description: 'Active sponsored listings' } }
+        }
+      }
+    }
+  };
+  fs.writeFileSync(path.join(siteDir, 'openapi.json'), `${JSON.stringify(openApiSpec, null, 2)}\n`);
+  console.log('  📜 Wrote site/openapi.json');
 
   // ---------------------------------------------------------------------------
   // 3. site/llms-full.txt (Comprehensive context ingestion for AI search engines)
