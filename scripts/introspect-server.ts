@@ -199,10 +199,21 @@ export async function introspectSseServer(
     { capabilities: {} }
   );
 
+  const hasCustomHeaders = Object.keys(headers).length > 0;
   const transport = new SSEClientTransport(new URL(sseUrl), {
-    eventSourceInit: {
-      headers
-    }
+    requestInit: hasCustomHeaders ? { headers } : undefined,
+    ...(hasCustomHeaders
+      ? {
+          fetch: (input: string | URL, init?: RequestInit) =>
+            fetch(input, {
+              ...init,
+              headers: {
+                ...(init?.headers as Record<string, string> | undefined),
+                ...headers,
+              },
+            }),
+        }
+      : {}),
   });
 
   const timeoutPromise = new Promise<never>((_, reject) =>
