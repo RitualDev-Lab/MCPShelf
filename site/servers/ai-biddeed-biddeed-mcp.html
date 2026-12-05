@@ -487,6 +487,49 @@
           </div>
         
 
+        <!-- Interactive JSON-RPC 2.0 Schema Payload Tester -->
+        
+          <div class="mt-5 pt-5 border-t border-slate-800/80" id="jsonRpcTester">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h4 class="text-xs font-bold text-indigo-300 uppercase tracking-wider flex items-center gap-1.5">
+                <span>🧪</span>
+                <span>Interactive JSON-RPC Schema Payload Tester</span>
+              </h4>
+              <span id="rpcValidationBadge" class="text-[11px] font-mono px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">
+                ✓ Schema Valid
+              </span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="space-y-3 bg-slate-900/60 border border-slate-800 rounded-xl p-3.5">
+                <div>
+                  <label for="rpcToolSelect" class="block text-[11px] font-mono text-slate-400 mb-1">Select Tool</label>
+                  <select id="rpcToolSelect" onchange="renderRpcToolForm()" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-mono text-emerald-300">
+                    <option value="0">biddeed_mcp_execute</option><option value="1">biddeed_mcp_status</option>
+                  </select>
+                </div>
+                <div id="rpcFormFields" class="space-y-2.5 text-xs"></div>
+                <div id="rpcValidationError" class="hidden text-[11px] font-mono text-rose-300 bg-rose-950/60 border border-rose-500/40 rounded-lg p-2"></div>
+              </div>
+              <div class="space-y-3">
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-[11px] font-mono text-slate-400">tools/call JSON-RPC 2.0 Payload</span>
+                    <button type="button" onclick="copyRpcText('rpcPayloadOutput', this)" class="px-2 py-0.5 text-[10px] font-bold rounded bg-indigo-600 hover:bg-indigo-500 text-white transition">Copy JSON</button>
+                  </div>
+                  <pre id="rpcPayloadOutput" class="text-[11px] font-mono text-emerald-300 overflow-x-auto max-h-44"></pre>
+                </div>
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-[11px] font-mono text-slate-400">MCP Inspector CLI Command</span>
+                    <button type="button" onclick="copyRpcText('rpcInspectorCmd', this)" class="px-2 py-0.5 text-[10px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy CLI</button>
+                  </div>
+                  <pre id="rpcInspectorCmd" class="text-[11px] font-mono text-cyan-300 overflow-x-auto whitespace-pre-wrap break-all"></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        
+
         <!-- Accordion for Raw JSON Schema -->
         <details class="mt-4 pt-3 border-t border-slate-800/70 group">
           <summary class="text-xs font-mono text-slate-400 hover:text-white cursor-pointer select-none flex items-center justify-between">
@@ -529,7 +572,7 @@
   &quot;prompts&quot;: [],
   &quot;resources&quot;: [],
   &quot;tokenFootprint&quot;: 140,
-  &quot;introspectedAt&quot;: &quot;2026-12-05T01:09:55.540Z&quot;,
+  &quot;introspectedAt&quot;: &quot;2026-12-05T02:03:21.265Z&quot;,
   &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
 }</pre>
         </details>
@@ -592,8 +635,131 @@
       runtimeCmd: "npx",
       runtimeArgs: ["-y","ai.biddeed/biddeed-mcp"],
       pkgId: "ai.biddeed/biddeed-mcp",
-      initialEnv: {}
+      initialEnv: {},
+      tools: [{"name":"biddeed_mcp_execute","description":"Execute BidDeed MCP operations and retrieve structured tool results.","inputSchema":{"type":"object","properties":{"action":{"type":"string","description":"Operation identifier"},"parameters":{"type":"object","description":"Input options and runtime configuration"}},"required":["action"]},"tokenCost":94},{"name":"biddeed_mcp_status","description":"Check operational status, connectivity, and cache state for BidDeed MCP.","inputSchema":{"type":"object","properties":{}},"tokenCost":46}]
     };
+
+    function rpcEscape(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+    }
+
+    function renderRpcToolForm() {
+      const sel = document.getElementById('rpcToolSelect');
+      const fieldsEl = document.getElementById('rpcFormFields');
+      if (!sel || !fieldsEl || !Array.isArray(serverMeta.tools) || serverMeta.tools.length === 0) return;
+      const tool = serverMeta.tools[Number(sel.value) || 0] || serverMeta.tools[0];
+      const props = (tool.inputSchema && tool.inputSchema.properties) ? tool.inputSchema.properties : {};
+      const required = Array.isArray(tool.inputSchema && tool.inputSchema.required) ? tool.inputSchema.required : [];
+      const keys = Object.keys(props);
+      if (keys.length === 0) {
+        fieldsEl.innerHTML = '<p class="text-[11px] text-slate-400 font-mono">No parameters required for ' + rpcEscape(tool.name) + '.</p>';
+        updateRpcOutput();
+        return;
+      }
+      fieldsEl.innerHTML = keys.map(function (k) {
+        const schema = props[k] || {};
+        const pType = schema.type || 'string';
+        const isReq = required.indexOf(k) >= 0;
+        const placeholder = schema.default !== undefined ? String(schema.default) : (pType === 'number' || pType === 'integer' ? '10' : pType === 'boolean' ? 'true' : pType === 'array' ? '[]' : pType === 'object' ? '{}' : ('sample_' + k));
+        const safeKey = rpcEscape(k);
+        const safeType = rpcEscape(pType);
+        return '<div>' +
+          '<label class="block text-[11px] font-mono text-slate-300 mb-1">' +
+            safeKey + (isReq ? ' <span class="text-rose-400">*</span>' : '') + ' <span class="text-indigo-300">(' + safeType + ')</span>' +
+          '</label>' +
+          '<input type="text" data-rpc-param="' + safeKey + '" data-rpc-type="' + safeType + '" data-rpc-required="' + (isReq ? '1' : '0') + '" value="' + rpcEscape(placeholder) + '" oninput="updateRpcOutput()" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-slate-100 focus:outline-none focus:border-emerald-500" />' +
+        '</div>';
+      }).join('');
+      updateRpcOutput();
+    }
+
+    function updateRpcOutput() {
+      const sel = document.getElementById('rpcToolSelect');
+      const outEl = document.getElementById('rpcPayloadOutput');
+      const cliEl = document.getElementById('rpcInspectorCmd');
+      const badgeEl = document.getElementById('rpcValidationBadge');
+      const errEl = document.getElementById('rpcValidationError');
+      if (!sel || !outEl || !cliEl) return;
+      const tool = serverMeta.tools[Number(sel.value) || 0] || serverMeta.tools[0];
+      const argsObj = {};
+      const errors = [];
+      document.querySelectorAll('[data-rpc-param]').forEach(function (inp) {
+        const k = inp.getAttribute('data-rpc-param');
+        const pType = inp.getAttribute('data-rpc-type') || 'string';
+        const isReq = inp.getAttribute('data-rpc-required') === '1';
+        const rawVal = inp.value.trim();
+        if (!rawVal) {
+          if (isReq) errors.push('Missing required parameter: ' + k);
+          return;
+        }
+        if (pType === 'number' || pType === 'integer') {
+          const num = Number(rawVal);
+          if (!Number.isFinite(num) || (pType === 'integer' && !Number.isInteger(num))) {
+            errors.push(k + ' must be a valid ' + pType);
+          } else {
+            argsObj[k] = num;
+          }
+        } else if (pType === 'boolean') {
+          if (rawVal === 'true' || rawVal === 'false') {
+            argsObj[k] = rawVal === 'true';
+          } else {
+            errors.push(k + ' must be true or false');
+          }
+        } else if (pType === 'array' || pType === 'object') {
+          try {
+            const parsed = JSON.parse(rawVal);
+            argsObj[k] = parsed;
+          } catch (e) {
+            errors.push(k + ' must be valid JSON (' + pType + ')');
+          }
+        } else {
+          argsObj[k] = rawVal;
+        }
+      });
+
+      const payload = {
+        jsonrpc: '2.0',
+        id: 1,
+        method: 'tools/call',
+        params: { name: tool.name, arguments: argsObj }
+      };
+      outEl.textContent = JSON.stringify(payload, null, 2);
+
+      const baseCmd = serverMeta.runtimeCmd + (serverMeta.runtimeArgs && serverMeta.runtimeArgs.length ? (' ' + serverMeta.runtimeArgs.join(' ')) : '');
+      const argFlags = Object.keys(argsObj).map(function (k) {
+        const v = typeof argsObj[k] === 'string' ? argsObj[k] : JSON.stringify(argsObj[k]);
+        return '--tool-arg ' + k + '=' + JSON.stringify(v);
+      }).join(' ');
+      cliEl.textContent = 'npx @modelcontextprotocol/inspector --cli ' + baseCmd + ' --method tools/call --tool-name ' + tool.name + (argFlags ? (' ' + argFlags) : '');
+
+      if (badgeEl && errEl) {
+        if (errors.length > 0) {
+          badgeEl.textContent = '✕ ' + errors.length + ' Validation Error' + (errors.length > 1 ? 's' : '');
+          badgeEl.className = 'text-[11px] font-mono px-2.5 py-0.5 rounded bg-rose-500/20 border border-rose-500/40 text-rose-300';
+          errEl.textContent = errors.join(' | ');
+          errEl.classList.remove('hidden');
+        } else {
+          badgeEl.textContent = '✓ Schema Valid';
+          badgeEl.className = 'text-[11px] font-mono px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300';
+          errEl.textContent = '';
+          errEl.classList.add('hidden');
+        }
+      }
+    }
+
+    function copyRpcText(elId, btn) {
+      const el = document.getElementById(elId);
+      if (!el) return;
+      navigator.clipboard.writeText(el.textContent).then(function () {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied! ✓';
+        setTimeout(function () { btn.textContent = orig; }, 1500);
+      });
+    }
+
+    if (document.getElementById('rpcToolSelect')) {
+      renderRpcToolForm();
+    }
 
     let currentEnv = Object.assign({}, serverMeta.initialEnv);
 

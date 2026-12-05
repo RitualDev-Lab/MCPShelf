@@ -1,4 +1,5 @@
 import { scanSecurityRisks, estimateCompactedTokens } from './security-scanner.js';
+import { BUILTIN_BLUEPRINTS } from './phase2-helpers.js';
 import { synthesizeCapabilitiesForServer } from './introspect-server.js';
 import { publishRegistryAndSync } from './sync-to-devshelf.js';
 import { generateAllBadges } from './generate-badges.js';
@@ -502,6 +503,10 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
           <span>🚀</span>
           <span>Boost</span>
         </a>
+        <button onclick="openCompareModal()" id="navCompareBtn" class="inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/25 transition">
+          <span>⚖️</span>
+          <span>Compare (<span id="navCompareCount">0</span>)</span>
+        </button>
         <button onclick="openBundleModal()" id="navStackBtn" class="inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-300 border border-indigo-500/30 transition">
           <span>🎒</span>
           <span>Stack (<span id="navStackCount">0</span>)</span>
@@ -922,6 +927,9 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
                   <span>+</span>
                   <span>Stack</span>
                 </button>
+                <button onclick="toggleCompare('${escapeHtml(server.id)}')" id="compare-btn-${escapeHtml(server.id)}" class="compare-btn p-1.5 rounded-xl bg-white/[0.04] hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-white/[0.08] transition" title="Compare Side-by-Side (2-4 servers)" aria-label="Compare ${escapeHtml(server.title)}">
+                  ⚖️
+                </button>
                 <button onclick="quickCopyTerminal('${escapeHtml(server.installSnippets?.terminal || `npx -y ${server.packageIdentifier || server.id}`)}', event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ${escapeHtml(server.title)}">
                   📋
                 </button>
@@ -1336,12 +1344,27 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     <div class="glass-card max-w-3xl w-full rounded-3xl p-6 sm:p-8 border-slate-700 shadow-2xl relative max-h-[92vh] overflow-y-auto">
       <button onclick="closeBundleModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white text-xl font-bold">&times;</button>
       <div class="flex items-center gap-2 text-xs font-bold text-emerald-400 uppercase tracking-wider mb-1">
-        <span>🎒</span> Multi-Server Stack Exporter
+        <span>🎒</span> Multi-Server Stack Blueprint Exporter
       </div>
-      <h3 class="text-2xl font-bold text-white mb-2">Unified AI Agent Stack Configuration</h3>
-      <p class="text-xs text-slate-400 mb-4">
-        Export a single merged configuration containing all <span id="bundleToolCount" class="text-emerald-400 font-bold">0</span> selected MCP servers for your target AI editor.
+      <h3 class="text-2xl font-bold text-white mb-2">Unified AI Agent Stack Blueprint</h3>
+      <p class="text-xs text-slate-400 mb-3">
+        Save named blueprints locally, share via URL, preview the architecture diagram, and export all <span id="bundleToolCount" class="text-emerald-400 font-bold">0</span> selected MCP servers.
       </p>
+
+      <!-- Named Blueprint Controls & Pre-Built Templates -->
+      <div class="mb-4 p-3 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-2.5 text-xs">
+        <div class="flex flex-wrap items-center gap-2">
+          <input type="text" id="bundleStackName" placeholder="Stack Blueprint Name (e.g. Indie AI Stack)" class="flex-1 min-w-[180px] bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-emerald-500" oninput="onStackNameInput()" />
+          <button onclick="saveCurrentBlueprint()" class="px-3 py-1.5 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/40 font-semibold transition">💾 Save Blueprint</button>
+          <select id="savedBlueprintsSelect" onchange="loadSavedBlueprint(this.value)" class="bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-emerald-500">
+            <option value="">Saved Blueprints (0)</option>
+          </select>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-[11px] font-mono text-slate-400 mr-1">⚡ Templates:</span>
+          ${BUILTIN_BLUEPRINTS.map(bp => `<button type="button" onclick="applyBuiltinBlueprint('${escapeHtml(bp.key)}')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-slate-700 text-[11px] font-medium transition">${escapeHtml(bp.name)}</button>`).join('')}
+        </div>
+      </div>
 
       <!-- Context Token Footprint Estimator Meter -->
       <div class="mb-4 p-3 rounded-2xl bg-slate-900/90 border border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
@@ -1381,7 +1404,11 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         <button onclick="switchBundleTab('zed')" id="btab-zed" class="btab-btn px-3.5 py-2 text-slate-400 hover:text-white whitespace-nowrap">Zed Editor</button>
         <button onclick="switchBundleTab('vscode')" id="btab-vscode" class="btab-btn px-3.5 py-2 text-slate-400 hover:text-white whitespace-nowrap">Generic VS Code</button>
         <button onclick="switchBundleTab('terminal')" id="btab-terminal" class="btab-btn px-3.5 py-2 text-slate-400 hover:text-white whitespace-nowrap">Chained CLI</button>
+        <button onclick="switchBundleTab('diagram')" id="btab-diagram" class="btab-btn px-3.5 py-2 text-cyan-300 hover:text-white whitespace-nowrap">🏗️ Architecture &amp; Mermaid</button>
       </div>
+
+      <!-- Interactive SVG Architecture Diagram Container -->
+      <div id="bundleDiagramContainer" class="hidden mb-4"></div>
 
       <!-- Config Code Box -->
       <div class="relative mb-5">
@@ -1406,6 +1433,25 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
           </button>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Server Comparison Matrix Modal -->
+  <div id="compareModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="glass-card max-w-6xl w-full rounded-3xl p-6 sm:p-8 border-slate-700 shadow-2xl relative max-h-[92vh] overflow-y-auto">
+      <button onclick="closeCompareModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white text-xl font-bold">&times;</button>
+      <div class="flex items-center gap-2 text-xs font-bold text-amber-400 uppercase tracking-wider mb-1">
+        <span>⚖️</span> Side-by-Side Server Matrix
+      </div>
+      <h3 class="text-2xl font-bold text-white mb-2">Compare 2–4 MCP Servers</h3>
+      <p class="text-xs text-slate-400 mb-4">Compare trust posture, SkillPrism compacted context cost, runtime, transport, env requirements, and activity signals side-by-side.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 mb-5 text-xs">
+        <select id="compareSelect0" onchange="renderCompareMatrix()" class="bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-slate-200"></select>
+        <select id="compareSelect1" onchange="renderCompareMatrix()" class="bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-slate-200"></select>
+        <select id="compareSelect2" onchange="renderCompareMatrix()" class="bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-slate-200"></select>
+        <select id="compareSelect3" onchange="renderCompareMatrix()" class="bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-slate-200"></select>
+      </div>
+      <div id="compareMatrixContainer" class="overflow-x-auto"></div>
     </div>
   </div>
 
@@ -1549,6 +1595,10 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     let currentTab = 'claude';
     let currentBundleTab = 'claude';
     const selectedStack = new Set();
+    let currentStackName = 'Custom Agent Stack';
+    const selectedCompare = [];
+    const BUILTIN_BLUEPRINTS_DATA = ${JSON.stringify(BUILTIN_BLUEPRINTS)};
+    const BLUEPRINTS_STORAGE_KEY = 'mcpshelf_saved_blueprints';
     let currentFilteredList = CATALOG;
     let displayLimit = 24;
     const PAGE_SIZE = 24;
@@ -1903,6 +1953,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             '<button onclick="openInstallModal(&#39;' + safeId + '&#39;)" class="flex-1 py-1.5 px-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-1" title="1-Click Client Configuration"><span>⚡</span><span>Install</span></button>' +
             '<button onclick="openSchemaDrawer(&#39;' + safeId + '&#39;)" class="py-1.5 px-2 text-xs font-semibold rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 transition flex items-center gap-1" title="Inspect Exposed Tools, Prompts &amp; Parameters"><span>🛠️</span><span>Schema</span></button>' +
             '<button onclick="toggleStack(&#39;' + safeId + '&#39;)" id="stack-btn-' + safeId + '" class="' + (inStack ? 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-emerald-500 text-black border border-emerald-400 transition flex items-center gap-1' : 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition flex items-center gap-1') + '" title="Add to Multi-Server Stack">' + (inStack ? '<span>✓</span> <span>In Stack</span>' : '<span>+</span><span>Stack</span>') + '</button>' +
+            '<button onclick="toggleCompare(&#39;' + safeId + '&#39;)" id="compare-btn-' + safeId + '" class="' + (selectedCompare.includes(server.id) ? 'compare-btn p-1.5 rounded-xl bg-amber-500 text-black border border-amber-400 transition' : 'compare-btn p-1.5 rounded-xl bg-white/[0.04] hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-white/[0.08] transition') + '" title="Compare Side-by-Side (2-4 servers)" aria-label="Compare ' + safeTitle + '">⚖️</button>' +
             '<button onclick="quickCopyTerminal(&#39;' + escapeHtml(terminalCmd) + '&#39;, event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ' + safeTitle + '">📋</button>' +
             '<a href="/servers/' + slug + '.html" class="p-1.5 text-xs text-slate-400 hover:text-indigo-400 rounded-lg hover:bg-white/[0.04] transition" title="View Full Documentation" aria-label="View documentation for ' + safeTitle + '">&rarr;</a>' +
           '</div>' +
@@ -2005,6 +2056,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const sort = document.getElementById('sortSelect').value;
       if (sort !== 'trending') params.set('sort', sort);
       if (selectedStack.size > 0) params.set('stack', Array.from(selectedStack).join(','));
+      if (currentStackName && currentStackName !== 'Custom Agent Stack') params.set('stackName', currentStackName);
 
       const newUrl = window.location.pathname + (params.toString() ? '?' + params.toString() : '');
       window.history.replaceState({}, '', newUrl);
@@ -2076,13 +2128,136 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       }
     }
 
-    function openBundleModal() {
+    function getSavedBlueprints() {
+      try {
+        const raw = localStorage.getItem(BLUEPRINTS_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function refreshSavedBlueprintsDropdown() {
+      const sel = document.getElementById('savedBlueprintsSelect');
+      if (!sel) return;
+      const list = getSavedBlueprints();
+      sel.innerHTML = '<option value="">Saved Blueprints (' + list.length + ')</option>' +
+        list.map(function (b, idx) {
+          return '<option value="' + idx + '">' + escapeHtml(b.name) + ' (' + (b.ids ? b.ids.length : 0) + ')</option>';
+        }).join('');
+    }
+
+    function onStackNameInput() {
+      const input = document.getElementById('bundleStackName');
+      currentStackName = (input && input.value.trim()) ? input.value.trim() : 'Custom Agent Stack';
+      syncUrlState();
+      if (currentBundleTab === 'diagram') switchBundleTab('diagram');
+    }
+
+    function saveCurrentBlueprint() {
       if (selectedStack.size === 0) {
-        showToast('Add tools to your stack first using "+ Stack" on any card!');
+        showToast('Select at least 1 server before saving a blueprint!');
         return;
       }
+      const input = document.getElementById('bundleStackName');
+      const name = (input && input.value.trim()) ? input.value.trim() : ('Agent Stack ' + new Date().toLocaleDateString());
+      currentStackName = name;
+      const list = getSavedBlueprints().filter(function (b) { return b.name !== name; });
+      list.unshift({ name: name, ids: Array.from(selectedStack), savedAt: new Date().toISOString() });
+      try {
+        localStorage.setItem(BLUEPRINTS_STORAGE_KEY, JSON.stringify(list.slice(0, 20)));
+      } catch (e) {}
+      refreshSavedBlueprintsDropdown();
+      syncUrlState();
+      showToast('Saved blueprint "' + name + '"! 💾');
+    }
+
+    function loadSavedBlueprint(idxStr) {
+      if (idxStr === '') return;
+      const list = getSavedBlueprints();
+      const bp = list[Number(idxStr)];
+      if (!bp || !Array.isArray(bp.ids)) return;
+      loadBlueprintSelection(bp.name, bp.ids);
+    }
+
+    async function applyBuiltinBlueprint(key) {
+      await ensureFullCatalog();
+      const bp = BUILTIN_BLUEPRINTS_DATA.find(function (x) { return x.key === key; });
+      if (!bp) return;
+      loadBlueprintSelection(bp.name, bp.serverIds);
+    }
+
+    function loadBlueprintSelection(name, ids) {
+      selectedStack.forEach(function (id) {
+        const b = document.getElementById('stack-btn-' + id);
+        if (b) {
+          b.classList.remove('bg-emerald-500', 'text-black', 'border-emerald-400');
+          b.classList.add('bg-white/[0.04]', 'text-slate-300');
+          b.innerHTML = '<span>+</span> <span>Stack</span>';
+        }
+      });
+      selectedStack.clear();
+      currentStackName = name || 'Custom Agent Stack';
+      const nameInput = document.getElementById('bundleStackName');
+      if (nameInput) nameInput.value = currentStackName;
+      (ids || []).forEach(function (id) {
+        const match = CATALOG.find(function (s) { return s.id === id || s.id.toLowerCase().includes(id.toLowerCase()); });
+        if (match) {
+          selectedStack.add(match.id);
+          const btn = document.getElementById('stack-btn-' + match.id);
+          if (btn) {
+            btn.classList.add('bg-emerald-500', 'text-black', 'border-emerald-400');
+            btn.classList.remove('bg-white/[0.04]', 'text-slate-300');
+            btn.innerHTML = '<span>✓</span> <span>In Stack</span>';
+          }
+        }
+      });
+      updateStackUI();
+      syncUrlState();
       document.getElementById('bundleToolCount').textContent = selectedStack.size;
-      switchBundleTab('claude');
+      switchBundleTab(currentBundleTab || 'claude');
+      showToast('Loaded "' + currentStackName + '" blueprint! 🏗️');
+    }
+
+    function buildClientStackDiagramSvg(name, tools) {
+      const safeName = escapeHtml(name || 'Custom Agent Stack');
+      const shown = tools.slice(0, 6);
+      const rowH = 52;
+      const h = Math.max(190, 72 + shown.length * rowH);
+      const midY = Math.round(h / 2);
+      const nodes = shown.map(function (s, idx) {
+        const y = 52 + idx * rowH;
+        const lineY = y + 18;
+        const tok = resolveClientTokenFootprint(s);
+        const tier = s.sandboxTier || 'Safe-for-Agents';
+        const score = typeof s.sandboxScore === 'number' ? s.sandboxScore : 8.5;
+        const stroke = tier === 'Zero-Leak Verified' ? '#10b981' : (tier === 'Safe-for-Agents' ? '#38bdf8' : '#f59e0b');
+        const label = escapeHtml(String(s.title || s.id).slice(0, 26));
+        const meta = escapeHtml((s.runtime || 'npx') + ' • ' + (s.transportType || 'stdio') + ' • ' + tier + ' (' + score + ') • ~' + tok + ' tok');
+        return '<path d="M 358 ' + midY + ' C 392 ' + midY + ', 392 ' + lineY + ', 424 ' + lineY + '" fill="none" stroke="' + stroke + '" stroke-width="1.8" stroke-opacity="0.7"/>' +
+          '<rect x="424" y="' + y + '" width="236" height="38" rx="8" fill="#0f172a" stroke="' + stroke + '" stroke-width="1.4"/>' +
+          '<text x="434" y="' + (y + 16) + '" fill="#f8fafc" font-size="11" font-weight="700" font-family="ui-monospace,monospace">' + label + '</text>' +
+          '<text x="434" y="' + (y + 30) + '" fill="#94a3b8" font-size="9.5" font-family="ui-monospace,monospace">' + meta + '</text>';
+      }).join('');
+      return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 ' + h + '" class="w-full h-auto rounded-xl bg-[#070b14] border border-slate-800" role="img" aria-label="Architecture diagram">' +
+        '<text x="20" y="28" fill="#34d399" font-size="12" font-weight="700" font-family="system-ui,sans-serif">🏗️ ' + safeName + '</text>' +
+        '<rect x="20" y="' + (midY - 24) + '" width="136" height="48" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.5"/>' +
+        '<text x="88" y="' + (midY - 3) + '" text-anchor="middle" fill="#e0e7ff" font-size="11" font-weight="700" font-family="system-ui,sans-serif">IDE / Agent Host</text>' +
+        '<text x="88" y="' + (midY + 13) + '" text-anchor="middle" fill="#a5b4fc" font-size="9.5" font-family="ui-monospace,monospace">Claude • Cursor • Zed</text>' +
+        '<line x1="156" y1="' + midY + '" x2="206" y2="' + midY + '" stroke="#818cf8" stroke-width="2"/>' +
+        '<rect x="206" y="' + (midY - 26) + '" width="152" height="52" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>' +
+        '<text x="282" y="' + (midY - 4) + '" text-anchor="middle" fill="#ecfdf5" font-size="11" font-weight="700" font-family="system-ui,sans-serif">SkillPrism + Sandbox</text>' +
+        '<text x="282" y="' + (midY + 13) + '" text-anchor="middle" fill="#6ee7b7" font-size="9.5" font-family="ui-monospace,monospace">~65% Token Compaction</text>' +
+        nodes + '</svg>';
+    }
+
+    function openBundleModal() {
+      refreshSavedBlueprintsDropdown();
+      const nameInput = document.getElementById('bundleStackName');
+      if (nameInput && !nameInput.value.trim()) nameInput.value = currentStackName;
+      document.getElementById('bundleToolCount').textContent = selectedStack.size;
+      switchBundleTab(currentBundleTab || 'claude');
       document.getElementById('bundleModal').classList.remove('hidden');
     }
 
@@ -2101,8 +2276,12 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
 
       const codeBox = document.getElementById('bundleCode');
       const pathBox = document.getElementById('bundleTabPath');
+      const diagramBox = document.getElementById('bundleDiagramContainer');
 
       const tools = Array.from(selectedStack).map(id => CATALOG.find(s => s.id === id)).filter(Boolean);
+      if (diagramBox) {
+        diagramBox.classList.toggle('hidden', tab !== 'diagram');
+      }
 
       const totalTokens = tools.reduce((sum, s) => sum + resolveClientTokenFootprint(s), 0);
       const compactedTokens = tools.length > 0 ? Math.max(20 * tools.length, Math.round(totalTokens * 0.35)) : 0;
@@ -2170,11 +2349,182 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         });
         codeBox.textContent = JSON.stringify({ mcpServers }, null, 2);
         pathBox.textContent = 'Paste into: ~/.vscode/mcpSettings.json';
+      } else if (tab === 'diagram') {
+        const shareParams = new URLSearchParams();
+        if (currentStackName && currentStackName !== 'Custom Agent Stack') shareParams.set('stackName', currentStackName);
+        if (selectedStack.size > 0) shareParams.set('stack', Array.from(selectedStack).join(','));
+        const shareUrl = window.location.origin + '/?' + shareParams.toString();
+        if (diagramBox) {
+          diagramBox.innerHTML = buildClientStackDiagramSvg(currentStackName, tools);
+        }
+        const bt = String.fromCharCode(96);
+        const fence = bt + bt + bt;
+        const mLines = [
+          fence + 'mermaid',
+          'flowchart LR',
+          '  Host["IDE / AI Agent Host"] --> Router["SkillPrism Context Compaction & Sandbox Gate"]'
+        ];
+        const tableRows = [];
+        tools.forEach(function (s, idx) {
+          const tok = resolveClientTokenFootprint(s);
+          const comp = s.compactedTokenFootprint || Math.max(20, Math.round(tok * 0.35));
+          const tier = s.sandboxTier || 'Safe-for-Agents';
+          const score = typeof s.sandboxScore === 'number' ? s.sandboxScore : 8.5;
+          mLines.push('  Router --> MCP' + (idx + 1) + '["' + String(s.title || s.id).replace(/"/g, "'") + ' (' + (s.runtime || 'npx') + ' | ' + tier + ')"]');
+          tableRows.push('| ' + (s.title || s.id) + ' | ' + s.trustScore + '/10 | ' + tier + ' (' + score + ') | ~' + tok + ' (' + comp + ' SkillPrism) | ' + bt + (s.runtime || 'npx') + bt + ' / ' + bt + (s.transportType || 'stdio') + bt + ' |');
+        });
+        mLines.push(fence);
+        codeBox.textContent = [
+          '### 🏗️ ' + currentStackName,
+          '',
+          mLines.join('\\n'),
+          '',
+          '| MCP Server | Trust | Sandbox Tier | Context Overhead | Runtime / Transport |',
+          '| :--- | :---: | :--- | :---: | :---: |',
+          ...tableRows,
+          '',
+          '> 🔗 Shareable Blueprint: [' + shareUrl + '](' + shareUrl + ')'
+        ].join('\\n');
+        pathBox.textContent = 'Mermaid + Markdown Architecture Export';
       } else {
         const cmd = tools.map(s => \`npx -y \${s.packageIdentifier || s.id}\`).join(' & ');
         codeBox.textContent = cmd;
         pathBox.textContent = 'Run concurrently or in separate terminals';
       }
+    }
+
+    function copyShareStackUrl() {
+      const params = new URLSearchParams();
+      if (currentStackName && currentStackName !== 'Custom Agent Stack') params.set('stackName', currentStackName);
+      if (selectedStack.size > 0) params.set('stack', Array.from(selectedStack).join(','));
+      const url = window.location.origin + '/?' + params.toString();
+      navigator.clipboard.writeText(url).then(() => {
+        showToast('Copied shareable Blueprint URL to clipboard!');
+      });
+    }
+
+    // -------------------------------------------------------------
+    // Side-by-Side 2-4 Server Comparison Matrix
+    // -------------------------------------------------------------
+    function toggleCompare(id) {
+      const idx = selectedCompare.indexOf(id);
+      if (idx >= 0) {
+        selectedCompare.splice(idx, 1);
+        showToast('Removed from server comparison');
+      } else {
+        if (selectedCompare.length >= 4) {
+          showToast('Maximum 4 servers can be compared at once!');
+          return;
+        }
+        selectedCompare.push(id);
+        showToast('Added to Compare (' + selectedCompare.length + '/4) ⚖️');
+      }
+      const badge = document.getElementById('navCompareCount');
+      if (badge) badge.textContent = String(selectedCompare.length);
+      const btn = document.getElementById('compare-btn-' + id);
+      if (btn) {
+        const active = selectedCompare.includes(id);
+        btn.className = active
+          ? 'compare-btn p-1.5 rounded-xl bg-amber-500 text-black border border-amber-400 transition'
+          : 'compare-btn p-1.5 rounded-xl bg-white/[0.04] hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-white/[0.08] transition';
+      }
+    }
+
+    async function openCompareModal() {
+      await ensureFullCatalog();
+      const sorted = [...CATALOG].sort((a, b) => (b.trustScore - a.trustScore) || a.title.localeCompare(b.title));
+      const ids = [0, 1, 2, 3].map(function (idx) { return 'compareSelect' + idx; });
+      const opts = sorted.map(function (s) {
+        return '<option value="' + escapeHtml(s.id) + '">' + escapeHtml(s.title) + ' (★ ' + s.trustScore + ')</option>';
+      }).join('');
+      ids.forEach(function (elId, slot) {
+        const sel = document.getElementById(elId);
+        if (!sel) return;
+        sel.innerHTML = (slot >= 2 ? '<option value="">(Optional - Slot ' + (slot + 1) + ')</option>' : '') + opts;
+        if (selectedCompare[slot]) {
+          sel.value = selectedCompare[slot];
+        } else if (slot < 2 && sorted[slot]) {
+          sel.value = sorted[slot].id;
+        } else {
+          sel.value = '';
+        }
+      });
+      renderCompareMatrix();
+      document.getElementById('compareModal').classList.remove('hidden');
+    }
+
+    function closeCompareModal() {
+      document.getElementById('compareModal').classList.add('hidden');
+    }
+
+    function renderCompareMatrix() {
+      const container = document.getElementById('compareMatrixContainer');
+      if (!container) return;
+      const chosenIds = [0, 1, 2, 3].map(function (i) {
+        const el = document.getElementById('compareSelect' + i);
+        return el ? el.value : '';
+      }).filter(Boolean);
+      const servers = chosenIds.map(function (id) { return CATALOG.find(function (s) { return s.id === id; }); }).filter(Boolean);
+      if (servers.length === 0) {
+        container.innerHTML = '<div class="p-6 text-center text-xs text-slate-400">Select at least 2 MCP servers to compare.</div>';
+        return;
+      }
+
+      function metricRow(label, renderCell) {
+        return '<tr class="border-t border-slate-800/80">' +
+          '<th class="p-3 text-left text-[11px] font-mono uppercase tracking-wider text-slate-400 bg-slate-950/70 w-44">' + label + '</th>' +
+          servers.map(function (s) { return '<td class="p-3 text-xs text-slate-200 align-top">' + renderCell(s) + '</td>'; }).join('') +
+        '</tr>';
+      }
+
+      container.innerHTML = '<table class="w-full border border-slate-800 rounded-2xl overflow-hidden bg-slate-950/40">' +
+        '<thead class="bg-slate-950">' +
+          '<tr>' +
+            '<th class="p-3 text-left text-[11px] font-mono text-slate-400 uppercase">Metric</th>' +
+            servers.map(function (s) {
+              return '<th class="p-3 text-left text-sm font-bold text-white">' +
+                '<a href="/servers/' + slugifyClient(s.id) + '.html" class="hover:text-emerald-400 transition">' + escapeHtml(s.title) + '</a>' +
+                '<div class="text-[10px] font-mono text-slate-400 font-normal mt-0.5">' + escapeHtml(s.category) + '</div>' +
+              '</th>';
+            }).join('') +
+          '</tr>' +
+        '</thead>' +
+        '<tbody>' +
+          metricRow('Trust Score', function (s) { return '<span class="font-bold text-emerald-400">★ ' + s.trustScore + '/10</span> (' + escapeHtml(s.securityRating || 'High') + ')'; }) +
+          metricRow('Risk &amp; Sandbox', function (s) {
+            const tier = s.sandboxTier || 'Safe-for-Agents';
+            const score = typeof s.sandboxScore === 'number' ? s.sandboxScore : 8.5;
+            return '<span class="font-mono font-bold">' + escapeHtml(s.riskTier || 'Low') + ' Risk</span> · 🔒 ' + escapeHtml(tier) + ' (' + score + ')';
+          }) +
+          metricRow('Token Overhead', function (s) {
+            const rawTok = resolveClientTokenFootprint(s);
+            const comp = s.compactedTokenFootprint || Math.max(20, Math.round(rawTok * 0.35));
+            return '<span class="text-cyan-300 font-mono">~' + rawTok + ' raw</span> → <span class="text-emerald-400 font-mono font-bold">' + comp + ' SkillPrism</span>';
+          }) +
+          metricRow('Runtime', function (s) { return '<code class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-purple-300">' + escapeHtml(s.runtime || 'npx') + '</code>'; }) +
+          metricRow('Transport', function (s) { return '<code class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-indigo-300">' + escapeHtml(s.transportType || 'stdio') + '</code>'; }) +
+          metricRow('Env Keys', function (s) {
+            const envs = Array.isArray(s.envVars) ? s.envVars : [];
+            if (envs.length === 0) return '<span class="text-emerald-400 font-mono">0 Keys Required</span>';
+            return '<span class="text-amber-300 font-mono">' + envs.length + ' (' + envs.map(function (e) { return escapeHtml(e.name); }).slice(0, 3).join(', ') + ')</span>';
+          }) +
+          metricRow('GitHub Stars / Installs', function (s) {
+            const stars = typeof s.githubStars === 'number' ? s.githubStars : (typeof s.stars === 'number' ? s.stars : null);
+            return stars !== null ? ('<span class="text-amber-300 font-mono">★ ' + stars.toLocaleString() + '</span>') : ('<span class="font-mono">' + Number(s.estimatedInstalls || 0).toLocaleString() + ' installs</span>');
+          }) +
+          metricRow('Last Commit / Synced', function (s) {
+            const d = (s.lastCommit || s.publishedAt || '').slice(0, 10) || 'Verified';
+            return '<span class="font-mono text-slate-300">' + escapeHtml(d) + '</span>';
+          }) +
+          metricRow('Actions', function (s) {
+            const safeS = escapeHtml(s.id);
+            return '<div class="flex flex-wrap gap-1.5">' +
+              '<button onclick="toggleStack(&#39;' + safeS + '&#39;)" class="px-2.5 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 font-semibold">+ Stack</button>' +
+              '<button onclick="closeCompareModal(); openInstallModal(&#39;' + safeS + '&#39;)" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold">⚡ Install</button>' +
+            '</div>';
+          }) +
+        '</tbody>' +
+      '</table>';
     }
 
     function copyBundleSnippet() {
@@ -2585,6 +2935,12 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const sec = urlParams.get('sec');
       const sort = urlParams.get('sort');
       const stack = urlParams.get('stack');
+      const stackName = urlParams.get('stackName');
+      if (stackName) {
+        currentStackName = stackName;
+        const nameInput = document.getElementById('bundleStackName');
+        if (nameInput) nameInput.value = stackName;
+      }
 
       if (q || cat || client || sec || sort || stack) {
         await ensureFullCatalog();
@@ -3970,6 +4326,49 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
           </div>
         `}
 
+        <!-- Interactive JSON-RPC 2.0 Schema Payload Tester -->
+        ${tools.length > 0 ? `
+          <div class="mt-5 pt-5 border-t border-slate-800/80" id="jsonRpcTester">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h4 class="text-xs font-bold text-indigo-300 uppercase tracking-wider flex items-center gap-1.5">
+                <span>🧪</span>
+                <span>Interactive JSON-RPC Schema Payload Tester</span>
+              </h4>
+              <span id="rpcValidationBadge" class="text-[11px] font-mono px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">
+                ✓ Schema Valid
+              </span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="space-y-3 bg-slate-900/60 border border-slate-800 rounded-xl p-3.5">
+                <div>
+                  <label for="rpcToolSelect" class="block text-[11px] font-mono text-slate-400 mb-1">Select Tool</label>
+                  <select id="rpcToolSelect" onchange="renderRpcToolForm()" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-mono text-emerald-300">
+                    ${tools.map((tool: any, idx: number) => `<option value="${idx}">${escapeHtml(tool.name)}</option>`).join('')}
+                  </select>
+                </div>
+                <div id="rpcFormFields" class="space-y-2.5 text-xs"></div>
+                <div id="rpcValidationError" class="hidden text-[11px] font-mono text-rose-300 bg-rose-950/60 border border-rose-500/40 rounded-lg p-2"></div>
+              </div>
+              <div class="space-y-3">
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-[11px] font-mono text-slate-400">tools/call JSON-RPC 2.0 Payload</span>
+                    <button type="button" onclick="copyRpcText('rpcPayloadOutput', this)" class="px-2 py-0.5 text-[10px] font-bold rounded bg-indigo-600 hover:bg-indigo-500 text-white transition">Copy JSON</button>
+                  </div>
+                  <pre id="rpcPayloadOutput" class="text-[11px] font-mono text-emerald-300 overflow-x-auto max-h-44"></pre>
+                </div>
+                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-[11px] font-mono text-slate-400">MCP Inspector CLI Command</span>
+                    <button type="button" onclick="copyRpcText('rpcInspectorCmd', this)" class="px-2 py-0.5 text-[10px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy CLI</button>
+                  </div>
+                  <pre id="rpcInspectorCmd" class="text-[11px] font-mono text-cyan-300 overflow-x-auto whitespace-pre-wrap break-all"></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        ` : ''}
+
         <!-- Accordion for Raw JSON Schema -->
         <details class="mt-4 pt-3 border-t border-slate-800/70 group">
           <summary class="text-xs font-mono text-slate-400 hover:text-white cursor-pointer select-none flex items-center justify-between">
@@ -4015,8 +4414,131 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
       runtimeCmd: ${JSON.stringify(runtimeCmd)},
       runtimeArgs: ${JSON.stringify(runtimeArgs)},
       pkgId: ${JSON.stringify(pkgId)},
-      initialEnv: ${JSON.stringify(defaultEnvObj)}
+      initialEnv: ${JSON.stringify(defaultEnvObj)},
+      tools: ${JSON.stringify(tools)}
     };
+
+    function rpcEscape(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+    }
+
+    function renderRpcToolForm() {
+      const sel = document.getElementById('rpcToolSelect');
+      const fieldsEl = document.getElementById('rpcFormFields');
+      if (!sel || !fieldsEl || !Array.isArray(serverMeta.tools) || serverMeta.tools.length === 0) return;
+      const tool = serverMeta.tools[Number(sel.value) || 0] || serverMeta.tools[0];
+      const props = (tool.inputSchema && tool.inputSchema.properties) ? tool.inputSchema.properties : {};
+      const required = Array.isArray(tool.inputSchema && tool.inputSchema.required) ? tool.inputSchema.required : [];
+      const keys = Object.keys(props);
+      if (keys.length === 0) {
+        fieldsEl.innerHTML = '<p class="text-[11px] text-slate-400 font-mono">No parameters required for ' + rpcEscape(tool.name) + '.</p>';
+        updateRpcOutput();
+        return;
+      }
+      fieldsEl.innerHTML = keys.map(function (k) {
+        const schema = props[k] || {};
+        const pType = schema.type || 'string';
+        const isReq = required.indexOf(k) >= 0;
+        const placeholder = schema.default !== undefined ? String(schema.default) : (pType === 'number' || pType === 'integer' ? '10' : pType === 'boolean' ? 'true' : pType === 'array' ? '[]' : pType === 'object' ? '{}' : ('sample_' + k));
+        const safeKey = rpcEscape(k);
+        const safeType = rpcEscape(pType);
+        return '<div>' +
+          '<label class="block text-[11px] font-mono text-slate-300 mb-1">' +
+            safeKey + (isReq ? ' <span class="text-rose-400">*</span>' : '') + ' <span class="text-indigo-300">(' + safeType + ')</span>' +
+          '</label>' +
+          '<input type="text" data-rpc-param="' + safeKey + '" data-rpc-type="' + safeType + '" data-rpc-required="' + (isReq ? '1' : '0') + '" value="' + rpcEscape(placeholder) + '" oninput="updateRpcOutput()" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1 text-xs font-mono text-slate-100 focus:outline-none focus:border-emerald-500" />' +
+        '</div>';
+      }).join('');
+      updateRpcOutput();
+    }
+
+    function updateRpcOutput() {
+      const sel = document.getElementById('rpcToolSelect');
+      const outEl = document.getElementById('rpcPayloadOutput');
+      const cliEl = document.getElementById('rpcInspectorCmd');
+      const badgeEl = document.getElementById('rpcValidationBadge');
+      const errEl = document.getElementById('rpcValidationError');
+      if (!sel || !outEl || !cliEl) return;
+      const tool = serverMeta.tools[Number(sel.value) || 0] || serverMeta.tools[0];
+      const argsObj = {};
+      const errors = [];
+      document.querySelectorAll('[data-rpc-param]').forEach(function (inp) {
+        const k = inp.getAttribute('data-rpc-param');
+        const pType = inp.getAttribute('data-rpc-type') || 'string';
+        const isReq = inp.getAttribute('data-rpc-required') === '1';
+        const rawVal = inp.value.trim();
+        if (!rawVal) {
+          if (isReq) errors.push('Missing required parameter: ' + k);
+          return;
+        }
+        if (pType === 'number' || pType === 'integer') {
+          const num = Number(rawVal);
+          if (!Number.isFinite(num) || (pType === 'integer' && !Number.isInteger(num))) {
+            errors.push(k + ' must be a valid ' + pType);
+          } else {
+            argsObj[k] = num;
+          }
+        } else if (pType === 'boolean') {
+          if (rawVal === 'true' || rawVal === 'false') {
+            argsObj[k] = rawVal === 'true';
+          } else {
+            errors.push(k + ' must be true or false');
+          }
+        } else if (pType === 'array' || pType === 'object') {
+          try {
+            const parsed = JSON.parse(rawVal);
+            argsObj[k] = parsed;
+          } catch (e) {
+            errors.push(k + ' must be valid JSON (' + pType + ')');
+          }
+        } else {
+          argsObj[k] = rawVal;
+        }
+      });
+
+      const payload = {
+        jsonrpc: '2.0',
+        id: 1,
+        method: 'tools/call',
+        params: { name: tool.name, arguments: argsObj }
+      };
+      outEl.textContent = JSON.stringify(payload, null, 2);
+
+      const baseCmd = serverMeta.runtimeCmd + (serverMeta.runtimeArgs && serverMeta.runtimeArgs.length ? (' ' + serverMeta.runtimeArgs.join(' ')) : '');
+      const argFlags = Object.keys(argsObj).map(function (k) {
+        const v = typeof argsObj[k] === 'string' ? argsObj[k] : JSON.stringify(argsObj[k]);
+        return '--tool-arg ' + k + '=' + JSON.stringify(v);
+      }).join(' ');
+      cliEl.textContent = 'npx @modelcontextprotocol/inspector --cli ' + baseCmd + ' --method tools/call --tool-name ' + tool.name + (argFlags ? (' ' + argFlags) : '');
+
+      if (badgeEl && errEl) {
+        if (errors.length > 0) {
+          badgeEl.textContent = '✕ ' + errors.length + ' Validation Error' + (errors.length > 1 ? 's' : '');
+          badgeEl.className = 'text-[11px] font-mono px-2.5 py-0.5 rounded bg-rose-500/20 border border-rose-500/40 text-rose-300';
+          errEl.textContent = errors.join(' | ');
+          errEl.classList.remove('hidden');
+        } else {
+          badgeEl.textContent = '✓ Schema Valid';
+          badgeEl.className = 'text-[11px] font-mono px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300';
+          errEl.textContent = '';
+          errEl.classList.add('hidden');
+        }
+      }
+    }
+
+    function copyRpcText(elId, btn) {
+      const el = document.getElementById(elId);
+      if (!el) return;
+      navigator.clipboard.writeText(el.textContent).then(function () {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied! ✓';
+        setTimeout(function () { btn.textContent = orig; }, 1500);
+      });
+    }
+
+    if (document.getElementById('rpcToolSelect')) {
+      renderRpcToolForm();
+    }
 
     let currentEnv = Object.assign({}, serverMeta.initialEnv);
 
