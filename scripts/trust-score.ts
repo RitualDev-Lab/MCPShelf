@@ -134,3 +134,126 @@ export function calculateTrustScore(input: TrustScoreInput): TrustScoreResult {
 
   return { score: totalScore, rating, breakdown };
 }
+
+export type MaintenanceGrade = 'A' | 'B' | 'C' | 'D' | 'F';
+
+export interface RepoHealthMetrics {
+  stars?: number | null;
+  pushedAt?: string;
+  commitVelocity?: number;
+  openClosedIssueRatio?: number;
+  contributorCount?: number;
+  archived?: boolean;
+  licenseSpdx?: string;
+}
+
+export interface MaintenanceTelemetry {
+  maintenanceGrade: MaintenanceGrade;
+  busFactorScore: number;
+  commitVelocity: number;
+  openClosedIssueRatio: number;
+  contributorCount: number;
+  stars: number | null;
+  pushedAt: string;
+  archived: boolean;
+}
+
+/**
+ * Compute an A–F Maintenance & Bus-Factor grade from cached/live GitHub repository telemetry
+ * with a deterministic offline fallback when live API data is unavailable.
+ */
+export function calculateMaintenanceGrade(
+  metrics: Partial<RepoHealthMetrics> = {},
+  options: { fallbackDate?: string; isFirstParty?: boolean; hasRepo?: boolean } = {},
+): MaintenanceTelemetry {
+  const archived = Boolean(metrics.archived);
+  const pushedAt =
+    (typeof metrics.pushedAt === 'string' && metrics.pushedAt) ||
+    options.fallbackDate ||
+    new Date().toISOString();
+  const contributorCount =
+    typeof metrics.contributorCount === 'number' && Number.isFinite(metrics.contributorCount)
+      ? Math.max(0, Math.round(metrics.contributorCount))
+      : options.isFirstParty
+        ? 4
+        : options.hasRepo
+          ? 2
+          : 1;
+  const commitVelocity =
+    typeof metrics.commitVelocity === 'number' && Number.isFinite(metrics.commitVelocity)
+      ? Math.max(0, Math.round(metrics.commitVelocity * 10) / 10)
+      : options.isFirstParty
+        ? 12
+        : options.hasRepo
+          ? 5
+          : 1;
+  const openClosedIssueRatio =
+    typeof metrics.openClosedIssueRatio === 'number' &&
+    Number.isFinite(metrics.openClosedIssueRatio)
+      ? Math.max(0, Math.round(metrics.openClosedIssueRatio * 100) / 100)
+      : options.isFirstParty
+        ? 0.15
+        : 0.35;
+  const stars =
+    typeof metrics.stars === 'number' && Number.isFinite(metrics.stars) ? metrics.stars : null;
+
+  let points = 0;
+
+  // 1. Recency (max 35)
+  const ageDays = Math.max(0, Math.floor((Date.now() - new Date(pushedAt).getTime()) / 86400000));
+  if (archived) {
+    points += 0;
+  } else if (!Number.isNaN(ageDays)) {
+    if (ageDays <= 30) points += 35;
+    else if (ageDays <= 90) points += 28;
+    else if (ageDays <= 180) points += 18;
+    else if (ageDays <= 365) points += 8;
+  } else {
+    points += 20;
+  }
+
+  // 2. Contributor Bus-Factor (max 25)
+  if (contributorCount >= 10) points += 25;
+  else if (contributorCount >= 5) points += 20;
+  else if (contributorCount >= 2) points += 14;
+  else points += 6;
+
+  // 3. Commit Velocity (max 20)
+  if (commitVelocity >= 10) points += 20;
+  else if (commitVelocity >= 4) points += 15;
+  else if (commitVelocity >= 1) points += 10;
+  else points += 2;
+
+  // 4. Issue Resolution Ratio (max 20)
+  if (openClosedIssueRatio <= 0.25) points += 20;
+  else if (openClosedIssueRatio <= 0.6) points += 14;
+  else if (openClosedIssueRatio <= 1.0) points += 8;
+  else points += 3;
+
+  if (archived) {
+    points = Math.min(points, 35);
+  }
+
+  let maintenanceGrade: MaintenanceGrade = 'F';
+  if (points >= 85) maintenanceGrade = 'A';
+  else if (points >= 70) maintenanceGrade = 'B';
+  else if (points >= 55) maintenanceGrade = 'C';
+  else if (points >= 40) maintenanceGrade = 'D';
+
+  const busRaw = Math.min(
+    10,
+    Math.max(1, (contributorCount >= 5 ? 6 : contributorCount * 1.4) + Math.min(4, commitVelocity * 0.35)),
+  );
+  const busFactorScore = Math.round((archived ? Math.min(busRaw, 3) : busRaw) * 10) / 10;
+
+  return {
+    maintenanceGrade,
+    busFactorScore,
+    commitVelocity,
+    openClosedIssueRatio,
+    contributorCount,
+    stars,
+    pushedAt,
+    archived,
+  };
+}

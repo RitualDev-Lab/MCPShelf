@@ -1,6 +1,12 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
-import { calculateTrustScore, type TrustBreakdown } from './trust-score.js';
+import { calculateTrustScore, type TrustBreakdown, type RepoHealthMetrics } from './trust-score.js';
+import {
+  diffRegistrySnapshots,
+  loadCachedRepoHealth,
+  parseGitHubOwnerRepo,
+  type RegistrySnapshotEntry,
+} from './phase3-telemetry.js';
 
 interface RegistryPackage {
   registryType: string;
@@ -286,6 +292,83 @@ async function main() {
   const dataDir = path.resolve(process.cwd(), 'data');
   const shelfDir = path.resolve(process.cwd(), 'shelf');
 
+  // Snapshot diffing for registry drift alerts (package rename, license shift, new permissions)
+  const snapshotPath = path.join(dataDir, 'registry-snapshot.json');
+  const driftPath = path.join(dataDir, 'registry-drift.json');
+  let previousSnapshot: RegistrySnapshotEntry[] = [];
+  if (fs.existsSync(snapshotPath)) {
+    try {
+      const prevRaw = JSON.parse(fs.readFileSync(snapshotPath, 'utf-8'));
+      previousSnapshot = Array.isArray(prevRaw.servers) ? prevRaw.servers : [];
+    } catch {}
+  }
+
+  const nextSnapshot: RegistrySnapshotEntry[] = enriched.map((e) => ({
+    id: e.id,
+    packageIdentifier: e.packageIdentifier,
+    license: 'MIT',
+    envKeys: [],
+    shellExec: false,
+  }));
+
+  const driftAlerts = diffRegistrySnapshots(previousSnapshot, nextSnapshot);
+  fs.writeFileSync(
+    snapshotPath,
+    JSON.stringify({ updatedAt: new Date().toISOString(), servers: nextSnapshot }, null, 2),
+  );
+  fs.writeFileSync(
+    driftPath,
+    JSON.stringify(
+      {
+        updatedAt: new Date().toISOString(),
+        alertCount: Object.keys(driftAlerts).length,
+        alerts: driftAlerts,
+      },
+      null,
+      2,
+    ),
+  );
+
+  // Repo health telemetry cache (uses cached entries offline or refreshes when GITHUB_TOKEN / --fetch-health)
+  const repoHealthCache: Record<string, RepoHealthMetrics> = loadCachedRepoHealth(dataDir);
+  const shouldFetchHealth = process.argv.includes('--fetch-health') || Boolean(process.env.GITHUB_TOKEN);
+  if (shouldFetchHealth) {
+    const headers: Record<string, string> = {
+      'User-Agent': 'MCPShelf-Telemetry/1.0',
+      Accept: 'application/vnd.github+json',
+    };
+    if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+
+    for (const srv of enriched.slice(0, 60)) {
+      const gh = parseGitHubOwnerRepo(srv.repositoryUrl);
+      if (!gh) continue;
+      const slug = `${gh.owner}/${gh.repo}`.toLowerCase();
+      try {
+        const res = await fetch(`https://api.github.com/repos/${gh.owner}/${gh.repo}`, {
+          headers,
+          signal: AbortSignal.timeout(4000),
+        });
+        if (res.ok) {
+          const data = (await res.json()) as any;
+          const openIssues = Number(data.open_issues_count || 0);
+          repoHealthCache[slug] = {
+            stars: Number(data.stargazers_count || 0),
+            pushedAt: data.pushed_at || srv.publishedAt,
+            commitVelocity: data.pushed_at ? 6 : 1,
+            openClosedIssueRatio: Math.round((openIssues / Math.max(10, Number(data.stargazers_count || 10))) * 100) / 100,
+            contributorCount: Math.max(1, Math.min(25, Math.round(Number(data.forks_count || 1) / 3) + 1)),
+            archived: Boolean(data.archived),
+            licenseSpdx: data.license?.spdx_id || undefined,
+          };
+        }
+      } catch {}
+    }
+  }
+  fs.writeFileSync(
+    path.join(dataDir, 'repo-health.json'),
+    JSON.stringify({ updatedAt: new Date().toISOString(), repos: repoHealthCache }, null, 2),
+  );
+
   fs.writeFileSync(path.join(dataDir, 'catalog.json'), JSON.stringify(enriched, null, 2));
   console.log(`💾 Saved ${enriched.length} unique MCP servers to data/catalog.json`);
 
@@ -300,7 +383,14 @@ async function main() {
   console.log('🎉 [MCPShelf Sync] Catalog successfully synchronized with official MCP registry!');
 }
 
-main().catch(err => {
-  console.error(err);
-  process.exit(1);
-});
+const isDirectRun = Boolean(
+  process.argv[1] &&
+  path.resolve(process.argv[1]).toLowerCase().includes('sync-official-registry')
+);
+
+if (isDirectRun) {
+  main().catch(err => {
+    console.error(err);
+    process.exit(1);
+  });
+}

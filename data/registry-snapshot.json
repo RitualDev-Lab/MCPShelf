@@ -1,0 +1,3437 @@
+{
+  "updatedAt": "2026-12-05T02:13:23.081Z",
+  "servers": [
+    {
+      "id": "io.github.RitualDev-Lab/agentshield",
+      "packageIdentifier": "@ritualdev-lab/agentshield",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/dbshield",
+      "packageIdentifier": "@ritualdev-lab/dbshield",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/devshelf",
+      "packageIdentifier": "@ritualdev-lab/devshelf",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/fineprint",
+      "packageIdentifier": "@ritualdev-lab/fineprint",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/mcp-monetize",
+      "packageIdentifier": "@ritualdev-lab/mcp-monetize",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/mcpshelf",
+      "packageIdentifier": "@ritualdev-lab/mcpshelf",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/mockforge",
+      "packageIdentifier": "@ritualdev-lab/mockforge",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/skillprism",
+      "packageIdentifier": "@ritualdev-lab/skillprism",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "io.github.RitualDev-Lab/web-sec-auditor",
+      "packageIdentifier": "@ritualdev-lab/web-sec-auditor",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.0si/disclosures",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.1325/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.1court.state/court-directory",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.28in28/agent-service-desk",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.2kw/mcp-server",
+      "packageIdentifier": "@2kw/ai-mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.4ai/domains",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.69ai/69ai",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.a1lane/a1lane",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.a2uicatalog/catalog",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.a2uicatalog/docs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aard/aard",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.abmeter/abmeter",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.achromat/mcp-server",
+      "packageIdentifier": "@achromat-ai/mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.achurch/church",
+      "packageIdentifier": "mcp-church",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.acubic/acubic",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adadvisor/mcp-server",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adako/ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adeu/adeu",
+      "packageIdentifier": "@adeu/mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adkix/adkix",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adlab/adlab",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adlio/meta-ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.admux/admux",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adplane/google-ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adrails/adrails",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adrio/adrio",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adsap/adsap",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adside/adside",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adstar/adstar",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adtest/adtest-mcp",
+      "packageIdentifier": "adtest-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.advisorsai/service-navigator",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.advizion/advizion",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adweave/meta-ads-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aeviamodeler/aevia",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticaffiliate/affiliate-networks-mcp",
+      "packageIdentifier": "affiliate-networks-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.affogato/affogato",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.afg/afg",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.afmr/discovery",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenlify/catalog",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentblueprint/agent-blueprint",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agent-neo/neo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticplug/agent-ready-report",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agent-bev/bev-door",
+      "packageIdentifier": "@agent-bev/mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agent-bev/library",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentasy/cronjob",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/google-maps-places-business-app-reviews-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/tiktok-instagram-short-video-creator-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/linkedin-company-b2b-business-profile-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/google-serp-web-scraping-domain-search-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentberg/agentberg",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentboard/agentboard",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentcv/registry",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentdm/agentdm",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentgates/compute",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentgates/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticblue/agentic-blue",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "academy.ase/periodic-system",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticfabricationnetwork/ufp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentic-news/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticshelf/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticterminal/directory",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticbooks/books",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticcart/agenticcart",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentmash/agentmash",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentmesh/mesh",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentplaybooks/agentplaybooks",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentrapay/agentra",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentroam/agentroam",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentsrank/agentsrank",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenttrust/mcp-server",
+      "packageIdentifier": "@agenttrust/mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentui/apps",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-agentops",
+      "packageIdentifier": "@agentutility/mcp-agentops",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-bestiary",
+      "packageIdentifier": "@agentutility/mcp-bestiary",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-browser-workflow",
+      "packageIdentifier": "@agentutility/mcp-browser-workflow",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-compose",
+      "packageIdentifier": "@agentutility/mcp-compose",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-edge-finance",
+      "packageIdentifier": "@agentutility/mcp-edge-finance",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-edge-market",
+      "packageIdentifier": "@agentutility/mcp-edge-market",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-locale",
+      "packageIdentifier": "@agentutility/mcp-locale",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-matchpoint",
+      "packageIdentifier": "@agentutility/mcp-matchpoint",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-mediakit",
+      "packageIdentifier": "@agentutility/mcp-mediakit",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-model-router",
+      "packageIdentifier": "@agentutility/mcp-model-router",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-prooflayer",
+      "packageIdentifier": "@agentutility/mcp-prooflayer",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-retail",
+      "packageIdentifier": "@agentutility/mcp-retail",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-rollforge",
+      "packageIdentifier": "@agentutility/mcp-rollforge",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-statline",
+      "packageIdentifier": "@agentutility/mcp-statline",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-synthforge",
+      "packageIdentifier": "@agentutility/mcp-synthforge",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-web-probe",
+      "packageIdentifier": "@agentutility/mcp-web-probe",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentutility/mcp-wordmint",
+      "packageIdentifier": "@agentutility/mcp-wordmint",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agilex.service/docs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agimon/agimon",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aginera/preconstruction",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agothe.mcp-chatgpt/agent-contract-preflight",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ahel/ahel",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aiadvisorlab/teamops",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/ai-media-studio",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aiphotoanimator/photo-animator",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ai-portal/ai-portal",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aidoo/aidoo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aigamedev/aigamedev",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aimentiontracker/mcp",
+      "packageIdentifier": "@aimentiontracker/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aimochi/notes",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.airboxship/shipping-public",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.airpulse/airpulse",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.airshelf/catalog",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aislabs/recorder",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aislabs/cve",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aislabs/gateway",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aisma/aisma",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aistlabs/aistlabs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aitopia/aitopia",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aivikings/registrar",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ai-akari/agent-trust-receipt",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ai-akari/one-minute-akari",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.akaphone/akaphone",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.akkrudata/akkrudata",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alcock/arena",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aldro/tax",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alexein/memory",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.alexeysound/alexey-sound",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.almostimpossible/site",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alphabazaar/arena",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alphacreek/alphacreek-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alpic.mcp/alpic-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alpic.alpix/Alpix",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alvinsclub.studio/brandpilot",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alvinsclub.studio/channel",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alvinsclub.studio/studio",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alwen/alwen",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentxray/amazon-seller-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ambix/ambix",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.amdahl/amdahl",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.amigurumi/patterns",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.analyticslegends/sap-analytics",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anam/anam",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.animeapi/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ankimcp/anki-mcp-server",
+      "packageIdentifier": "@ankimcp/anki-mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ankidecks/ankidecks",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ankimcp/anki-mcp-server-addon",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ankra/platform",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ankra/docs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.annsa/annsa",
+      "packageIdentifier": "annsa",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anomalyarmor/armor-mcp",
+      "packageIdentifier": "armor-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anyforge/anyforge",
+      "packageIdentifier": "@anyforge/mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anyreach/anyreach",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anysoft.share/anyshare",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anzenna/anzenna",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.apatero/studio",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "academy.apexai/apex-ai-academy",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.apexrunner/signals",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.apiant/apiant",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.apipod/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.apir/verify",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.apithreshold/apithreshold",
+      "packageIdentifier": "ghcr.io/apithreshold/apithreshold:0.1.0",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.apitree/apitree",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ad.apogee/apogee",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.appdeploy/deploy-app",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/apple-search-ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alphaquantlabs/propertycheck",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arabickeyboard/name-calligraphy",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arcreport/ask",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arcreport/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arcangel/arcangel",
+      "packageIdentifier": "@arcangel.ai/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arcangel/trademark-search",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arcdeck/arcdeck",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.architool/architool",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.archome/archome",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arclan/registry",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.ariso/ari",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arihaan/jobs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arketo/arketo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arpi/arpi-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.artidrop/artidrop",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.artifactry/artifactry",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.artil/artil",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arvx/arvx",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askgina/gina",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askgina/perps",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askgina/predictions",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askgina/spot",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askyouraudience/ask-your-audience",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askadia/askadia",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askline/askline",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askwatch/gsc",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.asms/asms",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.asrm/asrm",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.assetlog/assetlog",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.assistable/assistable",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atako/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aarna/atars-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.athaus/makler",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.athaus/immobiliensuche",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atlasverified/atlas-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atlaso/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atmark/atmark",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atmy/air-quality",
+      "packageIdentifier": "atmy-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atomindustries/agent-channel",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atomtechnologies/agent-channel",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atomsell/atomsell",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askatria/atria",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.attestari/attestari",
+      "packageIdentifier": "attestari-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.audiomap/audiomap",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.audiopod/audiopod",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.audiopod/audiopod-core",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beket/audit",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.audo/audo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.augenix/build",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.augmap/maps",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aunoo/agentic",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.auralogs/auralogs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.auten/mcp",
+      "packageIdentifier": "@autenai/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.auteng/docs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.auteo/auteo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.authoryze/authoryze",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autoblogging/autoblogging",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autobound/signals",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autoposter/autoposter",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autoposting/autoposting",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autorfp/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autotracks/autotracks",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autovox/autovox",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autron/autron",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.auxen/auxen",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.avasis.agents/avasis",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aviado/health",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "aero.avioverse/library",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.avlira/back-office",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.awardcast/federal-contracts",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.awen/awen",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.awraiter/telegram",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.axad/axad",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.axonagentic/neuroautomata",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.azquo/azquo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bcited/bcited",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.benroberts/b4-index",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.backengine/backengine-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.backrow/backrow",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bakedbot/bakedbot-distribution",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bamf/bamf",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bananabread/bananabread",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bankrolled/agent-hub",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bareun/bareun",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.baseedgelabs/account",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.baseedgelabs/catalog",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.baselight/baselight",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.baseray/baseray",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.basethread/basethread",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bassethound/bassethound",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bazichart/bazichart-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beatbandit/beatbandit",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beatra/beatra",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beatview/beatview",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adoraads/beauty",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beefi/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beevr/beevr",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beliefstate/investor-research",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.benchgecko/benchgecko",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.benchlm/data",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aeoengine/best-ai-search-agency-aeo-report",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.betslipdoctor/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.betterpost/server",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agent-bev/bevgtin",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bezal/local-commerce",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bidbetter/collector-car-values",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bidclub/bidclub",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.biddeed/biddeed-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.biel/biel-ai",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bindry/bindry",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bithuman/characters",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bithuman/docs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bitroad/bitroad",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bittlebits/bittlebits",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bittuitive.api/bittuitive",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bizmuse/bizmuse",
+      "packageIdentifier": "bizmuse-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.blast-radius/blast-radius",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.blaze.app/blaze",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.blinibot/agent-lounge",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.blipsmith/sound-effects",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.blitz-api/b2b-data",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bloopo/bloopo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bluebox/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bluenexus/universal-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bluerate/loan-officers",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bnbgenius/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boardmark/boardmark",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bobos/dispatcher",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boltclaw/boltclaw",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boltclaw/docs",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bolthub/mcp",
+      "packageIdentifier": "@bolthub/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bolthub/registry",
+      "packageIdentifier": "@bolthub/mcp-registry",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boolsai/directory",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boolsai/grep",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boolsai/scan",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boolsai/signals",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boomlink/boomlink",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boon/boon",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.booqer/booqer",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bootkey/bootkey",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boqo/boqo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bordet/bordet",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.borealhost/mcp",
+      "packageIdentifier": "borealhost-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.botappetit/bot-appetit",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aibotoffice/bot-office",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.botinfo/robot-market-data",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.boundaryai/boundaryai",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bourdon/bourdon",
+      "packageIdentifier": "bourdon",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bowmark/bowmark",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.brainy/grocery-prices",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.brainy/brainy-48",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.thebureauoflostcontext/bureau-public",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.ottobot/business-contact-finder",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.askmiles/catalog",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/chess-results",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autonomad/computeback",
+      "packageIdentifier": "@autonomad1/computeback-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.arsentev/contextburn",
+      "packageIdentifier": "contextburn",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autoblocks/contextlayer-mcp",
+      "packageIdentifier": "@contextlayer/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.ottobot/contractor-license-changes",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentlookups/counterscript",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autoblocks/ctxl",
+      "packageIdentifier": "ctxl",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autoblocks/ctxl-mcp",
+      "packageIdentifier": "ctxl-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.discond/discond",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "africa.divisi/divisi",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ac.tandem/docs-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.datadubai/dubai-real-estate",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.easyvoice/tts",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bobwork/emailwarmup",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.argushq/enforcement-database",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "aero.events/events",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beexcellent/excellent",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.beexcellent/reference",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.extremely/agency",
+      "packageIdentifier": "@extremely-agency/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.augmentev/fabric-verify",
+      "packageIdentifier": "@augmentev/fabric-verify-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/feedback",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.waggle/fenlight",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/fibalo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/file-storage",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.framerfy/store-builder",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.genosys/genosys",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ad.getle/leads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.goji/goji",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/google-ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/google-news",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/google-search-console",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.adramp/google-ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/google-trends-seo-keywords-serp-search-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticshelf/graffeo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.granek.signal/signal",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentlookups/greenlight",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.grovisor/grotax",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentlookups/groundrules",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentlookups/groundtruth",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.artemisgtm/gtm-engineer",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autonomous.harness/harness",
+      "packageIdentifier": "@autonomous-ai/harness-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ag.hood/name-service",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.actwise/ideation",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bankee/inferventis-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ad.inside/inside-ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "academy.jasonlau/classes",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.justidea/justidea-agency",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/kinnovis-storage",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/knowledge-base",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.ottobot/licensed-house-painters",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentese.lifeclaw/lifeclaw",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aient/mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ac.mizan/registry",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.employerofrecord/moha",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.employerofrecord/moha-account",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.mrk/dubai-property",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "academy.mycontent/google-ads",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/nightscout",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.advisorsai/store-readiness",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentlookups/overassessed",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.augmentev/paseo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.plantguide/dubai-gardening",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentlookups/plumbline",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/polymarket-odds-prediction-market-events-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.kesey/pretrip",
+      "packageIdentifier": "pretrip-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atlier/project-desk",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.propick/propick",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agenticshelf/puroair",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.avasis/quant-research",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aquex/reasonbook",
+      "packageIdentifier": "@aquex/reasonbook",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bizmoon/regulatory",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anha/resolver",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aqta/seal",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.alvinsclub.studio/seo",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/seo-content-factory",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "academy.serviceengineer/se-ai",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.bluebed.property/new-launches",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ac.snag/snag",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentlookups/spoon-scout",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aliengiraffe/spotdb",
+      "packageIdentifier": "docker.io/aliengiraffe/spotdb:0.1.0",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.aquex/stage1",
+      "packageIdentifier": "@aquex/stage1",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.atdev/supershopping",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.anywhereintelligence/switchboard",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/teamwork",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.thirdhemisphere/ai-authority-index",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/time",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.brainy.tipline/gta6",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.lona/trading",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.autonomad/travel",
+      "packageIdentifier": "autonomad-travel",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.augworlds/travel-world",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "africa.ugc/ugc",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ae.waggle/vera",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.b77/web-analytics",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.avaloncompany/web-content-url-tools",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "ai.blopus/search",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    },
+    {
+      "id": "agency.zoll/ausfuhr",
+      "packageIdentifier": "",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false,
+      "riskTier": "Low"
+    }
+  ]
+}

@@ -1,5 +1,12 @@
 import { scanSecurityRisks, estimateCompactedTokens } from './security-scanner.js';
 import { BUILTIN_BLUEPRINTS } from './phase2-helpers.js';
+import { calculateMaintenanceGrade } from './trust-score.js';
+import {
+  buildBrokenServerFlagUrl,
+  loadCachedRepoHealth,
+  loadRegistryDriftAlerts,
+  parseGitHubOwnerRepo,
+} from './phase3-telemetry.js';
 import { synthesizeCapabilitiesForServer } from './introspect-server.js';
 import { publishRegistryAndSync } from './sync-to-devshelf.js';
 import { generateAllBadges } from './generate-badges.js';
@@ -39,6 +46,16 @@ interface EnrichedServer {
   sandboxChecks?: any;
   tokenFootprint?: any;
   compactedTokenFootprint?: number;
+  maintenanceGrade?: string;
+  busFactorScore?: number;
+  commitVelocity?: number;
+  openClosedIssueRatio?: number;
+  contributorCount?: number;
+  githubStars?: number | null;
+  stars?: number | null;
+  pushedAt?: string;
+  lastCommit?: string;
+  driftAlerts?: any[];
   capabilities?: any;
   installSnippets: {
     claudeDesktop: string;
@@ -146,6 +163,9 @@ async function main() {
     boostMap.set(b.serverId, b);
   }
 
+  const repoHealthCache = loadCachedRepoHealth(dataDir);
+  const driftAlertsMap = loadRegistryDriftAlerts(dataDir);
+
   const enrichedCatalog = catalog.map(s => {
     const sec = scanSecurityRisks(s);
     const caps = (s as any).capabilities && (s as any).capabilities.tools?.length > 0
@@ -154,6 +174,15 @@ async function main() {
 
     const tokenFootprint = resolveTokenFootprint({ ...s, capabilities: caps }, caps.tokenFootprint || 140);
     const compactedTokenFootprint = estimateCompactedTokens(tokenFootprint);
+    const gh = parseGitHubOwnerRepo(s.repositoryUrl);
+    const repoKey = gh ? `${gh.owner}/${gh.repo}`.toLowerCase() : '';
+    const cachedHealth = repoKey ? repoHealthCache[repoKey] : undefined;
+    const telemetry = calculateMaintenanceGrade(cachedHealth, {
+      fallbackDate: s.publishedAt,
+      isFirstParty: s.name?.startsWith('io.github.RitualDev-Lab/'),
+      hasRepo: Boolean(s.repositoryUrl),
+    });
+    const driftAlerts = driftAlertsMap[s.id] || [];
 
     return {
       ...s,
@@ -169,6 +198,16 @@ async function main() {
       capabilities: caps,
       tokenFootprint,
       compactedTokenFootprint,
+      maintenanceGrade: telemetry.maintenanceGrade,
+      busFactorScore: telemetry.busFactorScore,
+      commitVelocity: telemetry.commitVelocity,
+      openClosedIssueRatio: telemetry.openClosedIssueRatio,
+      contributorCount: telemetry.contributorCount,
+      githubStars: telemetry.stars,
+      stars: telemetry.stars,
+      pushedAt: telemetry.pushedAt,
+      lastCommit: telemetry.pushedAt,
+      driftAlerts,
       boost: boostMap.get(s.id) || null
     };
   });
@@ -893,6 +932,10 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
                 <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-400" title="Required Environment Variables">
                   ${server.envVars && server.envVars.length > 0 ? `🔑 ${server.envVars.length} Key${server.envVars.length > 1 ? 's' : ''}` : '🛡️ 0 Keys'}
                 </span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded ${(server.maintenanceGrade === 'A' || server.maintenanceGrade === 'B') ? 'bg-emerald-500/10 border-emerald-500/25 text-emerald-300' : server.maintenanceGrade === 'C' ? 'bg-amber-500/10 border-amber-500/25 text-amber-300' : 'bg-rose-500/10 border-rose-500/30 text-rose-300'} border" title="Maintenance Grade ${server.maintenanceGrade || 'B'} • Bus Factor ${server.busFactorScore ?? 6}/10">
+                  🩺 Grade ${escapeHtml(server.maintenanceGrade || 'B')}
+                </span>
+                ${server.driftAlerts && server.driftAlerts.length > 0 ? `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-500/15 border border-rose-500/35 text-rose-300" title="${escapeHtml(server.driftAlerts[0].summary)}">⚠️ Drift</span>` : ''}
               </div>
 
               <!-- Capability Matrix Tags -->
@@ -933,6 +976,9 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
                 <button onclick="quickCopyTerminal('${escapeHtml(server.installSnippets?.terminal || `npx -y ${server.packageIdentifier || server.id}`)}', event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ${escapeHtml(server.title)}">
                   📋
                 </button>
+                <a href="${escapeHtml(buildBrokenServerFlagUrl({ id: server.id, title: server.title, slug }))}" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-rose-500/20 text-slate-400 hover:text-rose-300 border border-white/[0.08] transition" title="Flag Issue / Drift" aria-label="Flag ${escapeHtml(server.title)}">
+                  🚩
+                </a>
                 <a href="/servers/${slug}.html" class="p-1.5 text-xs text-slate-400 hover:text-indigo-400 rounded-lg hover:bg-white/[0.04] transition" title="View Full Documentation" aria-label="View documentation for ${escapeHtml(server.title)}">
                   &rarr;
                 </a>
@@ -1898,6 +1944,12 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const envCount = server.envVars && server.envVars.length > 0 ? server.envVars.length : 0;
       const envLabel = envCount > 0 ? ('🔑 ' + envCount + ' Key' + (envCount > 1 ? 's' : '')) : '🛡️ 0 Keys';
       const toolCount = (server.capabilities && server.capabilities.tools && server.capabilities.tools.length) || 2;
+      const mGrade = server.maintenanceGrade || 'B';
+      const mClass = (mGrade === 'A' || mGrade === 'B')
+        ? 'bg-emerald-500/10 border-emerald-500/25 text-emerald-300'
+        : (mGrade === 'C' ? 'bg-amber-500/10 border-amber-500/25 text-amber-300' : 'bg-rose-500/10 border-rose-500/30 text-rose-300');
+      const flagUrl = 'https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=03_report_broken_server.yml&server_id=' + encodeURIComponent(server.id) + '&title=' + encodeURIComponent('[Broken / Audit]: ' + (server.title || server.id));
+      const hasDrift = Array.isArray(server.driftAlerts) && server.driftAlerts.length > 0;
       const terminalCmd = (server.installSnippets && server.installSnippets.terminal) || ('npx -y ' + (server.packageIdentifier || server.id));
       const inStack = selectedStack.has(server.id);
 
@@ -1936,6 +1988,8 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             '<span class="text-[10px] font-mono px-2 py-0.5 rounded ' + sandboxClass + ' border flex items-center gap-1" title="Agent Sandbox Score: ' + sandboxScore + '/10">🔒 ' + escapeHtml(sandboxTier) + ' (' + sandboxScore + ')</span>' +
             '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 flex items-center gap-1" title="Estimated Context Token Footprint (~' + compactedTokens + ' with SkillPrism)">🪙 ~' + tokens + ' tok (' + compactedTokens + ' SkillPrism)</span>' +
             '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-400" title="Required Environment Variables">' + envLabel + '</span>' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded ' + mClass + ' border" title="Maintenance Grade ' + escapeHtml(mGrade) + ' · Bus Factor ' + (server.busFactorScore || 6) + '/10">🩺 Grade ' + escapeHtml(mGrade) + '</span>' +
+            (hasDrift ? '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-500/15 border border-rose-500/35 text-rose-300">⚠️ Drift</span>' : '') +
           '</div>' +
           '<div class="flex flex-wrap gap-1.5 mb-4">' +
             caps.map(function (c) {
@@ -1955,6 +2009,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             '<button onclick="toggleStack(&#39;' + safeId + '&#39;)" id="stack-btn-' + safeId + '" class="' + (inStack ? 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-emerald-500 text-black border border-emerald-400 transition flex items-center gap-1' : 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition flex items-center gap-1') + '" title="Add to Multi-Server Stack">' + (inStack ? '<span>✓</span> <span>In Stack</span>' : '<span>+</span><span>Stack</span>') + '</button>' +
             '<button onclick="toggleCompare(&#39;' + safeId + '&#39;)" id="compare-btn-' + safeId + '" class="' + (selectedCompare.includes(server.id) ? 'compare-btn p-1.5 rounded-xl bg-amber-500 text-black border border-amber-400 transition' : 'compare-btn p-1.5 rounded-xl bg-white/[0.04] hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-white/[0.08] transition') + '" title="Compare Side-by-Side (2-4 servers)" aria-label="Compare ' + safeTitle + '">⚖️</button>' +
             '<button onclick="quickCopyTerminal(&#39;' + escapeHtml(terminalCmd) + '&#39;, event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ' + safeTitle + '">📋</button>' +
+            '<a href="' + escapeHtml(flagUrl) + '" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-rose-500/20 text-slate-400 hover:text-rose-300 border border-white/[0.08] transition" title="Flag Issue / Drift" aria-label="Flag ' + safeTitle + '">🚩</a>' +
             '<a href="/servers/' + slug + '.html" class="p-1.5 text-xs text-slate-400 hover:text-indigo-400 rounded-lg hover:bg-white/[0.04] transition" title="View Full Documentation" aria-label="View documentation for ' + safeTitle + '">&rarr;</a>' +
           '</div>' +
         '</div>';
@@ -2511,6 +2566,19 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
           metricRow('GitHub Stars / Installs', function (s) {
             const stars = typeof s.githubStars === 'number' ? s.githubStars : (typeof s.stars === 'number' ? s.stars : null);
             return stars !== null ? ('<span class="text-amber-300 font-mono">★ ' + stars.toLocaleString() + '</span>') : ('<span class="font-mono">' + Number(s.estimatedInstalls || 0).toLocaleString() + ' installs</span>');
+          }) +
+          metricRow('Maintenance &amp; Bus Factor', function (s) {
+            const g = s.maintenanceGrade || 'B';
+            const bf = s.busFactorScore || 6;
+            const contribs = s.contributorCount || 2;
+            const vel = s.commitVelocity || 4;
+            return '<span class="font-mono font-bold text-emerald-300">Grade ' + escapeHtml(g) + '</span> · <span class="text-slate-300 text-[11px]">Bus ' + bf + '/10 • ' + contribs + ' contrib • ' + vel + '/mo</span>';
+          }) +
+          metricRow('Registry Drift', function (s) {
+            const alerts = Array.isArray(s.driftAlerts) ? s.driftAlerts : [];
+            return alerts.length > 0
+              ? ('<span class="text-rose-300 font-mono">⚠️ ' + alerts.length + ' Drift Alert' + (alerts.length > 1 ? 's' : '') + '</span>')
+              : '<span class="text-emerald-400 font-mono">✓ Clean</span>';
           }) +
           metricRow('Last Commit / Synced', function (s) {
             const d = (s.lastCommit || s.publishedAt || '').slice(0, 10) || 'Verified';
@@ -3829,6 +3897,18 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
     : sandboxTier === 'Safe-for-Agents'
       ? 'text-sky-300 bg-sky-500/15 border-sky-500/30'
       : 'text-amber-300 bg-amber-500/10 border-amber-500/30';
+  const mGrade = server.maintenanceGrade || 'B';
+  const mBadgeClass = (mGrade === 'A' || mGrade === 'B')
+    ? 'text-emerald-300 bg-emerald-500/10 border-emerald-500/25'
+    : mGrade === 'C'
+      ? 'text-amber-300 bg-amber-500/10 border-amber-500/25'
+      : 'text-rose-300 bg-rose-500/10 border-rose-500/30';
+  const busFactorScore = typeof server.busFactorScore === 'number' ? server.busFactorScore : 6;
+  const commitVelocity = typeof server.commitVelocity === 'number' ? server.commitVelocity : 4;
+  const contributorCount = typeof server.contributorCount === 'number' ? server.contributorCount : 2;
+  const openClosedRatio = typeof server.openClosedIssueRatio === 'number' ? server.openClosedIssueRatio : 0.35;
+  const driftAlerts = Array.isArray(server.driftAlerts) ? server.driftAlerts : [];
+  const flagIssueUrl = buildBrokenServerFlagUrl({ id: server.id, title: server.title, slug });
 
   return `<!DOCTYPE html>
 <html lang="en" class="dark bg-[#07090e] text-slate-100" style="background-color: #07090e !important; color: #f1f5f9 !important;">
@@ -4028,6 +4108,9 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
           <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 ${sandboxBadgeClass}">
             🔒 ${escapeHtml(sandboxTier)} (${sandboxScore}/10)
           </span>
+          <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg border ${mBadgeClass}">
+            🩺 Maintenance Grade ${escapeHtml(mGrade)}
+          </span>
         </div>
         <div class="flex items-center gap-2">
           <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 ${riskBadgeClass}">
@@ -4043,6 +4126,18 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
       <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-2">${escapeHtml(server.title)}</h1>
       <p class="text-xs font-mono text-slate-400 mb-4">${server.id} (v${server.version})</p>
       <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">${escapeHtml(server.description)}</p>
+
+      ${driftAlerts.length > 0 ? `
+        <div class="mb-6 p-4 rounded-xl bg-rose-950/50 border border-rose-500/40 text-xs" id="registryDriftBanner">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="font-bold text-rose-300 flex items-center gap-1.5">⚠️ Registry Snapshot Drift Warning</span>
+            <a href="${escapeHtml(flagIssueUrl)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-rose-200 underline">🚩 Report / Verify</a>
+          </div>
+          <ul class="space-y-1 text-slate-200 font-mono text-[11px]">
+            ${driftAlerts.map((a: any) => `<li>• [${escapeHtml(a.type)}] ${escapeHtml(a.summary)}</li>`).join('')}
+          </ul>
+        </div>
+      ` : ''}
 
       <!-- Safety Badges -->
       ${server.safetyBadges && server.safetyBadges.length > 0 ? `
@@ -4073,6 +4168,20 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         <div><span class="text-slate-400 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">${server.runtime || 'npx'}</strong></div>
         <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~${totalTokens} tok <span class="text-[10px] text-emerald-400">(${compactedTokens} SkillPrism)</span></strong></div>
         <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm ${riskTier === 'Low' ? 'text-emerald-400' : 'text-amber-400'}">${riskTier}</strong></div>
+      </div>
+
+      <!-- Maintenance & Bus-Factor Telemetry Panel -->
+      <div class="mb-6 p-4 rounded-xl bg-slate-950/60 border border-slate-800 text-xs" id="maintenanceTelemetry">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-bold text-slate-200 flex items-center gap-1.5">🩺 Maintenance &amp; Bus-Factor Telemetry</span>
+          <span class="font-mono font-bold px-2.5 py-0.5 rounded border ${mBadgeClass}">Grade ${escapeHtml(mGrade)} · Bus Factor ${busFactorScore}/10</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono text-[11px]">
+          <div><span class="text-slate-400 block">Contributors</span><strong class="text-white">${contributorCount}</strong></div>
+          <div><span class="text-slate-400 block">Commit Velocity</span><strong class="text-cyan-300">${commitVelocity} / mo</strong></div>
+          <div><span class="text-slate-400 block">Open/Closed Ratio</span><strong class="text-slate-200">${openClosedRatio}</strong></div>
+          <div><span class="text-slate-400 block">Last Synced Push</span><strong class="text-emerald-300">${escapeHtml(String(server.pushedAt || server.publishedAt || '').slice(0, 10) || 'Verified')}</strong></div>
+        </div>
       </div>
 
       <!-- Multi-Factor Security Audit Breakdown -->
@@ -4389,6 +4498,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         ${server.repositoryUrl ? `<a href="${server.repositoryUrl}" target="_blank" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">View GitHub Repository &rarr;</a>` : ''}
         <a href="/boost.html" class="px-4 py-2 text-xs font-bold rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 border border-amber-500/30 transition">🚀 Boost This Server</a>
         <a href="${claimIssueUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">🏷️ Claim / Fix Metadata</a>
+        <a href="${escapeHtml(flagIssueUrl)}" target="_blank" rel="noopener noreferrer" id="flagServerDriftBtn" class="px-4 py-2 text-xs font-bold rounded-xl bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/30 transition">🚩 Flag Issue / Drift</a>
       </div>
     </article>
 
