@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="180" viewBox="0 0 560 180" fill="none" role="img" aria-label="Zero-Cost Indie AI Stack — Zero-leak secret defense, SkillPrism token compaction, and relational mo">
+  <defs>
+    <linearGradient id="sc-bg" x1="0" y1="0" x2="560" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="sc-border" x1="0" y1="0" x2="560" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="180" rx="16" fill="url(#sc-bg)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="178.5" rx="15.25" stroke="url(#sc-border)" stroke-width="1.5"/>
+  <rect x="22" y="18" width="132" height="22" rx="11" fill="rgba(15, 23, 42, 0.9)" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="88" y="32.5" text-anchor="middle" fill="#10b981" font-size="10.5" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">⚡ MCPShelf Stack</text>
+  <text x="538" y="32.5" text-anchor="end" fill="#64748b" font-size="10" font-family="ui-monospace,monospace">mcp.ritualdev.in/badges.html</text>
+  <text x="22" y="59" fill="#f8fafc" font-size="16" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Zero-Cost Indie AI Stack</text>
+  <text x="22" y="74" fill="#94a3b8" font-size="11" font-family="ui-monospace,monospace">Zero-leak secret defense, SkillPrism token compaction, and relational mo</text>
+  
+  <rect x="22" y="82" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
+  <circle cx="35" cy="96.5" r="3.5" fill="#10b981"/>
+  <text x="46" y="100.5" fill="#e2e8f0" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">agentshield</text>
+  <rect x="284" y="82" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
+  <circle cx="297" cy="96.5" r="3.5" fill="#10b981"/>
+  <text x="308" y="100.5" fill="#e2e8f0" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">skillprism</text>
+  <rect x="22" y="120" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
+  <circle cx="35" cy="134.5" r="3.5" fill="#10b981"/>
+  <text x="46" y="138.5" fill="#e2e8f0" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">mockforge</text>
+  
+</svg>

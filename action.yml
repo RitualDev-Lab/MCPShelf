@@ -1,0 +1,55 @@
+name: 'MCPShelf Auto-Sync'
+description: 'Validate .mcpshelf.yml and automatically sync your MCP server release & metadata with RitualDev-Lab/MCPShelf'
+author: 'RitualDev Lab'
+branding:
+  icon: 'layers'
+  color: 'green'
+inputs:
+  manifest_path:
+    description: 'Path to .mcpshelf.yml manifest file in your repository'
+    required: false
+    default: '.mcpshelf.yml'
+  github_token:
+    description: 'Optional GitHub PAT with repo write scope to open a direct sync PR on RitualDev-Lab/MCPShelf'
+    required: false
+    default: ''
+  submission_endpoint:
+    description: 'MCPShelf submission API endpoint fallback'
+    required: false
+    default: 'https://mcp.ritualdev.in/api/v1/mcpshelf/submit'
+  dry_run:
+    description: 'Validate and generate normalized drop-in JSON without remote network calls'
+    required: false
+    default: 'false'
+outputs:
+  server_id:
+    description: 'Normalized MCP server identifier'
+    value: ${{ steps.sync.outputs.server_id }}
+  valid:
+    description: 'Validation status (true/false)'
+    value: ${{ steps.sync.outputs.valid }}
+  sync_mode:
+    description: 'Sync path used (pr, api, issue_fallback, or dry_run)'
+    value: ${{ steps.sync.outputs.sync_mode }}
+  pr_url:
+    description: 'Created upstream PR URL when sync_mode=pr'
+    value: ${{ steps.sync.outputs.pr_url }}
+  issue_url:
+    description: 'Prefilled MCPShelf submission URL'
+    value: ${{ steps.sync.outputs.issue_url }}
+runs:
+  using: 'composite'
+  steps:
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - id: sync
+      name: Validate & Sync .mcpshelf.yml
+      shell: bash
+      env:
+        INPUT_MANIFEST_PATH: ${{ inputs.manifest_path }}
+        INPUT_GITHUB_TOKEN: ${{ inputs.github_token }}
+        INPUT_SUBMISSION_ENDPOINT: ${{ inputs.submission_endpoint }}
+        INPUT_DRY_RUN: ${{ inputs.dry_run }}
+      run: node "${{ github.action_path }}/scripts/action-entry.mjs"

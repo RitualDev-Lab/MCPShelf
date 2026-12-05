@@ -18,6 +18,7 @@ import catalogJson from '../data/catalog.json' with { type: 'json' };
 import devshelfToolsJson from '../data/devshelf-tools.json' with { type: 'json' };
 import sponsorsJson from '../data/sponsors.json' with { type: 'json' };
 import { calculateTrustScore } from '../scripts/trust-score.js';
+import { renderStackCardSvg } from '../scripts/stack-card.js';
 
 export interface WorkerKVNamespace {
   get(key: string, type?: 'text'): Promise<string | null>;
@@ -746,11 +747,60 @@ export function createWorkerHandler() {
               analyticsEvent: 'POST /api/v1/analytics/event',
               analyticsSummary: 'GET /api/v1/analytics/summary',
               submit: 'POST /api/v1/submit',
+              stackCardSvg: 'GET /api/v1/stack-card.svg?title=...&items=...',
             },
           },
           200,
           rlHeaders,
         );
+      }
+
+      // 1b. Dynamic Embeddable GitHub Stack Card SVG (GET /api/v1/stack-card.svg?title=...&items=...)
+      if (pathname === '/api/v1/stack-card.svg' && request.method === 'GET') {
+        const platformParam = (url.searchParams.get('platform') || 'mcpshelf').toLowerCase().trim();
+        const brand = platformParam === 'devshelf' ? 'devshelf' : 'mcpshelf';
+        const titleParam = (url.searchParams.get('title') || '').trim().slice(0, 60);
+        const subtitleParam = (url.searchParams.get('subtitle') || '').trim().slice(0, 80);
+        const itemsRaw = url.searchParams.get('items') || '';
+        const rawTokens = itemsRaw
+          .split(',')
+          .map((s) => s.trim())
+          .filter(Boolean)
+          .slice(0, 12);
+        const resolvedItems = rawTokens.map((entry) => {
+          const lower = entry.toLowerCase();
+          if (brand === 'devshelf') {
+            const matchedTool = devToolsCatalog.find(
+              (t) =>
+                String(t.id || '').toLowerCase() === lower ||
+                String(t.name || '').toLowerCase() === lower,
+            );
+            return matchedTool ? String(matchedTool.name) : entry.slice(0, 40);
+          }
+          const matchedServer = serversCatalog.find(
+            (s) =>
+              String(s.id || '').toLowerCase() === lower ||
+              String(s.name || '').toLowerCase() === lower ||
+              String(s.title || '').toLowerCase() === lower,
+          );
+          return matchedServer ? String(matchedServer.title || matchedServer.name || entry) : entry.slice(0, 40);
+        });
+        const svg = renderStackCardSvg({
+          title: titleParam || (brand === 'devshelf' ? 'My DevShelf Stack' : 'My AI Agent MCP Stack'),
+          items: resolvedItems,
+          subtitle: subtitleParam || undefined,
+          brand,
+        });
+        return new Response(svg, {
+          status: 200,
+          headers: {
+            'Content-Type': 'image/svg+xml; charset=utf-8',
+            'Cache-Control': 'public, max-age=3600',
+            'X-Content-Type-Options': 'nosniff',
+            'Access-Control-Allow-Origin': '*',
+            ...rlHeaders,
+          },
+        });
       }
 
       // 2. Query MCP Servers
@@ -1565,6 +1615,7 @@ export function createWorkerHandler() {
             'POST /api/v1/analytics/event',
             'GET /api/v1/analytics/summary',
             'GET /api/v1/analytics/outreach',
+            'GET /api/v1/stack-card.svg',
             'POST /api/v1/submit',
           ],
         },

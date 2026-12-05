@@ -3,6 +3,9 @@ import path from 'node:path';
 import { loadMergedCatalog } from './community-dropins.js';
 import { scanSecurityRisks, estimateCompactedTokens } from './security-scanner.js';
 import { synthesizeCapabilitiesForServer } from './introspect-server.js';
+import { CURATED_MCP_STACK_PRESETS, renderStackCardSvg } from './stack-card.js';
+
+export { CURATED_MCP_STACK_PRESETS, renderStackCardSvg };
 
 export function escapeXml(str: string): string {
   return String(str || '')
@@ -267,11 +270,13 @@ export function generateAllBadges(): { count: number; outDir: string } {
   const trustDir = path.join(badgesDir, 'trust');
   const tokensDir = path.join(badgesDir, 'tokens');
   const sandboxDir = path.join(badgesDir, 'sandbox');
+  const stacksDir = path.join(badgesDir, 'stacks');
 
   fs.mkdirSync(verifiedDir, { recursive: true });
   fs.mkdirSync(trustDir, { recursive: true });
   fs.mkdirSync(tokensDir, { recursive: true });
   fs.mkdirSync(sandboxDir, { recursive: true });
+  fs.mkdirSync(stacksDir, { recursive: true });
 
   // 1. Generic Badges
   fs.writeFileSync(path.join(badgesDir, 'verified.svg'), generateVerifiedBadgeSvg());
@@ -281,6 +286,28 @@ export function generateAllBadges(): { count: number; outDir: string } {
   fs.writeFileSync(path.join(badgesDir, 'mcp-ready.svg'), generateMcpReadyBadgeSvg());
 
   let count = 5;
+
+  // 1b. Curated Profile Stack Cards
+  for (const preset of CURATED_MCP_STACK_PRESETS) {
+    const svg = renderStackCardSvg({
+      title: preset.title,
+      items: preset.items,
+      subtitle: preset.subtitle,
+      brand: 'mcpshelf',
+    });
+    fs.writeFileSync(path.join(stacksDir, `${preset.slug}.svg`), svg);
+    count += 1;
+  }
+  fs.writeFileSync(
+    path.join(stacksDir, 'custom.svg'),
+    renderStackCardSvg({
+      title: 'Production AI Agent Stack',
+      items: ['agentshield', 'skillprism', 'dbshield', 'mockforge'],
+      subtitle: '4 trust-audited MCP servers • mcp.ritualdev.in',
+      brand: 'mcpshelf',
+    }),
+  );
+  count += 1;
 
   // 2. Per-Server Badges
   for (const server of catalog) {

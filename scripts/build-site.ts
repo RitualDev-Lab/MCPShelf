@@ -10,6 +10,7 @@ import {
 import { synthesizeCapabilitiesForServer } from './introspect-server.js';
 import { publishRegistryAndSync } from './sync-to-devshelf.js';
 import { generateAllBadges } from './generate-badges.js';
+import { CURATED_MCP_STACK_PRESETS } from './stack-card.js';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -254,6 +255,10 @@ async function main() {
 
   // Generate Embeddable SVG Badges
   generateAllBadges();
+
+  // Generate Badges & GitHub Profile Stack Cards Studio page
+  fs.writeFileSync(path.join(siteDir, 'badges.html'), generateBadgesHtml(enrichedCatalog));
+  console.log('  🏷️ Built site/badges.html with GitHub Profile Stack Cards & Action snippets');
 
   // Write Privacy-Safe Outbound Click & Install Telemetry Script
   writeMcpOutboundTrackerFile(siteDir);
@@ -537,6 +542,10 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         <a href="/digest.html" class="hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition">
           <span>📰</span>
           <span>Weekly Digest</span>
+        </a>
+        <a href="/badges.html" class="hidden md:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-white/[0.04] hover:bg-white/[0.08] text-emerald-300 border border-emerald-500/25 hover:text-white transition">
+          <span>🪪</span>
+          <span>Stack Cards</span>
         </a>
         <a href="/boost.html" class="inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/25 transition">
           <span>🚀</span>
@@ -1457,11 +1466,27 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       <div id="bundleDiagramContainer" class="hidden mb-4"></div>
 
       <!-- Config Code Box -->
-      <div class="relative mb-5">
+      <div class="relative mb-4">
         <pre id="bundleCode" class="bg-dark-950 border border-slate-800 rounded-2xl p-4 text-xs text-emerald-300 font-mono overflow-x-auto max-h-72"></pre>
         <button onclick="copyBundleSnippet()" id="bundleCopyBtn" class="absolute top-3 right-3 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
           Copy All
         </button>
+      </div>
+
+      <!-- Embeddable GitHub Profile Stack Card -->
+      <div class="mb-4 p-3.5 rounded-2xl bg-slate-900/90 border border-indigo-500/30 space-y-2.5">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <span class="text-xs font-bold text-indigo-300 flex items-center gap-1.5">
+            <span>🪪</span> Embeddable GitHub Profile Stack Card
+          </span>
+          <button type="button" onclick="copyBundleStackCardMarkdown()" class="px-3 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-bold transition">
+            📋 Copy Profile Card Markdown
+          </button>
+        </div>
+        <div class="overflow-x-auto rounded-xl bg-slate-950 p-2 border border-slate-800">
+          <img id="bundleStackCardImg" src="/api/v1/badges/stacks/custom.svg" alt="MCPShelf Stack Card Preview" class="max-w-full h-auto rounded-lg" />
+        </div>
+        <code id="bundleStackCardMd" class="block text-[10px] font-mono text-emerald-300 bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 overflow-x-auto select-all">[![AI Agent Stack](https://mcp.ritualdev.in/api/v1/badges/stacks/custom.svg)](https://mcp.ritualdev.in)</code>
       </div>
 
       <div class="flex flex-wrap items-center justify-between gap-3 text-xs pt-2 border-t border-slate-800">
@@ -2340,6 +2365,14 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
 
       const totalTokens = tools.reduce((sum, s) => sum + resolveClientTokenFootprint(s), 0);
       const compactedTokens = tools.length > 0 ? Math.max(20 * tools.length, Math.round(totalTokens * 0.35)) : 0;
+      const cardImgEl = document.getElementById('bundleStackCardImg');
+      const cardMdEl = document.getElementById('bundleStackCardMd');
+      const stackIdsCsv = tools.map(s => s.id).join(',');
+      const dynamicCardUrl = 'https://mcp.ritualdev.in/api/v1/stack-card.svg?title=' + encodeURIComponent(currentStackName || 'Custom Agent Stack') + (stackIdsCsv ? '&items=' + encodeURIComponent(stackIdsCsv) : '&items=agentshield,skillprism');
+      const localCardPreview = tools.length === 0 ? '/api/v1/badges/stacks/custom.svg' : dynamicCardUrl;
+      const shareTargetUrl = 'https://mcp.ritualdev.in/?stackName=' + encodeURIComponent(currentStackName || 'Custom Agent Stack') + (stackIdsCsv ? '&stack=' + encodeURIComponent(stackIdsCsv) : '');
+      if (cardImgEl) cardImgEl.src = localCardPreview;
+      if (cardMdEl) cardMdEl.textContent = '[![' + (currentStackName || 'AI Agent Stack') + '](' + dynamicCardUrl + ')](' + shareTargetUrl + ')';
       const tokenPct = ((totalTokens / 200000) * 100).toFixed(1);
       const tokenCountEl = document.getElementById('bundleTokenCount');
       const tokenPctEl = document.getElementById('bundleTokenPercent');
@@ -2455,6 +2488,14 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const url = window.location.origin + '/?' + params.toString();
       navigator.clipboard.writeText(url).then(() => {
         showToast('Copied shareable Blueprint URL to clipboard!');
+      });
+    }
+
+    function copyBundleStackCardMarkdown() {
+      const mdEl = document.getElementById('bundleStackCardMd');
+      if (!mdEl || !mdEl.textContent) return;
+      navigator.clipboard.writeText(mdEl.textContent).then(() => {
+        showToast('Copied GitHub Profile Stack Card Markdown! 🪪');
       });
     }
 
@@ -4804,6 +4845,148 @@ const isDirectRun = Boolean(
   process.argv[1] &&
   path.resolve(process.argv[1]).toLowerCase() === fileURLToPath(import.meta.url).toLowerCase()
 );
+
+function generateBadgesHtml(catalog: EnrichedServer[]): string {
+  const stackCardsHtml = CURATED_MCP_STACK_PRESETS.map((preset) => {
+    const imgUrl = `https://mcp.ritualdev.in/api/v1/badges/stacks/${preset.slug}.svg`;
+    const targetUrl = `https://mcp.ritualdev.in/?stackName=${encodeURIComponent(preset.title)}&stack=${encodeURIComponent(preset.items.join(','))}`;
+    const md = `[![${preset.title}](${imgUrl})](${targetUrl})`;
+    const inputId = `stack-md-${preset.slug}`;
+    return `
+      <div class="glass-card rounded-2xl p-5 border border-slate-800 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-white">${escapeHtml(preset.title)}</h3>
+            <p class="text-[11px] text-slate-400">${escapeHtml(preset.subtitle)}</p>
+          </div>
+          <button type="button" onclick="copyBadgeText('${inputId}', this)" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black text-xs font-bold transition shrink-0">
+            📋 Copy Markdown
+          </button>
+        </div>
+        <img src="/api/v1/badges/stacks/${preset.slug}.svg" alt="${escapeHtml(preset.title)}" class="w-full max-w-[560px] h-auto rounded-xl border border-slate-800" loading="lazy" />
+        <input id="${inputId}" type="text" readonly value="${escapeHtml(md)}" aria-label="${escapeHtml(preset.title)} Markdown" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-[11px] font-mono text-emerald-300 select-all" />
+      </div>`;
+  }).join('\n');
+
+  const actionYamlSnippet = `name: Sync to MCPShelf
+on:
+  release:
+    types: [published]
+jobs:
+  mcpshelf-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: RitualDev-Lab/MCPShelf@main
+        with:
+          manifest_path: .mcpshelf.yml`;
+
+  return `<!DOCTYPE html>
+<html lang="en" class="dark bg-[#07090e] text-slate-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCPShelf Badges &amp; Embeddable GitHub Profile Stack Cards</title>
+  <meta name="description" content="Embed dark glassmorphic MCPShelf trust badges, token footprint pills, and dynamic AI Agent Stack Cards in your GitHub Profile or repository README (${catalog.length}+ verified MCP servers).">
+  <link rel="canonical" href="https://mcp.ritualdev.in/badges.html">
+  <link rel="stylesheet" href="/css/tailwind.min.css">
+</head>
+<body class="bg-[#07090e] text-slate-100 min-h-screen flex flex-col">
+  <header class="border-b border-slate-800 bg-slate-900/70 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="/" class="flex items-center space-x-2 text-white font-extrabold text-lg hover:text-emerald-400 transition">
+        <span>⚡ MCPShelf</span>
+      </a>
+      <div class="flex items-center space-x-3 text-xs font-semibold">
+        <a href="/digest.html" class="text-slate-300 hover:text-white">Weekly Digest</a>
+        <a href="/submit.html" class="text-indigo-300 hover:text-white">+ Submit MCP</a>
+        <a href="/" class="px-3 py-1.5 rounded-lg bg-emerald-500 text-black font-bold">← Directory (${catalog.length})</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-10 flex-1 w-full space-y-12">
+    <section class="text-center max-w-3xl mx-auto space-y-3">
+      <div class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-950/70 border border-emerald-500/40 text-emerald-300">
+        🪪 Creator Growth Flywheel
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+        Embeddable GitHub Profile Stack Cards &amp; MCP Badges
+      </h1>
+      <p class="text-sm text-slate-400">
+        Showcase your verified MCP stack directly on GitHub profiles or automate listing updates with our reusable <code class="text-emerald-300">.mcpshelf.yml</code> GitHub Action.
+      </p>
+    </section>
+
+    <section class="glass-card rounded-3xl p-6 sm:p-8 border border-indigo-500/30 space-y-4">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <h2 class="text-lg font-bold text-white">🎨 Dynamic Custom Stack Card Builder</h2>
+        <button type="button" onclick="copyBadgeText('dynStackMd', this)" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition">
+          📋 Copy Dynamic Card Markdown
+        </button>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono">
+        <div>
+          <label for="dynStackTitle" class="block text-slate-400 mb-1">Stack Card Title</label>
+          <input id="dynStackTitle" type="text" value="My Production AI Agent Stack" oninput="updateDynamicCard()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white" />
+        </div>
+        <div>
+          <label for="dynStackItems" class="block text-slate-400 mb-1">Comma-Separated MCP Server IDs / Names</label>
+          <input id="dynStackItems" type="text" value="agentshield,skillprism,dbshield,mockforge" oninput="updateDynamicCard()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-white" />
+        </div>
+      </div>
+      <img id="dynStackImg" src="/api/v1/badges/stacks/custom.svg" alt="Dynamic MCPShelf Stack Card" class="max-w-full w-[560px] h-auto rounded-xl border border-slate-800" />
+      <input id="dynStackMd" type="text" readonly value="[![My Production AI Agent Stack](https://mcp.ritualdev.in/api/v1/stack-card.svg?title=My+Production+AI+Agent+Stack&amp;items=agentshield%2Cskillprism%2Cdbshield%2Cmockforge)](https://mcp.ritualdev.in)" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs font-mono text-emerald-300 select-all" />
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-xl font-bold text-white">📦 Curated Preset GitHub Profile Stack Cards</h2>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        ${stackCardsHtml}
+      </div>
+    </section>
+
+    <section class="glass-card rounded-3xl p-6 sm:p-8 border border-emerald-500/30 space-y-4">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <h2 class="text-lg font-bold text-white">🤖 Automated Sync via Reusable GitHub Action (<code class="text-emerald-300">.mcpshelf.yml</code>)</h2>
+        <button type="button" onclick="copyPre('actionYamlCode', this)" class="px-3.5 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black text-xs font-bold transition">
+          📋 Copy Workflow
+        </button>
+      </div>
+      <p class="text-xs text-slate-400">Add a <code class="text-slate-200">.mcpshelf.yml</code> file to your MCP server repository root and wire <code class="text-emerald-300">RitualDev-Lab/MCPShelf@main</code> to validate manifests and keep MCPShelf synced on every release.</p>
+      <pre id="actionYamlCode" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">${escapeHtml(actionYamlSnippet)}</pre>
+    </section>
+  </main>
+
+  <script>
+    function updateDynamicCard() {
+      var title = (document.getElementById('dynStackTitle').value || 'My AI Agent Stack').trim();
+      var items = (document.getElementById('dynStackItems').value || '').trim();
+      var url = 'https://mcp.ritualdev.in/api/v1/stack-card.svg?title=' + encodeURIComponent(title) + '&items=' + encodeURIComponent(items);
+      document.getElementById('dynStackMd').value = '[![' + title + '](' + url + ')](https://mcp.ritualdev.in/?stackName=' + encodeURIComponent(title) + '&stack=' + encodeURIComponent(items) + ')';
+    }
+    function copyBadgeText(id, btn) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.value).then(function() {
+        var orig = btn.textContent;
+        btn.textContent = '✓ Copied!';
+        setTimeout(function() { btn.textContent = orig; }, 1600);
+      });
+    }
+    function copyPre(id, btn) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.textContent).then(function() {
+        var orig = btn.textContent;
+        btn.textContent = '✓ Copied!';
+        setTimeout(function() { btn.textContent = orig; }, 1600);
+      });
+    }
+  </script>
+</body>
+</html>`;
+}
 
 if (isDirectRun) {
   main().catch(err => {
