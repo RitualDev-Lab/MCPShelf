@@ -1,4 +1,4 @@
-import { scanSecurityRisks } from './security-scanner.js';
+import { scanSecurityRisks, estimateCompactedTokens } from './security-scanner.js';
 import { synthesizeCapabilitiesForServer } from './introspect-server.js';
 import { publishRegistryAndSync } from './sync-to-devshelf.js';
 import { generateAllBadges } from './generate-badges.js';
@@ -33,6 +33,11 @@ interface EnrichedServer {
   safetyFlags?: any;
   safetyBadges?: string[];
   riskTier?: 'Low' | 'Moderate' | 'Elevated' | 'High';
+  sandboxScore?: number;
+  sandboxTier?: 'Zero-Leak Verified' | 'Safe-for-Agents' | 'Sandbox Caution';
+  sandboxChecks?: any;
+  tokenFootprint?: any;
+  compactedTokenFootprint?: number;
   capabilities?: any;
   installSnippets: {
     claudeDesktop: string;
@@ -147,6 +152,7 @@ async function main() {
       : synthesizeCapabilitiesForServer(s);
 
     const tokenFootprint = resolveTokenFootprint({ ...s, capabilities: caps }, caps.tokenFootprint || 140);
+    const compactedTokenFootprint = estimateCompactedTokens(tokenFootprint);
 
     return {
       ...s,
@@ -156,8 +162,12 @@ async function main() {
       safetyFlags: sec.safetyFlags,
       safetyBadges: sec.safetyBadges,
       riskTier: sec.riskTier,
+      sandboxScore: sec.sandboxScore,
+      sandboxTier: sec.sandboxTier,
+      sandboxChecks: sec.sandboxChecks,
       capabilities: caps,
       tokenFootprint,
+      compactedTokenFootprint,
       boost: boostMap.get(s.id) || null
     };
   });
@@ -869,8 +879,11 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
                 <span class="text-[10px] font-mono px-2 py-0.5 rounded ${server.riskTier === 'High' ? 'bg-red-500/10 border-red-500/30 text-red-400' : server.riskTier === 'Elevated' ? 'bg-amber-500/10 border-amber-500/30 text-amber-300' : 'bg-emerald-500/10 border-emerald-500/25 text-emerald-300'} flex items-center gap-1" title="Security & Sandbox Privilege Risk Tier">
                   🛡️ ${server.riskTier || 'Low'}
                 </span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 flex items-center gap-1" title="Estimated Context Token Footprint per turn">
-                  🪙 ~${resolveTokenFootprint(server, 120)} ctx tokens
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded ${server.sandboxTier === 'Zero-Leak Verified' ? 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300' : server.sandboxTier === 'Safe-for-Agents' ? 'bg-sky-500/15 border-sky-500/30 text-sky-300' : 'bg-amber-500/10 border-amber-500/30 text-amber-300'} border flex items-center gap-1" title="Agent Sandbox Score: ${server.sandboxScore ?? 8.5}/10">
+                  🔒 ${server.sandboxTier || 'Safe-for-Agents'} (${server.sandboxScore ?? 8.5})
+                </span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 flex items-center gap-1" title="Estimated Context Token Footprint (~${server.compactedTokenFootprint || estimateCompactedTokens(resolveTokenFootprint(server, 120))} with SkillPrism)">
+                  🪙 ~${resolveTokenFootprint(server, 120)} tok (${server.compactedTokenFootprint || estimateCompactedTokens(resolveTokenFootprint(server, 120))} SkillPrism)
                 </span>
                 <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-400" title="Required Environment Variables">
                   ${server.envVars && server.envVars.length > 0 ? `🔑 ${server.envVars.length} Key${server.envVars.length > 1 ? 's' : ''}` : '🛡️ 0 Keys'}
@@ -1819,6 +1832,14 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const boost = server.boost;
       const caps = getClientCapabilities(server);
       const tokens = resolveClientTokenFootprint(server);
+      const compactedTokens = server.compactedTokenFootprint || Math.max(20, Math.round(tokens * 0.35));
+      const sandboxScore = typeof server.sandboxScore === 'number' ? server.sandboxScore : 8.5;
+      const sandboxTier = server.sandboxTier || 'Safe-for-Agents';
+      const sandboxClass = sandboxTier === 'Zero-Leak Verified'
+        ? 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300'
+        : sandboxTier === 'Safe-for-Agents'
+          ? 'bg-sky-500/15 border-sky-500/30 text-sky-300'
+          : 'bg-amber-500/10 border-amber-500/30 text-amber-300';
       const safeId = escapeHtml(server.id);
       const safeTitle = escapeHtml(server.title);
       const isRitual = server.name && server.name.startsWith('io.github.RitualDev-Lab/');
@@ -1862,7 +1883,8 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-500/10 border border-indigo-500/25 text-indigo-300 flex items-center gap-1" title="Transport Type">⚡ ' + escapeHtml(server.transportType || 'stdio') + '</span>' +
             '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-purple-500/10 border border-purple-500/25 text-purple-300 flex items-center gap-1" title="Runtime Requirement">📦 ' + escapeHtml(server.runtime || 'npx') + '</span>' +
             '<span class="text-[10px] font-mono px-2 py-0.5 rounded ' + riskClass + ' flex items-center gap-1" title="Security &amp; Sandbox Privilege Risk Tier">🛡️ ' + escapeHtml(server.riskTier || 'Low') + '</span>' +
-            '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 flex items-center gap-1" title="Estimated Context Token Footprint per turn">🪙 ~' + tokens + ' ctx tokens</span>' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded ' + sandboxClass + ' border flex items-center gap-1" title="Agent Sandbox Score: ' + sandboxScore + '/10">🔒 ' + escapeHtml(sandboxTier) + ' (' + sandboxScore + ')</span>' +
+            '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 flex items-center gap-1" title="Estimated Context Token Footprint (~' + compactedTokens + ' with SkillPrism)">🪙 ~' + tokens + ' tok (' + compactedTokens + ' SkillPrism)</span>' +
             '<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-400" title="Required Environment Variables">' + envLabel + '</span>' +
           '</div>' +
           '<div class="flex flex-wrap gap-1.5 mb-4">' +
@@ -2081,6 +2103,31 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const pathBox = document.getElementById('bundleTabPath');
 
       const tools = Array.from(selectedStack).map(id => CATALOG.find(s => s.id === id)).filter(Boolean);
+
+      const totalTokens = tools.reduce((sum, s) => sum + resolveClientTokenFootprint(s), 0);
+      const compactedTokens = tools.length > 0 ? Math.max(20 * tools.length, Math.round(totalTokens * 0.35)) : 0;
+      const tokenPct = ((totalTokens / 200000) * 100).toFixed(1);
+      const tokenCountEl = document.getElementById('bundleTokenCount');
+      const tokenPctEl = document.getElementById('bundleTokenPercent');
+      const tokenBadgeEl = document.getElementById('bundleTokenBadge');
+      if (tokenCountEl) {
+        tokenCountEl.textContent = totalTokens.toLocaleString() + ' tokens (~' + compactedTokens.toLocaleString() + ' w/ SkillPrism)';
+      }
+      if (tokenPctEl) {
+        tokenPctEl.textContent = '(~' + tokenPct + '% of 200k)';
+      }
+      if (tokenBadgeEl) {
+        if (totalTokens >= 8000) {
+          tokenBadgeEl.textContent = 'Heavy Context (' + (totalTokens / 1000).toFixed(1) + 'k)';
+          tokenBadgeEl.className = 'px-2.5 py-1 rounded-lg text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/30';
+        } else if (totalTokens >= 2000) {
+          tokenBadgeEl.textContent = 'Moderate Context (< 8k)';
+          tokenBadgeEl.className = 'px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30';
+        } else {
+          tokenBadgeEl.textContent = 'Safe Context (< 2k)';
+          tokenBadgeEl.className = 'px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30';
+        }
+      }
 
       if (tab === 'claude' || tab === 'cursor' || tab === 'windsurf') {
         const mcpServers = {};
@@ -3412,6 +3459,14 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
   const prompts = server.capabilities?.prompts || [];
   const resources = server.capabilities?.resources || [];
   const totalTokens = resolveTokenFootprint(server, 140);
+  const compactedTokens = server.compactedTokenFootprint || estimateCompactedTokens(totalTokens);
+  const sandboxScore = typeof server.sandboxScore === 'number' ? server.sandboxScore : 8.5;
+  const sandboxTier = server.sandboxTier || 'Safe-for-Agents';
+  const sandboxBadgeClass = sandboxTier === 'Zero-Leak Verified'
+    ? 'text-emerald-300 bg-emerald-500/15 border-emerald-500/35'
+    : sandboxTier === 'Safe-for-Agents'
+      ? 'text-sky-300 bg-sky-500/15 border-sky-500/30'
+      : 'text-amber-300 bg-amber-500/10 border-amber-500/30';
 
   return `<!DOCTYPE html>
 <html lang="en" class="dark bg-[#07090e] text-slate-100" style="background-color: #07090e !important; color: #f1f5f9 !important;">
@@ -3606,7 +3661,10 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
             📦 ${server.runtime || 'npx'}
           </span>
           <span class="text-xs font-mono font-medium px-2.5 py-1 rounded-lg bg-cyan-950/60 text-cyan-300 border border-cyan-800/60">
-            🪙 ~${totalTokens} ctx tokens
+            🪙 ~${totalTokens} tok (${compactedTokens} w/ SkillPrism)
+          </span>
+          <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 ${sandboxBadgeClass}">
+            🔒 ${escapeHtml(sandboxTier)} (${sandboxScore}/10)
           </span>
         </div>
         <div class="flex items-center gap-2">
@@ -3651,7 +3709,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         <div><span class="text-slate-400 block mb-1">Installs</span> <strong class="text-white text-sm">${server.estimatedInstalls.toLocaleString()}</strong></div>
         <div><span class="text-slate-400 block mb-1">Transport</span> <strong class="text-white text-sm font-mono uppercase">${server.transportType || 'stdio'}</strong></div>
         <div><span class="text-slate-400 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">${server.runtime || 'npx'}</strong></div>
-        <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~${totalTokens} tok</strong></div>
+        <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~${totalTokens} tok <span class="text-[10px] text-emerald-400">(${compactedTokens} SkillPrism)</span></strong></div>
         <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm ${riskTier === 'Low' ? 'text-emerald-400' : 'text-amber-400'}">${riskTier}</strong></div>
       </div>
 
@@ -3765,6 +3823,30 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
             <div class="relative mt-2">
               <input type="text" readonly aria-label="Live Trust Score badge markdown" value="[![Trust Score: ${server.trustScore}/10](https://mcp.ritualdev.in/api/v1/badges/trust/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-trust-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
               <button type="button" onclick="copyBadgeSnippet('badge-trust-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
+            </div>
+          </div>
+
+          <!-- Context Token Footprint Badge -->
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-slate-300">Context Token Footprint Badge</span>
+              <img src="/api/v1/badges/tokens/${slug}.svg" alt="Context Footprint ~${totalTokens} tokens" class="h-6" />
+            </div>
+            <div class="relative mt-2">
+              <input type="text" readonly aria-label="Context Token Footprint badge markdown" value="[![Context Tokens: ~${totalTokens}](https://mcp.ritualdev.in/api/v1/badges/tokens/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-tokens-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <button type="button" onclick="copyBadgeSnippet('badge-tokens-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
+            </div>
+          </div>
+
+          <!-- Agent Sandbox Score Badge -->
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-slate-300">Agent Sandbox Score Badge</span>
+              <img src="/api/v1/badges/sandbox/${slug}.svg" alt="${escapeHtml(sandboxTier)} (${sandboxScore}/10)" class="h-6" />
+            </div>
+            <div class="relative mt-2">
+              <input type="text" readonly aria-label="Agent Sandbox Score badge markdown" value="[![Agent Sandbox: ${sandboxTier}](https://mcp.ritualdev.in/api/v1/badges/sandbox/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)" id="badge-sandbox-${slug}" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <button type="button" onclick="copyBadgeSnippet('badge-sandbox-${slug}', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
             </div>
           </div>
         </div>

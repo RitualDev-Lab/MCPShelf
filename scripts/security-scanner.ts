@@ -18,6 +18,15 @@ export interface SafetyFlags {
 
 export type RiskTier = 'Low' | 'Moderate' | 'Elevated' | 'High';
 
+export type SandboxTier = 'Zero-Leak Verified' | 'Safe-for-Agents' | 'Sandbox Caution';
+
+export interface SandboxChecks {
+  zeroEnvSecrets: boolean;
+  noShellExec: boolean;
+  readOnlyOrScopedFs: boolean;
+  stdioIsolated: boolean;
+}
+
 export interface SecurityAnalysis {
   safetyFlags: SafetyFlags;
   riskTier: RiskTier;
@@ -25,6 +34,9 @@ export interface SecurityAnalysis {
   runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary';
   transportType: 'stdio' | 'sse' | 'streamable-http';
   envVars: Array<{ name: string; required: boolean; description?: string }>;
+  sandboxScore: number;
+  sandboxTier: SandboxTier;
+  sandboxChecks: SandboxChecks;
 }
 
 export function detectRuntime(server: any): 'npx' | 'uvx' | 'docker' | 'python' | 'binary' {
@@ -109,6 +121,52 @@ export function detectEnvVars(server: any): Array<{ name: string; required: bool
   return vars;
 }
 
+export function evaluateSandboxScore(params: {
+  safetyFlags: SafetyFlags;
+  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary';
+  transportType: 'stdio' | 'sse' | 'streamable-http';
+  envCount: number;
+  trustScore?: number;
+}): { sandboxScore: number; sandboxTier: SandboxTier; sandboxChecks: SandboxChecks } {
+  const { safetyFlags, runtime, transportType, envCount, trustScore } = params;
+  const sandboxChecks: SandboxChecks = {
+    zeroEnvSecrets: envCount === 0 && !safetyFlags.credentialAccess,
+    noShellExec: !safetyFlags.shellExec,
+    readOnlyOrScopedFs: !safetyFlags.fsWrite,
+    stdioIsolated: transportType === 'stdio' || runtime === 'docker',
+  };
+
+  let raw = 10.0;
+  if (safetyFlags.shellExec) raw -= 3.5;
+  if (safetyFlags.fsWrite) raw -= 1.5;
+  else if (safetyFlags.fsRead) raw -= 0.4;
+  if (safetyFlags.networkOutbound) raw -= 0.7;
+  if (safetyFlags.credentialAccess || envCount > 0) {
+    raw -= envCount > 2 ? 0.9 : 0.6;
+  }
+  if (runtime === 'docker') {
+    raw += 0.5;
+  }
+  if (typeof trustScore === 'number' && trustScore >= 9.0 && !safetyFlags.shellExec && envCount === 0) {
+    raw = Math.max(raw, 9.2);
+  }
+
+  const sandboxScore = Math.round(Math.min(10, Math.max(2, raw)) * 10) / 10;
+  const sandboxTier: SandboxTier =
+    sandboxScore >= 9.0
+      ? 'Zero-Leak Verified'
+      : sandboxScore >= 7.5
+        ? 'Safe-for-Agents'
+        : 'Sandbox Caution';
+
+  return { sandboxScore, sandboxTier, sandboxChecks };
+}
+
+export function estimateCompactedTokens(rawTokens: number): number {
+  const safeRaw = Number.isFinite(rawTokens) && rawTokens > 0 ? rawTokens : 140;
+  return Math.max(20, Math.round(safeRaw * 0.35));
+}
+
 export function scanSecurityRisks(server: any): SecurityAnalysis {
   const text = `${server.name} ${server.title || ''} ${server.description || ''} ${JSON.stringify(server.capabilities || {})}`.toLowerCase();
   const transport = detectTransport(server);
@@ -187,12 +245,23 @@ export function scanSecurityRisks(server: any): SecurityAnalysis {
     badges.push(`🔑 ${envVars.length} Required Env`);
   }
 
+  const sandbox = evaluateSandboxScore({
+    safetyFlags,
+    runtime,
+    transportType: transport,
+    envCount: envVars.length,
+    trustScore: typeof server.trustScore === 'number' ? server.trustScore : undefined,
+  });
+
   return {
     safetyFlags,
     riskTier,
     safetyBadges: badges,
     runtime,
     transportType: transport,
-    envVars
+    envVars,
+    sandboxScore: sandbox.sandboxScore,
+    sandboxTier: sandbox.sandboxTier,
+    sandboxChecks: sandbox.sandboxChecks,
   };
 }

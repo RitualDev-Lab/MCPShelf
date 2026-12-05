@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { launchExplorer } from './explorer.js';
+import { installServer } from './lib/ide-installer.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -97,11 +98,19 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       console.log(`   Install: \x1b[33m${s.installSnippets.terminal}\x1b[0m\n`);
     }
   } else if (command === 'install') {
-    const id = args[1];
-    const clientArg = args.find(a => a.startsWith('--client='))?.split('=')[1] || 'claude';
+    const id = args.slice(1).find(a => !a.startsWith('--'));
+    const clientArg = args.find(a => a.startsWith('--client='))?.split('=')[1];
+    const dryRun = args.includes('--dry-run');
+    const applyWrite = args.includes('--write') || args.includes('--apply');
+    const workspace = args.includes('--workspace');
+    const jsonOutput = args.includes('--json');
+    const printOnly =
+      args.includes('--print') ||
+      args.includes('--snippet') ||
+      (Boolean(clientArg) && clientArg !== 'all' && clientArg !== 'auto' && !applyWrite && !dryRun && !jsonOutput);
 
     if (!id) {
-      console.log('Usage: mcpshelf install <serverId> [--client=claude|cursor|windsurf|zed|vscode|terminal]');
+      console.log('Usage: mcpshelf install <serverId> [--client=auto|all|claude|cursor|windsurf|zed|vscode|terminal] [--write] [--workspace] [--dry-run] [--print] [--json]');
       process.exit(1);
     }
 
@@ -111,45 +120,49 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       process.exit(1);
     }
 
-    console.log(`\n📦 Installation Configuration for \x1b[1m${s.title}\x1b[0m (${clientArg}):\n`);
-    if (clientArg === 'cursor') {
-      console.log('Paste this into your ~/.cursor/mcp.json:');
-      console.log(s.installSnippets.cursorMcp);
-    } else if (clientArg === 'windsurf') {
-      console.log('Paste this into your ~/.codeium/windsurf/mcp_config.json:');
-      console.log(s.installSnippets.windsurf);
-    } else if (clientArg === 'zed') {
-      const shortName = (s.name || s.id.split('/').pop() || 'mcp-server').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
-      const pkg = s.packageIdentifier || s.id;
-      console.log('Paste this into your ~/.config/zed/settings.json:');
-      console.log(JSON.stringify({
-        context_servers: {
-          [shortName]: {
-            command: {
-              env: {},
-              path: "npx",
-              args: ["-y", pkg]
-            }
-          }
-        }
-      }, null, 2));
-    } else if (clientArg === 'vscode' || clientArg === 'roo') {
-      const shortName = (s.name || s.id.split('/').pop() || 'mcp-server').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
-      const pkg = s.packageIdentifier || s.id;
-      console.log('Paste this into your VS Code / Roo Code mcpSettings.json:');
-      console.log(JSON.stringify({
-        mcpServers: {
-          [shortName]: {
-            command: "npx",
-            args: ["-y", pkg]
-          }
-        }
-      }, null, 2));
-    } else if (clientArg === 'terminal') {
-      console.log(s.installSnippets.terminal || `npx -y ${s.packageIdentifier || s.id}`);
+    if (clientArg === 'terminal') {
+      const cmd = s.installSnippets?.terminal || `npx -y ${s.packageIdentifier || s.id}`;
+      if (jsonOutput) {
+        console.log(JSON.stringify({ serverId: s.id, client: 'terminal', command: cmd }, null, 2));
+      } else {
+        console.log(cmd);
+      }
+    } else if (printOnly) {
+      const target = clientArg || 'claude';
+      console.log(`\n📦 Installation Configuration for \x1b[1m${s.title}\x1b[0m (${target}):\n`);
+      const snippetHints = {
+        cursor: 'Paste this into your ~/.cursor/mcp.json:',
+        windsurf: 'Paste this into your ~/.codeium/windsurf/mcp_config.json:',
+        zed: 'Paste this into your ~/.config/zed/settings.json:',
+        vscode: 'Paste this into your ~/.vscode/mcp.json:',
+        claude: 'Paste this into your claude_desktop_config.json:',
+      };
+      console.log(snippetHints[target] || snippetHints.claude);
+      const outcome = installServer(s, { client: target, dryRun: true, workspace });
+      console.log(JSON.stringify(outcome.results[0]?.config || {}, null, 2));
+      console.log(`\n💡 Tip: Run without --client or add --write to auto-inject directly into detected IDE configs.`);
     } else {
-      console.log('Paste this into your claude_desktop_config.json:');
-      console.log(s.installSnippets.claudeDesktop);
+      const outcome = installServer(s, {
+        client: clientArg || 'auto',
+        dryRun,
+        workspace,
+      });
+
+      if (jsonOutput) {
+        console.log(JSON.stringify(outcome, null, 2));
+      } else if (outcome.noClientsDetected) {
+        console.log(`\n⚠️  No local MCP IDE configs detected for "${s.title}".`);
+        console.log('Pass --client=claude|cursor|windsurf|zed|vscode|all or --print to output config snippets.');
+        console.log('\nClaude Desktop snippet:\n' + (s.installSnippets?.claudeDesktop || JSON.stringify(installServer(s, { client: 'claude', dryRun: true }).results[0]?.config, null, 2)));
+      } else {
+        console.log(`\n⚡ ${dryRun ? '[Dry Run] ' : ''}Installed \x1b[1m${s.title}\x1b[0m (${outcome.serverKey}):\n`);
+        for (const res of outcome.results) {
+          console.log(`  ✓ ${res.client.padEnd(9)} -> ${res.configPath}${res.backupPath ? ` (backup: ${path.basename(res.backupPath)})` : ''}`);
+        }
+        if (s.envVars && s.envVars.length > 0) {
+          console.log(`\n🔑 Required env placeholders injected: ${s.envVars.map(e => e.name).join(', ')}`);
+        }
+      }
     }
   } else if (command === 'audit') {
     const id = args[1];
