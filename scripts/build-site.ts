@@ -2915,7 +2915,13 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         toast.className = 'fixed bottom-5 right-5 z-50 bg-emerald-500 text-black px-4 py-2.5 rounded-2xl font-bold text-xs shadow-2xl flex items-center gap-2 transition-all duration-300 opacity-0 translate-y-4';
         document.body.appendChild(toast);
       }
-      toast.innerHTML = '<span>⚡</span> <span>' + msg + '</span>';
+      toast.textContent = '';
+      const iconSpan = document.createElement('span');
+      iconSpan.textContent = '⚡ ';
+      const msgSpan = document.createElement('span');
+      msgSpan.textContent = String(msg || '');
+      toast.appendChild(iconSpan);
+      toast.appendChild(msgSpan);
       toast.classList.remove('opacity-0', 'translate-y-4');
       setTimeout(() => {
         toast.classList.add('opacity-0', 'translate-y-4');
