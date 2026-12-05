@@ -37,6 +37,76 @@ describe('MCPShelf Unified Trust Score & Schema Gate Suite', () => {
     assert.ok(bare.score < 6.0, `Expected score < 6.0, got ${bare.score}`);
   });
 
+  it('keeps the five-factor breakdown exact when the repository URL is missing', () => {
+    const result = calculateTrustScore({
+      name: 'example/missing-repository',
+      title: 'Missing repository',
+      description: 'A sufficiently detailed description of an example MCP server used for testing.',
+      websiteUrl: 'https://example.com/docs',
+      packageIdentifier: '@example/server',
+      riskTier: 'Low',
+    });
+
+    assert.deepStrictEqual(result.breakdown, {
+      codeProvenance: 0.5,
+      packageVerification: 2.0,
+      permissionSandboxing: 2.0,
+      documentationCompliance: 1.5,
+      securityAudit: 1.0,
+    });
+    assert.strictEqual(result.score, 6.0);
+  });
+
+  it('keeps the five-factor breakdown exact when the package identifier is missing', () => {
+    const result = calculateTrustScore({
+      name: 'example/missing-package',
+      title: 'Missing package',
+      description: 'A sufficiently detailed description of an example MCP server used for testing.',
+      repositoryUrl: 'https://github.com/example/missing-package',
+      websiteUrl: 'https://example.com/docs',
+      riskTier: 'Low',
+    });
+
+    assert.deepStrictEqual(result.breakdown, {
+      codeProvenance: 2.5,
+      packageVerification: 0.5,
+      permissionSandboxing: 2.0,
+      documentationCompliance: 1.5,
+      securityAudit: 1.0,
+    });
+    assert.strictEqual(result.score, 6.7);
+  });
+
+  it('changes only the permission factor between Low and High risk tiers', () => {
+    const input = {
+      name: 'example/risk-tier',
+      title: 'Risk tier',
+      description: 'A sufficiently detailed description of an example MCP server used for testing.',
+      repositoryUrl: 'https://github.com/example/risk-tier',
+      packageIdentifier: '@example/server',
+    } as const;
+
+    const low = calculateTrustScore({ ...input, riskTier: 'Low' });
+    const high = calculateTrustScore({ ...input, riskTier: 'High' });
+
+    assert.deepStrictEqual(low.breakdown, {
+      codeProvenance: 2.5,
+      packageVerification: 2.0,
+      permissionSandboxing: 2.0,
+      documentationCompliance: 1.5,
+      securityAudit: 1.5,
+    });
+    assert.deepStrictEqual(high.breakdown, {
+      codeProvenance: 2.5,
+      packageVerification: 2.0,
+      permissionSandboxing: 0.8,
+      documentationCompliance: 1.5,
+      securityAudit: 1.5,
+    });
+    assert.strictEqual(low.score, 9.5);
+    assert.strictEqual(high.score, 8.3);
+  });
+
   it('validates repository server.json against official 2025-12-11 server.schema.json', () => {
     const serverJson = JSON.parse(
       fs.readFileSync(path.resolve(process.cwd(), 'server.json'), 'utf-8'),
