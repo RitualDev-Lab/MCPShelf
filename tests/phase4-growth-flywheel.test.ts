@@ -18,6 +18,11 @@ test('Phase 4: Reusable GitHub Action & .mcpshelf.yml parser/validator work clea
   const actionRaw = fs.readFileSync(actionYmlPath, 'utf8');
   assert.ok(actionRaw.includes('manifest_path'));
   assert.ok(actionRaw.includes('action-entry.mjs'));
+  assert.ok(actionRaw.includes('branding:'));
+  assert.ok(actionRaw.includes("icon: 'layers'"));
+  assert.ok(actionRaw.includes("color: 'green'"));
+  const readmeRaw = fs.readFileSync(path.resolve(process.cwd(), 'README.md'), 'utf8');
+  assert.ok(readmeRaw.includes('RitualDev-Lab/MCPShelf@v1'));
 
   const sampleYaml = `
 # MCPShelf Manifest
