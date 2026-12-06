@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:40:20.204Z",
+  "updatedAt": "2026-12-06T05:22:26.523Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -126,6 +126,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.7gems/public-records",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.a1lane/a1lane",
       "license": "MIT",
       "envKeys": [],
@@ -244,6 +250,12 @@
     },
     {
       "id": "ai.admux/admux",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.adneuron/ads",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2226,6 +2238,12 @@
     },
     {
       "id": "ai.botvox/botvox",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.bougietrip/deals",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

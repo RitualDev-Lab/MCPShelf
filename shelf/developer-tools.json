@@ -128,6 +128,38 @@
     }
   },
   {
+    "id": "ai.7gems/public-records",
+    "name": "ai.7gems/public-records",
+    "title": "7gems Property Records",
+    "description": "US property records by address, from county sources and licensed third-party providers.",
+    "version": "1.0.0",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-05T13:13:44.761761Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-records\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.7gems/public-records\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-records\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.7gems/public-records\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"public-records\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.7gems/public-records\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.7gems/public-records"
+    }
+  },
+  {
     "id": "ai.a1lane/a1lane",
     "name": "ai.a1lane/a1lane",
     "title": "A1 Lane",
@@ -574,6 +606,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"admux\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.admux/admux\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"admux\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.admux/admux\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.admux/admux"
+    }
+  },
+  {
+    "id": "ai.adneuron/ads",
+    "name": "ai.adneuron/ads",
+    "title": "Adneuron",
+    "description": "Run Google, Meta, Amazon, LinkedIn and TikTok Ads from your AI assistant. You approve every change.",
+    "version": "1.0.0",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-06T02:08:37.484408Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adneuron/ads\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adneuron/ads\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adneuron/ads\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.adneuron/ads"
     }
   },
   {
@@ -6353,13 +6417,13 @@
     "name": "ai.autonomad/travel",
     "title": "travel",
     "description": "Flights and hotels booked in one checkout; tours, events and dining to plan; group trips.",
-    "version": "1.6.8",
+    "version": "1.6.9",
     "category": "developer-tools",
     "author": "Community",
     "repositoryUrl": "https://github.com/autonomad-ai/autonomad",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-03T05:10:32.996498Z",
+    "publishedAt": "2026-12-05T06:54:35.088157Z",
     "trustScore": 8.8,
     "securityRating": "High",
     "trustBreakdown": {

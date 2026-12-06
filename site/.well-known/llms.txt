@@ -6,7 +6,7 @@
 - **Canonical URL**: https://mcp.ritualdev.in
 - **Repository**: https://github.com/RitualDev-Lab/MCPShelf
 - **Organization**: RitualDev Lab (https://ritualdev.in)
-- **Catalog Size**: 484+ verified production MCP servers
+- **Catalog Size**: 487+ verified production MCP servers
 - **Categories**: 8 curated categories
 - **Security Auditing**: 0.0 to 10.0 Trust Score with automated JSON schema validation and permission sandboxing
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
@@ -62,14 +62,14 @@ SQL proxies, query guardrails, mock DB generators, vector indexes, and cloud sto
 - [Azquo](https://mcp.ritualdev.in/servers/ai-azquo-azquo.html): Shared memory for AI agents: a hierarchical database where totals add up and writes are attributed. (Score: 3/10, Transport: stdio)
 - [BidBetter collector-car values](https://mcp.ritualdev.in/servers/ai-bidbetter-collector-car-values.html): Collector-car values from completed auction sales: median, 25th-75th band and sale count by model. (Score: 3/10, Transport: stdio)
 
-### 🛠️ Developer Tools (202 tools)
+### 🛠️ Developer Tools (204 tools)
 Directory search, discovery, synthetic fixtures, AST analysis, and build orchestrators.
 
 - [0miss: AI receptionist for missed calls](https://mcp.ritualdev.in/servers/ai-0miss-receptionist.html): AI receptionist that answers missed calls for local businesses: facts, pricing, loss estimate. (Score: 3/10, Transport: stdio)
 - [0si.ai Disclosures](https://mcp.ritualdev.in/servers/ai-0si-disclosures.html): Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction. (Score: 3/10, Transport: stdio)
 - [1Alexander AI Visibility Tracker](https://mcp.ritualdev.in/servers/ai-1alexander-ai-visibility-tracker.html): Track brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity & more. (Score: 6.5/10, Transport: stdio)
 - [1Court Directory](https://mcp.ritualdev.in/servers/ai-1court-state-court-directory.html): US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup. (Score: 3/10, Transport: stdio)
-- [A1 Lane](https://mcp.ritualdev.in/servers/ai-a1lane-a1lane.html): Draft, schedule and publish social posts and videos; delivery receipts, read-back where available. (Score: 6.5/10, Transport: stdio)
+- [7gems Property Records](https://mcp.ritualdev.in/servers/ai-7gems-public-records.html): US property records by address, from county sources and licensed third-party providers. (Score: 3/10, Transport: stdio)
 
 ### 💳 Billing & Monetization (11 tools)
 Paywalls, capability tokens, credit middleware, and Dodo/Stripe payment links for AI agents.
@@ -103,7 +103,7 @@ GitHub, Jira, Linear, Slack, and Google Workspace integrations for autonomous wo
 - [Ask Your Audience](https://mcp.ritualdev.in/servers/ai-askyouraudience-ask-your-audience.html): Test ideas, messages and ads with Human Digital Twins built from real people, in your AI assistant. (Score: 6.5/10, Transport: stdio)
 - [Autovox](https://mcp.ritualdev.in/servers/ai-autovox-autovox.html): Make podcast episodes, series and shows from your mail, notes, files and code. Sign in with OAuth. (Score: 3/10, Transport: stdio)
 
-### 🌐 Browser & Scraping (39 tools)
+### 🌐 Browser & Scraping (40 tools)
 Headless browsers, DOM interaction, search APIs, and live web scraping.
 
 - [1325.AI](https://mcp.ritualdev.in/servers/ai-1325-mcp.html): Verified directory of 47,000+ Black-owned U.S. businesses. Search, profiles, maps, rewards. (Score: 6/10, Transport: stdio)
@@ -113,4 +113,4 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [Adrio](https://mcp.ritualdev.in/servers/ai-adrio-adrio.html): Create Meta (Facebook and Instagram) ad creatives with AI and research competitor ads. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
-For full, unabridged schemas, install configs, and permission details for all 484 servers, query https://mcp.ritualdev.in/llms-full.txt
+For full, unabridged schemas, install configs, and permission details for all 487 servers, query https://mcp.ritualdev.in/llms-full.txt

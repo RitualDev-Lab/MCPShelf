@@ -992,6 +992,38 @@
     }
   },
   {
+    "id": "ai.bougietrip/deals",
+    "name": "ai.bougietrip/deals",
+    "title": "Bougie Trip Deals",
+    "description": "Search published Bougietrip offers, check possible perks, and open the official quote form.",
+    "version": "2.1.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-05T19:11:47.989941Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.bougietrip/deals"
+    }
+  },
+  {
     "id": "ae.waggle/fenlight",
     "name": "ae.waggle/fenlight",
     "title": "Fenlight",

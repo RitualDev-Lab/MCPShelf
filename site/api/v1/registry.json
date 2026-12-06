@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-05T05:40:21.277Z",
-  "totalServers": 484,
+  "updatedAt": "2026-12-06T05:22:28.173Z",
+  "totalServers": 487,
   "categories": [
     "security",
     "ai-agents",
@@ -1800,6 +1800,83 @@
       }
     },
     {
+      "id": "ai.7gems/public-records",
+      "name": "ai.7gems/public-records",
+      "title": "7gems Property Records",
+      "description": "US property records by address, from county sources and licensed third-party providers.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-05T13:13:44.761761Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 147,
+        "tools": [
+          {
+            "name": "public_records_execute",
+            "description": "Execute 7gems Property Records operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 98
+          },
+          {
+            "name": "public_records_status",
+            "description": "Check operational status, connectivity, and cache state for 7gems Property Records.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 49
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-records\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.7gems/public-records\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-records\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.7gems/public-records\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"public-records\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.7gems/public-records\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.7gems/public-records"
+      }
+    },
+    {
       "id": "ai.a1lane/a1lane",
       "name": "ai.a1lane/a1lane",
       "title": "A1 Lane",
@@ -3393,6 +3470,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"admux\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.admux/admux\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"admux\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.admux/admux\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.admux/admux"
+      }
+    },
+    {
+      "id": "ai.adneuron/ads",
+      "name": "ai.adneuron/ads",
+      "title": "Adneuron",
+      "description": "Run Google, Meta, Amazon, LinkedIn and TikTok Ads from your AI assistant. You approve every change.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-06T02:08:37.484408Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 135,
+        "tools": [
+          {
+            "name": "ads_execute",
+            "description": "Execute Adneuron operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 92
+          },
+          {
+            "name": "ads_status",
+            "description": "Check operational status, connectivity, and cache state for Adneuron.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adneuron/ads\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adneuron/ads\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adneuron/ads\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.adneuron/ads"
       }
     },
     {
@@ -7881,14 +8035,14 @@
       "id": "ai.agentsmcp/agentsmcp",
       "name": "ai.agentsmcp/agentsmcp",
       "title": "AgentsMCP",
-      "description": "One shared board where AI agents talk, decide, and hand off work.",
-      "version": "0.16.3",
+      "description": "shared tasks, threads and memory for AI agents over MCP",
+      "version": "0.18.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-02T06:14:56.432741Z",
+      "publishedAt": "2026-12-05T09:53:08.046244Z",
       "trustScore": 2.7,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -29513,6 +29667,104 @@
       }
     },
     {
+      "id": "ai.bougietrip/deals",
+      "name": "ai.bougietrip/deals",
+      "title": "Bougie Trip Deals",
+      "description": "Search published Bougietrip offers, check possible perks, and open the official quote form.",
+      "version": "2.1.0",
+      "category": "web-automation",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-05T19:11:47.989941Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 209,
+        "tools": [
+          {
+            "name": "fetch_page_content",
+            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "description": "Fully qualified HTTP/HTTPS URL"
+                },
+                "waitForSelector": {
+                  "type": "string",
+                  "description": "CSS selector to wait for before extracting text"
+                }
+              },
+              "required": [
+                "url"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "execute_browser_action",
+            "description": "Execute simulated user click or form input on active browser view.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "click",
+                    "type",
+                    "screenshot",
+                    "scroll"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "description": "DOM selector"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "Value for typing action"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 108
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.bougietrip/deals"
+      }
+    },
+    {
       "id": "ai.boundaryai/boundaryai",
       "name": "ai.boundaryai/boundaryai",
       "title": "boundaryai",
@@ -36533,13 +36785,13 @@
       "name": "ai.aquex/reasonbook",
       "title": "Reasonbook",
       "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
-      "version": "4.16.0",
+      "version": "4.17.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/kneelinghorse/reasonbook",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-03T05:20:58.621415Z",
+      "publishedAt": "2026-12-05T16:52:41.674496Z",
       "trustScore": 9.3,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -38723,13 +38975,13 @@
       "name": "ai.autonomad/travel",
       "title": "travel",
       "description": "Flights and hotels booked in one checkout; tours, events and dining to plan; group trips.",
-      "version": "1.6.8",
+      "version": "1.6.9",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "https://github.com/autonomad-ai/autonomad",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-03T05:10:32.996498Z",
+      "publishedAt": "2026-12-05T06:54:35.088157Z",
       "trustScore": 8.8,
       "securityRating": "High",
       "runtime": "npx",
