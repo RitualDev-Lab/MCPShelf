@@ -73,6 +73,24 @@
       "startedAt": "2026-11-10T00:00:00Z",
       "expiresAt": "2027-12-31T23:59:59Z",
       "verifiedStatus": "audit-passed"
+    },
+    {
+      "serverId": "io.github.RitualDev-Lab/skillprism",
+      "tier": "spotlight",
+      "badge": "Promoted Optimizer",
+      "customCallout": "Progressive JIT skill disclosure & 99% context compaction for AI coding agents",
+      "startedAt": "2026-12-06T00:00:00Z",
+      "expiresAt": "2027-12-31T23:59:59Z",
+      "verifiedStatus": "audit-passed"
+    },
+    {
+      "serverId": "io.github.RitualDev-Lab/fineprint",
+      "tier": "spotlight",
+      "badge": "Promoted Auditor",
+      "customCallout": "Air-gapped in-memory contract, NDA & lease risk scanner with zero data retention",
+      "startedAt": "2026-12-06T00:00:00Z",
+      "expiresAt": "2027-12-31T23:59:59Z",
+      "verifiedStatus": "audit-passed"
     }
   ]
 }
