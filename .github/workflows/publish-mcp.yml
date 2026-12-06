@@ -72,8 +72,35 @@ jobs:
 
           tar -xzf "$archive" mcp-publisher
 
+      - name: Filter unpublished PyPI registry entries (if PyPI release not yet published)
+        run: |
+          set -euo pipefail
+          cp server.json server.json.bak
+          node -e '
+            const fs = require("node:fs");
+            const manifest = JSON.parse(fs.readFileSync("server.json", "utf8"));
+            (async () => {
+              const kept = [];
+              for (const pkg of manifest.packages || []) {
+                if (pkg.registryType === "pypi") {
+                  const res = await fetch(`https://pypi.org/pypi/${pkg.identifier}/${pkg.version}/json`);
+                  if (!res.ok) {
+                    console.log(`::warning::PyPI package ${pkg.identifier}@${pkg.version} not found (${res.status}) — omitting from this MCP Registry publish.`);
+                    continue;
+                  }
+                }
+                kept.push(pkg);
+              }
+              manifest.packages = kept;
+              fs.writeFileSync("server.json", `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
+            })().catch((err) => { console.error(err); process.exit(1); });
+          '
+
       - name: Authenticate with MCP Registry (GitHub OIDC)
         run: ./mcp-publisher login github-oidc
 
       - name: Publish server.json to MCP Registry
-        run: ./mcp-publisher publish
+        run: |
+          set -euo pipefail
+          trap 'if [ -f server.json.bak ]; then mv server.json.bak server.json; fi' EXIT
+          ./mcp-publisher publish

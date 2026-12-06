@@ -68,4 +68,14 @@ jobs:
       - name: Publish package to npm with SLSA provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --provenance --access public
+        run: |
+          PKG_VER=$(node -e "console.log(JSON.parse(require('fs').readFileSync('package.json','utf8')).version)")
+          if npm view "@ritualdev-lab/mcpshelf@${PKG_VER}" version >/dev/null 2>&1; then
+            echo "Skipping @ritualdev-lab/mcpshelf@${PKG_VER} (already published on npm)"
+            exit 0
+          fi
+          if [ -z "${NODE_AUTH_TOKEN:-}" ]; then
+            echo "::warning::secrets.NPM_TOKEN is not configured — skipping npmjs.org publish."
+            exit 0
+          fi
+          npm publish --provenance --access public
