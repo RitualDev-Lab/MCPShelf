@@ -327,6 +327,76 @@ npm run dev
 
 ---
 
+## 👥 Team & Contributors
+
+MCPShelf is initiated by the team at [RitualDev Lab](https://github.com/RitualDev-Lab) and expanded by the global open-source community.
+
+### 🛡️ Core Team & Maintainers
+
+<table align="center">
+  <tr>
+    <td align="center" width="180">
+      <a href="https://github.com/divyanshujethi">
+        <img src="https://github.com/divyanshujethi.png" width="80" style="border-radius: 50%;" alt="Divyanshu Jethi"/><br />
+        <sub><b>Divyanshu Jethi</b></sub>
+      </a><br />
+      <sub>🚀 Founder & Lead</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/Sakshisharma1616">
+        <img src="https://github.com/Sakshisharma1616.png" width="80" style="border-radius: 50%;" alt="Sakshi Sharma"/><br />
+        <sub><b>Sakshi Sharma</b></sub>
+      </a><br />
+      <sub>🎨 Core Maintainer & Product</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/Ritual-Dev-Git">
+        <img src="https://github.com/Ritual-Dev-Git.png" width="80" style="border-radius: 50%;" alt="RitualDev"/><br />
+        <sub><b>RitualDev</b></sub>
+      </a><br />
+      <sub>⚙️ Core Maintainer & Infra</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/Divyanshu-hub-dotcom">
+        <img src="https://github.com/Divyanshu-hub-dotcom.png" width="80" style="border-radius: 50%;" alt="Divyanshu-hub-dotcom"/><br />
+        <sub><b>Divyanshu-hub-dotcom</b></sub>
+      </a><br />
+      <sub>🛠️ Core Member</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/ayushxx01">
+        <img src="https://github.com/ayushxx01.png" width="80" style="border-radius: 50%;" alt="Ayush"/><br />
+        <sub><b>Ayush</b></sub>
+      </a><br />
+      <sub>🛡️ Core Maintainer & Triage</sub>
+    </td>
+  </tr>
+</table>
+
+### 🌟 Community Contributors & Builders
+
+<table align="center">
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/NginxL">
+        <img src="https://github.com/NginxL.png" width="70" style="border-radius: 50%;" alt="NginxL"/><br />
+        <sub><b>NginxL</b></sub>
+      </a><br />
+      <sub>🧪 Trust Breakdown Tests (PR #68)</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/RitualDev-Lab/MCPShelf/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=RitualDev-Lab/MCPShelf" alt="MCPShelf Contributors" width="800" />
+</a>
+
+</div>
+
+---
+
 ## 📜 License & Governance
 
 MCPShelf is open-source software licensed under the [Apache-2.0 License](LICENSE). Maintained by [RitualDev Lab](https://github.com/RitualDev-Lab). See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
