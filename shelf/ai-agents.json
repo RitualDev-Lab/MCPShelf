@@ -3803,6 +3803,38 @@
     }
   },
   {
+    "id": "ai.avalonx/signal",
+    "name": "ai.avalonx/signal",
+    "title": "AvalonX Signal",
+    "description": "Is this CVE exploited? CISA KEV status, ransomware use, EPSS scores and CWE context, with sources.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-06T19:42:13.112513Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"signal\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avalonx/signal\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"signal\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avalonx/signal\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"signal\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avalonx/signal\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.avalonx/signal"
+    }
+  },
+  {
     "id": "ai.avasis.agents/avasis",
     "name": "ai.avasis.agents/avasis",
     "title": "Avasis Agent Platform",
@@ -3928,6 +3960,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"neuroautomata\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axonagentic/neuroautomata\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"neuroautomata\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axonagentic/neuroautomata\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.axonagentic/neuroautomata"
+    }
+  },
+  {
+    "id": "ai.backcrm/backcrm",
+    "name": "ai.backcrm/backcrm",
+    "title": "BackCRM",
+    "description": "CRM for AI agents: manage contacts, deals, pipelines and customer context through MCP.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-06T15:40:49.150674Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"backcrm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.backcrm/backcrm\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"backcrm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.backcrm/backcrm\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"backcrm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.backcrm/backcrm\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.backcrm/backcrm"
     }
   },
   {

@@ -103,13 +103,13 @@
     "name": "io.github.RitualDev-Lab/mcpshelf",
     "title": "MCPShelf Model Context Protocol Registry, Search & Security Auditor",
     "description": "Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents.",
-    "version": "1.0.0",
+    "version": "1.3.0",
     "category": "security",
     "author": "RitualDev-Lab",
     "repositoryUrl": "https://github.com/RitualDev-Lab/MCPShelf",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-19T18:56:45.894186Z",
+    "publishedAt": "2026-12-06T07:16:34.281986Z",
     "trustScore": 9.8,
     "securityRating": "Very High",
     "trustBreakdown": {
@@ -162,6 +162,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"web-sec-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/web-sec-auditor\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"web-sec-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/web-sec-auditor\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y @ritualdev-lab/web-sec-auditor"
+    }
+  },
+  {
+    "id": "ai.aego/aedis",
+    "name": "ai.aego/aedis",
+    "title": "Aedis engineering checks",
+    "description": "Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.",
+    "version": "0.1.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-06T15:33:11.41942Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aego/aedis\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aego/aedis\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aego/aedis\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.aego/aedis"
     }
   },
   {

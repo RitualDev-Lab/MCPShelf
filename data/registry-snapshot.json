@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:22:26.523Z",
+  "updatedAt": "2026-12-07T05:45:12.215Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -317,6 +317,12 @@
     },
     {
       "id": "ai.adweave/meta-ads-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.aego/aedis",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -963,6 +969,12 @@
     },
     {
       "id": "ae.alexeysound/alexey-sound",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.algoros/algocharts",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1686,6 +1698,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.avalonx/signal",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.avasis.agents/avasis",
       "license": "MIT",
       "envKeys": [],
@@ -1759,6 +1777,12 @@
     },
     {
       "id": "ai.benroberts/b4-index",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.backcrm/backcrm",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2060,6 +2084,12 @@
     },
     {
       "id": "ai.bloopo/bloopo",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.blubiu/blubiu-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
