@@ -129,7 +129,7 @@ describe('Part 2: Metadata Alignment, Restart Replay Rejection, MCP SDK & CLI Su
       );
       const initRes = await waitForId(1);
       assert.equal(initRes.result.serverInfo.name, 'io.github.RitualDev-Lab/mcpshelf');
-      assert.equal(initRes.result.serverInfo.version, '1.3.0');
+      assert.equal(initRes.result.serverInfo.version, '1.3.1');
 
       child.stdin.write(`${JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' })}\n`);
 
