@@ -1,0 +1,23 @@
+{
+  "id": "com.eventtia/connect",
+  "title": "Eventtia MCP",
+  "description": "Official remote MCP server for the Eventtia event management platform, maintained by Eventtia. Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. 51 tools (26 read, 22 write, 3 delete). Streamable HTTP endpoint https://connect-mcp.eventtia.com/mcp with OAuth 2.1 (dynamic client registration, scope api_access); no API key or local install. Docs: https://www.eventtia.com/mcp-server/ . Listed in the official MCP Registry as com.eventtia/connect.",
+  "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
+  "category": "productivity",
+  "installCommand": "_No response_",
+  "websiteUrl": "https://www.eventtia.com/mcp-server/",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.eventtia/connect",
+    "description": "Manage Eventtia events, attendees, registrations, agendas and check-ins from any AI assistant.",
+    "title": "Eventtia",
+    "version": "1.0.0",
+    "websiteUrl": "https://www.eventtia.com/mcp-server/",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://connect-mcp.eventtia.com/mcp"
+      }
+    ]
+  }
+}

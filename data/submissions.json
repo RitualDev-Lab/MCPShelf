@@ -376,5 +376,14 @@
       "repositoryUrl": "https://github.com/example/super-dev-tool",
       "category": "cli-tools"
     }
+  },
+  {
+    "id": "sub_1796641944750",
+    "serverId": "com.eventtia/connect",
+    "title": "Eventtia MCP",
+    "submittedAt": "2026-12-07T11:12:24.750Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "com-eventtia-connect"
   }
 ]
