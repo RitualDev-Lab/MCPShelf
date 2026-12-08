@@ -22,10 +22,15 @@ function parseFormBody(body: string): Record<string, string> {
   let currentKey = '';
   let currentVal: string[] = [];
 
+  const clean = (val: string) => {
+    const trimmed = val.trim();
+    return trimmed === '_No response_' ? '' : trimmed;
+  };
+
   for (const line of lines) {
     if (line.startsWith('### ')) {
       if (currentKey) {
-        sections[currentKey.toLowerCase()] = currentVal.join('\n').trim();
+        sections[currentKey.toLowerCase()] = clean(currentVal.join('\n'));
       }
       currentKey = line.replace(/^###\s+/, '').trim();
       currentVal = [];
@@ -34,7 +39,7 @@ function parseFormBody(body: string): Record<string, string> {
     }
   }
   if (currentKey) {
-    sections[currentKey.toLowerCase()] = currentVal.join('\n').trim();
+    sections[currentKey.toLowerCase()] = clean(currentVal.join('\n'));
   }
   return sections;
 }
