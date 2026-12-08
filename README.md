@@ -27,7 +27,7 @@ pnpm dlx @ritualdev-lab/mcpshelf audit @modelcontextprotocol/server-postgres
 
 > 9-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): replaces unvetted MCP server guesswork with audited 5-factor Trust Scores and 1-click Cursor/Claude/Windsurf installation.
 
-### Hard Benchmarks: Before vs After
+## ⚖️ Comparison: Hard Benchmarks & Alternatives
 
 | Developer Workflow | Without `MCPShelf` | With `MCPShelf` | Improvement |
 | :--- | :---: | :---: | :---: |
@@ -190,7 +190,7 @@ npx @ritualdev-lab/mcpshelf install <server-id> [--client=claude|cursor|windsurf
 npx @ritualdev-lab/mcpshelf audit <server-id>
 ```
 
-### MCPShelf MCP Server (Query the Registry inside Claude / Cursor / VS Code)
+## ⚙️ Configuration (Cursor, Claude Desktop, Windsurf, VS Code)
 You can connect the MCPShelf registry directly into Claude Desktop, Cursor, or VS Code so your AI assistant can discover and install MCP servers on the fly:
 
 ```json
