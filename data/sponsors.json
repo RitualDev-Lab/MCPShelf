@@ -101,6 +101,16 @@
       "expiresAt": "2026-12-21T11:12:25.770Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "com.imbawallet/agent",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "IMBA Wallet Agent MCP — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-08T13:05:47.104Z",
+      "expiresAt": "2026-12-22T13:05:47.104Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
