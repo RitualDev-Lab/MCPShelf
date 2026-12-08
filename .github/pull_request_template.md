@@ -1,3 +1,5 @@
+> ⭐ **Enjoying MCPShelf?** If this registry helped you discover MCP servers or showcase yours, please consider starring [`RitualDev-Lab/MCPShelf`](https://github.com/RitualDev-Lab/MCPShelf) so others can find it too!
+
 ## What does this PR change?
 <!-- Briefly describe the MCP server added, metadata updated, or issue resolved (e.g., Resolves #12). -->
 

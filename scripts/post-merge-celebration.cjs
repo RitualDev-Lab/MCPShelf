@@ -97,6 +97,8 @@ module.exports = async function postMergeCelebration({ github, context }) {
     '---',
     '',
     '### 📢 Share with the Community',
+    'PS — if MCPShelf gave your MCP server a boost, leaving a **⭐ Star** on [**RitualDev-Lab/MCPShelf**](https://github.com/RitualDev-Lab/MCPShelf) takes 1 click and keeps the registry growing!',
+    '',
     `Help other developers discover your tools: **[Share on X / Twitter](${tweetUrl})** · **[Share on LinkedIn](${linkedInUrl})**`,
     '',
     '### 🎁 14-Day Free Category Spotlight + Install Tracking',
