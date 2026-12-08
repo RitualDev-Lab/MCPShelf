@@ -6,7 +6,7 @@
 - **Canonical URL**: https://mcp.ritualdev.in
 - **Repository**: https://github.com/RitualDev-Lab/MCPShelf
 - **Organization**: RitualDev Lab (https://ritualdev.in)
-- **Catalog Size**: 492+ verified production MCP servers
+- **Catalog Size**: 493+ verified production MCP servers
 - **Categories**: 8 curated categories
 - **Security Auditing**: 0.0 to 10.0 Trust Score with automated JSON schema validation and permission sandboxing
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
@@ -94,7 +94,7 @@ Container orchestration, serverless execution, Helm charts, and infrastructure a
 
 - [AskWatch Google Search Console MCP](https://mcp.ritualdev.in/servers/ai-askwatch-gsc.html): Ask Google Search Console in plain language. Hosted, free, no Google Cloud project. (Score: 3/10, Transport: stdio)
 
-### ⚡ Productivity & Collaboration (12 tools)
+### ⚡ Productivity & Collaboration (13 tools)
 GitHub, Jira, Linear, Slack, and Google Workspace integrations for autonomous workflows.
 
 - [Acquisity](https://mcp.ritualdev.in/servers/ai-acquisity-mcp.html): Run Acquisity cold email campaigns, the AI SDR inbox, lead search and CRM from any MCP client. (Score: 6/10, Transport: stdio)
@@ -113,4 +113,4 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [Adrio](https://mcp.ritualdev.in/servers/ai-adrio-adrio.html): Create Meta (Facebook and Instagram) ad creatives with AI and research competitor ads. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
-For full, unabridged schemas, install configs, and permission details for all 492 servers, query https://mcp.ritualdev.in/llms-full.txt
+For full, unabridged schemas, install configs, and permission details for all 493 servers, query https://mcp.ritualdev.in/llms-full.txt
