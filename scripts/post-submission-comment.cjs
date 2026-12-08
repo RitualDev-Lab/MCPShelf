@@ -32,6 +32,8 @@ module.exports = async function postSubmissionComment({ github, context, prUrl, 
     `[![Trust Score](https://mcp.ritualdev.in/api/v1/badges/trust/${slug}.svg)](https://mcp.ritualdev.in/servers/${slug}.html)`,
     '```',
     '',
+    '> ⭐ **Quick favor:** While CI validates your server, please consider starring [**RitualDev-Lab/MCPShelf**](https://github.com/RitualDev-Lab/MCPShelf) so more MCP builders discover the registry!',
+    '',
     'Thank you for powering the open-source Model Context Protocol ecosystem! 🚀'
   ].join('\n');
 
