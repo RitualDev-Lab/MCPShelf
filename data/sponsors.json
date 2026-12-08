@@ -91,6 +91,16 @@
       "startedAt": "2026-12-06T00:00:00Z",
       "expiresAt": "2027-12-31T23:59:59Z",
       "verifiedStatus": "audit-passed"
+    },
+    {
+      "serverId": "com.eventtia/connect",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "Eventtia MCP — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-07T11:12:25.770Z",
+      "expiresAt": "2026-12-21T11:12:25.770Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
