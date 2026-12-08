@@ -45,6 +45,9 @@ jobs:
           cd sdks/python
           python -m build --no-isolation
           python -m twine check dist/*
+          python -m venv /tmp/mcpshelf-py-verify
+          /tmp/mcpshelf-py-verify/bin/pip install --no-deps dist/*.whl
+          /tmp/mcpshelf-py-verify/bin/python -c "import mcpshelf; print('Verified clean-venv mcpshelf:', getattr(mcpshelf, '__version__', 'ok'))"
 
       - name: Upload built distributions
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
