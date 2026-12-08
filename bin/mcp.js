@@ -28,7 +28,7 @@ export function getPackageVersion() {
   } catch {
     // fallback below
   }
-  return '1.3.1';
+  return '1.3.2';
 }
 
 export function loadCatalog() {
