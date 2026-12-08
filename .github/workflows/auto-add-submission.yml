@@ -83,6 +83,8 @@ jobs:
           Co-authored-by: ${USER_LOGIN} <${USER_ID}+${USER_LOGIN}@users.noreply.github.com>"
             git push origin "$BRANCH_NAME" --force
 
+            gh label create "submission" --color "0E8A16" --description "Community MCP server submission" --force || true
+
             PR_URL=$(gh pr create \
               --title "feat(community): add submission from #${ISSUE_NUM}" \
               --body "Resolves #${ISSUE_NUM}
