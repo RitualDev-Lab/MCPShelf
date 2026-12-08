@@ -1,5 +1,38 @@
 [
   {
+    "id": "io.github.RitualDev-Lab/poly",
+    "name": "io.github.RitualDev-Lab/poly",
+    "title": "Poly",
+    "description": "Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).",
+    "version": "0.7.1",
+    "category": "productivity",
+    "author": "RitualDev-Lab",
+    "repositoryUrl": "https://github.com/RitualDev-Lab/poly",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-07T13:28:58.601504Z",
+    "trustScore": 9.8,
+    "securityRating": "Very High",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 2,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 2
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "packageIdentifier": "@ritualdev-lab/poly",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"poly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/poly\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"poly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/poly\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"poly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/poly\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y @ritualdev-lab/poly"
+    }
+  },
+  {
     "id": "ai.acquisity/mcp",
     "name": "ai.acquisity/mcp",
     "title": "Acquisity",
@@ -221,6 +254,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"b2b-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blitz-api/b2b-data\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"b2b-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blitz-api/b2b-data\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.blitz-api/b2b-data"
+    }
+  },
+  {
+    "id": "ai.boostsale/email-checks",
+    "name": "ai.boostsale/email-checks",
+    "title": "boostsale.ai email checks",
+    "description": "Free, no sign-in: check a domain's SPF, DKIM, DMARC, MX and blocklists, and check a cold email.",
+    "version": "1.0.0",
+    "category": "productivity",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-07T07:59:36.081451Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"email-checks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boostsale/email-checks\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"email-checks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boostsale/email-checks\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"email-checks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boostsale/email-checks\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.boostsale/email-checks"
     }
   },
   {

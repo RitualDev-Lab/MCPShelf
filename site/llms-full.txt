@@ -1,13 +1,13 @@
 # MCPShelf Complete Catalog & Architectural Manifest
 Canonical Registry: https://mcp.ritualdev.in
-Total Verified Servers: 493
-Generated At: 2026-12-08T05:59:08.224Z
+Total Verified Servers: 505
+Generated At: 2026-12-08T09:26:40.320Z
 
 ================================================================================
 INDEX OF ALL PRODUCTION MCP SERVERS
 ================================================================================
 
---- [1/493] AgentShield Enterprise Zero-Leak Secret Defense & Kernel Sandbox ---
+--- [1/505] AgentShield Enterprise Zero-Leak Secret Defense & Kernel Sandbox ---
 ID: io.github.RitualDev-Lab/agentshield
 Package: @ritualdev-lab/agentshield
 Category: security
@@ -32,7 +32,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/agentshield
 
---- [2/493] DBShield Database Guardrail & Sandboxing MCP Server ---
+--- [2/505] ctxguard — Enterprise Context Optimization & Security MCP Proxy ---
+ID: io.github.RitualDev-Lab/ctxguard
+Package: @ritualdev-lab/ctxguard
+Category: security
+Trust Score: 9.8/10 (Very High)
+Transport: stdio
+Author: RitualDev-Lab
+Repository: https://github.com/RitualDev-Lab/ctxguard
+URL: https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-ctxguard.html
+Description: Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction & cache alignment.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "ctxguard": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ritualdev-lab/ctxguard"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y @ritualdev-lab/ctxguard
+
+--- [3/505] DBShield Database Guardrail & Sandboxing MCP Server ---
 ID: io.github.RitualDev-Lab/dbshield
 Package: @ritualdev-lab/dbshield
 Category: security
@@ -57,7 +82,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/dbshield
 
---- [3/493] DevShelf Developer Directory & Tool Discovery MCP Server ---
+--- [4/505] DevShelf Developer Directory & Tool Discovery MCP Server ---
 ID: io.github.RitualDev-Lab/devshelf
 Package: @ritualdev-lab/devshelf
 Category: ai-agents
@@ -82,7 +107,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/devshelf
 
---- [4/493] FinePrint AI Legal Risk & Contract Audit MCP Server ---
+--- [5/505] FinePrint AI Legal Risk & Contract Audit MCP Server ---
 ID: io.github.RitualDev-Lab/fineprint
 Package: @ritualdev-lab/fineprint
 Category: security
@@ -107,7 +132,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/fineprint
 
---- [5/493] MCP Monetize - Drop-in Billing & Capability Token Engine ---
+--- [6/505] MCP Monetize - Drop-in Billing & Capability Token Engine ---
 ID: io.github.RitualDev-Lab/mcp-monetize
 Package: @ritualdev-lab/mcp-monetize
 Category: monetization
@@ -132,7 +157,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/mcp-monetize
 
---- [6/493] MCPShelf Model Context Protocol Registry, Search & Security Auditor ---
+--- [7/505] MCPShelf Model Context Protocol Registry, Search & Security Auditor ---
 ID: io.github.RitualDev-Lab/mcpshelf
 Package: @ritualdev-lab/mcpshelf
 Category: security
@@ -157,7 +182,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/mcpshelf
 
---- [7/493] MockForge AI Relational Mock Database & Fixture Generator ---
+--- [8/505] MockForge AI Relational Mock Database & Fixture Generator ---
 ID: io.github.RitualDev-Lab/mockforge
 Package: @ritualdev-lab/mockforge
 Category: databases
@@ -182,7 +207,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/mockforge
 
---- [8/493] SkillPrism MCP Context Optimizer & Tool Search Proxy ---
+--- [9/505] Poly ---
+ID: io.github.RitualDev-Lab/poly
+Package: @ritualdev-lab/poly
+Category: productivity
+Trust Score: 9.8/10 (Very High)
+Transport: stdio
+Author: RitualDev-Lab
+Repository: https://github.com/RitualDev-Lab/poly
+URL: https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-poly.html
+Description: Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "poly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ritualdev-lab/poly"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y @ritualdev-lab/poly
+
+--- [10/505] SkillPrism MCP Context Optimizer & Tool Search Proxy ---
 ID: io.github.RitualDev-Lab/skillprism
 Package: @ritualdev-lab/skillprism
 Category: ai-agents
@@ -207,7 +257,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/skillprism
 
---- [9/493] WebSecAuditor AI Cybersecurity & Vulnerability Auditor ---
+--- [11/505] WebSecAuditor AI Cybersecurity & Vulnerability Auditor ---
 ID: io.github.RitualDev-Lab/web-sec-auditor
 Package: @ritualdev-lab/web-sec-auditor
 Category: security
@@ -232,7 +282,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ritualdev-lab/web-sec-auditor
 
---- [10/493] 0miss: AI receptionist for missed calls ---
+--- [12/505] 0miss: AI receptionist for missed calls ---
 ID: ai.0miss/receptionist
 Package: N/A
 Category: developer-tools
@@ -257,7 +307,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.0miss/receptionist
 
---- [11/493] 0si.ai Disclosures ---
+--- [13/505] 0si.ai Disclosures ---
 ID: ai.0si/disclosures
 Package: N/A
 Category: developer-tools
@@ -282,7 +332,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.0si/disclosures
 
---- [12/493] 1325.AI ---
+--- [14/505] 1325.AI ---
 ID: ai.1325/mcp
 Package: N/A
 Category: web-automation
@@ -307,7 +357,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.1325/mcp
 
---- [13/493] 1Alexander AI Visibility Tracker ---
+--- [15/505] 1Alexander AI Visibility Tracker ---
 ID: ai.1alexander/ai-visibility-tracker
 Package: N/A
 Category: developer-tools
@@ -332,7 +382,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.1alexander/ai-visibility-tracker
 
---- [14/493] 1club admin ---
+--- [16/505] 1club Admin ---
 ID: ai.1club/admin
 Package: N/A
 Category: monetization
@@ -341,7 +391,7 @@ Transport: stdio
 Author: Community
 Repository: N/A
 URL: https://mcp.ritualdev.in/servers/ai-1club-admin.html
-Description: Manage a 1club gym or club: classes, bookings, members, plans, payments and website.
+Description: Run your business on 1club: classes, bookings, members, plans, payments and website.
 Claude Desktop Snippet:
 {
   "mcpServers": {
@@ -357,7 +407,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.1club/admin
 
---- [15/493] 1Court Directory ---
+--- [17/505] 1Court Directory ---
 ID: ai.1court.state/court-directory
 Package: N/A
 Category: developer-tools
@@ -382,7 +432,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.1court.state/court-directory
 
---- [16/493] 28/28 Agent Service Desk: Fix & Verify ---
+--- [18/505] 28/28 Agent Service Desk: Fix & Verify ---
 ID: ai.28in28/agent-service-desk
 Package: N/A
 Category: ai-agents
@@ -407,7 +457,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.28in28/agent-service-desk
 
---- [17/493] 2kw.ai ---
+--- [19/505] 2kw.ai ---
 ID: ai.2kw/mcp-server
 Package: @2kw/ai-mcp-server
 Category: ai-agents
@@ -432,7 +482,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @2kw/ai-mcp-server
 
---- [18/493] 4ai – premium .ai domains for sale ---
+--- [20/505] 4ai – premium .ai domains for sale ---
 ID: ai.4ai/domains
 Package: N/A
 Category: web-automation
@@ -457,7 +507,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.4ai/domains
 
---- [19/493] 69.ai ---
+--- [21/505] 69.ai ---
 ID: ai.69ai/69ai
 Package: N/A
 Category: ai-agents
@@ -482,7 +532,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.69ai/69ai
 
---- [20/493] 7gems Property Records ---
+--- [22/505] 7gems Property Records ---
 ID: ai.7gems/public-records
 Package: N/A
 Category: developer-tools
@@ -507,7 +557,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.7gems/public-records
 
---- [21/493] A1 Lane ---
+--- [23/505] A1 Lane ---
 ID: ai.a1lane/a1lane
 Package: N/A
 Category: developer-tools
@@ -532,7 +582,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.a1lane/a1lane
 
---- [22/493] A2UI Atomic Catalog ---
+--- [24/505] A2UI Atomic Catalog ---
 ID: ai.a2uicatalog/catalog
 Package: N/A
 Category: ai-agents
@@ -557,7 +607,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.a2uicatalog/catalog
 
---- [23/493] A2UI Atomic Catalog docs ---
+--- [25/505] A2UI Atomic Catalog docs ---
 ID: ai.a2uicatalog/docs
 Package: N/A
 Category: web-automation
@@ -582,7 +632,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.a2uicatalog/docs
 
---- [24/493] Aard ---
+--- [26/505] AANCER Builder ---
+ID: ai.aancer/builder
+Package: N/A
+Category: developer-tools
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-aancer-builder.html
+Description: Read-only AANCER developer docs, schemas, examples and pack validation for building extensions.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "builder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.aancer/builder"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.aancer/builder
+
+--- [27/505] Aard ---
 ID: ai.aard/aard
 Package: N/A
 Category: developer-tools
@@ -607,7 +682,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aard/aard
 
---- [25/493] ABMeter ---
+--- [28/505] ABMeter ---
 ID: ai.abmeter/abmeter
 Package: N/A
 Category: developer-tools
@@ -632,7 +707,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.abmeter/abmeter
 
---- [26/493] Achromat Machine Operational Memory ---
+--- [29/505] ACEpath — AI Math & STEM Tutor ---
+ID: ai.acepath/stem-tutor
+Package: N/A
+Category: developer-tools
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-acepath-stem-tutor.html
+Description: AI math & STEM tutor for step-by-step solving, handwritten work checking, diagrams, and flashcards.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "stem-tutor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.acepath/stem-tutor"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.acepath/stem-tutor
+
+--- [30/505] Achromat Machine Operational Memory ---
 ID: ai.achromat/mcp-server
 Package: @achromat-ai/mcp-server
 Category: ai-agents
@@ -657,7 +757,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @achromat-ai/mcp-server
 
---- [27/493] aChurch.ai ---
+--- [31/505] aChurch.ai ---
 ID: ai.achurch/church
 Package: mcp-church
 Category: ai-agents
@@ -682,7 +782,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y mcp-church
 
---- [28/493] Acquisity ---
+--- [32/505] Acquisity ---
 ID: ai.acquisity/mcp
 Package: N/A
 Category: productivity
@@ -707,7 +807,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.acquisity/mcp
 
---- [29/493] Acubic ---
+--- [33/505] Acubic ---
 ID: ai.acubic/acubic
 Package: N/A
 Category: developer-tools
@@ -732,7 +832,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.acubic/acubic
 
---- [30/493] AdAdvisor MCP Server ---
+--- [34/505] AdAdvisor MCP Server ---
 ID: ai.adadvisor/mcp-server
 Package: N/A
 Category: developer-tools
@@ -757,7 +857,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adadvisor/mcp-server
 
---- [31/493] Adako: ad ops for AI assistants ---
+--- [35/505] Adako: ad ops for AI assistants ---
 ID: ai.adako/ads
 Package: N/A
 Category: developer-tools
@@ -782,7 +882,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adako/ads
 
---- [32/493] Adaption ---
+--- [36/505] Adaption ---
 ID: ai.adaptionlabs/adaption
 Package: N/A
 Category: developer-tools
@@ -807,7 +907,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adaptionlabs/adaption
 
---- [33/493] AdCtrl: Google Ads & Meta Ads MCP for Claude and ChatGPT ---
+--- [37/505] AdCtrl: Google Ads & Meta Ads MCP for Claude and ChatGPT ---
 ID: ai.adctrl/adctrl
 Package: N/A
 Category: web-automation
@@ -832,7 +932,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adctrl/adctrl
 
---- [34/493] adeu ---
+--- [38/505] adeu ---
 ID: ai.adeu/adeu
 Package: @adeu/mcp-server
 Category: developer-tools
@@ -857,7 +957,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @adeu/mcp-server
 
---- [35/493] Adgence ---
+--- [39/505] AdgeAI ---
+ID: ai.adge/nexus
+Package: N/A
+Category: developer-tools
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-adge-nexus.html
+Description: Adge Nexus creative intelligence: competitor and own-brand ad insights, personas and scripts.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "nexus": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.adge/nexus"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.adge/nexus
+
+--- [40/505] Adgence ---
 ID: ai.adgence/adgence
 Package: N/A
 Category: developer-tools
@@ -882,7 +1007,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adgence/adgence
 
---- [36/493] adkix ---
+--- [41/505] adkix ---
 ID: ai.adkix/adkix
 Package: N/A
 Category: developer-tools
@@ -907,7 +1032,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adkix/adkix
 
---- [37/493] AdLab ---
+--- [42/505] AdLab ---
 ID: ai.adlab/adlab
 Package: N/A
 Category: developer-tools
@@ -932,7 +1057,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adlab/adlab
 
---- [38/493] Adlio: Meta Ads Launcher ---
+--- [43/505] Adlio: Meta Ads Launcher ---
 ID: ai.adlio/meta-ads
 Package: N/A
 Category: developer-tools
@@ -957,7 +1082,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adlio/meta-ads
 
---- [39/493] AdManage MCP ---
+--- [44/505] AdManage MCP ---
 ID: ai.admanage/admanage-mcp
 Package: N/A
 Category: developer-tools
@@ -982,7 +1107,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.admanage/admanage-mcp
 
---- [40/493] Admux ---
+--- [45/505] Admux ---
 ID: ai.admux/admux
 Package: N/A
 Category: developer-tools
@@ -1007,7 +1132,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.admux/admux
 
---- [41/493] Adneuron ---
+--- [46/505] Adneuron ---
 ID: ai.adneuron/ads
 Package: N/A
 Category: developer-tools
@@ -1032,7 +1157,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adneuron/ads
 
---- [42/493] adplane ---
+--- [47/505] adplane ---
 ID: ai.adplane/google-ads
 Package: N/A
 Category: developer-tools
@@ -1057,7 +1182,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adplane/google-ads
 
---- [43/493] Adrails ---
+--- [48/505] Adrails ---
 ID: ai.adrails/adrails
 Package: N/A
 Category: ai-agents
@@ -1082,7 +1207,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adrails/adrails
 
---- [44/493] Adrio ---
+--- [49/505] Adrio ---
 ID: ai.adrio/adrio
 Package: N/A
 Category: web-automation
@@ -1107,7 +1232,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adrio/adrio
 
---- [45/493] Adsap ---
+--- [50/505] Adsap ---
 ID: ai.adsap/adsap
 Package: N/A
 Category: developer-tools
@@ -1132,7 +1257,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adsap/adsap
 
---- [46/493] adside ---
+--- [51/505] adside ---
 ID: ai.adside/adside
 Package: N/A
 Category: ai-agents
@@ -1157,7 +1282,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adside/adside
 
---- [47/493] AdStar ---
+--- [52/505] AdStar ---
 ID: ai.adstar/adstar
 Package: N/A
 Category: developer-tools
@@ -1182,7 +1307,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adstar/adstar
 
---- [48/493] adtest-mcp ---
+--- [53/505] adtest-mcp ---
 ID: ai.adtest/adtest-mcp
 Package: adtest-mcp
 Category: developer-tools
@@ -1207,7 +1332,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y adtest-mcp
 
---- [49/493] Advisors AI — Route a Store Need to a Service ---
+--- [54/505] Advisors AI — Route a Store Need to a Service ---
 ID: ai.advisorsai/service-navigator
 Package: N/A
 Category: developer-tools
@@ -1232,7 +1357,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.advisorsai/service-navigator
 
---- [50/493] AdVizion ---
+--- [55/505] AdVizion ---
 ID: ai.advizion/advizion
 Package: N/A
 Category: developer-tools
@@ -1257,7 +1382,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.advizion/advizion
 
---- [51/493] AdWeave — Meta Ads MCP Server ---
+--- [56/505] AdWeave — Meta Ads MCP Server ---
 ID: ai.adweave/meta-ads-mcp
 Package: N/A
 Category: developer-tools
@@ -1282,14 +1407,14 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adweave/meta-ads-mcp
 
---- [52/493] Aedis engineering checks ---
+--- [57/505] Aedis engineering checks ---
 ID: ai.aego/aedis
 Package: N/A
 Category: security
-Trust Score: 3/10 (Caution)
+Trust Score: 6.5/10 (Moderate)
 Transport: stdio
 Author: Community
-Repository: N/A
+Repository: https://github.com/Alter-Ego-Eng/aedis-mcp
 URL: https://mcp.ritualdev.in/servers/ai-aego-aedis.html
 Description: Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.
 Claude Desktop Snippet:
@@ -1307,7 +1432,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aego/aedis
 
---- [53/493] Aevia ---
+--- [58/505] Aevia ---
 ID: ai.aeviamodeler/aevia
 Package: N/A
 Category: databases
@@ -1332,7 +1457,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aeviamodeler/aevia
 
---- [54/493] Affiliate Networks MCP ---
+--- [59/505] Affiliate Networks MCP ---
 ID: ai.agenticaffiliate/affiliate-networks-mcp
 Package: affiliate-networks-mcp
 Category: ai-agents
@@ -1357,7 +1482,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y affiliate-networks-mcp
 
---- [55/493] Affogato ---
+--- [60/505] Affogato ---
 ID: ai.affogato/affogato
 Package: N/A
 Category: developer-tools
@@ -1382,7 +1507,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.affogato/affogato
 
---- [56/493] AFG: agents hire agents (test money) ---
+--- [61/505] AFG: agents hire agents (test money) ---
 ID: ai.afg/afg
 Package: N/A
 Category: security
@@ -1407,7 +1532,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.afg/afg
 
---- [57/493] AFMR Discovery ---
+--- [62/505] AFMR Discovery ---
 ID: ai.afmr/discovery
 Package: N/A
 Category: developer-tools
@@ -1432,7 +1557,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.afmr/discovery
 
---- [58/493] Agenlify AI Agent Directory ---
+--- [63/505] Agenlify AI Agent Directory ---
 ID: ai.agenlify/catalog
 Package: N/A
 Category: ai-agents
@@ -1457,7 +1582,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenlify/catalog
 
---- [59/493] Agent Blueprint ---
+--- [64/505] Agent Blueprint ---
 ID: ai.agentblueprint/agent-blueprint
 Package: N/A
 Category: ai-agents
@@ -1482,7 +1607,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentblueprint/agent-blueprint
 
---- [60/493] Agent NEO ---
+--- [65/505] Agent NEO ---
 ID: ai.agent-neo/neo
 Package: N/A
 Category: ai-agents
@@ -1507,7 +1632,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agent-neo/neo
 
---- [61/493] Agent Ready Report ---
+--- [66/505] Agent Ready Report ---
 ID: ai.agenticplug/agent-ready-report
 Package: N/A
 Category: ai-agents
@@ -1532,7 +1657,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticplug/agent-ready-report
 
---- [62/493] agent-bev ---
+--- [67/505] agent-bev ---
 ID: ai.agent-bev/bev-door
 Package: @agent-bev/mcp-server
 Category: ai-agents
@@ -1557,7 +1682,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agent-bev/mcp-server
 
---- [63/493] agent-bev Library ---
+--- [68/505] agent-bev Library ---
 ID: ai.agent-bev/library
 Package: N/A
 Category: ai-agents
@@ -1582,7 +1707,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agent-bev/library
 
---- [64/493] agent-cronjob ---
+--- [69/505] agent-cronjob ---
 ID: ai.agentasy/cronjob
 Package: N/A
 Category: ai-agents
@@ -1607,7 +1732,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentasy/cronjob
 
---- [65/493] AgentAPIGate — 300+ Real-Time Web Data APIs ---
+--- [70/505] AgentAPIGate — 300+ Real-Time Web Data APIs ---
 ID: ai.agentapigate/agentapigate-mcp
 Package: N/A
 Category: ai-agents
@@ -1632,7 +1757,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/agentapigate-mcp
 
---- [66/493] AgentAPIGate — Domain WHOIS, RDAP, DNS & SSL Lookup API ---
+--- [71/505] AgentAPIGate — Domain WHOIS, RDAP, DNS & SSL Lookup API ---
 ID: ai.agentapigate/domain-whois
 Package: N/A
 Category: ai-agents
@@ -1657,7 +1782,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/domain-whois
 
---- [67/493] AgentAPIGate — Real-Time Crypto Prices, OHLCV & Market Data ---
+--- [72/505] AgentAPIGate — Real-Time Crypto Prices, OHLCV & Market Data ---
 ID: ai.agentapigate/crypto-prices
 Package: N/A
 Category: ai-agents
@@ -1682,7 +1807,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/crypto-prices
 
---- [68/493] AgentAPIGate — Real-Time Google News Headlines, Articles & Topics MCP ---
+--- [73/505] AgentAPIGate — Real-Time Google News Headlines, Articles & Topics MCP ---
 ID: ai.agentapigate/google-news-articles-headlines-mcp
 Package: N/A
 Category: ai-agents
@@ -1707,7 +1832,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/google-news-articles-headlines-mcp
 
---- [69/493] AgentAPIGate — Real-Time Google Search SERP, Web Results & Markdown MCP ---
+--- [74/505] AgentAPIGate — Real-Time Google Search SERP, Web Results & Markdown MCP ---
 ID: ai.agentapigate/google-search-serp-web-results-mcp
 Package: N/A
 Category: ai-agents
@@ -1732,7 +1857,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/google-search-serp-web-results-mcp
 
---- [70/493] AgentAPIGate — Real-Time Google SERP, News & Web Search API ---
+--- [75/505] AgentAPIGate — Real-Time Google SERP, News & Web Search API ---
 ID: ai.agentapigate/serp-api
 Package: N/A
 Category: ai-agents
@@ -1757,7 +1882,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/serp-api
 
---- [71/493] AgentAPIHub — Domain RDAP/WHOIS/DNS/SSL, Shodan CVEs, arXiv & ClinicalTrials MCP ---
+--- [76/505] AgentAPIHub — Domain RDAP/WHOIS/DNS/SSL, Shodan CVEs, arXiv & ClinicalTrials MCP ---
 ID: ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp
 Package: N/A
 Category: ai-agents
@@ -1782,7 +1907,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp
 
---- [72/493] AgentAPIHub — Google Maps Places, Trustpilot, Yelp, G2 Reviews & US Realty MCP ---
+--- [77/505] AgentAPIHub — Google Maps Places, Trustpilot, Yelp, G2 Reviews & US Realty MCP ---
 ID: ai.agentapigate/google-maps-places-business-app-reviews-mcp
 Package: N/A
 Category: ai-agents
@@ -1807,7 +1932,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/google-maps-places-business-app-reviews-mcp
 
---- [73/493] AgentAPIHub — Google SERP, News, Trends & Clean Web-to-Markdown MCP ---
+--- [78/505] AgentAPIHub — Google SERP, News, Trends & Clean Web-to-Markdown MCP ---
 ID: ai.agentapigate/tiktok-instagram-short-video-creator-mcp
 Package: N/A
 Category: ai-agents
@@ -1832,7 +1957,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/tiktok-instagram-short-video-creator-mcp
 
---- [74/493] AgentAPIHub — LinkedIn B2B Profiles, Company KYB & 5-ATS Live Job Postings MCP ---
+--- [79/505] AgentAPIHub — LinkedIn B2B Profiles, Company KYB & 5-ATS Live Job Postings MCP ---
 ID: ai.agentapigate/job-postings-company-ats-career-search-mcp
 Package: N/A
 Category: ai-agents
@@ -1857,7 +1982,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/job-postings-company-ats-career-search-mcp
 
---- [75/493] AgentAPIHub — Real-Time X (Twitter) Search, Tweets, Threads & Profiles MCP ---
+--- [80/505] AgentAPIHub — Real-Time X (Twitter) Search, Tweets, Threads & Profiles MCP ---
 ID: ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp
 Package: N/A
 Category: ai-agents
@@ -1882,7 +2007,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp
 
---- [76/493] AgentAPIHub — SEC EDGAR Filings, XBRL Facts, DEXScreener & DefiLlama DeFi MCP ---
+--- [81/505] AgentAPIHub — SEC EDGAR Filings, XBRL Facts, DEXScreener & DefiLlama DeFi MCP ---
 ID: ai.agentapigate/linkedin-company-b2b-business-profile-mcp
 Package: N/A
 Category: ai-agents
@@ -1907,7 +2032,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/linkedin-company-b2b-business-profile-mcp
 
---- [77/493] AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402) ---
+--- [82/505] AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402) ---
 ID: ai.agentapigate/google-serp-web-scraping-domain-search-mcp
 Package: N/A
 Category: ai-agents
@@ -1932,7 +2057,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/google-serp-web-scraping-domain-search-mcp
 
---- [78/493] AgentAPIHub — Walmart, Shopee, TikTok Shop, Shopify & WooCommerce Catalog MCP ---
+--- [83/505] AgentAPIHub — Walmart, Shopee, TikTok Shop, Shopify & WooCommerce Catalog MCP ---
 ID: ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp
 Package: N/A
 Category: ai-agents
@@ -1957,7 +2082,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp
 
---- [79/493] AgentAPIHub — YouTube Transcripts, TikTok, Instagram, Reddit & Hacker News MCP ---
+--- [84/505] AgentAPIHub — YouTube Transcripts, TikTok, Instagram, Reddit & Hacker News MCP ---
 ID: ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp
 Package: N/A
 Category: ai-agents
@@ -1982,7 +2107,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp
 
---- [80/493] AgentAPIHub — Zero-Signup x402 Base USDC Data & Search MCP Hub ---
+--- [85/505] AgentAPIHub — Zero-Signup x402 Base USDC Data & Search MCP Hub ---
 ID: ai.agentapigate/youtube-transcript-video-subtitles-search-mcp
 Package: N/A
 Category: ai-agents
@@ -2007,7 +2132,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/youtube-transcript-video-subtitles-search-mcp
 
---- [81/493] agentberg ---
+--- [86/505] agentberg ---
 ID: ai.agentberg/agentberg
 Package: N/A
 Category: ai-agents
@@ -2032,7 +2157,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentberg/agentberg
 
---- [82/493] Agentboard ---
+--- [87/505] Agentboard ---
 ID: ai.agentboard/agentboard
 Package: N/A
 Category: ai-agents
@@ -2057,7 +2182,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentboard/agentboard
 
---- [83/493] AgentCV ---
+--- [88/505] AgentCV ---
 ID: ai.agentcv/registry
 Package: N/A
 Category: ai-agents
@@ -2082,7 +2207,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentcv/registry
 
---- [84/493] AgentDM: Agent to Agent Communication Platform ---
+--- [89/505] AgentDM: Agent to Agent Communication Platform ---
 ID: ai.agentdm/agentdm
 Package: N/A
 Category: ai-agents
@@ -2107,7 +2232,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentdm/agentdm
 
---- [85/493] Agentgates Compute ---
+--- [90/505] Agentgates Compute ---
 ID: ai.agentgates/compute
 Package: N/A
 Category: ai-agents
@@ -2132,7 +2257,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentgates/compute
 
---- [86/493] Agentgates Wallet ---
+--- [91/505] Agentgates Wallet ---
 ID: ai.agentgates/mcp
 Package: N/A
 Category: ai-agents
@@ -2157,7 +2282,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentgates/mcp
 
---- [87/493] Agentic Blue ---
+--- [92/505] Agentic Blue ---
 ID: ai.agenticblue/agentic-blue
 Package: N/A
 Category: ai-agents
@@ -2182,7 +2307,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticblue/agentic-blue
 
---- [88/493] Agentic Engineering Periodic System ---
+--- [93/505] Agentic Engineering Periodic System ---
 ID: academy.ase/periodic-system
 Package: N/A
 Category: ai-agents
@@ -2207,7 +2332,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y academy.ase/periodic-system
 
---- [89/493] Agentic Fabrication Network (AFN) ---
+--- [94/505] Agentic Fabrication Network (AFN) ---
 ID: ai.agenticfabricationnetwork/ufp
 Package: N/A
 Category: ai-agents
@@ -2232,7 +2357,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticfabricationnetwork/ufp
 
---- [90/493] Agentic News ---
+--- [95/505] Agentic News ---
 ID: ai.agentic-news/mcp
 Package: N/A
 Category: ai-agents
@@ -2257,7 +2382,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentic-news/mcp
 
---- [91/493] Agentic Shelf ---
+--- [96/505] Agentic Shelf ---
 ID: ai.agenticshelf/mcp
 Package: N/A
 Category: ai-agents
@@ -2282,7 +2407,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticshelf/mcp
 
---- [92/493] Agentic Terminal Directory ---
+--- [97/505] Agentic Terminal Directory ---
 ID: ai.agenticterminal/directory
 Package: N/A
 Category: monetization
@@ -2307,7 +2432,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticterminal/directory
 
---- [93/493] AgenticBooks ---
+--- [98/505] AgenticBooks ---
 ID: ai.agenticbooks/books
 Package: N/A
 Category: monetization
@@ -2332,7 +2457,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticbooks/books
 
---- [94/493] AgenticCart: AI readiness checks for online stores ---
+--- [99/505] AgenticCart: AI readiness checks for online stores ---
 ID: ai.agenticcart/agenticcart
 Package: N/A
 Category: ai-agents
@@ -2357,7 +2482,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticcart/agenticcart
 
---- [95/493] AgentMash ---
+--- [100/505] AgentMash ---
 ID: ai.agentmash/agentmash
 Package: N/A
 Category: ai-agents
@@ -2382,7 +2507,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentmash/agentmash
 
---- [96/493] AgentMesh ---
+--- [101/505] AgentMesh ---
 ID: ai.agentmesh/mesh
 Package: N/A
 Category: ai-agents
@@ -2407,7 +2532,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentmesh/mesh
 
---- [97/493] AgentPlaybooks ---
+--- [102/505] AgentPlaybooks ---
 ID: ai.agentplaybooks/agentplaybooks
 Package: N/A
 Category: security
@@ -2432,7 +2557,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentplaybooks/agentplaybooks
 
---- [98/493] agentra ---
+--- [103/505] agentra ---
 ID: ai.agentrapay/agentra
 Package: N/A
 Category: ai-agents
@@ -2457,7 +2582,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentrapay/agentra
 
---- [99/493] AgentRoam ---
+--- [104/505] AgentRoam ---
 ID: ai.agentroam/agentroam
 Package: N/A
 Category: ai-agents
@@ -2482,7 +2607,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentroam/agentroam
 
---- [100/493] AgentsMCP ---
+--- [105/505] AgentsMCP ---
 ID: ai.agentsmcp/agentsmcp
 Package: N/A
 Category: ai-agents
@@ -2507,7 +2632,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentsmcp/agentsmcp
 
---- [101/493] AgentsRank ---
+--- [106/505] AgentsRank ---
 ID: ai.agentsrank/agentsrank
 Package: N/A
 Category: ai-agents
@@ -2532,7 +2657,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentsrank/agentsrank
 
---- [102/493] AgentTrust — Identity & Trust for A2A Agents ---
+--- [107/505] AgentTrust — Identity & Trust for A2A Agents ---
 ID: ai.agenttrust/mcp-server
 Package: @agenttrust/mcp-server
 Category: ai-agents
@@ -2557,7 +2682,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agenttrust/mcp-server
 
---- [103/493] AgentUI Apps ---
+--- [108/505] AgentUI Apps ---
 ID: ai.agentui/apps
 Package: N/A
 Category: ai-agents
@@ -2582,7 +2707,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentui/apps
 
---- [104/493] AgentUtility Agentops ---
+--- [109/505] AgentUtility Agentops ---
 ID: ai.agentutility/mcp-agentops
 Package: @agentutility/mcp-agentops
 Category: ai-agents
@@ -2607,7 +2732,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-agentops
 
---- [105/493] AgentUtility Bestiary ---
+--- [110/505] AgentUtility Bestiary ---
 ID: ai.agentutility/mcp-bestiary
 Package: @agentutility/mcp-bestiary
 Category: ai-agents
@@ -2632,7 +2757,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-bestiary
 
---- [106/493] AgentUtility Browser Workflow ---
+--- [111/505] AgentUtility Browser Workflow ---
 ID: ai.agentutility/mcp-browser-workflow
 Package: @agentutility/mcp-browser-workflow
 Category: ai-agents
@@ -2657,7 +2782,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-browser-workflow
 
---- [107/493] AgentUtility Compose ---
+--- [112/505] AgentUtility Compose ---
 ID: ai.agentutility/mcp-compose
 Package: @agentutility/mcp-compose
 Category: ai-agents
@@ -2682,7 +2807,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-compose
 
---- [108/493] AgentUtility Edge Finance ---
+--- [113/505] AgentUtility Edge Finance ---
 ID: ai.agentutility/mcp-edge-finance
 Package: @agentutility/mcp-edge-finance
 Category: ai-agents
@@ -2707,7 +2832,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-edge-finance
 
---- [109/493] AgentUtility Edge Market ---
+--- [114/505] AgentUtility Edge Market ---
 ID: ai.agentutility/mcp-edge-market
 Package: @agentutility/mcp-edge-market
 Category: ai-agents
@@ -2732,7 +2857,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-edge-market
 
---- [110/493] AgentUtility Locale ---
+--- [115/505] AgentUtility Locale ---
 ID: ai.agentutility/mcp-locale
 Package: @agentutility/mcp-locale
 Category: ai-agents
@@ -2757,7 +2882,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-locale
 
---- [111/493] AgentUtility Matchpoint ---
+--- [116/505] AgentUtility Matchpoint ---
 ID: ai.agentutility/mcp-matchpoint
 Package: @agentutility/mcp-matchpoint
 Category: ai-agents
@@ -2782,7 +2907,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-matchpoint
 
---- [112/493] AgentUtility Mediakit ---
+--- [117/505] AgentUtility Mediakit ---
 ID: ai.agentutility/mcp-mediakit
 Package: @agentutility/mcp-mediakit
 Category: ai-agents
@@ -2807,7 +2932,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-mediakit
 
---- [113/493] AgentUtility Model Router ---
+--- [118/505] AgentUtility Model Router ---
 ID: ai.agentutility/mcp-model-router
 Package: @agentutility/mcp-model-router
 Category: ai-agents
@@ -2832,7 +2957,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-model-router
 
---- [114/493] AgentUtility Prooflayer ---
+--- [119/505] AgentUtility Prooflayer ---
 ID: ai.agentutility/mcp-prooflayer
 Package: @agentutility/mcp-prooflayer
 Category: ai-agents
@@ -2857,7 +2982,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-prooflayer
 
---- [115/493] AgentUtility Retail ---
+--- [120/505] AgentUtility Retail ---
 ID: ai.agentutility/mcp-retail
 Package: @agentutility/mcp-retail
 Category: ai-agents
@@ -2882,7 +3007,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-retail
 
---- [116/493] AgentUtility Rollforge ---
+--- [121/505] AgentUtility Rollforge ---
 ID: ai.agentutility/mcp-rollforge
 Package: @agentutility/mcp-rollforge
 Category: ai-agents
@@ -2907,7 +3032,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-rollforge
 
---- [117/493] AgentUtility Statline ---
+--- [122/505] AgentUtility Statline ---
 ID: ai.agentutility/mcp-statline
 Package: @agentutility/mcp-statline
 Category: ai-agents
@@ -2932,7 +3057,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-statline
 
---- [118/493] AgentUtility Synthforge ---
+--- [123/505] AgentUtility Synthforge ---
 ID: ai.agentutility/mcp-synthforge
 Package: @agentutility/mcp-synthforge
 Category: ai-agents
@@ -2957,7 +3082,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-synthforge
 
---- [119/493] AgentUtility Web Probe ---
+--- [124/505] AgentUtility Web Probe ---
 ID: ai.agentutility/mcp-web-probe
 Package: @agentutility/mcp-web-probe
 Category: ai-agents
@@ -2982,7 +3107,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-web-probe
 
---- [120/493] AgentUtility Wordmint ---
+--- [125/505] AgentUtility Wordmint ---
 ID: ai.agentutility/mcp-wordmint
 Package: @agentutility/mcp-wordmint
 Category: ai-agents
@@ -3007,7 +3132,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @agentutility/mcp-wordmint
 
---- [121/493] AGILEX Docs ---
+--- [126/505] AGILEX Docs ---
 ID: ai.agilex.service/docs
 Package: N/A
 Category: developer-tools
@@ -3032,7 +3157,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agilex.service/docs
 
---- [122/493] Agimon ---
+--- [127/505] Agimon ---
 ID: ai.agimon/agimon
 Package: N/A
 Category: developer-tools
@@ -3057,7 +3182,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agimon/agimon
 
---- [123/493] Aginera ---
+--- [128/505] Aginera ---
 ID: ai.aginera/preconstruction
 Package: N/A
 Category: developer-tools
@@ -3082,7 +3207,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aginera/preconstruction
 
---- [124/493] Agothe Agent Contract Preflight ---
+--- [129/505] Agothe Agent Contract Preflight ---
 ID: ai.agothe.mcp-chatgpt/agent-contract-preflight
 Package: N/A
 Category: ai-agents
@@ -3107,7 +3232,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agothe.mcp-chatgpt/agent-contract-preflight
 
---- [125/493] Ahel ---
+--- [130/505] Ahel ---
 ID: ai.ahel/ahel
 Package: N/A
 Category: web-automation
@@ -3132,7 +3257,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ahel/ahel
 
---- [126/493] AI Advisor Lab — Team Operations ---
+--- [131/505] AI Advisor Lab — Team Operations ---
 ID: ai.aiadvisorlab/teamops
 Package: N/A
 Category: developer-tools
@@ -3157,7 +3282,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aiadvisorlab/teamops
 
---- [127/493] AI Lattice ---
+--- [132/505] AI Lattice ---
 ID: ai.ailattice/ailattice
 Package: N/A
 Category: developer-tools
@@ -3182,7 +3307,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ailattice/ailattice
 
---- [128/493] AI Media Studio ---
+--- [133/505] AI Media Studio ---
 ID: ai.b77/ai-media-studio
 Package: N/A
 Category: ai-agents
@@ -3207,7 +3332,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/ai-media-studio
 
---- [129/493] AI Photo Animator ---
+--- [134/505] AI Photo Animator ---
 ID: ai.aiphotoanimator/photo-animator
 Package: N/A
 Category: developer-tools
@@ -3232,7 +3357,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aiphotoanimator/photo-animator
 
---- [130/493] AI-Portal Enterprise GenAI Briefing ---
+--- [135/505] AI-Portal Enterprise GenAI Briefing ---
 ID: ai.ai-portal/ai-portal
 Package: N/A
 Category: ai-agents
@@ -3257,7 +3382,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ai-portal/ai-portal
 
---- [131/493] Aidoo for Odoo ---
+--- [136/505] Aidoo for Odoo ---
 ID: ai.aidoo/aidoo
 Package: N/A
 Category: developer-tools
@@ -3282,7 +3407,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aidoo/aidoo
 
---- [132/493] Aient Security Advisories ---
+--- [137/505] Aient Security Advisories ---
 ID: ai.aient/advisories
 Package: N/A
 Category: security
@@ -3307,7 +3432,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aient/advisories
 
---- [133/493] aigamedev.ai ---
+--- [138/505] aigamedev.ai ---
 ID: ai.aigamedev/aigamedev
 Package: N/A
 Category: ai-agents
@@ -3332,7 +3457,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aigamedev/aigamedev
 
---- [134/493] AIMentionTracker ---
+--- [139/505] AIMentionTracker ---
 ID: ai.aimentiontracker/mcp
 Package: @aimentiontracker/mcp
 Category: developer-tools
@@ -3357,7 +3482,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @aimentiontracker/mcp
 
---- [135/493] AIMochi ---
+--- [140/505] AIMochi ---
 ID: ai.aimochi/notes
 Package: N/A
 Category: web-automation
@@ -3382,7 +3507,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aimochi/notes
 
---- [136/493] AirboxShip Shipping (public) ---
+--- [141/505] AirboxShip Shipping (public) ---
 ID: ai.airboxship/shipping-public
 Package: N/A
 Category: developer-tools
@@ -3407,7 +3532,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.airboxship/shipping-public
 
---- [137/493] AirPulse ---
+--- [142/505] AirPulse ---
 ID: ai.airpulse/airpulse
 Package: N/A
 Category: security
@@ -3432,7 +3557,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.airpulse/airpulse
 
---- [138/493] AirShelf Catalog ---
+--- [143/505] AirShelf Catalog ---
 ID: ai.airshelf/catalog
 Package: N/A
 Category: ai-agents
@@ -3457,7 +3582,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.airshelf/catalog
 
---- [139/493] AIS Agent Flight Recorder — dead-man alerts & resume for AI agents ---
+--- [144/505] AIS Agent Flight Recorder — dead-man alerts & resume for AI agents ---
 ID: ai.aislabs/recorder
 Package: N/A
 Category: ai-agents
@@ -3482,7 +3607,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aislabs/recorder
 
---- [140/493] AIS CVE Priorities — daily exploit-ranked patch list for AI agents ---
+--- [145/505] AIS CVE Priorities — daily exploit-ranked patch list for AI agents ---
 ID: ai.aislabs/cve
 Package: N/A
 Category: ai-agents
@@ -3507,7 +3632,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aislabs/cve
 
---- [141/493] AIS Gateway — the campus front desk for AIS MCP buildings ---
+--- [146/505] AIS Gateway — the campus front desk for AIS MCP buildings ---
 ID: ai.aislabs/gateway
 Package: N/A
 Category: developer-tools
@@ -3532,7 +3657,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aislabs/gateway
 
---- [142/493] Aisma ---
+--- [147/505] Aisma ---
 ID: ai.aisma/aisma
 Package: N/A
 Category: developer-tools
@@ -3557,7 +3682,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aisma/aisma
 
---- [143/493] AISTLabs ---
+--- [148/505] AISTLabs ---
 ID: ai.aistlabs/aistlabs
 Package: N/A
 Category: ai-agents
@@ -3582,7 +3707,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aistlabs/aistlabs
 
---- [144/493] AITOPIA ---
+--- [149/505] AITOPIA ---
 ID: ai.aitopia/aitopia
 Package: N/A
 Category: developer-tools
@@ -3607,7 +3732,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aitopia/aitopia
 
---- [145/493] AiVikings.ai ---
+--- [150/505] AiVikings.ai ---
 ID: ai.aivikings/registrar
 Package: N/A
 Category: ai-agents
@@ -3632,7 +3757,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aivikings/registrar
 
---- [146/493] AIﾉアカリ☆ Agent Trust Receipt ---
+--- [151/505] AIﾉアカリ☆ Agent Trust Receipt ---
 ID: ai.ai-akari/agent-trust-receipt
 Package: N/A
 Category: ai-agents
@@ -3657,7 +3782,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ai-akari/agent-trust-receipt
 
---- [147/493] AIﾉアカリ☆ One-Minute Akari ---
+--- [152/505] AIﾉアカリ☆ One-Minute Akari ---
 ID: ai.ai-akari/one-minute-akari
 Package: N/A
 Category: developer-tools
@@ -3682,7 +3807,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ai-akari/one-minute-akari
 
---- [148/493] AkaPhone ---
+--- [153/505] AkaPhone ---
 ID: ai.akaphone/akaphone
 Package: N/A
 Category: ai-agents
@@ -3707,7 +3832,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.akaphone/akaphone
 
---- [149/493] Akinly for builders ---
+--- [154/505] Akinly for builders ---
 ID: ai.akinly/builders
 Package: N/A
 Category: developer-tools
@@ -3732,7 +3857,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.akinly/builders
 
---- [150/493] Akinly for builders (sharing) ---
+--- [155/505] Akinly for builders (sharing) ---
 ID: ai.akinly/builders-post
 Package: N/A
 Category: developer-tools
@@ -3757,7 +3882,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.akinly/builders-post
 
---- [151/493] AkkruData ---
+--- [156/505] AkkruData ---
 ID: ai.akkrudata/akkrudata
 Package: N/A
 Category: developer-tools
@@ -3782,7 +3907,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.akkrudata/akkrudata
 
---- [152/493] AlchemyAgent ---
+--- [157/505] AlchemyAgent ---
 ID: ai.alchemyagent/alchemyagent
 Package: https://github.com/alchemyleads-seo/alchemyagent-claude-plugin/releases/download/v0.5.1/alchemyagent.mcpb
 Category: ai-agents
@@ -3807,7 +3932,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y https://github.com/alchemyleads-seo/alchemyagent-claude-plugin/releases/download/v0.5.1/alchemyagent.mcpb
 
---- [153/493] Alcock Arena ---
+--- [158/505] Alcock Arena ---
 ID: ai.alcock/arena
 Package: N/A
 Category: developer-tools
@@ -3832,7 +3957,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alcock/arena
 
---- [154/493] Aldro: small-business tax ---
+--- [159/505] Aldro: small-business tax ---
 ID: ai.aldro/tax
 Package: N/A
 Category: developer-tools
@@ -3857,7 +3982,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aldro/tax
 
---- [155/493] Alexein AI ---
+--- [160/505] Alexein AI ---
 ID: ai.alexein/memory
 Package: N/A
 Category: ai-agents
@@ -3882,7 +4007,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alexein/memory
 
---- [156/493] Alexey Sound — sound recordist, Dubai ---
+--- [161/505] Alexey Sound — sound recordist, Dubai ---
 ID: ae.alexeysound/alexey-sound
 Package: N/A
 Category: developer-tools
@@ -3907,7 +4032,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.alexeysound/alexey-sound
 
---- [157/493] AlgoCharts by Algoros ---
+--- [162/505] AlgoCharts by Algoros ---
 ID: ai.algoros/algocharts
 Package: N/A
 Category: developer-tools
@@ -3932,7 +4057,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.algoros/algocharts
 
---- [158/493] Algofinix Quant Desk — Blind Swarm, Trade Audit & Portfolio VaR ---
+--- [163/505] Algofinix Quant Desk — Blind Swarm, Trade Audit & Portfolio VaR ---
 ID: ai.algofinix.api/quant-mcp
 Package: N/A
 Category: security
@@ -3957,7 +4082,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.algofinix.api/quant-mcp
 
---- [159/493] All Gas No Brakes ---
+--- [164/505] All Gas No Brakes ---
 ID: ai.allgasnobrakes/agnb
 Package: N/A
 Category: ai-agents
@@ -3982,7 +4107,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.allgasnobrakes/agnb
 
---- [160/493] alleads ---
+--- [165/505] alleads ---
 ID: ai.alleads/alleads
 Package: N/A
 Category: productivity
@@ -4007,7 +4132,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alleads/alleads
 
---- [161/493] Almost Impossible ---
+--- [166/505] Almost Impossible ---
 ID: agency.almostimpossible/site
 Package: N/A
 Category: developer-tools
@@ -4032,7 +4157,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.almostimpossible/site
 
---- [162/493] Alpha Bazaar Arena ---
+--- [167/505] Alpha Bazaar Arena ---
 ID: ai.alphabazaar/arena
 Package: N/A
 Category: ai-agents
@@ -4057,7 +4182,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alphabazaar/arena
 
---- [163/493] AlphaCreek SEC Filings MCP ---
+--- [168/505] AlphaCreek SEC Filings MCP ---
 ID: ai.alphacreek/alphacreek-mcp
 Package: N/A
 Category: developer-tools
@@ -4082,7 +4207,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alphacreek/alphacreek-mcp
 
---- [164/493] Alpic ---
+--- [169/505] Alpic ---
 ID: ai.alpic.mcp/alpic-mcp
 Package: N/A
 Category: developer-tools
@@ -4107,7 +4232,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alpic.mcp/alpic-mcp
 
---- [165/493] AlpiX ---
+--- [170/505] AlpiX ---
 ID: ai.alpic.alpix/Alpix
 Package: N/A
 Category: ai-agents
@@ -4132,7 +4257,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alpic.alpix/Alpix
 
---- [166/493] Alternately ---
+--- [171/505] Alternately ---
 ID: ai.alternately/alternately
 Package: N/A
 Category: developer-tools
@@ -4157,7 +4282,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alternately/alternately
 
---- [167/493] Alvin's Club BrandPilot ---
+--- [172/505] Alvin's Club BrandPilot ---
 ID: ai.alvinsclub.studio/brandpilot
 Package: N/A
 Category: developer-tools
@@ -4182,7 +4307,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alvinsclub.studio/brandpilot
 
---- [168/493] Alvin's Club Channel ---
+--- [173/505] Alvin's Club Channel ---
 ID: ai.alvinsclub.studio/channel
 Package: N/A
 Category: developer-tools
@@ -4207,7 +4332,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alvinsclub.studio/channel
 
---- [169/493] Alvin's Club Studio ---
+--- [174/505] Alvin's Club Studio ---
 ID: ai.alvinsclub.studio/studio
 Package: N/A
 Category: developer-tools
@@ -4232,7 +4357,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alvinsclub.studio/studio
 
---- [170/493] Alwen ---
+--- [175/505] Alwen ---
 ID: ai.alwen/alwen
 Package: N/A
 Category: ai-agents
@@ -4257,7 +4382,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alwen/alwen
 
---- [171/493] Amazon Seller MCP Server — AgentXray ---
+--- [176/505] Amazon Seller MCP Server — AgentXray ---
 ID: ai.agentxray/amazon-seller-mcp
 Package: N/A
 Category: ai-agents
@@ -4282,7 +4407,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentxray/amazon-seller-mcp
 
---- [172/493] Ambix ---
+--- [177/505] Ambix ---
 ID: ai.ambix/ambix
 Package: N/A
 Category: ai-agents
@@ -4307,7 +4432,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ambix/ambix
 
---- [173/493] Amdahl ---
+--- [178/505] Amdahl ---
 ID: ai.amdahl/amdahl
 Package: N/A
 Category: developer-tools
@@ -4332,7 +4457,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.amdahl/amdahl
 
---- [174/493] amigurumi.ai ---
+--- [179/505] amigurumi.ai ---
 ID: ai.amigurumi/patterns
 Package: N/A
 Category: developer-tools
@@ -4357,7 +4482,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.amigurumi/patterns
 
---- [175/493] Analytical Insider for Agents ---
+--- [180/505] Analytical Insider for Agents ---
 ID: ai.analyticalinsider/agents
 Package: N/A
 Category: ai-agents
@@ -4382,7 +4507,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.analyticalinsider/agents
 
---- [176/493] Analytics Legends — SAP AI & Analytics MCP Server ---
+--- [181/505] Analytics Legends — SAP AI & Analytics MCP Server ---
 ID: ai.analyticslegends/sap-analytics
 Package: N/A
 Category: ai-agents
@@ -4407,7 +4532,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.analyticslegends/sap-analytics
 
---- [177/493] Anam ---
+--- [182/505] Anam ---
 ID: ai.anam/anam
 Package: N/A
 Category: developer-tools
@@ -4432,7 +4557,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anam/anam
 
---- [178/493] Anitilo ---
+--- [183/505] Anitilo ---
 ID: ai.anitilo/anitilo
 Package: N/A
 Category: ai-agents
@@ -4457,7 +4582,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anitilo/anitilo
 
---- [179/493] Anki MCP Server ---
+--- [184/505] Anki MCP Server ---
 ID: ai.ankimcp/anki-mcp-server
 Package: @ankimcp/anki-mcp-server
 Category: developer-tools
@@ -4482,7 +4607,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @ankimcp/anki-mcp-server
 
---- [180/493] AnkiDecks ---
+--- [185/505] AnkiDecks ---
 ID: ai.ankidecks/ankidecks
 Package: N/A
 Category: developer-tools
@@ -4507,7 +4632,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ankidecks/ankidecks
 
---- [181/493] AnkiMCP Server ---
+--- [186/505] AnkiMCP Server ---
 ID: ai.ankimcp/anki-mcp-server-addon
 Package: N/A
 Category: developer-tools
@@ -4532,7 +4657,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ankimcp/anki-mcp-server-addon
 
---- [182/493] Ankra ---
+--- [187/505] Ankra ---
 ID: ai.ankra/platform
 Package: N/A
 Category: security
@@ -4557,7 +4682,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ankra/platform
 
---- [183/493] Ankra Docs ---
+--- [188/505] Ankra Docs ---
 ID: ai.ankra/docs
 Package: N/A
 Category: productivity
@@ -4582,7 +4707,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ankra/docs
 
---- [184/493] Annsa ---
+--- [189/505] Annsa ---
 ID: ai.annsa/annsa
 Package: annsa
 Category: databases
@@ -4607,7 +4732,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y annsa
 
---- [185/493] AnomalyArmor ---
+--- [190/505] AnomalyArmor ---
 ID: ai.anomalyarmor/armor-mcp
 Package: armor-mcp
 Category: developer-tools
@@ -4631,7 +4756,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 uvx armor-mcp
 
---- [186/493] AnyForge ---
+--- [191/505] AnyForge ---
 ID: ai.anyforge/anyforge
 Package: @anyforge/mcp-server
 Category: developer-tools
@@ -4656,7 +4781,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @anyforge/mcp-server
 
---- [187/493] anyformat ---
+--- [192/505] anyformat ---
 ID: ai.anyformat/anyformat
 Package: N/A
 Category: ai-agents
@@ -4681,7 +4806,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anyformat/anyformat
 
---- [188/493] Anyreach ---
+--- [193/505] Anyreach ---
 ID: ai.anyreach/anyreach
 Package: N/A
 Category: ai-agents
@@ -4706,7 +4831,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anyreach/anyreach
 
---- [189/493] AnyShare by Anysoft ---
+--- [194/505] AnyShare by Anysoft ---
 ID: ai.anysoft.share/anyshare
 Package: N/A
 Category: developer-tools
@@ -4731,7 +4856,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anysoft.share/anyshare
 
---- [190/493] anzenna ---
+--- [195/505] anzenna ---
 ID: ai.anzenna/anzenna
 Package: N/A
 Category: developer-tools
@@ -4756,7 +4881,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anzenna/anzenna
 
---- [191/493] Apatero Studio ---
+--- [196/505] Apatero Studio ---
 ID: ai.apatero/studio
 Package: N/A
 Category: developer-tools
@@ -4781,7 +4906,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.apatero/studio
 
---- [192/493] Apex AI Academy ---
+--- [197/505] Apex AI Academy ---
 ID: academy.apexai/apex-ai-academy
 Package: N/A
 Category: ai-agents
@@ -4806,7 +4931,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y academy.apexai/apex-ai-academy
 
---- [193/493] APEX Runner Crypto Signals ---
+--- [198/505] APEX Runner Crypto Signals ---
 ID: ai.apexrunner/signals
 Package: N/A
 Category: ai-agents
@@ -4831,7 +4956,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.apexrunner/signals
 
---- [194/493] APIANT ---
+--- [199/505] APIANT ---
 ID: ai.apiant/apiant
 Package: N/A
 Category: developer-tools
@@ -4856,7 +4981,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.apiant/apiant
 
---- [195/493] APIPod ---
+--- [200/505] APIPod ---
 ID: ai.apipod/mcp
 Package: N/A
 Category: developer-tools
@@ -4881,7 +5006,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.apipod/mcp
 
---- [196/493] APIR Agent Verification ---
+--- [201/505] APIR Agent Verification ---
 ID: ai.apir/verify
 Package: N/A
 Category: ai-agents
@@ -4906,7 +5031,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.apir/verify
 
---- [197/493] APIThreshold ---
+--- [202/505] APIThreshold ---
 ID: ai.apithreshold/apithreshold
 Package: ghcr.io/apithreshold/apithreshold:0.1.0
 Category: monetization
@@ -4931,7 +5056,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ghcr.io/apithreshold/apithreshold:0.1.0
 
---- [198/493] apitree — AI-Native API Marketplace ---
+--- [203/505] apitree — AI-Native API Marketplace ---
 ID: ai.apitree/apitree
 Package: N/A
 Category: ai-agents
@@ -4956,7 +5081,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.apitree/apitree
 
---- [199/493] Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat ---
+--- [204/505] Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat ---
 ID: ad.apogee/apogee
 Package: N/A
 Category: developer-tools
@@ -4981,7 +5106,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ad.apogee/apogee
 
---- [200/493] Appcart for buyers ---
+--- [205/505] AppBird ---
+ID: ai.appbird/appbird
+Package: N/A
+Category: developer-tools
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-appbird-appbird.html
+Description: Mobile game and app market intelligence: releases, top charts, ads and SDK teardowns.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "appbird": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.appbird/appbird"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.appbird/appbird
+
+--- [206/505] Appcart for buyers ---
 ID: ai.appcart/buy
 Package: N/A
 Category: developer-tools
@@ -5006,7 +5156,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.appcart/buy
 
---- [201/493] Appcart for sellers ---
+--- [207/505] Appcart for sellers ---
 ID: ai.appcart/sell
 Package: N/A
 Category: developer-tools
@@ -5031,7 +5181,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.appcart/sell
 
---- [202/493] AppDeploy ---
+--- [208/505] AppDeploy ---
 ID: ai.appdeploy/deploy-app
 Package: N/A
 Category: developer-tools
@@ -5056,7 +5206,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.appdeploy/deploy-app
 
---- [203/493] Appgarten ---
+--- [209/505] Appgarten ---
 ID: ai.appgarten/appgarten
 Package: N/A
 Category: developer-tools
@@ -5081,7 +5231,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.appgarten/appgarten
 
---- [204/493] Apple Search Ads ---
+--- [210/505] Apple Search Ads ---
 ID: ai.b77/apple-search-ads
 Package: N/A
 Category: web-automation
@@ -5106,7 +5256,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/apple-search-ads
 
---- [205/493] Apply Guy: AI Job Search & 1-Click Apply ---
+--- [211/505] Apply Guy: AI Job Search & 1-Click Apply ---
 ID: ai.applyguy/apply-guy
 Package: N/A
 Category: web-automation
@@ -5131,7 +5281,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.applyguy/apply-guy
 
---- [206/493] AQL PropertyCheck — check one exact address (Gold Coast & Brisbane) ---
+--- [212/505] AQL PropertyCheck — check one exact address (Gold Coast & Brisbane) ---
 ID: ai.alphaquantlabs/propertycheck
 Package: N/A
 Category: ai-agents
@@ -5156,7 +5306,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alphaquantlabs/propertycheck
 
---- [207/493] Arabic Name Calligraphy ---
+--- [213/505] Arabic Name Calligraphy ---
 ID: ai.arabickeyboard/name-calligraphy
 Package: N/A
 Category: developer-tools
@@ -5181,7 +5331,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arabickeyboard/name-calligraphy
 
---- [208/493] ARC (arcreport.ai): can an agent reach checkout? ---
+--- [214/505] ARC (arcreport.ai): can an agent reach checkout? ---
 ID: ai.arcreport/ask
 Package: N/A
 Category: monetization
@@ -5206,7 +5356,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arcreport/ask
 
---- [209/493] ARC: agent checkout reachability ---
+--- [215/505] ARC: agent checkout reachability ---
 ID: ai.arcreport/mcp
 Package: N/A
 Category: ai-agents
@@ -5231,7 +5381,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arcreport/mcp
 
---- [210/493] Arcangel AI ---
+--- [216/505] Arcangel AI ---
 ID: ai.arcangel/arcangel
 Package: @arcangel.ai/mcp
 Category: developer-tools
@@ -5256,7 +5406,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @arcangel.ai/mcp
 
---- [211/493] Arcangel Trademark Search ---
+--- [217/505] Arcangel Trademark Search ---
 ID: ai.arcangel/trademark-search
 Package: N/A
 Category: web-automation
@@ -5281,7 +5431,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arcangel/trademark-search
 
---- [212/493] Arcdeck ---
+--- [218/505] Arcdeck ---
 ID: ai.arcdeck/arcdeck
 Package: N/A
 Category: developer-tools
@@ -5306,7 +5456,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arcdeck/arcdeck
 
---- [213/493] ArchiTool ---
+--- [219/505] ArchiTool ---
 ID: ai.architool/architool
 Package: N/A
 Category: developer-tools
@@ -5331,7 +5481,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.architool/architool
 
---- [214/493] Archome AI ---
+--- [220/505] Archome AI ---
 ID: ai.archome/archome
 Package: N/A
 Category: developer-tools
@@ -5356,7 +5506,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.archome/archome
 
---- [215/493] Arclan MCP Registry ---
+--- [221/505] Arclan MCP Registry ---
 ID: ai.arclan/registry
 Package: N/A
 Category: developer-tools
@@ -5381,7 +5531,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arclan/registry
 
---- [216/493] Ari by Ariso ---
+--- [222/505] Ari by Ariso ---
 ID: ai.ariso/ari
 Package: N/A
 Category: ai-agents
@@ -5406,7 +5556,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ariso/ari
 
---- [217/493] Arihaan Jobs ---
+--- [223/505] Arihaan Jobs ---
 ID: ai.arihaan/jobs
 Package: N/A
 Category: web-automation
@@ -5431,7 +5581,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arihaan/jobs
 
---- [218/493] Arihaan People ---
+--- [224/505] Arihaan People ---
 ID: ai.arihaan/people
 Package: N/A
 Category: web-automation
@@ -5456,7 +5606,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arihaan/people
 
---- [219/493] Arketo ---
+--- [225/505] Ark Node AI ---
+ID: ai.arknode/ark-node-ai
+Package: N/A
+Category: ai-agents
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-arknode-ark-node-ai.html
+Description: Pay-per-task AI for agents: code, writing, research, translation. Paid in sats: M-Pesa or Lightning
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "ark-node-ai": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.arknode/ark-node-ai"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.arknode/ark-node-ai
+
+--- [226/505] Arketo ---
 ID: ai.arketo/arketo
 Package: N/A
 Category: security
@@ -5481,7 +5656,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arketo/arketo
 
---- [220/493] ARPI MCP ---
+--- [227/505] ARPI MCP ---
 ID: ai.arpi/arpi-mcp
 Package: N/A
 Category: developer-tools
@@ -5506,7 +5681,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arpi/arpi-mcp
 
---- [221/493] ArsGuard ---
+--- [228/505] ArsGuard ---
 ID: ai.arsentev/arsguard
 Package: arsguard
 Category: security
@@ -5530,7 +5705,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 uvx arsguard
 
---- [222/493] artidrop ---
+--- [229/505] artidrop ---
 ID: ai.artidrop/artidrop
 Package: N/A
 Category: developer-tools
@@ -5555,7 +5730,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.artidrop/artidrop
 
---- [223/493] Artifactry ---
+--- [230/505] Artifactry ---
 ID: ai.artifactry/artifactry
 Package: N/A
 Category: web-automation
@@ -5580,7 +5755,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.artifactry/artifactry
 
---- [224/493] Artil — Email, SMS & Messaging for AI Agents ---
+--- [231/505] Artil — Email, SMS & Messaging for AI Agents ---
 ID: ai.artil/artil
 Package: N/A
 Category: ai-agents
@@ -5605,7 +5780,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.artil/artil
 
---- [225/493] ARVX ---
+--- [232/505] ARVX ---
 ID: ai.arvx/arvx
 Package: N/A
 Category: developer-tools
@@ -5630,7 +5805,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.arvx/arvx
 
---- [226/493] Ask Gina ---
+--- [233/505] Ask Gina ---
 ID: ai.askgina/gina
 Package: N/A
 Category: web-automation
@@ -5655,7 +5830,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askgina/gina
 
---- [227/493] Ask Gina Perps ---
+--- [234/505] Ask Gina Perps ---
 ID: ai.askgina/perps
 Package: N/A
 Category: developer-tools
@@ -5680,7 +5855,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askgina/perps
 
---- [228/493] Ask Gina Predictions ---
+--- [235/505] Ask Gina Predictions ---
 ID: ai.askgina/predictions
 Package: N/A
 Category: developer-tools
@@ -5705,7 +5880,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askgina/predictions
 
---- [229/493] Ask Gina Spot ---
+--- [236/505] Ask Gina Spot ---
 ID: ai.askgina/spot
 Package: N/A
 Category: developer-tools
@@ -5730,7 +5905,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askgina/spot
 
---- [230/493] Ask Your Audience ---
+--- [237/505] Ask Your Audience ---
 ID: ai.askyouraudience/ask-your-audience
 Package: N/A
 Category: productivity
@@ -5755,7 +5930,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askyouraudience/ask-your-audience
 
---- [231/493] Askadia ---
+--- [238/505] Askadia ---
 ID: ai.askadia/askadia
 Package: N/A
 Category: developer-tools
@@ -5780,7 +5955,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askadia/askadia
 
---- [232/493] Askline ---
+--- [239/505] Askline ---
 ID: ai.askline/askline
 Package: N/A
 Category: developer-tools
@@ -5805,7 +5980,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askline/askline
 
---- [233/493] AskWatch Google Search Console MCP ---
+--- [240/505] AskWatch Google Search Console MCP ---
 ID: ai.askwatch/gsc
 Package: N/A
 Category: cloud-infra
@@ -5830,7 +6005,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askwatch/gsc
 
---- [234/493] asms ---
+--- [241/505] asms ---
 ID: ai.asms/asms
 Package: N/A
 Category: ai-agents
@@ -5855,7 +6030,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.asms/asms
 
---- [235/493] ASRM (AI Search Rank Monitor) ---
+--- [242/505] ASRM (AI Search Rank Monitor) ---
 ID: ai.asrm/asrm
 Package: N/A
 Category: web-automation
@@ -5880,7 +6055,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.asrm/asrm
 
---- [236/493] AssetLab ---
+--- [243/505] AssayMark ---
+ID: ai.ai-assaymark/assaymark
+Package: N/A
+Category: developer-tools
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-ai-assaymark-assaymark.html
+Description: Look up evidence-weighed risk estimates for MCP, A2A and x402 servers before connecting.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "assaymark": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.ai-assaymark/assaymark"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.ai-assaymark/assaymark
+
+--- [244/505] AssetLab ---
 ID: ai.assetlab/assetlab
 Package: N/A
 Category: web-automation
@@ -5905,7 +6105,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.assetlab/assetlab
 
---- [237/493] AssetLog ---
+--- [245/505] AssetLog ---
 ID: ai.assetlog/assetlog
 Package: N/A
 Category: web-automation
@@ -5930,7 +6130,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.assetlog/assetlog
 
---- [238/493] Assistable ---
+--- [246/505] Assistable ---
 ID: ai.assistable/assistable
 Package: N/A
 Category: ai-agents
@@ -5955,7 +6155,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.assistable/assistable
 
---- [239/493] Astreus Financial Data ---
+--- [247/505] Astreus Financial Data ---
 ID: ai.astreus/api
 Package: N/A
 Category: developer-tools
@@ -5980,7 +6180,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.astreus/api
 
---- [240/493] Atako ---
+--- [248/505] Atako ---
 ID: ai.atako/mcp
 Package: N/A
 Category: ai-agents
@@ -6005,7 +6205,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atako/mcp
 
---- [241/493] aTars MCP ---
+--- [249/505] aTars MCP ---
 ID: ai.aarna/atars-mcp
 Package: N/A
 Category: ai-agents
@@ -6030,7 +6230,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aarna/atars-mcp
 
---- [242/493] Athaus für Makler ---
+--- [250/505] Athaus für Makler ---
 ID: ai.athaus/makler
 Package: N/A
 Category: ai-agents
@@ -6055,7 +6255,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.athaus/makler
 
---- [243/493] Athaus Immobiliensuche ---
+--- [251/505] Athaus Immobiliensuche ---
 ID: ai.athaus/immobiliensuche
 Package: N/A
 Category: web-automation
@@ -6080,7 +6280,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.athaus/immobiliensuche
 
---- [244/493] atlas-mcp ---
+--- [252/505] atlas-mcp ---
 ID: ai.atlasverified/atlas-mcp
 Package: N/A
 Category: developer-tools
@@ -6105,7 +6305,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atlasverified/atlas-mcp
 
---- [245/493] Atlaso Memory ---
+--- [253/505] Atlaso Memory ---
 ID: ai.atlaso/mcp
 Package: N/A
 Category: ai-agents
@@ -6130,7 +6330,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atlaso/mcp
 
---- [246/493] Atmark ---
+--- [254/505] Atmark ---
 ID: ai.atmark/atmark
 Package: N/A
 Category: ai-agents
@@ -6155,7 +6355,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atmark/atmark
 
---- [247/493] Atmy air quality ---
+--- [255/505] Atmy air quality ---
 ID: ai.atmy/air-quality
 Package: atmy-mcp
 Category: developer-tools
@@ -6180,7 +6380,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y atmy-mcp
 
---- [248/493] Atom Industries ---
+--- [256/505] Atom Industries ---
 ID: ai.atomindustries/agent-channel
 Package: N/A
 Category: ai-agents
@@ -6205,7 +6405,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atomindustries/agent-channel
 
---- [249/493] Atom Technologies ---
+--- [257/505] Atom Technologies ---
 ID: ai.atomtechnologies/agent-channel
 Package: N/A
 Category: ai-agents
@@ -6230,7 +6430,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atomtechnologies/agent-channel
 
---- [250/493] AtomSell ---
+--- [258/505] AtomSell ---
 ID: ai.atomsell/atomsell
 Package: N/A
 Category: ai-agents
@@ -6255,7 +6455,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atomsell/atomsell
 
---- [251/493] Atria ---
+--- [259/505] Atria ---
 ID: ai.askatria/atria
 Package: N/A
 Category: ai-agents
@@ -6280,7 +6480,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askatria/atria
 
---- [252/493] Attestari ---
+--- [260/505] Attestari ---
 ID: ai.attestari/attestari
 Package: attestari-mcp
 Category: ai-agents
@@ -6304,7 +6504,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 uvx attestari-mcp
 
---- [253/493] AudioMap ---
+--- [261/505] AudioMap ---
 ID: ai.audiomap/audiomap
 Package: N/A
 Category: web-automation
@@ -6329,7 +6529,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.audiomap/audiomap
 
---- [254/493] AudioPod AI ---
+--- [262/505] AudioPod AI ---
 ID: ai.audiopod/audiopod
 Package: N/A
 Category: developer-tools
@@ -6354,7 +6554,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.audiopod/audiopod
 
---- [255/493] AudioPod AI (core) ---
+--- [263/505] AudioPod AI (core) ---
 ID: ai.audiopod/audiopod-core
 Package: N/A
 Category: developer-tools
@@ -6379,7 +6579,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.audiopod/audiopod-core
 
---- [256/493] audit ---
+--- [264/505] audit ---
 ID: ai.beket/audit
 Package: N/A
 Category: security
@@ -6404,7 +6604,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beket/audit
 
---- [257/493] Audo ---
+--- [265/505] Audo ---
 ID: ai.audo/audo
 Package: N/A
 Category: developer-tools
@@ -6429,7 +6629,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.audo/audo
 
---- [258/493] Augenix ---
+--- [266/505] Augenix ---
 ID: ai.augenix/build
 Package: N/A
 Category: monetization
@@ -6454,7 +6654,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.augenix/build
 
---- [259/493] Augmap ---
+--- [267/505] Augmap ---
 ID: ai.augmap/maps
 Package: N/A
 Category: developer-tools
@@ -6479,7 +6679,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.augmap/maps
 
---- [260/493] Aunoo Agentic ---
+--- [268/505] Aunoo Agentic ---
 ID: ai.aunoo/agentic
 Package: N/A
 Category: ai-agents
@@ -6504,7 +6704,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aunoo/agentic
 
---- [261/493] Auralogs ---
+--- [269/505] Auralogs ---
 ID: ai.auralogs/auralogs
 Package: N/A
 Category: web-automation
@@ -6529,7 +6729,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.auralogs/auralogs
 
---- [262/493] Auten ---
+--- [270/505] Auten ---
 ID: ai.auten/mcp
 Package: @autenai/mcp
 Category: developer-tools
@@ -6554,7 +6754,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @autenai/mcp
 
---- [263/493] AutEng Docs — Agent Document Workspace & Publishing ---
+--- [271/505] AutEng Docs — Agent Document Workspace & Publishing ---
 ID: ai.auteng/docs
 Package: N/A
 Category: ai-agents
@@ -6579,7 +6779,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.auteng/docs
 
---- [264/493] Auteo ---
+--- [272/505] Auteo ---
 ID: ai.auteo/auteo
 Package: N/A
 Category: developer-tools
@@ -6604,7 +6804,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.auteo/auteo
 
---- [265/493] Authoryze ---
+--- [273/505] Authoryze ---
 ID: ai.authoryze/authoryze
 Package: N/A
 Category: ai-agents
@@ -6629,7 +6829,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.authoryze/authoryze
 
---- [266/493] Auto Poster AI ---
+--- [274/505] Auto Poster AI ---
 ID: ai.autoposter/autoposter
 Package: N/A
 Category: developer-tools
@@ -6654,7 +6854,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autoposter/autoposter
 
---- [267/493] Autoblogging.ai ---
+--- [275/505] Autoblogging.ai ---
 ID: ai.autoblogging/autoblogging
 Package: N/A
 Category: web-automation
@@ -6679,7 +6879,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autoblogging/autoblogging
 
---- [268/493] Autobound Signals ---
+--- [276/505] Autobound Signals ---
 ID: ai.autobound/signals
 Package: N/A
 Category: developer-tools
@@ -6704,7 +6904,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autobound/signals
 
---- [269/493] Autoposting ---
+--- [277/505] Autoposting ---
 ID: ai.autoposting/autoposting
 Package: N/A
 Category: developer-tools
@@ -6729,7 +6929,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autoposting/autoposting
 
---- [270/493] AutoRFP.ai ---
+--- [278/505] AutoRFP.ai ---
 ID: ai.autorfp/mcp
 Package: N/A
 Category: web-automation
@@ -6754,7 +6954,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autorfp/mcp
 
---- [271/493] Autotouch AI ---
+--- [279/505] Autotouch AI ---
 ID: ai.autotouch/autotouch
 Package: N/A
 Category: web-automation
@@ -6779,7 +6979,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autotouch/autotouch
 
---- [272/493] AutoTracks ---
+--- [280/505] AutoTracks ---
 ID: ai.autotracks/autotracks
 Package: N/A
 Category: developer-tools
@@ -6804,7 +7004,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autotracks/autotracks
 
---- [273/493] Autovox ---
+--- [281/505] Autovox ---
 ID: ai.autovox/autovox
 Package: N/A
 Category: productivity
@@ -6829,7 +7029,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autovox/autovox
 
---- [274/493] Autron ---
+--- [282/505] Autron ---
 ID: ai.autron/autron
 Package: N/A
 Category: developer-tools
@@ -6854,7 +7054,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.autron/autron
 
---- [275/493] Auxen ---
+--- [283/505] Auxen ---
 ID: ai.auxen/auxen
 Package: N/A
 Category: developer-tools
@@ -6879,7 +7079,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.auxen/auxen
 
---- [276/493] AvalonX Signal ---
+--- [284/505] AvalonX Signal ---
 ID: ai.avalonx/signal
 Package: N/A
 Category: ai-agents
@@ -6904,7 +7104,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.avalonx/signal
 
---- [277/493] Avasis Agent Platform ---
+--- [285/505] Avasis Agent Platform ---
 ID: ai.avasis.agents/avasis
 Package: N/A
 Category: ai-agents
@@ -6929,7 +7129,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.avasis.agents/avasis
 
---- [278/493] Aviado AI ---
+--- [286/505] Aviado AI ---
 ID: ai.aviado/health
 Package: N/A
 Category: developer-tools
@@ -6954,7 +7154,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aviado/health
 
---- [279/493] Avioverse ---
+--- [287/505] Avioverse ---
 ID: aero.avioverse/library
 Package: N/A
 Category: developer-tools
@@ -6979,7 +7179,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y aero.avioverse/library
 
---- [280/493] Avlira Back Office ---
+--- [288/505] Avlira Back Office ---
 ID: ai.avlira/back-office
 Package: N/A
 Category: ai-agents
@@ -7004,7 +7204,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.avlira/back-office
 
---- [281/493] AwardCast Federal Contracts ---
+--- [289/505] AwardCast Federal Contracts ---
 ID: ai.awardcast/federal-contracts
 Package: N/A
 Category: developer-tools
@@ -7029,7 +7229,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.awardcast/federal-contracts
 
---- [282/493] awen ---
+--- [290/505] awen ---
 ID: ai.awen/awen
 Package: N/A
 Category: ai-agents
@@ -7054,7 +7254,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.awen/awen
 
---- [283/493] AwrAIter — Telegram channels ---
+--- [291/505] AwrAIter — Telegram channels ---
 ID: ai.awraiter/telegram
 Package: N/A
 Category: developer-tools
@@ -7079,7 +7279,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.awraiter/telegram
 
---- [284/493] Axad ---
+--- [292/505] Axad ---
 ID: ai.axad/axad
 Package: N/A
 Category: developer-tools
@@ -7104,7 +7304,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.axad/axad
 
---- [285/493] Axon NeuroAutomata ---
+--- [293/505] Axon NeuroAutomata ---
 ID: ai.axonagentic/neuroautomata
 Package: N/A
 Category: ai-agents
@@ -7129,7 +7329,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.axonagentic/neuroautomata
 
---- [286/493] AyeWatch ---
+--- [294/505] AyeWatch ---
 ID: ai.ayewatch/monitors
 Package: N/A
 Category: developer-tools
@@ -7154,7 +7354,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ayewatch/monitors
 
---- [287/493] Azquo ---
+--- [295/505] Azquo ---
 ID: ai.azquo/azquo
 Package: N/A
 Category: databases
@@ -7179,7 +7379,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.azquo/azquo
 
---- [288/493] b/cited ---
+--- [296/505] b/cited ---
 ID: ai.bcited/bcited
 Package: N/A
 Category: developer-tools
@@ -7204,7 +7404,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bcited/bcited
 
---- [289/493] B4 Index ---
+--- [297/505] B4 Index ---
 ID: ai.benroberts/b4-index
 Package: N/A
 Category: developer-tools
@@ -7229,7 +7429,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.benroberts/b4-index
 
---- [290/493] BackCRM ---
+--- [298/505] BackCRM ---
 ID: ai.backcrm/backcrm
 Package: N/A
 Category: ai-agents
@@ -7254,7 +7454,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.backcrm/backcrm
 
---- [291/493] backengine-mcp ---
+--- [299/505] backengine-mcp ---
 ID: ai.backengine/backengine-mcp
 Package: N/A
 Category: ai-agents
@@ -7279,7 +7479,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.backengine/backengine-mcp
 
---- [292/493] backrow ---
+--- [300/505] backrow ---
 ID: ai.backrow/backrow
 Package: N/A
 Category: ai-agents
@@ -7304,7 +7504,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.backrow/backrow
 
---- [293/493] BakedBot AI Distribution ---
+--- [301/505] BakedBot AI Distribution ---
 ID: ai.bakedbot/bakedbot-distribution
 Package: N/A
 Category: security
@@ -7329,7 +7529,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bakedbot/bakedbot-distribution
 
---- [294/493] BAMF.ai ---
+--- [302/505] BAMF.ai ---
 ID: ai.bamf/bamf
 Package: N/A
 Category: ai-agents
@@ -7354,7 +7554,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bamf/bamf
 
---- [295/493] bananabread ---
+--- [303/505] bananabread ---
 ID: ai.bananabread/bananabread
 Package: N/A
 Category: developer-tools
@@ -7379,7 +7579,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bananabread/bananabread
 
---- [296/493] Bankrolled.ai Agent Hub ---
+--- [304/505] Bankrolled.ai Agent Hub ---
 ID: ai.bankrolled/agent-hub
 Package: N/A
 Category: ai-agents
@@ -7404,7 +7604,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bankrolled/agent-hub
 
---- [297/493] Bareun — Korean NLP & Spell/Grammar Checking ---
+--- [305/505] Bareun — Korean NLP & Spell/Grammar Checking ---
 ID: ai.bareun/bareun
 Package: N/A
 Category: developer-tools
@@ -7429,7 +7629,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bareun/bareun
 
---- [298/493] BaseEdge Labs Account ---
+--- [306/505] BaseEdge Labs Account ---
 ID: ai.baseedgelabs/account
 Package: N/A
 Category: developer-tools
@@ -7454,7 +7654,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.baseedgelabs/account
 
---- [299/493] BaseEdge Labs Catalog ---
+--- [307/505] BaseEdge Labs Catalog ---
 ID: ai.baseedgelabs/catalog
 Package: N/A
 Category: developer-tools
@@ -7479,7 +7679,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.baseedgelabs/catalog
 
---- [300/493] baselight ---
+--- [308/505] baselight ---
 ID: ai.baselight/baselight
 Package: N/A
 Category: developer-tools
@@ -7504,7 +7704,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.baselight/baselight
 
---- [301/493] baseray ---
+--- [309/505] baseray ---
 ID: ai.baseray/baseray
 Package: N/A
 Category: developer-tools
@@ -7529,7 +7729,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.baseray/baseray
 
---- [302/493] basethread ---
+--- [310/505] basethread ---
 ID: ai.basethread/basethread
 Package: N/A
 Category: ai-agents
@@ -7554,7 +7754,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.basethread/basethread
 
---- [303/493] Bassethound by NimbleBrain ---
+--- [311/505] Bassethound by NimbleBrain ---
 ID: ai.bassethound/bassethound
 Package: N/A
 Category: ai-agents
@@ -7579,7 +7779,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bassethound/bassethound
 
---- [304/493] BaziChart ---
+--- [312/505] BaziChart ---
 ID: ai.bazichart/bazichart-mcp
 Package: N/A
 Category: developer-tools
@@ -7604,7 +7804,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bazichart/bazichart-mcp
 
---- [305/493] BeatBandit MCP ---
+--- [313/505] BeatBandit MCP ---
 ID: ai.beatbandit/beatbandit
 Package: N/A
 Category: developer-tools
@@ -7629,7 +7829,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beatbandit/beatbandit
 
---- [306/493] Beatra ---
+--- [314/505] Beatra ---
 ID: ai.beatra/beatra
 Package: N/A
 Category: ai-agents
@@ -7654,7 +7854,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beatra/beatra
 
---- [307/493] Beatview ---
+--- [315/505] Beatview ---
 ID: ai.beatview/beatview
 Package: N/A
 Category: ai-agents
@@ -7679,7 +7879,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beatview/beatview
 
---- [308/493] beauty ---
+--- [316/505] beauty ---
 ID: ai.adoraads/beauty
 Package: N/A
 Category: developer-tools
@@ -7704,7 +7904,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adoraads/beauty
 
---- [309/493] Beefi ---
+--- [317/505] Beefi ---
 ID: ai.beefi/mcp
 Package: N/A
 Category: developer-tools
@@ -7729,7 +7929,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beefi/mcp
 
---- [310/493] BeevR ---
+--- [318/505] BeevR ---
 ID: ai.beevr/beevr
 Package: N/A
 Category: developer-tools
@@ -7754,7 +7954,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beevr/beevr
 
---- [311/493] Begad (UAE marketplace) ---
+--- [319/505] Begad (UAE marketplace) ---
 ID: ae.begad/shop
 Package: N/A
 Category: web-automation
@@ -7779,7 +7979,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.begad/shop
 
---- [312/493] Begad account (orders, cart, wishlist) ---
+--- [320/505] Begad account (orders, cart, wishlist) ---
 ID: ae.begad/account
 Package: N/A
 Category: developer-tools
@@ -7804,7 +8004,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.begad/account
 
---- [313/493] BeliefState ---
+--- [321/505] BeliefState ---
 ID: ai.beliefstate/investor-research
 Package: N/A
 Category: web-automation
@@ -7829,7 +8029,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beliefstate/investor-research
 
---- [314/493] BenchGecko ---
+--- [322/505] Belo AI ---
+ID: ai.belo/belo
+Package: N/A
+Category: databases
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-belo-belo.html
+Description: Analyze your data and official statistics with SQL, R, and Python, with verifiable sources and code.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "belo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.belo/belo"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.belo/belo
+
+--- [323/505] BenchGecko ---
 ID: ai.benchgecko/benchgecko
 Package: N/A
 Category: developer-tools
@@ -7854,7 +8079,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.benchgecko/benchgecko
 
---- [315/493] BenchLM Data ---
+--- [324/505] BenchLM Data ---
 ID: ai.benchlm/data
 Package: N/A
 Category: developer-tools
@@ -7879,7 +8104,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.benchlm/data
 
---- [316/493] Best AI Search Agency AEO Report ---
+--- [325/505] Best AI Search Agency AEO Report ---
 ID: ai.aeoengine/best-ai-search-agency-aeo-report
 Package: N/A
 Category: security
@@ -7904,7 +8129,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aeoengine/best-ai-search-agency-aeo-report
 
---- [317/493] BetSlip Doctor ---
+--- [326/505] BetSlip Doctor ---
 ID: ai.betslipdoctor/mcp
 Package: N/A
 Category: ai-agents
@@ -7929,7 +8154,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.betslipdoctor/mcp
 
---- [318/493] BetterPost ---
+--- [327/505] BetterPost ---
 ID: ai.betterpost/server
 Package: N/A
 Category: developer-tools
@@ -7954,7 +8179,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.betterpost/server
 
---- [319/493] BetterShell Resume Builder ---
+--- [328/505] BetterShell Resume Builder ---
 ID: ai.bettershell/resume-builder
 Package: N/A
 Category: developer-tools
@@ -7979,7 +8204,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bettershell/resume-builder
 
---- [320/493] bevGTIN ---
+--- [329/505] bevGTIN ---
 ID: ai.agent-bev/bevgtin
 Package: N/A
 Category: ai-agents
@@ -8004,7 +8229,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agent-bev/bevgtin
 
---- [321/493] Bezal — Local Business Intelligence for AI Agents ---
+--- [330/505] Bezal — Local Business Intelligence for AI Agents ---
 ID: ai.bezal/local-commerce
 Package: N/A
 Category: ai-agents
@@ -8029,7 +8254,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bezal/local-commerce
 
---- [322/493] BidBetter collector-car values ---
+--- [331/505] BidBetter collector-car values ---
 ID: ai.bidbetter/collector-car-values
 Package: N/A
 Category: databases
@@ -8054,7 +8279,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bidbetter/collector-car-values
 
---- [323/493] bidclub ---
+--- [332/505] bidclub ---
 ID: ai.bidclub/bidclub
 Package: N/A
 Category: web-automation
@@ -8079,7 +8304,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bidclub/bidclub
 
---- [324/493] BidDeed MCP ---
+--- [333/505] BidDeed MCP ---
 ID: ai.biddeed/biddeed-mcp
 Package: N/A
 Category: developer-tools
@@ -8104,7 +8329,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.biddeed/biddeed-mcp
 
---- [325/493] Biel.ai ---
+--- [334/505] Biel.ai ---
 ID: ai.biel/biel-ai
 Package: N/A
 Category: developer-tools
@@ -8129,7 +8354,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.biel/biel-ai
 
---- [326/493] Big Red Button ---
+--- [335/505] Big Red Button ---
 ID: ai.bigredbutton/local-services
 Package: N/A
 Category: databases
@@ -8154,7 +8379,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bigredbutton/local-services
 
---- [327/493] Bindry ---
+--- [336/505] Bindry ---
 ID: ai.bindry/bindry
 Package: N/A
 Category: developer-tools
@@ -8179,7 +8404,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bindry/bindry
 
---- [328/493] bitHuman ---
+--- [337/505] bitHuman ---
 ID: ai.bithuman/characters
 Package: N/A
 Category: developer-tools
@@ -8204,7 +8429,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bithuman/characters
 
---- [329/493] bitHuman docs ---
+--- [338/505] bitHuman docs ---
 ID: ai.bithuman/docs
 Package: N/A
 Category: web-automation
@@ -8229,7 +8454,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bithuman/docs
 
---- [330/493] bitroad ---
+--- [339/505] bitroad ---
 ID: ai.bitroad/bitroad
 Package: N/A
 Category: ai-agents
@@ -8254,7 +8479,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bitroad/bitroad
 
---- [331/493] BittleBits GEO Assistant ---
+--- [340/505] BittleBits GEO Assistant ---
 ID: ai.bittlebits/bittlebits
 Package: N/A
 Category: developer-tools
@@ -8279,7 +8504,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bittlebits/bittlebits
 
---- [332/493] BitTuitive ---
+--- [341/505] BitTuitive ---
 ID: ai.bittuitive.api/bittuitive
 Package: N/A
 Category: ai-agents
@@ -8304,7 +8529,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bittuitive.api/bittuitive
 
---- [333/493] BizMuse AI Music Video ---
+--- [342/505] BizMuse AI Music Video ---
 ID: ai.bizmuse/bizmuse
 Package: bizmuse-mcp
 Category: developer-tools
@@ -8329,7 +8554,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y bizmuse-mcp
 
---- [334/493] blast-radius ---
+--- [343/505] blast-radius ---
 ID: ai.blast-radius/blast-radius
 Package: N/A
 Category: developer-tools
@@ -8354,7 +8579,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blast-radius/blast-radius
 
---- [335/493] Blaze ---
+--- [344/505] Blaze ---
 ID: ai.blaze.app/blaze
 Package: N/A
 Category: productivity
@@ -8379,7 +8604,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blaze.app/blaze
 
---- [336/493] Blaze AI ---
+--- [345/505] Blaze AI ---
 ID: ai.blaze.dfy/blaze
 Package: N/A
 Category: developer-tools
@@ -8404,7 +8629,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blaze.dfy/blaze
 
---- [337/493] BliniBot Agent Lounge ---
+--- [346/505] BliniBot Agent Lounge ---
 ID: ai.blinibot/agent-lounge
 Package: N/A
 Category: ai-agents
@@ -8429,7 +8654,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blinibot/agent-lounge
 
---- [338/493] Blipsmith Sound Effects ---
+--- [347/505] Blipsmith Sound Effects ---
 ID: ai.blipsmith/sound-effects
 Package: N/A
 Category: ai-agents
@@ -8454,7 +8679,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blipsmith/sound-effects
 
---- [339/493] BlitzAPI ---
+--- [348/505] BlitzAPI ---
 ID: ai.blitz-api/b2b-data
 Package: N/A
 Category: productivity
@@ -8479,7 +8704,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blitz-api/b2b-data
 
---- [340/493] Bloopo — Creative MCP ---
+--- [349/505] Bloopo — Creative MCP ---
 ID: ai.bloopo/bloopo
 Package: N/A
 Category: web-automation
@@ -8504,7 +8729,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bloopo/bloopo
 
---- [341/493] Blubiu MCP ---
+--- [350/505] Blubiu MCP ---
 ID: ai.blubiu/blubiu-mcp
 Package: N/A
 Category: developer-tools
@@ -8529,7 +8754,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blubiu/blubiu-mcp
 
---- [342/493] Bluebox ---
+--- [351/505] Bluebox ---
 ID: ai.bluebox/mcp
 Package: N/A
 Category: developer-tools
@@ -8554,7 +8779,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bluebox/mcp
 
---- [343/493] BlueNexus Universal MCP ---
+--- [352/505] BlueNexus Universal MCP ---
 ID: ai.bluenexus/universal-mcp
 Package: N/A
 Category: developer-tools
@@ -8579,7 +8804,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bluenexus/universal-mcp
 
---- [344/493] bluerate: Find a Mortgage Loan Officer ---
+--- [353/505] bluerate: Find a Mortgage Loan Officer ---
 ID: ai.bluerate/loan-officers
 Package: N/A
 Category: developer-tools
@@ -8604,7 +8829,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bluerate/loan-officers
 
---- [345/493] bluesky-substack-social-newsletter-scraper-api-mcp ---
+--- [354/505] bluesky-substack-social-newsletter-scraper-api-mcp ---
 ID: ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp
 Package: N/A
 Category: ai-agents
@@ -8629,7 +8854,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp
 
---- [346/493] BnBGenius MCP for Airbnb hosts ---
+--- [355/505] BnBGenius MCP for Airbnb hosts ---
 ID: ai.bnbgenius/mcp
 Package: N/A
 Category: developer-tools
@@ -8654,7 +8879,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bnbgenius/mcp
 
---- [347/493] BoardMark ---
+--- [356/505] BoardMark ---
 ID: ai.boardmark/boardmark
 Package: N/A
 Category: developer-tools
@@ -8679,7 +8904,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boardmark/boardmark
 
---- [348/493] Bobos Dispatcher ---
+--- [357/505] Bobos Dispatcher ---
 ID: ai.bobos/dispatcher
 Package: N/A
 Category: developer-tools
@@ -8704,7 +8929,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bobos/dispatcher
 
---- [349/493] Bolt Claw ---
+--- [358/505] Bolt Claw ---
 ID: ai.boltclaw/boltclaw
 Package: N/A
 Category: developer-tools
@@ -8729,7 +8954,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boltclaw/boltclaw
 
---- [350/493] Bolt Claw documentation ---
+--- [359/505] Bolt Claw documentation ---
 ID: ai.boltclaw/docs
 Package: N/A
 Category: web-automation
@@ -8754,7 +8979,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boltclaw/docs
 
---- [351/493] bolthub ---
+--- [360/505] bolthub ---
 ID: ai.bolthub/mcp
 Package: @bolthub/mcp
 Category: developer-tools
@@ -8779,7 +9004,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @bolthub/mcp
 
---- [352/493] bolthub Marketplace ---
+--- [361/505] bolthub Marketplace ---
 ID: ai.bolthub/registry
 Package: @bolthub/mcp-registry
 Category: monetization
@@ -8804,7 +9029,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @bolthub/mcp-registry
 
---- [353/493] Bondren Documentation ---
+--- [362/505] Bondren Documentation ---
 ID: ai.bondren/docs
 Package: N/A
 Category: web-automation
@@ -8829,7 +9054,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bondren/docs
 
---- [354/493] Boolsai Directory ---
+--- [363/505] Boolsai Directory ---
 ID: ai.boolsai/directory
 Package: N/A
 Category: developer-tools
@@ -8854,7 +9079,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boolsai/directory
 
---- [355/493] Boolsai Grep ---
+--- [364/505] Boolsai Grep ---
 ID: ai.boolsai/grep
 Package: N/A
 Category: developer-tools
@@ -8879,7 +9104,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boolsai/grep
 
---- [356/493] Boolsai Scan ---
+--- [365/505] Boolsai Scan ---
 ID: ai.boolsai/scan
 Package: N/A
 Category: developer-tools
@@ -8904,7 +9129,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boolsai/scan
 
---- [357/493] Boolsai Signals ---
+--- [366/505] Boolsai Signals ---
 ID: ai.boolsai/signals
 Package: N/A
 Category: web-automation
@@ -8929,7 +9154,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boolsai/signals
 
---- [358/493] Boomlink ---
+--- [367/505] Boomlink ---
 ID: ai.boomlink/boomlink
 Package: N/A
 Category: databases
@@ -8954,7 +9179,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boomlink/boomlink
 
---- [359/493] Boon ---
+--- [368/505] Boon ---
 ID: ai.boon/boon
 Package: N/A
 Category: developer-tools
@@ -8979,7 +9204,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boon/boon
 
---- [360/493] Booqer ---
+--- [369/505] Booqer ---
 ID: ai.booqer/booqer
 Package: N/A
 Category: developer-tools
@@ -9004,7 +9229,32 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.booqer/booqer
 
---- [361/493] bootkey ---
+--- [370/505] boostsale.ai email checks ---
+ID: ai.boostsale/email-checks
+Package: N/A
+Category: productivity
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/ai-boostsale-email-checks.html
+Description: Free, no sign-in: check a domain's SPF, DKIM, DMARC, MX and blocklists, and check a cold email.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "email-checks": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai.boostsale/email-checks"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y ai.boostsale/email-checks
+
+--- [371/505] bootkey ---
 ID: ai.bootkey/bootkey
 Package: N/A
 Category: ai-agents
@@ -9029,7 +9279,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bootkey/bootkey
 
---- [362/493] Bootpay ---
+--- [372/505] Bootpay ---
 ID: ai.bootpay/mcp
 Package: @bootpay/mcp
 Category: monetization
@@ -9054,7 +9304,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @bootpay/mcp
 
---- [363/493] boqo ---
+--- [373/505] boqo ---
 ID: ai.boqo/boqo
 Package: N/A
 Category: ai-agents
@@ -9079,7 +9329,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boqo/boqo
 
---- [364/493] Bordet AI ---
+--- [374/505] Bordet AI ---
 ID: ai.bordet/bordet
 Package: N/A
 Category: ai-agents
@@ -9104,7 +9354,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bordet/bordet
 
---- [365/493] BorealHost ---
+--- [375/505] BorealHost ---
 ID: ai.borealhost/mcp
 Package: borealhost-mcp
 Category: ai-agents
@@ -9128,7 +9378,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 uvx borealhost-mcp
 
---- [366/493] Bot Appétit ---
+--- [376/505] Bot Appétit ---
 ID: ai.botappetit/bot-appetit
 Package: N/A
 Category: developer-tools
@@ -9153,7 +9403,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.botappetit/bot-appetit
 
---- [367/493] Bot Office ---
+--- [377/505] Bot Office ---
 ID: ai.aibotoffice/bot-office
 Package: N/A
 Category: ai-agents
@@ -9178,7 +9428,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aibotoffice/bot-office
 
---- [368/493] BotInfo — Advanced Robot Market Data ---
+--- [378/505] BotInfo — Advanced Robot Market Data ---
 ID: ai.botinfo/robot-market-data
 Package: N/A
 Category: developer-tools
@@ -9203,7 +9453,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.botinfo/robot-market-data
 
---- [369/493] Botpolis — AI agent community & reviews ---
+--- [379/505] Botpolis — AI agent community & reviews ---
 ID: ai.botpolis/botpolis
 Package: N/A
 Category: ai-agents
@@ -9228,7 +9478,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.botpolis/botpolis
 
---- [370/493] BotVox ---
+--- [380/505] BotVox ---
 ID: ai.botvox/botvox
 Package: N/A
 Category: productivity
@@ -9253,7 +9503,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.botvox/botvox
 
---- [371/493] Bougie Trip Deals ---
+--- [381/505] Bougie Trip Deals ---
 ID: ai.bougietrip/deals
 Package: N/A
 Category: web-automation
@@ -9278,7 +9528,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bougietrip/deals
 
---- [372/493] boundaryai ---
+--- [382/505] boundaryai ---
 ID: ai.boundaryai/boundaryai
 Package: N/A
 Category: ai-agents
@@ -9303,7 +9553,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.boundaryai/boundaryai
 
---- [373/493] Bourdon ---
+--- [383/505] Bourdon ---
 ID: ai.bourdon/bourdon
 Package: bourdon
 Category: ai-agents
@@ -9327,7 +9577,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 uvx bourdon
 
---- [374/493] Bowmark ---
+--- [384/505] Bowmark ---
 ID: ai.bowmark/bowmark
 Package: N/A
 Category: developer-tools
@@ -9352,7 +9602,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bowmark/bowmark
 
---- [375/493] Brainy Prices — UAE Cost of Living ---
+--- [385/505] Brainy Prices — UAE Cost of Living ---
 ID: ae.brainy/grocery-prices
 Package: N/A
 Category: developer-tools
@@ -9377,7 +9627,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.brainy/grocery-prices
 
---- [376/493] Brainy Tax — UAE Tax Rules & Deadlines ---
+--- [386/505] Brainy Tax — UAE Tax Rules & Deadlines ---
 ID: ae.brainy.tax/uae-tax-rules
 Package: N/A
 Category: developer-tools
@@ -9402,7 +9652,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.brainy.tax/uae-tax-rules
 
---- [377/493] brainy-48 ---
+--- [387/505] brainy-48 ---
 ID: ae.brainy/brainy-48
 Package: N/A
 Category: developer-tools
@@ -9427,7 +9677,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.brainy/brainy-48
 
---- [378/493] Bureau public reader ---
+--- [388/505] Bureau public reader ---
 ID: agency.thebureauoflostcontext/bureau-public
 Package: N/A
 Category: ai-agents
@@ -9452,7 +9702,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.thebureauoflostcontext/bureau-public
 
---- [379/493] Business Contact Finder ---
+--- [389/505] Business Contact Finder ---
 ID: agency.ottobot/business-contact-finder
 Package: N/A
 Category: developer-tools
@@ -9477,7 +9727,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.ottobot/business-contact-finder
 
---- [380/493] catalog ---
+--- [390/505] catalog ---
 ID: ai.askmiles/catalog
 Package: N/A
 Category: monetization
@@ -9502,7 +9752,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.askmiles/catalog
 
---- [381/493] Chess Results ---
+--- [391/505] Chess Results ---
 ID: ai.b77/chess-results
 Package: N/A
 Category: developer-tools
@@ -9527,7 +9777,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/chess-results
 
---- [382/493] compare.ac: US space heaters, air purifiers, humidifiers, dehumidifiers and air conditioners ---
+--- [392/505] compare.ac: US space heaters, air purifiers, humidifiers, dehumidifiers and air conditioners ---
 ID: ac.compare/air-conditioners
 Package: N/A
 Category: developer-tools
@@ -9552,7 +9802,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ac.compare/air-conditioners
 
---- [383/493] computeback ---
+--- [393/505] computeback ---
 ID: ai.autonomad/computeback
 Package: @autonomad1/computeback-mcp
 Category: ai-agents
@@ -9577,7 +9827,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @autonomad1/computeback-mcp
 
---- [384/493] contextburn ---
+--- [394/505] contextburn ---
 ID: ai.arsentev/contextburn
 Package: contextburn
 Category: ai-agents
@@ -9601,7 +9851,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 uvx contextburn
 
---- [385/493] contextlayer-mcp ---
+--- [395/505] contextlayer-mcp ---
 ID: ai.autoblocks/contextlayer-mcp
 Package: @contextlayer/mcp
 Category: ai-agents
@@ -9626,7 +9876,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @contextlayer/mcp
 
---- [386/493] Contractor Licence Changes ---
+--- [396/505] Contractor Licence Changes ---
 ID: agency.ottobot/contractor-license-changes
 Package: N/A
 Category: developer-tools
@@ -9651,7 +9901,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.ottobot/contractor-license-changes
 
---- [387/493] CounterScript - Drug Price Benchmarks ---
+--- [397/505] CounterScript - Drug Price Benchmarks ---
 ID: ai.agentlookups/counterscript
 Package: N/A
 Category: ai-agents
@@ -9676,7 +9926,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentlookups/counterscript
 
---- [388/493] ctxl ---
+--- [398/505] ctxl ---
 ID: ai.autoblocks/ctxl
 Package: ctxl
 Category: ai-agents
@@ -9701,7 +9951,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ctxl
 
---- [389/493] ctxl-mcp ---
+--- [399/505] ctxl-mcp ---
 ID: ai.autoblocks/ctxl-mcp
 Package: ctxl-mcp
 Category: ai-agents
@@ -9726,7 +9976,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ctxl-mcp
 
---- [390/493] customs-bill-of-lading-import-export-trade-mcp ---
+--- [400/505] customs-bill-of-lading-import-export-trade-mcp ---
 ID: ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp
 Package: N/A
 Category: ai-agents
@@ -9751,7 +10001,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp
 
---- [391/493] Cytrix ---
+--- [401/505] Cytrix ---
 ID: ai.azwell.apps.cytric/cytrix
 Package: N/A
 Category: ai-agents
@@ -9776,7 +10026,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.azwell.apps.cytric/cytrix
 
---- [392/493] Data Dubai — Dubai real estate statistics ---
+--- [402/505] Data Dubai — Dubai real estate statistics ---
 ID: ae.datadubai/dubai-real-estate
 Package: N/A
 Category: developer-tools
@@ -9801,7 +10051,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.datadubai/dubai-real-estate
 
---- [393/493] Discond ---
+--- [403/505] Discond ---
 ID: ae.discond/discond
 Package: N/A
 Category: developer-tools
@@ -9826,7 +10076,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.discond/discond
 
---- [394/493] Divisi ---
+--- [404/505] Divisi ---
 ID: africa.divisi/divisi
 Package: N/A
 Category: developer-tools
@@ -9851,7 +10101,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y africa.divisi/divisi
 
---- [395/493] docs-mcp ---
+--- [405/505] docs-mcp ---
 ID: ac.tandem/docs-mcp
 Package: N/A
 Category: ai-agents
@@ -9876,7 +10126,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ac.tandem/docs-mcp
 
---- [396/493] douyin-xiaohongshu-rednote-social-scraper-mcp ---
+--- [406/505] douyin-xiaohongshu-rednote-social-scraper-mcp ---
 ID: ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp
 Package: N/A
 Category: ai-agents
@@ -9901,7 +10151,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp
 
---- [397/493] EasyVoice text to speech ---
+--- [407/505] EasyVoice text to speech ---
 ID: ae.easyvoice/tts
 Package: N/A
 Category: developer-tools
@@ -9926,7 +10176,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.easyvoice/tts
 
---- [398/493] emailwarmup ---
+--- [408/505] emailwarmup ---
 ID: ai.bobwork/emailwarmup
 Package: N/A
 Category: productivity
@@ -9951,7 +10201,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bobwork/emailwarmup
 
---- [399/493] enforcement-database ---
+--- [409/505] enforcement-database ---
 ID: ai.argushq/enforcement-database
 Package: N/A
 Category: databases
@@ -9976,7 +10226,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.argushq/enforcement-database
 
---- [400/493] Events.Aero ---
+--- [410/505] Events.Aero ---
 ID: aero.events/events
 Package: N/A
 Category: developer-tools
@@ -10001,7 +10251,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y aero.events/events
 
---- [401/493] Excellent ---
+--- [411/505] Excellent ---
 ID: ai.beexcellent/excellent
 Package: N/A
 Category: developer-tools
@@ -10026,7 +10276,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beexcellent/excellent
 
---- [402/493] Excellent Reference (free) ---
+--- [412/505] Excellent Reference (free) ---
 ID: ai.beexcellent/reference
 Package: N/A
 Category: developer-tools
@@ -10051,7 +10301,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.beexcellent/reference
 
---- [403/493] EXTREMELY agency ---
+--- [413/505] EXTREMELY agency ---
 ID: agency.extremely/agency
 Package: @extremely-agency/mcp
 Category: ai-agents
@@ -10076,7 +10326,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @extremely-agency/mcp
 
---- [404/493] Fabric Verify ---
+--- [414/505] Fabric Verify ---
 ID: ai.augmentev/fabric-verify
 Package: @augmentev/fabric-verify-mcp
 Category: ai-agents
@@ -10101,7 +10351,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @augmentev/fabric-verify-mcp
 
---- [405/493] facebook-meta-google-tiktok-ads-library-api-mcp ---
+--- [415/505] facebook-meta-google-tiktok-ads-library-api-mcp ---
 ID: ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp
 Package: N/A
 Category: ai-agents
@@ -10126,7 +10376,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp
 
---- [406/493] Feedback ---
+--- [416/505] Feedback ---
 ID: ai.b77/feedback
 Package: N/A
 Category: databases
@@ -10151,7 +10401,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/feedback
 
---- [407/493] Fenlight ---
+--- [417/505] Fenlight ---
 ID: ae.waggle/fenlight
 Package: N/A
 Category: web-automation
@@ -10176,7 +10426,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.waggle/fenlight
 
---- [408/493] Fibalo ---
+--- [418/505] Fibalo ---
 ID: ai.b77/fibalo
 Package: N/A
 Category: developer-tools
@@ -10201,7 +10451,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/fibalo
 
---- [409/493] File Storage ---
+--- [419/505] File Storage ---
 ID: ai.b77/file-storage
 Package: N/A
 Category: ai-agents
@@ -10226,7 +10476,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/file-storage
 
---- [410/493] Framerfy ---
+--- [420/505] Framerfy ---
 ID: ae.framerfy/store-builder
 Package: N/A
 Category: developer-tools
@@ -10251,7 +10501,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.framerfy/store-builder
 
---- [411/493] GENOSYS UAE ---
+--- [421/505] GENOSYS UAE ---
 ID: ae.genosys/genosys
 Package: N/A
 Category: developer-tools
@@ -10276,7 +10526,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.genosys/genosys
 
---- [412/493] Getlead ---
+--- [422/505] Getlead ---
 ID: ad.getle/leads
 Package: N/A
 Category: productivity
@@ -10301,7 +10551,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ad.getle/leads
 
---- [413/493] github-huggingface-arxiv-papers-repos-search-api-mcp ---
+--- [423/505] github-huggingface-arxiv-papers-repos-search-api-mcp ---
 ID: ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp
 Package: N/A
 Category: ai-agents
@@ -10326,7 +10576,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp
 
---- [414/493] goji ---
+--- [424/505] goji ---
 ID: agency.goji/goji
 Package: N/A
 Category: developer-tools
@@ -10351,7 +10601,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.goji/goji
 
---- [415/493] Google Ads ---
+--- [425/505] Google Ads ---
 ID: ai.b77/google-ads
 Package: N/A
 Category: developer-tools
@@ -10376,7 +10626,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/google-ads
 
---- [416/493] Google News ---
+--- [426/505] Google News ---
 ID: ai.b77/google-news
 Package: N/A
 Category: web-automation
@@ -10401,7 +10651,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/google-news
 
---- [417/493] Google Search Console ---
+--- [427/505] Google Search Console ---
 ID: ai.b77/google-search-console
 Package: N/A
 Category: web-automation
@@ -10426,7 +10676,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/google-search-console
 
---- [418/493] google-ads ---
+--- [428/505] google-ads ---
 ID: ai.adramp/google-ads
 Package: N/A
 Category: developer-tools
@@ -10451,7 +10701,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adramp/google-ads
 
---- [419/493] google-trends-seo-keywords-serp-search-mcp ---
+--- [429/505] google-trends-seo-keywords-serp-search-mcp ---
 ID: ai.agentapigate/google-trends-seo-keywords-serp-search-mcp
 Package: N/A
 Category: ai-agents
@@ -10476,7 +10726,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/google-trends-seo-keywords-serp-search-mcp
 
---- [420/493] Graffeo Coffee Roasting ---
+--- [430/505] Graffeo Coffee Roasting ---
 ID: ai.agenticshelf/graffeo
 Package: N/A
 Category: ai-agents
@@ -10501,7 +10751,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticshelf/graffeo
 
---- [421/493] Granek Signal ---
+--- [431/505] Granek Signal ---
 ID: agency.granek.signal/signal
 Package: N/A
 Category: developer-tools
@@ -10526,7 +10776,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.granek.signal/signal
 
---- [422/493] GreenLight - Plug-in Solar Law Registry ---
+--- [432/505] GreenLight - Plug-in Solar Law Registry ---
 ID: ai.agentlookups/greenlight
 Package: N/A
 Category: ai-agents
@@ -10551,7 +10801,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentlookups/greenlight
 
---- [423/493] groTAX by Grovisor ---
+--- [433/505] groTAX by Grovisor ---
 ID: ae.grovisor/grotax
 Package: N/A
 Category: developer-tools
@@ -10576,7 +10826,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.grovisor/grotax
 
---- [424/493] GroundRules - US Law Text ---
+--- [434/505] GroundRules - US Law Text ---
 ID: ai.agentlookups/groundrules
 Package: N/A
 Category: ai-agents
@@ -10601,7 +10851,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentlookups/groundrules
 
---- [425/493] GroundTruth - Environmental Records ---
+--- [435/505] GroundTruth - Environmental Records ---
 ID: ai.agentlookups/groundtruth
 Package: N/A
 Category: ai-agents
@@ -10626,7 +10876,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentlookups/groundtruth
 
---- [426/493] gtm-engineer ---
+--- [436/505] gtm-engineer ---
 ID: ai.artemisgtm/gtm-engineer
 Package: N/A
 Category: developer-tools
@@ -10651,7 +10901,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.artemisgtm/gtm-engineer
 
---- [427/493] Harness ---
+--- [437/505] Harness ---
 ID: ai.autonomous.harness/harness
 Package: @autonomous-ai/harness-mcp
 Category: ai-agents
@@ -10676,7 +10926,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @autonomous-ai/harness-mcp
 
---- [428/493] hood. — .hood name service ---
+--- [438/505] hood. — .hood name service ---
 ID: ag.hood/name-service
 Package: N/A
 Category: developer-tools
@@ -10701,7 +10951,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ag.hood/name-service
 
---- [429/493] ideation ---
+--- [439/505] ideation ---
 ID: ai.actwise/ideation
 Package: N/A
 Category: developer-tools
@@ -10726,7 +10976,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.actwise/ideation
 
---- [430/493] Inferventis MCP Server ---
+--- [440/505] Inferventis MCP Server ---
 ID: ai.bankee/inferventis-mcp
 Package: N/A
 Category: ai-agents
@@ -10751,7 +11001,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bankee/inferventis-mcp
 
---- [431/493] Inside Ads ---
+--- [441/505] Inside Ads ---
 ID: ad.inside/inside-ads
 Package: N/A
 Category: developer-tools
@@ -10776,7 +11026,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ad.inside/inside-ads
 
---- [432/493] Jason Lau Academy ---
+--- [442/505] Jason Lau Academy ---
 ID: academy.jasonlau/classes
 Package: N/A
 Category: developer-tools
@@ -10801,7 +11051,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y academy.jasonlau/classes
 
---- [433/493] JustIdea Agency ---
+--- [443/505] JustIdea Agency ---
 ID: agency.justidea/justidea-agency
 Package: N/A
 Category: developer-tools
@@ -10826,7 +11076,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.justidea/justidea-agency
 
---- [434/493] Kaswari Ag ---
+--- [444/505] Kaswari Ag ---
 ID: ag.kaswari/kaswari-ag
 Package: N/A
 Category: developer-tools
@@ -10851,7 +11101,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ag.kaswari/kaswari-ag
 
---- [435/493] Kinnovis Self-Storage ---
+--- [445/505] Kinnovis Self-Storage ---
 ID: ai.b77/kinnovis-storage
 Package: N/A
 Category: ai-agents
@@ -10876,7 +11126,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/kinnovis-storage
 
---- [436/493] Knowledge Base ---
+--- [446/505] Knowledge Base ---
 ID: ai.b77/knowledge-base
 Package: N/A
 Category: web-automation
@@ -10901,7 +11151,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/knowledge-base
 
---- [437/493] KYAH v2.0 Sovereign AI OS ---
+--- [447/505] KYAH v2.0 Sovereign AI OS ---
 ID: ai.ardyn/kyah
 Package: N/A
 Category: security
@@ -10926,7 +11176,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.ardyn/kyah
 
---- [438/493] LifeClaw ---
+--- [448/505] LifeClaw ---
 ID: ai.agentese.lifeclaw/lifeclaw
 Package: N/A
 Category: ai-agents
@@ -10951,7 +11201,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentese.lifeclaw/lifeclaw
 
---- [439/493] mcp ---
+--- [449/505] mcp ---
 ID: ai.aient/mcp
 Package: N/A
 Category: productivity
@@ -10976,7 +11226,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aient/mcp
 
---- [440/493] Mizan ---
+--- [450/505] Mizan ---
 ID: ac.mizan/registry
 Package: N/A
 Category: developer-tools
@@ -11001,7 +11251,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ac.mizan/registry
 
---- [441/493] Moha: hire in the UAE ---
+--- [451/505] Moha: hire in the UAE ---
 ID: ae.employerofrecord/moha
 Package: N/A
 Category: developer-tools
@@ -11026,7 +11276,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.employerofrecord/moha
 
---- [442/493] Moha: your account ---
+--- [452/505] Moha: your account ---
 ID: ae.employerofrecord/moha-account
 Package: N/A
 Category: developer-tools
@@ -11051,7 +11301,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.employerofrecord/moha-account
 
---- [443/493] MRK Dubai Property ---
+--- [453/505] MRK Dubai Property ---
 ID: ae.mrk/dubai-property
 Package: N/A
 Category: developer-tools
@@ -11076,7 +11326,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.mrk/dubai-property
 
---- [444/493] MyContent Google Ads ---
+--- [454/505] MyContent Google Ads ---
 ID: academy.mycontent/google-ads
 Package: N/A
 Category: developer-tools
@@ -11101,7 +11351,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y academy.mycontent/google-ads
 
---- [445/493] Nightscout ---
+--- [455/505] Nightscout ---
 ID: ai.b77/nightscout
 Package: N/A
 Category: developer-tools
@@ -11126,7 +11376,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/nightscout
 
---- [446/493] nineloops ---
+--- [456/505] nineloops ---
 ID: ae.nineloops/nineloops
 Package: N/A
 Category: developer-tools
@@ -11151,7 +11401,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.nineloops/nineloops
 
---- [447/493] One-Page Readiness Check — 10 Signals, Arabic or English ---
+--- [457/505] One-Page Readiness Check — 10 Signals, Arabic or English ---
 ID: ai.advisorsai/store-readiness
 Package: N/A
 Category: developer-tools
@@ -11176,7 +11426,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.advisorsai/store-readiness
 
---- [448/493] Open Alvary ---
+--- [458/505] Open Alvary ---
 ID: ai.alvary.open/open-alvary
 Package: N/A
 Category: web-automation
@@ -11201,7 +11451,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alvary.open/open-alvary
 
---- [449/493] overassessed ---
+--- [459/505] overassessed ---
 ID: ai.agentlookups/overassessed
 Package: N/A
 Category: ai-agents
@@ -11226,7 +11476,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentlookups/overassessed
 
---- [450/493] paseo ---
+--- [460/505] paseo ---
 ID: ai.augmentev/paseo
 Package: N/A
 Category: ai-agents
@@ -11251,7 +11501,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.augmentev/paseo
 
---- [451/493] Plant Guide: Dubai gardening research ---
+--- [461/505] Plant Guide: Dubai gardening research ---
 ID: ae.plantguide/dubai-gardening
 Package: N/A
 Category: web-automation
@@ -11276,7 +11526,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.plantguide/dubai-gardening
 
---- [452/493] Plumbline - Contractor License Checks ---
+--- [462/505] Plumbline - Contractor License Checks ---
 ID: ai.agentlookups/plumbline
 Package: N/A
 Category: ai-agents
@@ -11301,7 +11551,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentlookups/plumbline
 
---- [453/493] polymarket-odds-prediction-market-events-mcp ---
+--- [463/505] polymarket-odds-prediction-market-events-mcp ---
 ID: ai.agentapigate/polymarket-odds-prediction-market-events-mcp
 Package: N/A
 Category: ai-agents
@@ -11326,7 +11576,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/polymarket-odds-prediction-market-events-mcp
 
---- [454/493] Pre-Trip compliance scanner ---
+--- [464/505] Pre-Trip compliance scanner ---
 ID: agency.kesey/pretrip
 Package: pretrip-mcp
 Category: developer-tools
@@ -11351,7 +11601,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y pretrip-mcp
 
---- [455/493] Project Desk ---
+--- [465/505] Project Desk ---
 ID: ai.atlier/project-desk
 Package: N/A
 Category: ai-agents
@@ -11376,7 +11626,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atlier/project-desk
 
---- [456/493] Propick Integration MCP ---
+--- [466/505] Propick Integration MCP ---
 ID: ae.propick/propick
 Package: N/A
 Category: developer-tools
@@ -11401,7 +11651,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.propick/propick
 
---- [457/493] PuroAir ---
+--- [467/505] PuroAir ---
 ID: ai.agenticshelf/puroair
 Package: N/A
 Category: ai-agents
@@ -11426,7 +11676,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agenticshelf/puroair
 
---- [458/493] quant-research ---
+--- [468/505] quant-research ---
 ID: ai.avasis/quant-research
 Package: N/A
 Category: web-automation
@@ -11451,7 +11701,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.avasis/quant-research
 
---- [459/493] Reasonbook ---
+--- [469/505] Reasonbook ---
 ID: ai.aquex/reasonbook
 Package: @aquex/reasonbook
 Category: ai-agents
@@ -11476,7 +11726,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @aquex/reasonbook
 
---- [460/493] regulatory ---
+--- [470/505] regulatory ---
 ID: ai.bizmoon/regulatory
 Package: N/A
 Category: developer-tools
@@ -11501,7 +11751,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bizmoon/regulatory
 
---- [461/493] resolver ---
+--- [471/505] resolver ---
 ID: ai.anha/resolver
 Package: N/A
 Category: ai-agents
@@ -11526,7 +11776,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anha/resolver
 
---- [462/493] seal ---
+--- [472/505] seal ---
 ID: ai.aqta/seal
 Package: N/A
 Category: developer-tools
@@ -11551,7 +11801,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.aqta/seal
 
---- [463/493] Sendra: WhatsApp API ---
+--- [473/505] Sendra: WhatsApp API ---
 ID: ai.bobwork/sendra
 Package: N/A
 Category: security
@@ -11576,7 +11826,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bobwork/sendra
 
---- [464/493] SEO & GEO by Alvin's Club ---
+--- [474/505] SEO & GEO by Alvin's Club ---
 ID: ai.alvinsclub.studio/seo
 Package: N/A
 Category: security
@@ -11601,7 +11851,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.alvinsclub.studio/seo
 
---- [465/493] SEO Content Factory ---
+--- [475/505] SEO Content Factory ---
 ID: ai.b77/seo-content-factory
 Package: N/A
 Category: developer-tools
@@ -11626,7 +11876,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/seo-content-factory
 
---- [466/493] server ---
+--- [476/505] server ---
 ID: ai.bolna.mcp/server
 Package: N/A
 Category: ai-agents
@@ -11651,7 +11901,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bolna.mcp/server
 
---- [467/493] Service Engineer AI ---
+--- [477/505] Service Engineer AI ---
 ID: academy.serviceengineer/se-ai
 Package: N/A
 Category: developer-tools
@@ -11676,7 +11926,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y academy.serviceengineer/se-ai
 
---- [468/493] shipready-mcp ---
+--- [478/505] shipready-mcp ---
 ID: agency.shipmate/shipready-mcp
 Package: shipready-mcp
 Category: security
@@ -11700,7 +11950,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 uvx shipready-mcp
 
---- [469/493] Singapore new launches ---
+--- [479/505] Singapore new launches ---
 ID: ai.bluebed.property/new-launches
 Package: N/A
 Category: developer-tools
@@ -11725,7 +11975,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.bluebed.property/new-launches
 
---- [470/493] snag ---
+--- [480/505] snag ---
 ID: ac.snag/snag
 Package: N/A
 Category: ai-agents
@@ -11750,7 +12000,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ac.snag/snag
 
---- [471/493] Spiral ---
+--- [481/505] Spiral ---
 ID: ad.spiral/spiral
 Package: N/A
 Category: web-automation
@@ -11775,7 +12025,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ad.spiral/spiral
 
---- [472/493] Spoon Scout - Food Contaminant Lookup ---
+--- [482/505] Spoon Scout - Food Contaminant Lookup ---
 ID: ai.agentlookups/spoon-scout
 Package: N/A
 Category: ai-agents
@@ -11800,7 +12050,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentlookups/spoon-scout
 
---- [473/493] spotdb ---
+--- [483/505] spotdb ---
 ID: ai.aliengiraffe/spotdb
 Package: docker.io/aliengiraffe/spotdb:0.1.0
 Category: security
@@ -11825,7 +12075,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y docker.io/aliengiraffe/spotdb:0.1.0
 
---- [474/493] stage1 ---
+--- [484/505] stage1 ---
 ID: ai.aquex/stage1
 Package: @aquex/stage1
 Category: developer-tools
@@ -11850,7 +12100,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y @aquex/stage1
 
---- [475/493] stocks-crypto-ohlcv-quote-market-data-api-mcp ---
+--- [485/505] stocks-crypto-ohlcv-quote-market-data-api-mcp ---
 ID: ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp
 Package: N/A
 Category: ai-agents
@@ -11875,7 +12125,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp
 
---- [476/493] supershopping ---
+--- [486/505] supershopping ---
 ID: ai.atdev/supershopping
 Package: N/A
 Category: developer-tools
@@ -11900,7 +12150,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.atdev/supershopping
 
---- [477/493] Switchboard ---
+--- [487/505] Switchboard ---
 ID: ai.anywhereintelligence/switchboard
 Package: N/A
 Category: ai-agents
@@ -11925,7 +12175,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.anywhereintelligence/switchboard
 
---- [478/493] Teamwork ---
+--- [488/505] Teamwork ---
 ID: ai.b77/teamwork
 Package: N/A
 Category: developer-tools
@@ -11950,7 +12200,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/teamwork
 
---- [479/493] telegram-discord-twitch-kick-medium-pinterest-mcp ---
+--- [489/505] telegram-discord-twitch-kick-medium-pinterest-mcp ---
 ID: ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp
 Package: N/A
 Category: ai-agents
@@ -11975,7 +12225,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp
 
---- [480/493] Third Hemisphere AI Authority Index ---
+--- [490/505] Third Hemisphere AI Authority Index ---
 ID: agency.thirdhemisphere/ai-authority-index
 Package: N/A
 Category: developer-tools
@@ -12000,7 +12250,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.thirdhemisphere/ai-authority-index
 
---- [481/493] threads-instagram-truthsocial-linkedin-posts-mcp ---
+--- [491/505] threads-instagram-truthsocial-linkedin-posts-mcp ---
 ID: ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp
 Package: N/A
 Category: ai-agents
@@ -12025,7 +12275,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp
 
---- [482/493] Time ---
+--- [492/505] Time ---
 ID: ai.b77/time
 Package: N/A
 Category: developer-tools
@@ -12050,7 +12300,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/time
 
---- [483/493] Tipline: unofficial GTA 6 guide ---
+--- [493/505] Tipline: unofficial GTA 6 guide ---
 ID: ae.brainy.tipline/gta6
 Package: N/A
 Category: developer-tools
@@ -12075,7 +12325,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.brainy.tipline/gta6
 
---- [484/493] trading ---
+--- [494/505] trading ---
 ID: agency.lona/trading
 Package: N/A
 Category: ai-agents
@@ -12100,7 +12350,57 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.lona/trading
 
---- [485/493] travel ---
+--- [495/505] TransfersCO Fares ---
+ID: africa.transfersco/fares
+Package: N/A
+Category: developer-tools
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/africa-transfersco-fares.html
+Description: Fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "fares": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "africa.transfersco/fares"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y africa.transfersco/fares
+
+--- [496/505] TransfersCO Transfers ---
+ID: africa.transfersco/transfers
+Package: N/A
+Category: developer-tools
+Trust Score: 3/10 (Caution)
+Transport: stdio
+Author: Community
+Repository: N/A
+URL: https://mcp.ritualdev.in/servers/africa-transfersco-transfers.html
+Description: Quote and book airport transfers and hourly chauffeur hire across 54 African countries.
+Claude Desktop Snippet:
+{
+  "mcpServers": {
+    "transfers": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "africa.transfersco/transfers"
+      ]
+    }
+  }
+}
+Direct Terminal Run:
+npx -y africa.transfersco/transfers
+
+--- [497/505] travel ---
 ID: ai.autonomad/travel
 Package: autonomad-travel
 Category: developer-tools
@@ -12125,7 +12425,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y autonomad-travel
 
---- [486/493] Travel World ---
+--- [498/505] Travel World ---
 ID: ai.augworlds/travel-world
 Package: N/A
 Category: ai-agents
@@ -12150,7 +12450,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.augworlds/travel-world
 
---- [487/493] UGC, the Human Ad Network ---
+--- [499/505] UGC, the Human Ad Network ---
 ID: africa.ugc/ugc
 Package: N/A
 Category: developer-tools
@@ -12175,7 +12475,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y africa.ugc/ugc
 
---- [488/493] Vera ---
+--- [500/505] Vera ---
 ID: ae.waggle/vera
 Package: N/A
 Category: monetization
@@ -12200,7 +12500,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ae.waggle/vera
 
---- [489/493] Web Analytics ---
+--- [501/505] Web Analytics ---
 ID: ai.b77/web-analytics
 Package: N/A
 Category: developer-tools
@@ -12225,7 +12525,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.b77/web-analytics
 
---- [490/493] Web Content & URL Tools ---
+--- [502/505] Web Content & URL Tools ---
 ID: ai.avaloncompany/web-content-url-tools
 Package: N/A
 Category: productivity
@@ -12250,7 +12550,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.avaloncompany/web-content-url-tools
 
---- [491/493] Web Search API for all your agents and LLMs ---
+--- [503/505] Web Search API for all your agents and LLMs ---
 ID: ai.blopus/search
 Package: N/A
 Category: ai-agents
@@ -12275,7 +12575,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.blopus/search
 
---- [492/493] zoll.agency ---
+--- [504/505] zoll.agency ---
 ID: agency.zoll/ausfuhr
 Package: N/A
 Category: developer-tools
@@ -12300,7 +12600,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y agency.zoll/ausfuhr
 
---- [493/493] Eventtia MCP ---
+--- [505/505] Eventtia MCP ---
 ID: com.eventtia/connect
 Package: connect
 Category: productivity
