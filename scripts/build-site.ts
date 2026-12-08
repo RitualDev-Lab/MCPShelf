@@ -1649,6 +1649,8 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
         <a href="/boost.html" class="hover:text-slate-300">Promote Server</a>
         <a href="/submit.html" class="hover:text-slate-300">Submit Registry</a>
         <a href="https://github.com/RitualDev-Lab/MCPShelf" target="_blank" class="hover:text-slate-300">GitHub</a>
+        <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" class="hover:text-pink-300">Sponsor</a>
+        <iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe>
       </div>
     </div>
   </footer>
@@ -3353,6 +3355,20 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
       <a href="https://github.com/RitualDev-Lab/mcp-monetize" target="_blank" rel="noopener noreferrer" class="shrink-0 px-4 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-xs font-bold transition">
         Explore mcp-monetize &rarr;
       </a>
+    </div>
+
+    <!-- GitHub Sponsors Embed -->
+    <div class="max-w-3xl mx-auto my-8 p-6 rounded-2xl bg-slate-900/80 border border-pink-500/30 text-left space-y-4">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 border-b border-slate-800 pb-4">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-pink-400 mb-1">Open-Source Sponsorship</div>
+          <p class="text-xs text-slate-300">Support MCPShelf via GitHub Sponsors, <a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-purple-300 underline">Dodo Payments</a>, or <a href="https://ritualdev.in/donate" target="_blank" rel="noopener noreferrer" class="text-emerald-300 underline">ritualdev.in/donate</a>.</p>
+        </div>
+        <iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe>
+      </div>
+      <div class="flex justify-center overflow-hidden">
+        <iframe src="https://github.com/sponsors/RitualDev-Lab/card" title="Sponsor RitualDev-Lab" height="225" width="600" style="border: 0; max-width: 100%;"></iframe>
+      </div>
     </div>
 
     <!-- Assurance -->

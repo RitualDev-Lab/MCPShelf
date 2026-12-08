@@ -1152,5 +1152,26 @@
     "shelfCategory": "ai-tools",
     "id": "ai-autonomad-travel",
     "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Eventtia MCP",
+    "repo": "https://github.com/Eventtia/connect-mcp-server",
+    "category": "AI Coding & MCP",
+    "description": "Official remote MCP server for the Eventtia event management platform, maintained by Eventtia. Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. 51 tools (26 read, 22 write, 3 delete). Streamable HTTP endpoint https://connect-mcp.eventtia....",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y connect",
+    "goodFirstIssues": "https://github.com/Eventtia/connect-mcp-server/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-eventtia-connect",
+    "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]
