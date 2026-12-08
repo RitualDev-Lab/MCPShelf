@@ -33,6 +33,39 @@
     }
   },
   {
+    "id": "io.github.RitualDev-Lab/ctxguard",
+    "name": "io.github.RitualDev-Lab/ctxguard",
+    "title": "ctxguard — Enterprise Context Optimization & Security MCP Proxy",
+    "description": "Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction & cache alignment.",
+    "version": "0.1.1",
+    "category": "security",
+    "author": "RitualDev-Lab",
+    "repositoryUrl": "https://github.com/RitualDev-Lab/ctxguard",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-08T04:40:18.967768Z",
+    "trustScore": 9.8,
+    "securityRating": "Very High",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 2,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 2
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "packageIdentifier": "@ritualdev-lab/ctxguard",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ctxguard\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/ctxguard\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ctxguard\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/ctxguard\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"ctxguard\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/ctxguard\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y @ritualdev-lab/ctxguard"
+    }
+  },
+  {
     "id": "io.github.RitualDev-Lab/dbshield",
     "name": "io.github.RitualDev-Lab/dbshield",
     "title": "DBShield Database Guardrail & Sandboxing MCP Server",
@@ -169,21 +202,21 @@
     "name": "ai.aego/aedis",
     "title": "Aedis engineering checks",
     "description": "Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "category": "security",
     "author": "Community",
-    "repositoryUrl": "",
+    "repositoryUrl": "https://github.com/Alter-Ego-Eng/aedis-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-06T15:33:11.41942Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
+    "publishedAt": "2026-12-07T12:25:30.498627Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
     "trustBreakdown": {
-      "codeProvenance": 0.5,
+      "codeProvenance": 2.5,
       "packageVerification": 0.5,
       "permissionSandboxing": 1.8,
       "documentationCompliance": 1.5,
-      "securityAudit": 0.5
+      "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,

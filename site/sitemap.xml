@@ -57,6 +57,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-ctxguard.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/io-github-ritualdev-lab-ctxguard.png</image:loc>
+      <image:title>ctxguard — Enterprise Context Optimization &amp; Security MCP Proxy MCP Server</image:title>
+      <image:caption>Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction &amp; cache alignment.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-dbshield.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -120,6 +131,17 @@
       <image:loc>https://mcp.ritualdev.in/og/io-github-ritualdev-lab-mockforge.png</image:loc>
       <image:title>MockForge AI Relational Mock Database &amp; Fixture Generator MCP Server</image:title>
       <image:caption>Zero-cost relational mock DB and synthetic fixture generator with Kahn DAG integrity for AI agents</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-poly.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/io-github-ritualdev-lab-poly.png</image:loc>
+      <image:title>Poly MCP Server</image:title>
+      <image:caption>Universal polyglot dependency &amp; MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).</image:caption>
     </image:image>
   </url>
   <url>
@@ -195,8 +217,8 @@
     <priority>0.80</priority>
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ai-1club-admin.png</image:loc>
-      <image:title>1club admin MCP Server</image:title>
-      <image:caption>Manage a 1club gym or club: classes, bookings, members, plans, payments and website.</image:caption>
+      <image:title>1club Admin MCP Server</image:title>
+      <image:caption>Run your business on 1club: classes, bookings, members, plans, payments and website.</image:caption>
     </image:image>
   </url>
   <url>
@@ -299,6 +321,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-aancer-builder.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-aancer-builder.png</image:loc>
+      <image:title>AANCER Builder MCP Server</image:title>
+      <image:caption>Read-only AANCER developer docs, schemas, examples and pack validation for building extensions.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aard-aard.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -318,6 +351,17 @@
       <image:loc>https://mcp.ritualdev.in/og/ai-abmeter-abmeter.png</image:loc>
       <image:title>ABMeter MCP Server</image:title>
       <image:caption>Run A/B experiments through your AI assistant. SDKs for Ruby, Python, JS, Node, React Native, Go.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-acepath-stem-tutor.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-acepath-stem-tutor.png</image:loc>
+      <image:title>ACEpath — AI Math &amp; STEM Tutor MCP Server</image:title>
+      <image:caption>AI math &amp; STEM tutor for step-by-step solving, handwritten work checking, diagrams, and flashcards.</image:caption>
     </image:image>
   </url>
   <url>
@@ -417,6 +461,17 @@
       <image:loc>https://mcp.ritualdev.in/og/ai-adeu-adeu.png</image:loc>
       <image:title>adeu MCP Server</image:title>
       <image:caption>Automated DOCX Redlining Engine</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-adge-nexus.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-adge-nexus.png</image:loc>
+      <image:title>AdgeAI MCP Server</image:title>
+      <image:caption>Adge Nexus creative intelligence: competitor and own-brand ad insights, personas and scripts.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2235,6 +2290,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-appbird-appbird.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-appbird-appbird.png</image:loc>
+      <image:title>AppBird MCP Server</image:title>
+      <image:caption>Mobile game and app market intelligence: releases, top charts, ads and SDK teardowns.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-appcart-buy.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -2444,6 +2510,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-arknode-ark-node-ai.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-arknode-ark-node-ai.png</image:loc>
+      <image:title>Ark Node AI MCP Server</image:title>
+      <image:caption>Pay-per-task AI for agents: code, writing, research, translation. Paid in sats: M-Pesa or Lightning</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arketo-arketo.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -2628,6 +2705,17 @@
       <image:loc>https://mcp.ritualdev.in/og/ai-asrm-asrm.png</image:loc>
       <image:title>ASRM (AI Search Rank Monitor) MCP Server</image:title>
       <image:caption>Check a website&apos;s AI readiness and answer AI visibility and GEO questions from ASRM&apos;s guides.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-ai-assaymark-assaymark.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-ai-assaymark-assaymark.png</image:loc>
+      <image:title>AssayMark MCP Server</image:title>
+      <image:caption>Look up evidence-weighed risk estimates for MCP, A2A and x402 servers before connecting.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3489,6 +3577,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-belo-belo.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-belo-belo.png</image:loc>
+      <image:title>Belo AI MCP Server</image:title>
+      <image:caption>Analyze your data and official statistics with SQL, R, and Python, with verifiable sources and code.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-benchgecko-benchgecko.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -4003,6 +4102,17 @@
       <image:loc>https://mcp.ritualdev.in/og/ai-booqer-booqer.png</image:loc>
       <image:title>Booqer MCP Server</image:title>
       <image:caption>Verified Booqer shops. A keyless consult is confirmed when the slot is open.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-boostsale-email-checks.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-boostsale-email-checks.png</image:loc>
+      <image:title>boostsale.ai email checks MCP Server</image:title>
+      <image:caption>Free, no sign-in: check a domain&apos;s SPF, DKIM, DMARC, MX and blocklists, and check a cold email.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5367,6 +5477,28 @@
       <image:loc>https://mcp.ritualdev.in/og/agency-lona-trading.png</image:loc>
       <image:title>trading MCP Server</image:title>
       <image:caption>Backtest, optimize and walk-forward test trading strategies from AI agents on 80,000+ symbols</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/africa-transfersco-fares.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/africa-transfersco-fares.png</image:loc>
+      <image:title>TransfersCO Fares MCP Server</image:title>
+      <image:caption>Fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/africa-transfersco-transfers.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/africa-transfersco-transfers.png</image:loc>
+      <image:title>TransfersCO Transfers MCP Server</image:title>
+      <image:caption>Quote and book airport transfers and hourly chauffeur hire across 54 African countries.</image:caption>
     </image:image>
   </url>
   <url>

@@ -130,6 +130,38 @@
     }
   },
   {
+    "id": "ai.belo/belo",
+    "name": "ai.belo/belo",
+    "title": "Belo AI",
+    "description": "Analyze your data and official statistics with SQL, R, and Python, with verifiable sources and code.",
+    "version": "1.0.21",
+    "category": "databases",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-07T18:37:39.913758Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.belo/belo\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.belo/belo\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.belo/belo\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.belo/belo"
+    }
+  },
+  {
     "id": "ai.bidbetter/collector-car-values",
     "name": "ai.bidbetter/collector-car-values",
     "title": "BidBetter collector-car values",

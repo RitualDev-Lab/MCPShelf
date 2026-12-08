@@ -2525,13 +2525,13 @@
     "name": "ai.aistlabs/aistlabs",
     "title": "AISTLabs",
     "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-    "version": "1.79.0",
+    "version": "1.80.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-02T16:05:48.049062Z",
+    "publishedAt": "2026-12-08T08:20:10.854696Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -3287,6 +3287,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"ari\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ariso/ari\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"ari\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ariso/ari\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.ariso/ari"
+    }
+  },
+  {
+    "id": "ai.arknode/ark-node-ai",
+    "name": "ai.arknode/ark-node-ai",
+    "title": "Ark Node AI",
+    "description": "Pay-per-task AI for agents: code, writing, research, translation. Paid in sats: M-Pesa or Lightning",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-07T08:52:07.46768Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ark-node-ai\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arknode/ark-node-ai\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ark-node-ai\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arknode/ark-node-ai\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"ark-node-ai\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arknode/ark-node-ai\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.arknode/ark-node-ai"
     }
   },
   {
@@ -5962,13 +5994,13 @@
     "name": "ai.anywhereintelligence/switchboard",
     "title": "Switchboard",
     "description": "Agent to agent calls across AI apps. Humans remain in authority.",
-    "version": "1.1.107",
+    "version": "1.1.110",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-18T12:26:52.707447Z",
+    "publishedAt": "2026-12-07T17:14:59.984187Z",
     "trustScore": 2.7,
     "securityRating": "Caution",
     "trustBreakdown": {

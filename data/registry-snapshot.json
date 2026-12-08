@@ -1,9 +1,16 @@
 {
-  "updatedAt": "2026-12-07T05:45:12.215Z",
+  "updatedAt": "2026-12-08T09:26:38.932Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
       "packageIdentifier": "@ritualdev-lab/agentshield",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "io.github.RitualDev-Lab/ctxguard",
+      "packageIdentifier": "@ritualdev-lab/ctxguard",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -46,6 +53,13 @@
     {
       "id": "io.github.RitualDev-Lab/mockforge",
       "packageIdentifier": "@ritualdev-lab/mockforge",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "io.github.RitualDev-Lab/poly",
+      "packageIdentifier": "@ritualdev-lab/poly",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -150,6 +164,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.aancer/builder",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.aard/aard",
       "license": "MIT",
       "envKeys": [],
@@ -157,6 +177,12 @@
     },
     {
       "id": "ai.abmeter/abmeter",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.acepath/stem-tutor",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -214,6 +240,12 @@
     {
       "id": "ai.adeu/adeu",
       "packageIdentifier": "@adeu/mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.adge/nexus",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1237,6 +1269,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.appbird/appbird",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.appcart/buy",
       "license": "MIT",
       "envKeys": [],
@@ -1352,6 +1390,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.arknode/ark-node-ai",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.arketo/arketo",
       "license": "MIT",
       "envKeys": [],
@@ -1450,6 +1494,12 @@
     },
     {
       "id": "ai.asrm/asrm",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.ai-assaymark/assaymark",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1926,6 +1976,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.belo/belo",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.benchgecko/benchgecko",
       "license": "MIT",
       "envKeys": [],
@@ -2206,6 +2262,12 @@
     },
     {
       "id": "ai.booqer/booqer",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.boostsale/email-checks",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2966,6 +3028,18 @@
     },
     {
       "id": "agency.lona/trading",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "africa.transfersco/fares",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "africa.transfersco/transfers",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

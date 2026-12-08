@@ -21,6 +21,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "ctxguard — Enterprise Context Optimization & Security MCP Proxy",
+    "repo": "https://github.com/RitualDev-Lab/ctxguard",
+    "category": "AI Coding & MCP",
+    "description": "Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction & cache alignment.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @ritualdev-lab/ctxguard",
+    "goodFirstIssues": "https://github.com/RitualDev-Lab/ctxguard/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-ritualdev-lab-ctxguard",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "DBShield Database Guardrail & Sandboxing MCP Server",
     "repo": "https://github.com/RitualDev-Lab/DBShield",
     "category": "AI Coding & MCP",
@@ -144,6 +165,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-mockforge",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Poly",
+    "repo": "https://github.com/RitualDev-Lab/poly",
+    "category": "AI Coding & MCP",
+    "description": "Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @ritualdev-lab/poly",
+    "goodFirstIssues": "https://github.com/RitualDev-Lab/poly/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-ritualdev-lab-poly",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
