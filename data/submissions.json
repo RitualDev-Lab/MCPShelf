@@ -385,5 +385,14 @@
     "status": "pending_pr",
     "trustScore": 8.5,
     "slug": "com-eventtia-connect"
+  },
+  {
+    "id": "sub_1796735146503",
+    "serverId": "com.imbawallet/agent",
+    "title": "IMBA Wallet Agent MCP",
+    "submittedAt": "2026-12-08T13:05:46.503Z",
+    "status": "pending_pr",
+    "trustScore": 9,
+    "slug": "com-imbawallet-agent"
   }
 ]
