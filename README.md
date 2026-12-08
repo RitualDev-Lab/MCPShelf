@@ -13,6 +13,29 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
 [![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-v1.1.0-6366f1.svg?style=flat-square)](https://modelcontextprotocol.io)
 
+### Zero-Friction 30-Second Quickstart (Search & Safely Install MCP Servers)
+
+```bash
+npx -y @ritualdev-lab/mcpshelf search postgres
+# Or with pnpm:
+pnpm dlx @ritualdev-lab/mcpshelf audit @modelcontextprotocol/server-postgres
+```
+
+<p align="center">
+  <img src="assets/demo.gif" alt="MCPShelf Live Terminal Demo" width="820" />
+</p>
+
+> 9-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): replaces unvetted MCP server guesswork with audited 5-factor Trust Scores and 1-click Cursor/Claude/Windsurf installation.
+
+### Hard Benchmarks: Before vs After
+
+| Developer Workflow | Without `MCPShelf` | With `MCPShelf` | Improvement |
+| :--- | :---: | :---: | :---: |
+| **Server discovery & security vetting** | Manual GitHub hunting, zero permission audit | **400+ servers graded by 5-factor Trust Rubric** | **Instant `1.5–10.0` risk rating** |
+| **Privilege visibility** | Hidden `shell_execution` / `credential_access` flags | **Automated AST & schema sandbox badges** | **Explicit risk tier before install** |
+| **Client setup (Cursor, Claude, Windsurf, VS Code)** | Hand-editing 4+ OS JSON config files | **`npx @ritualdev-lab/mcpshelf install <id>`** | **1 command + URI deep links** |
+
+
 **MCPShelf** is an open-source, decentralized registry and web marketplace for **Model Context Protocol (MCP)** servers. Hosted live at **[mcp.ritualdev.in](https://mcp.ritualdev.in)**, it mirrors the official Model Context Protocol registry while providing instant fuzzy search, 1-click install snippets, verified multi-factor security audit scores, community ratings, and a creator claim & badge loop.
 
 > **🚀 Built an MCP server? Add it in 30 seconds — unlock 4 creator launch perks free:**
