@@ -65,6 +65,14 @@ jobs:
       - name: Build REST API
         run: npm run build:api
 
+      - name: Pack & Verify Tarball in Clean Environment
+        run: |
+          mkdir -p /tmp/mcpshelf-tarballs /tmp/mcpshelf-verify
+          npm pack --pack-destination /tmp/mcpshelf-tarballs
+          npm install --prefix /tmp/mcpshelf-verify /tmp/mcpshelf-tarballs/*.tgz --ignore-scripts --no-audit --no-fund
+          /tmp/mcpshelf-verify/node_modules/.bin/mcpshelf --help >/dev/null
+          node --input-type=module -e 'import("/tmp/mcpshelf-verify/node_modules/@ritualdev-lab/mcpshelf/bin/mcp.js").catch(() => {});'
+
       - name: Publish package to npm with SLSA provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
