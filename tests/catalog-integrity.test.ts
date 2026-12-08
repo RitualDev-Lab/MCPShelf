@@ -2,10 +2,11 @@ import { describe, it } from 'node:test';
 import * as assert from 'node:assert';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
+import { loadMergedCatalog } from '../scripts/community-dropins.js';
 
 describe('MCPShelf Catalog & Data Integrity Suite', () => {
   const dataDir = path.resolve(process.cwd(), 'data');
-  const catalog = JSON.parse(fs.readFileSync(path.join(dataDir, 'catalog.json'), 'utf-8'));
+  const catalog = loadMergedCatalog(dataDir);
   const sponsors = JSON.parse(fs.readFileSync(path.join(dataDir, 'sponsors.json'), 'utf-8'));
   const categories = JSON.parse(fs.readFileSync(path.join(dataDir, 'categories.json'), 'utf-8'));
 
