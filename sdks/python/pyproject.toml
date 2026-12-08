@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mcpshelf"
 version = "1.3.1"
-description = "Official Python client & MCP Server for MCPShelf (mcp.ritualdev.in) - Discover & audit 400+ Model Context Protocol servers and 570+ DevShelf tools"
+description = "MCP server registry, CLI & security trust-score auditor for 400+ Model Context Protocol servers in Python"
 readme = "README.md"
 authors = [
     { name = "RitualDev Lab", email = "developer@ritualdev.in" }
@@ -15,15 +15,24 @@ keywords = [
     "mcp",
     "model-context-protocol",
     "mcp-server",
-    "claude",
+    "mcp-registry",
+    "mcp-marketplace",
+    "claude-desktop",
+    "claude-code",
     "cursor",
+    "windsurf",
     "ai-agents",
     "langchain",
-    "security-audit"
+    "security-audit",
+    "trust-score",
+    "cli",
+    "ai-tools"
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
@@ -31,6 +40,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed"
 ]
 requires-python = ">=3.10"
@@ -46,6 +56,8 @@ mcpshelf-mcp = "mcpshelf.server:main"
 Homepage = "https://mcp.ritualdev.in"
 Repository = "https://github.com/RitualDev-Lab/MCPShelf"
 Issues = "https://github.com/RitualDev-Lab/MCPShelf/issues"
+Documentation = "https://github.com/RitualDev-Lab/MCPShelf#readme"
+Changelog = "https://github.com/RitualDev-Lab/MCPShelf/releases"
 
 [tool.setuptools.packages.find]
 where = ["src"]
