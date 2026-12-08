@@ -326,35 +326,10 @@ ${s.installSnippets?.terminal || `npx -y ${s.packageIdentifier || s.id}`}
       imageLoc: 'https://mcp.ritualdev.in/og/submit.png',
       imageTitle: 'Submit an MCP Server - MCPShelf',
       imageCaption: 'Submit your open-source Model Context Protocol server for indexing and trust rating'
-    },
-    {
-      loc: 'https://mcp.ritualdev.in/feed.xml',
-      lastmod: currentDate,
-      changefreq: 'weekly',
-      priority: '0.8'
-    },
-    {
-      loc: 'https://mcp.ritualdev.in/feed.json',
-      lastmod: currentDate,
-      changefreq: 'weekly',
-      priority: '0.8'
     }
   ];
 
-  // Category filter deep links
-  for (const cat of categories) {
-    sitemapItems.push({
-      loc: `https://mcp.ritualdev.in/?cat=${encodeURIComponent(cat.id)}`,
-      lastmod: currentDate,
-      changefreq: 'daily',
-      priority: '0.85',
-      imageLoc: 'https://mcp.ritualdev.in/og/default.png',
-      imageTitle: `${cat.name} MCP Servers - MCPShelf`,
-      imageCaption: cat.description
-    });
-  }
-
-  // All 420+ Individual Server Detail Pages
+  // All 420+ Individual Server Detail Pages (category filters use canonical "/" and feeds are advertised in robots.txt)
   for (const s of catalog) {
     const slug = slugify(s.id);
     sitemapItems.push({
