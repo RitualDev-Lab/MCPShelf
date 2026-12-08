@@ -3,7 +3,7 @@
   "info": {
     "title": "MCPShelf Registry Public API",
     "description": "Read-only static JSON API for verified Model Context Protocol (MCP) servers, trust scores, and sponsor badges.",
-    "version": "1.3.2",
+    "version": "1.3.3",
     "license": {
       "name": "Apache-2.0",
       "url": "https://www.apache.org/licenses/LICENSE-2.0"

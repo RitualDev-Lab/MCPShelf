@@ -64,7 +64,7 @@ if (command === '--version' || command === '-v') {
     const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf-8'));
     console.log(`@ritualdev-lab/mcpshelf v${pkg.version}`);
   } catch {
-    console.log('@ritualdev-lab/mcpshelf v1.3.2');
+    console.log('@ritualdev-lab/mcpshelf v1.3.3');
   }
   process.exit(0);
 }

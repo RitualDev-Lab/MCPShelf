@@ -71,3 +71,4 @@ Connect `mcpshelf-mcp` in Cursor (`.cursor/mcp.json`) or Claude Desktop (`claude
 - **Live Registry:** [https://mcp.ritualdev.in](https://mcp.ritualdev.in)
 - **GitHub Repository:** [https://github.com/RitualDev-Lab/MCPShelf](https://github.com/RitualDev-Lab/MCPShelf)
 - **Issues:** [https://github.com/RitualDev-Lab/MCPShelf/issues](https://github.com/RitualDev-Lab/MCPShelf/issues)
+- **Official MCP Registry ID:** `mcp-name: io.github.RitualDev-Lab/mcpshelf`
