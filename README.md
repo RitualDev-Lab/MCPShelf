@@ -15,10 +15,15 @@
 
 ### Zero-Friction 30-Second Quickstart (Search & Safely Install MCP Servers)
 
+- **Supported Runtimes & Platforms:** Node.js `>= 20.0.0` (`@ritualdev-lab/mcpshelf`) or Python `>= 3.10` (`mcpshelf` on PyPI) across Linux, macOS, and Windows.
+- **Run vs Install:** Run once with `npx -y @ritualdev-lab/mcpshelf` / `uvx mcpshelf`, or install globally (`npm install -g @ritualdev-lab/mcpshelf` / `pip install mcpshelf`).
+
 ```bash
 npx -y @ritualdev-lab/mcpshelf search postgres
-# Or with pnpm:
-pnpm dlx @ritualdev-lab/mcpshelf audit @modelcontextprotocol/server-postgres
+# Expected output:
+# [1] @modelcontextprotocol/server-postgres  Trust Score: 9.2/10 (Low Risk)
+# Minimal MCP config (~/.cursor/mcp.json):
+# { "mcpServers": { "mcpshelf": { "command": "npx", "args": ["-y", "@ritualdev-lab/mcpshelf-mcp"] } } }
 ```
 
 <p align="center">

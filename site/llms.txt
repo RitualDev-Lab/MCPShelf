@@ -6,13 +6,15 @@
 - **Canonical URL**: https://mcp.ritualdev.in
 - **Repository**: https://github.com/RitualDev-Lab/MCPShelf
 - **Organization**: RitualDev Lab (https://ritualdev.in)
-- **Catalog Size**: 505+ verified production MCP servers
+- **Catalog Size**: 506+ verified production MCP servers
 - **Categories**: 8 curated categories
 - **Security Auditing**: 0.0 to 10.0 Trust Score with automated JSON schema validation and permission sandboxing
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
 
 ## Machine-Readable Resources
-- **Full Catalog Context**: https://mcp.ritualdev.in/llms-full.txt (unabridged machine context of all servers)
+- **Sitemap (Primary Index)**: https://mcp.ritualdev.in/sitemap.xml
+- **Developer Q&A Recipes**: https://mcp.ritualdev.in/recipes/
+- **Full Catalog Context**: https://mcp.ritualdev.in/llms-full.txt (supplementary context)
 - **Compact LLM Index**: https://mcp.ritualdev.in/llms-small.txt
 - **OpenAPI 3.1 Spec**: https://mcp.ritualdev.in/openapi.json
 - **RSS 2.0 Weekly Digest**: https://mcp.ritualdev.in/feed.xml
@@ -71,7 +73,7 @@ Directory search, discovery, synthetic fixtures, AST analysis, and build orchest
 - [1Court Directory](https://mcp.ritualdev.in/servers/ai-1court-state-court-directory.html): US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup. (Score: 3/10, Transport: stdio)
 - [7gems Property Records](https://mcp.ritualdev.in/servers/ai-7gems-public-records.html): US property records by address, from county sources and licensed third-party providers. (Score: 3/10, Transport: stdio)
 
-### 💳 Billing & Monetization (11 tools)
+### 💳 Billing & Monetization (12 tools)
 Paywalls, capability tokens, credit middleware, and Dodo/Stripe payment links for AI agents.
 
 - [MCP Monetize - Drop-in Billing & Capability Token Engine](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mcp-monetize.html): Drop-in billing, paywalls, and capability token middleware for MCP servers. (Score: 9.8/10, Transport: stdio)
@@ -113,4 +115,4 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [Adrio](https://mcp.ritualdev.in/servers/ai-adrio-adrio.html): Create Meta (Facebook and Instagram) ad creatives with AI and research competitor ads. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
-For full, unabridged schemas, install configs, and permission details for all 505 servers, query https://mcp.ritualdev.in/llms-full.txt
+For full, unabridged schemas, install configs, and permission details for all 506 servers, query https://mcp.ritualdev.in/llms-full.txt

@@ -112,7 +112,9 @@ Sitemap: https://mcp.ritualdev.in/feed.xml
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
 
 ## Machine-Readable Resources
-- **Full Catalog Context**: https://mcp.ritualdev.in/llms-full.txt (unabridged machine context of all servers)
+- **Sitemap (Primary Index)**: https://mcp.ritualdev.in/sitemap.xml
+- **Developer Q&A Recipes**: https://mcp.ritualdev.in/recipes/
+- **Full Catalog Context**: https://mcp.ritualdev.in/llms-full.txt (supplementary context)
 - **Compact LLM Index**: https://mcp.ritualdev.in/llms-small.txt
 - **OpenAPI 3.1 Spec**: https://mcp.ritualdev.in/openapi.json
 - **RSS 2.0 Weekly Digest**: https://mcp.ritualdev.in/feed.xml
@@ -326,6 +328,24 @@ ${s.installSnippets?.terminal || `npx -y ${s.packageIdentifier || s.id}`}
       imageLoc: 'https://mcp.ritualdev.in/og/submit.png',
       imageTitle: 'Submit an MCP Server - MCPShelf',
       imageCaption: 'Submit your open-source Model Context Protocol server for indexing and trust rating'
+    },
+    {
+      loc: 'https://mcp.ritualdev.in/recipes/',
+      lastmod: currentDate,
+      changefreq: 'weekly',
+      priority: '0.9'
+    },
+    {
+      loc: 'https://mcp.ritualdev.in/recipes/block-destructive-sql-ai-agents.html',
+      lastmod: currentDate,
+      changefreq: 'monthly',
+      priority: '0.85'
+    },
+    {
+      loc: 'https://mcp.ritualdev.in/recipes/audit-mcp-server-security.html',
+      lastmod: currentDate,
+      changefreq: 'monthly',
+      priority: '0.85'
     }
   ];
 

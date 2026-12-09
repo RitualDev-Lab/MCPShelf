@@ -240,6 +240,9 @@ async function main() {
   fs.writeFileSync(path.join(siteDir, 'submit.html'), submitHtml);
   console.log('  ✍️ Built site/submit.html');
 
+  // Build Canonical Q&A Recipe Pages (site/recipes/*.html)
+  buildMcpRecipePages(siteDir);
+
   // Build Server Detail Pages
   let pageCount = 0;
   for (const server of enrichedCatalog) {
@@ -540,6 +543,11 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
 
       <div class="flex items-center space-x-2 sm:space-x-3">
         <a href="/digest.html" class="hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition">
+          <span>📰 Digest</span>
+        </a>
+        <a href="/recipes/" class="hidden sm:inline-flex items-center space-x-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition">
+          <span>📘 Recipes</span>
+        </a>
           <span>📰</span>
           <span>Weekly Digest</span>
         </a>
@@ -5011,6 +5019,152 @@ jobs:
   </script>
 </body>
 </html>`;
+}
+
+function buildMcpRecipePages(siteDir: string) {
+  const recipesDir = path.join(siteDir, 'recipes');
+  fs.mkdirSync(recipesDir, { recursive: true });
+  const base = 'https://mcp.ritualdev.in';
+  const recipes = [
+    {
+      slug: 'block-destructive-sql-ai-agents',
+      title: 'How to Block Destructive SQL from AI Agents? — MCPShelf Recipes',
+      heading: 'How to block destructive SQL from AI agents?',
+      description:
+        'Run @ritualdev-lab/dbshield@0.2.3 as an MCP server in front of SQLite, PostgreSQL, or MySQL to block DROP TABLE and unconstrained DELETE/UPDATE queries.',
+      command: `# Zero-install MCP server (Node.js >= 20)
+npx -y @ritualdev-lab/dbshield@0.2.3 --db ./app.db --safety-tier STRICT`,
+      expected: `[BLOCKED] DROP TABLE / unconstrained DELETE rejected before execution`,
+      config: `{
+  "mcpServers": {
+    "dbshield": {
+      "command": "npx",
+      "args": ["-y", "@ritualdev-lab/dbshield@0.2.3", "--db", "./app.db", "--safety-tier", "STRICT"]
+    }
+  }
+}`,
+      methodologyLabel: 'DBShield Threat Model & Proxy Benchmark (benchmarks/proxy_overhead_benchmark.py)',
+      methodologyUrl: 'https://github.com/RitualDev-Lab/DBShield/blob/main/THREAT_MODEL.md',
+    },
+    {
+      slug: 'audit-mcp-server-security',
+      title: 'How to Audit an MCP Server & Reduce Tool Schema Bloat? — MCPShelf Recipes',
+      heading: 'How to audit an MCP server and cut tool-schema token bloat?',
+      description:
+        'Check 5-factor security trust scores with @ritualdev-lab/mcpshelf@1.3.3 and proxy MCP schemas lazily through @ritualdev-lab/ctxguard@0.1.3.',
+      command: `# 1. Audit MCP server permissions & trust score (@ritualdev-lab/mcpshelf@1.3.3)
+npx -y @ritualdev-lab/mcpshelf@1.3.3 audit @modelcontextprotocol/server-postgres
+
+# 2. Reproduce ctxguard sample token-compaction benchmark (@ritualdev-lab/ctxguard@0.1.3)
+npx -y @ritualdev-lab/ctxguard@0.1.3 bench --sample`,
+      expected: `Trust Score: 9.2/10 (Low Risk) | Sample compaction: tool/log payloads folded prior to context ingestion`,
+      config: `{
+  "mcpServers": {
+    "ctxguard": {
+      "command": "npx",
+      "args": ["-y", "@ritualdev-lab/ctxguard@0.1.3", "mcp"]
+    }
+  }
+}`,
+      methodologyLabel: 'MCPShelf 5-Factor Trust Rubric (TRUST_SCORE.md)',
+      methodologyUrl: 'https://github.com/RitualDev-Lab/MCPShelf/blob/main/TRUST_SCORE.md',
+    },
+  ];
+
+  const renderPage = (opts: { title: string; description: string; canonical: string; jsonLd: object; body: string }) => `<!DOCTYPE html>
+<html lang="en" class="dark bg-[#07090e] text-slate-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${escapeHtml(opts.title)}</title>
+  <meta name="description" content="${escapeHtml(opts.description)}">
+  <link rel="canonical" href="${opts.canonical}">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="stylesheet" href="/css/tailwind.min.css">
+  <script type="application/ld+json">${JSON.stringify(opts.jsonLd, null, 2)}</script>
+</head>
+<body class="bg-[#07090e] text-slate-100 min-h-screen antialiased">
+  <header class="border-b border-slate-800/80 bg-[#07090e]/90 sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
+      <a href="/" class="font-bold text-white text-sm">MCPShelf</a>
+      <div class="flex items-center space-x-4 text-xs">
+        <a href="/recipes/" class="text-emerald-400 font-semibold">Recipes</a>
+        <a href="/digest.html" class="text-slate-300 hover:text-white">Weekly Digest</a>
+        <a href="/" class="text-slate-400 hover:text-white">Registry</a>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-4xl mx-auto px-4 py-12 space-y-6">${opts.body}</main>
+</body>
+</html>`;
+
+  const indexCanonical = `${base}/recipes/`;
+  fs.writeFileSync(
+    path.join(recipesDir, 'index.html'),
+    renderPage({
+      title: 'MCP Security & Stack Recipes Q&A — MCPShelf',
+      description:
+        'Canonical, version-pinned Q&A recipes for blocking destructive AI agent SQL, auditing MCP servers, and cutting schema bloat.',
+      canonical: indexCanonical,
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: 'MCPShelf Developer Recipes & Q&A',
+        url: indexCanonical,
+      },
+      body: `
+        <h1 class="text-3xl font-extrabold text-white">MCPShelf Developer Recipes &amp; Q&amp;A</h1>
+        <p class="text-slate-300">Runnable, version-pinned guides for securing MCP servers and AI agent tool calls.</p>
+        <div class="space-y-4">
+          ${recipes
+            .map(
+              (r) => `<article class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800">
+            <h2 class="text-xl font-bold text-white mb-2"><a href="/recipes/${r.slug}.html" class="hover:text-emerald-400">${escapeHtml(r.heading)}</a></h2>
+            <p class="text-sm text-slate-300">${escapeHtml(r.description)}</p>
+          </article>`,
+            )
+            .join('\n')}
+        </div>`,
+    }),
+  );
+
+  for (const r of recipes) {
+    const pageCanonical = `${base}/recipes/${r.slug}.html`;
+    fs.writeFileSync(
+      path.join(recipesDir, `${r.slug}.html`),
+      renderPage({
+        title: r.title,
+        description: r.description,
+        canonical: pageCanonical,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          url: pageCanonical,
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: r.heading,
+              acceptedAnswer: { '@type': 'Answer', text: r.description },
+            },
+          ],
+        },
+        body: `
+          <nav class="text-xs font-mono text-slate-400 flex items-center gap-2"><a href="/" class="hover:text-emerald-400">MCPShelf</a><span>/</span><a href="/recipes/" class="hover:text-emerald-400">Recipes</a><span>/</span><span class="text-emerald-300">${escapeHtml(r.heading)}</span></nav>
+          <h1 class="text-3xl font-extrabold text-white">${escapeHtml(r.heading)}</h1>
+          <p class="text-slate-300">${escapeHtml(r.description)}</p>
+          <section class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-4">
+            <h2 class="text-lg font-bold text-white">Versioned Runnable Commands</h2>
+            <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-emerald-300 overflow-x-auto"><code>${escapeHtml(r.command)}</code></pre>
+            <h3 class="text-sm font-bold text-slate-200">Expected Output</h3>
+            <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-cyan-300 overflow-x-auto"><code>${escapeHtml(r.expected)}</code></pre>
+            <h3 class="text-sm font-bold text-slate-200">Minimal Client Configuration</h3>
+            <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-slate-300 overflow-x-auto"><code>${escapeHtml(r.config)}</code></pre>
+            <p class="text-sm"><a href="${escapeHtml(r.methodologyUrl)}" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">${escapeHtml(r.methodologyLabel)} →</a></p>
+          </section>`,
+      }),
+    );
+  }
+  console.log(`  📘 Built ${recipes.length + 1} canonical Q&A recipe pages in site/recipes/`);
 }
 
 if (isDirectRun) {
