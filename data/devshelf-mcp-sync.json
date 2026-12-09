@@ -1215,5 +1215,26 @@
     "shelfCategory": "ai-tools",
     "id": "com-eventtia-connect",
     "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "IMBA Wallet Agent MCP",
+    "repo": "https://github.com/IMBAwallet/agent-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Official MIT open-source Model Context Protocol server and Ed25519 REST API for IMBA Wallet. Exposes a keyless Streamable HTTP documentation server (`https://imbawallet.com/mcp/docs`, npm `@imba_wallet/agent-mcp-docs`) plus an Ed25519-authenticated commerce/spending server (`https://imbawallet.co...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @imba_wallet/agent-mcp-docs",
+    "goodFirstIssues": "https://github.com/IMBAwallet/agent-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-imbawallet-agent",
+    "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]
