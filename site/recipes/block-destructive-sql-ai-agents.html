@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" class="dark bg-[#07090e] text-slate-100">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Block Destructive SQL from AI Agents? — MCPShelf Recipes</title>
+  <meta name="description" content="Run @ritualdev-lab/dbshield@0.2.3 as an MCP server in front of SQLite, PostgreSQL, or MySQL to block DROP TABLE and unconstrained DELETE/UPDATE queries.">
+  <link rel="canonical" href="https://mcp.ritualdev.in/recipes/block-destructive-sql-ai-agents.html">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="stylesheet" href="/css/tailwind.min.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://mcp.ritualdev.in/recipes/block-destructive-sql-ai-agents.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How to block destructive SQL from AI agents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run @ritualdev-lab/dbshield@0.2.3 as an MCP server in front of SQLite, PostgreSQL, or MySQL to block DROP TABLE and unconstrained DELETE/UPDATE queries."
+      }
+    }
+  ]
+}</script>
+</head>
+<body class="bg-[#07090e] text-slate-100 min-h-screen antialiased">
+  <header class="border-b border-slate-800/80 bg-[#07090e]/90 sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 h-14 flex items-center justify-between">
+      <a href="/" class="font-bold text-white text-sm">MCPShelf</a>
+      <div class="flex items-center space-x-4 text-xs">
+        <a href="/recipes/" class="text-emerald-400 font-semibold">Recipes</a>
+        <a href="/digest.html" class="text-slate-300 hover:text-white">Weekly Digest</a>
+        <a href="/" class="text-slate-400 hover:text-white">Registry</a>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-4xl mx-auto px-4 py-12 space-y-6">
+          <nav class="text-xs font-mono text-slate-400 flex items-center gap-2"><a href="/" class="hover:text-emerald-400">MCPShelf</a><span>/</span><a href="/recipes/" class="hover:text-emerald-400">Recipes</a><span>/</span><span class="text-emerald-300">How to block destructive SQL from AI agents?</span></nav>
+          <h1 class="text-3xl font-extrabold text-white">How to block destructive SQL from AI agents?</h1>
+          <p class="text-slate-300">Run @ritualdev-lab/dbshield@0.2.3 as an MCP server in front of SQLite, PostgreSQL, or MySQL to block DROP TABLE and unconstrained DELETE/UPDATE queries.</p>
+          <section class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-4">
+            <h2 class="text-lg font-bold text-white">Versioned Runnable Commands</h2>
+            <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-emerald-300 overflow-x-auto"><code># Zero-install MCP server (Node.js &gt;= 20)
+npx -y @ritualdev-lab/dbshield@0.2.3 --db ./app.db --safety-tier STRICT</code></pre>
+            <h3 class="text-sm font-bold text-slate-200">Expected Output</h3>
+            <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-cyan-300 overflow-x-auto"><code>[BLOCKED] DROP TABLE / unconstrained DELETE rejected before execution</code></pre>
+            <h3 class="text-sm font-bold text-slate-200">Minimal Client Configuration</h3>
+            <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-slate-300 overflow-x-auto"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;dbshield&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@ritualdev-lab/dbshield@0.2.3&quot;, &quot;--db&quot;, &quot;./app.db&quot;, &quot;--safety-tier&quot;, &quot;STRICT&quot;]
+    }
+  }
+}</code></pre>
+            <p class="text-sm"><a href="https://github.com/RitualDev-Lab/DBShield/blob/main/THREAT_MODEL.md" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">DBShield Threat Model &amp; Proxy Benchmark (benchmarks/proxy_overhead_benchmark.py) →</a></p>
+          </section></main>
+</body>
+</html>
