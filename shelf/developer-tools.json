@@ -288,6 +288,38 @@
     }
   },
   {
+    "id": "ai.academichumanizer/academic-humanizer",
+    "name": "ai.academichumanizer/academic-humanizer",
+    "title": "Academic Humanizer",
+    "description": "Rewrite academic text and DOCX/HWPX files in your own writing style; AI detection before → after.",
+    "version": "1.5.0",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-09T01:40:31.190363Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"academic-humanizer\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.academichumanizer/academic-humanizer\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"academic-humanizer\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.academichumanizer/academic-humanizer\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"academic-humanizer\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.academichumanizer/academic-humanizer\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.academichumanizer/academic-humanizer"
+    }
+  },
+  {
     "id": "ai.acepath/stem-tutor",
     "name": "ai.acepath/stem-tutor",
     "title": "ACEpath — AI Math & STEM Tutor",
@@ -1125,14 +1157,14 @@
     "id": "ai.aiadvisorlab/teamops",
     "name": "ai.aiadvisorlab/teamops",
     "title": "AI Advisor Lab — Team Operations",
-    "description": "300+ curated advisory teams of 4-16 experts that deliberate and return source-tagged guidance.",
-    "version": "1.0.2",
+    "description": "350+ curated advisory teams of 4-16 experts that deliberate and return source-tagged guidance.",
+    "version": "1.0.3",
     "category": "developer-tools",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-09T04:16:40.767442Z",
+    "publishedAt": "2026-12-09T05:43:37.181464Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -2117,6 +2149,38 @@
     }
   },
   {
+    "id": "ai.antiscia/parts",
+    "name": "ai.antiscia/parts",
+    "title": "Antiscia",
+    "description": "Part specs from manufacturer datasheets: every value with its source quote, URL and fetch date.",
+    "version": "1.0.0",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-08T21:35:51.490755Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"parts\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.antiscia/parts\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"parts\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.antiscia/parts\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"parts\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.antiscia/parts\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.antiscia/parts"
+    }
+  },
+  {
     "id": "ai.anyforge/anyforge",
     "name": "ai.anyforge/anyforge",
     "title": "AnyForge",
@@ -2435,6 +2499,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"sell\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.appcart/sell\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"sell\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.appcart/sell\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.appcart/sell"
+    }
+  },
+  {
+    "id": "ai.appcompass/appcompass",
+    "name": "ai.appcompass/appcompass",
+    "title": "AppCompass",
+    "description": "Finds where a mobile app's funnel loses users and revenue and returns ranked, sourced fixes.",
+    "version": "1.1.0",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-08T22:34:00.921688Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"appcompass\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.appcompass/appcompass\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"appcompass\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.appcompass/appcompass\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"appcompass\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.appcompass/appcompass\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.appcompass/appcompass"
     }
   },
   {
@@ -4169,6 +4265,38 @@
     }
   },
   {
+    "id": "ai.betterfind/betterfind",
+    "name": "ai.betterfind/betterfind",
+    "title": "betterfind AI",
+    "description": "See whether ChatGPT, Gemini, Perplexity and Claude recommend your business, and what to change.",
+    "version": "1.0.0",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-08T17:12:35.231896Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"betterfind\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.betterfind/betterfind\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"betterfind\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.betterfind/betterfind\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"betterfind\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.betterfind/betterfind\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.betterfind/betterfind"
+    }
+  },
+  {
     "id": "ai.betterpost/server",
     "name": "ai.betterpost/server",
     "title": "BetterPost",
@@ -4455,38 +4583,6 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"blast-radius\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blast-radius/blast-radius\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"blast-radius\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blast-radius/blast-radius\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.blast-radius/blast-radius"
-    }
-  },
-  {
-    "id": "ai.blaze.dfy/blaze",
-    "name": "ai.blaze.dfy/blaze",
-    "title": "Blaze AI",
-    "description": "Marketing for small businesses: write, schedule and publish social posts, and see what's working.",
-    "version": "1.0.0",
-    "category": "developer-tools",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-03T01:59:24.024464Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"blaze\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blaze.dfy/blaze\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"blaze\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blaze.dfy/blaze\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"blaze\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blaze.dfy/blaze\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.blaze.dfy/blaze"
     }
   },
   {

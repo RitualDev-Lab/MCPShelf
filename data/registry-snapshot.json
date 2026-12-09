@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:26:38.932Z",
+  "updatedAt": "2026-12-09T09:04:44.593Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -177,6 +177,12 @@
     },
     {
       "id": "ai.abmeter/abmeter",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.academichumanizer/academic-humanizer",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1183,6 +1189,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.antiscia/parts",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.anyforge/anyforge",
       "packageIdentifier": "@anyforge/mcp-server",
       "license": "MIT",
@@ -1287,6 +1299,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.appcompass/appcompass",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.appdeploy/deploy-app",
       "license": "MIT",
       "envKeys": [],
@@ -1385,6 +1403,13 @@
     },
     {
       "id": "ai.arihaan/people",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.azlex/azlex",
+      "packageIdentifier": "azlex-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2001,6 +2026,12 @@
     },
     {
       "id": "ai.betslipdoctor/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.betterfind/betterfind",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2807,6 +2838,12 @@
     },
     {
       "id": "ai.alvary.open/open-alvary",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ae.ovation/properties",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

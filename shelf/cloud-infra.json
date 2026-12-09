@@ -1,5 +1,38 @@
 [
   {
+    "id": "ai.azlex/azlex",
+    "name": "ai.azlex/azlex",
+    "title": "Arizona statutes and session laws",
+    "description": "Arizona statutes by year, joined with the session laws and bills that changed them.",
+    "version": "0.1.0",
+    "category": "cloud-infra",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/justinrainbow/azlex",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-08T19:40:38.139842Z",
+    "trustScore": 8.8,
+    "securityRating": "High",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 1.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "packageIdentifier": "azlex-mcp",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"azlex\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"azlex-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"azlex\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"azlex-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"azlex\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"azlex-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "uvx azlex-mcp"
+    }
+  },
+  {
     "id": "ai.askwatch/gsc",
     "name": "ai.askwatch/gsc",
     "title": "AskWatch Google Search Console MCP",

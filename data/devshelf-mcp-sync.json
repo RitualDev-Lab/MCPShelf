@@ -819,6 +819,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Arizona statutes and session laws",
+    "repo": "https://github.com/justinrainbow/azlex",
+    "category": "AI Coding & MCP",
+    "description": "Arizona statutes by year, joined with the session laws and bills that changed them.",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx azlex-mcp",
+    "goodFirstIssues": "https://github.com/justinrainbow/azlex/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-azlex-azlex",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "ArsGuard",
     "repo": "https://github.com/arsentev-ai/arsguard",
     "category": "AI Coding & MCP",
@@ -1214,6 +1235,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "com-eventtia-connect",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "IMBA Wallet Agent MCP",
+    "repo": "https://github.com/IMBAwallet/agent-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Official MIT open-source Model Context Protocol server and Ed25519 REST API for IMBA Wallet. Exposes a keyless Streamable HTTP documentation server (`https://imbawallet.com/mcp/docs`, npm `@imba_wallet/agent-mcp-docs`) plus an Ed25519-authenticated commerce/spending server (`https://imbawallet.co...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @imba_wallet/agent-mcp-docs",
+    "goodFirstIssues": "https://github.com/IMBAwallet/agent-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-imbawallet-agent",
     "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]

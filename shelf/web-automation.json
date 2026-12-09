@@ -771,14 +771,14 @@
     "id": "ai.beliefstate/investor-research",
     "name": "ai.beliefstate/investor-research",
     "title": "BeliefState",
-    "description": "26 account tools; 23 wallet tools (20 paid). Free company snapshots and cited research.",
-    "version": "1.1.1",
+    "description": "Stock research by ticker or company name. Check earnings, filings, risks and cited investor views.",
+    "version": "1.2.0",
     "category": "web-automation",
     "author": "Community",
     "repositoryUrl": "https://github.com/Antcolombo/beliefstate-agent-integrations",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-10T18:49:56.925714Z",
+    "publishedAt": "2026-12-08T23:54:44.506094Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -861,6 +861,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bithuman/docs\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bithuman/docs\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.bithuman/docs"
+    }
+  },
+  {
+    "id": "ai.blaze.dfy/blaze",
+    "name": "ai.blaze.dfy/blaze",
+    "title": "Blaze AI",
+    "description": "Small-business marketing: write and schedule posts, make graphics and video, track Google search.",
+    "version": "1.1.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-08T20:38:15.52064Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"blaze\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blaze.dfy/blaze\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"blaze\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blaze.dfy/blaze\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"blaze\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blaze.dfy/blaze\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.blaze.dfy/blaze"
     }
   },
   {
@@ -1181,6 +1213,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"open-alvary\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alvary.open/open-alvary\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"open-alvary\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alvary.open/open-alvary\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.alvary.open/open-alvary"
+    }
+  },
+  {
+    "id": "ae.ovation/properties",
+    "name": "ae.ovation/properties",
+    "title": "Ovation Properties",
+    "description": "Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights, call requests.",
+    "version": "0.1.1",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-09T07:37:55.341641Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"properties\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.ovation/properties\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"properties\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.ovation/properties\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"properties\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.ovation/properties\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ae.ovation/properties"
     }
   },
   {
