@@ -1,7 +1,7 @@
 # MCPShelf Complete Catalog & Architectural Manifest
 Canonical Registry: https://mcp.ritualdev.in
 Total Verified Servers: 512
-Generated At: 2026-12-09T09:04:46.390Z
+Generated At: 2026-12-10T16:28:13.216Z
 
 ================================================================================
 INDEX OF ALL PRODUCTION MCP SERVERS
