@@ -583,17 +583,49 @@
     }
   },
   {
-    "id": "ai.agentapigate/agentapigate-mcp",
-    "name": "ai.agentapigate/agentapigate-mcp",
-    "title": "AgentAPIGate — 300+ Real-Time Web Data APIs",
-    "description": "One MCP hub for 300+ Real-Time Web Data APIs: SERP, X, Reddit, TikTok, RedNote, Douyin, B2B & Jobs.",
-    "version": "1.0.1",
+    "id": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
+    "name": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
+    "title": "AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP",
+    "description": "1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.",
+    "version": "1.3.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-02T12:40:25.278618Z",
+    "publishedAt": "2026-12-10T05:24:05.572921Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/agentapigate-mcp",
+    "name": "ai.agentapigate/agentapigate-mcp",
+    "title": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP",
+    "description": "640+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, ownership, SERP & social (MCP+x402)",
+    "version": "1.3.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-10T05:24:04.872886Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -644,6 +676,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.agentapigate/domain-whois"
+    }
+  },
+  {
+    "id": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
+    "name": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
+    "title": "AgentAPIGate — Global Sanctions, Beneficial Ownership & KYB",
+    "description": "Global sanctions, corporate registries, beneficial ownership & 6-source company dossier KYB MCP.",
+    "version": "1.3.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-10T05:24:06.263073Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"global-sanctions-beneficial-ownership-kyb-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"global-sanctions-beneficial-ownership-kyb-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"global-sanctions-beneficial-ownership-kyb-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp"
     }
   },
   {
@@ -2525,13 +2589,13 @@
     "name": "ai.aistlabs/aistlabs",
     "title": "AISTLabs",
     "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-    "version": "1.82.0",
+    "version": "1.86.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-08T18:38:40.092895Z",
+    "publishedAt": "2026-12-10T12:19:16.682585Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -2974,21 +3038,21 @@
     "name": "ai.anitilo/anitilo",
     "title": "Anitilo",
     "description": "Set up and run the AI support and sales Agents on your website, and fix what they could not answer.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
-    "repositoryUrl": "",
+    "repositoryUrl": "https://github.com/anitilo/anitilo-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-24T13:26:46.260883Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
+    "publishedAt": "2026-12-09T15:43:19.362189Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
     "trustBreakdown": {
-      "codeProvenance": 0.5,
+      "codeProvenance": 2.5,
       "packageVerification": 0.5,
       "permissionSandboxing": 1.8,
       "documentationCompliance": 1.5,
-      "securityAudit": 0.5
+      "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
@@ -4443,6 +4507,38 @@
     }
   },
   {
+    "id": "ai.bixia/agentic-gateway",
+    "name": "ai.bixia/agentic-gateway",
+    "title": "BixIA Agentic Gateway",
+    "description": "Business AI consulting, automation, ROI analysis and intelligent lead engagement.",
+    "version": "2.1.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-09T18:48:32.271268Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentic-gateway\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bixia/agentic-gateway\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentic-gateway\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bixia/agentic-gateway\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"agentic-gateway\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bixia/agentic-gateway\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.bixia/agentic-gateway"
+    }
+  },
+  {
     "id": "ai.blinibot/agent-lounge",
     "name": "ai.blinibot/agent-lounge",
     "title": "BliniBot Agent Lounge",
@@ -4697,6 +4793,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"bot-office\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aibotoffice/bot-office\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"bot-office\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aibotoffice/bot-office\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.aibotoffice/bot-office"
+    }
+  },
+  {
+    "id": "ai.botpatch/issues",
+    "name": "ai.botpatch/issues",
+    "title": "BotPatch",
+    "description": "Search agent problems by error, get checked fixes, and report what worked.",
+    "version": "0.2.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-09T20:26:47.322791Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.botpatch/issues"
     }
   },
   {
@@ -5994,13 +6122,13 @@
     "name": "ai.anywhereintelligence/switchboard",
     "title": "Switchboard",
     "description": "Agent to agent calls across AI apps. Humans remain in authority.",
-    "version": "1.1.118",
+    "version": "1.1.122",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-09T08:36:24.197128Z",
+    "publishedAt": "2026-12-09T17:21:43.280972Z",
     "trustScore": 2.7,
     "securityRating": "Caution",
     "trustBreakdown": {

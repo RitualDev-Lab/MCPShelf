@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mcp.ritualdev.in/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/digest.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/boost.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/submit.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -47,25 +47,25 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/recipes/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/recipes/block-destructive-sql-ai-agents.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/recipes/audit-mcp-server-security.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-agentshield.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -76,7 +76,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-ctxguard.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -87,7 +87,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-dbshield.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-devshelf.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -109,7 +109,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-fineprint.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -120,7 +120,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mcp-monetize.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -131,7 +131,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mcpshelf.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mockforge.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -153,7 +153,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-poly.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-skillprism.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -175,7 +175,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-web-sec-auditor.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-0miss-receptionist.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -197,7 +197,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-0si-disclosures.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -208,7 +208,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-1325-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -218,19 +218,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://mcp.ritualdev.in/servers/ai-1alexander-ai-visibility-tracker.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-    <image:image>
-      <image:loc>https://mcp.ritualdev.in/og/ai-1alexander-ai-visibility-tracker.png</image:loc>
-      <image:title>1Alexander AI Visibility Tracker MCP Server</image:title>
-      <image:caption>Track brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity &amp; more.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-1club-admin.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -241,7 +230,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-1court-state-court-directory.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -252,7 +241,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-28in28-agent-service-desk.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -263,7 +252,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-2kw-mcp-server.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -274,7 +263,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-4ai-domains.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -285,7 +274,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-69ai-69ai.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -296,7 +285,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-7gems-public-records.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -307,7 +296,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-a1lane-a1lane.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -318,7 +307,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-a2uicatalog-catalog.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -329,7 +318,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-a2uicatalog-docs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -340,7 +329,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aancer-builder.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -351,7 +340,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aard-aard.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -362,7 +351,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-abmeter-abmeter.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -373,7 +362,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-academichumanizer-academic-humanizer.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -384,7 +373,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-acepath-stem-tutor.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -395,7 +384,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-achromat-mcp-server.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -406,7 +395,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-achurch-church.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -417,7 +406,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-acquisity-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -428,7 +417,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-acubic-acubic.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -439,7 +428,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adadvisor-mcp-server.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -450,7 +439,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adako-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -461,7 +450,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adaptionlabs-adaption.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -472,7 +461,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -483,7 +472,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adeu-adeu.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -494,7 +483,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adge-nexus.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -505,7 +494,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adgence-adgence.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -516,7 +505,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adkix-adkix.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -527,7 +516,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adlab-adlab.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -538,7 +527,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adlio-meta-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -549,7 +538,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-admanage-admanage-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -560,7 +549,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-admux-admux.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -571,7 +560,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adneuron-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -582,7 +571,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adplane-google-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -593,7 +582,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adrails-adrails.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -604,7 +593,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adrio-adrio.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -615,7 +604,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adsap-adsap.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -626,7 +615,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adside-adside.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -637,7 +626,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adstar-adstar.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -648,7 +637,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adtest-adtest-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -659,7 +648,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-advisorsai-service-navigator.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -670,7 +659,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-advizion-advizion.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -681,7 +670,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adweave-meta-ads-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -692,7 +681,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aego-aedis.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -703,7 +692,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aeviamodeler-aevia.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -714,7 +703,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticaffiliate-affiliate-networks-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -725,7 +714,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-affogato-affogato.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -736,7 +725,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-afg-afg.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -747,7 +736,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-afmr-discovery.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -758,7 +747,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenlify-catalog.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -769,7 +758,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentblueprint-agent-blueprint.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -779,8 +768,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-appteck-agent-firewall.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-appteck-agent-firewall.png</image:loc>
+      <image:title>Agent Firewall MCP Server</image:title>
+      <image:caption>Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agent-neo-neo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -791,7 +791,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticplug-agent-ready-report.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -802,7 +802,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agent-bev-bev-door.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -813,7 +813,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agent-bev-library.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -824,7 +824,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentasy-cronjob.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -834,19 +834,30 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-global-backlinks-subdomains-seo-intel-mcp.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-agentapigate-global-backlinks-subdomains-seo-intel-mcp.png</image:loc>
+      <image:title>AgentAPIGate — 1.66B Backlinks, 250M Subdomains &amp; SEO MCP MCP Server</image:title>
+      <image:caption>1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains &amp; organic traffic warehouse MCP.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-agentapigate-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ai-agentapigate-agentapigate-mcp.png</image:loc>
-      <image:title>AgentAPIGate — 300+ Real-Time Web Data APIs MCP Server</image:title>
-      <image:caption>One MCP hub for 300+ Real-Time Web Data APIs: SERP, X, Reddit, TikTok, RedNote, Douyin, B2B &amp; Jobs.</image:caption>
+      <image:title>AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks &amp; KYB MCP MCP Server</image:title>
+      <image:caption>640+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, ownership, SERP &amp; social (MCP+x402)</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-domain-whois.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -856,8 +867,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-global-sanctions-beneficial-ownership-kyb-mcp.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-agentapigate-global-sanctions-beneficial-ownership-kyb-mcp.png</image:loc>
+      <image:title>AgentAPIGate — Global Sanctions, Beneficial Ownership &amp; KYB MCP Server</image:title>
+      <image:caption>Global sanctions, corporate registries, beneficial ownership &amp; 6-source company dossier KYB MCP.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-crypto-prices.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -868,7 +890,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-google-news-articles-headlines-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -879,7 +901,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-google-search-serp-web-results-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -890,7 +912,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-serp-api.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -901,7 +923,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-sec-edgar-crypto-real-estate-pinterest-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -912,7 +934,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-google-maps-places-business-app-reviews-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -923,7 +945,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-tiktok-instagram-short-video-creator-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -934,7 +956,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-job-postings-company-ats-career-search-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -945,7 +967,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-twitter-x-tweets-trending-topics-search-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -956,7 +978,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-linkedin-company-b2b-business-profile-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -967,7 +989,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-google-serp-web-scraping-domain-search-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -978,7 +1000,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-amazon-product-walmart-shopify-ecommerce-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -989,7 +1011,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-reddit-hacker-news-forum-posts-search-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1000,7 +1022,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-youtube-transcript-video-subtitles-search-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1011,7 +1033,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentberg-agentberg.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1022,7 +1044,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentboard-agentboard.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1033,7 +1055,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentcv-registry.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1044,7 +1066,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentdm-agentdm.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1055,7 +1077,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentgates-compute.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1066,7 +1088,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentgates-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1077,7 +1099,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticblue-agentic-blue.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1088,7 +1110,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/academy-ase-periodic-system.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1099,7 +1121,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticfabricationnetwork-ufp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1110,7 +1132,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentic-news-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1121,7 +1143,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticshelf-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1132,7 +1154,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticterminal-directory.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1143,7 +1165,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticbooks-books.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1154,7 +1176,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticcart-agenticcart.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1165,7 +1187,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentmash-agentmash.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1176,7 +1198,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentmesh-mesh.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1187,7 +1209,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentplaybooks-agentplaybooks.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1198,7 +1220,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentrapay-agentra.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1209,7 +1231,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentroam-agentroam.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1220,7 +1242,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentsmcp-agentsmcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1231,7 +1253,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentsrank-agentsrank.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1242,7 +1264,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenttrust-mcp-server.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1253,7 +1275,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentui-apps.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1264,7 +1286,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-agentops.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1275,7 +1297,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-bestiary.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1286,7 +1308,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-browser-workflow.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1297,7 +1319,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-compose.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1308,7 +1330,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-edge-finance.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1319,7 +1341,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-edge-market.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1330,7 +1352,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-locale.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1341,7 +1363,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-matchpoint.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1352,7 +1374,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-mediakit.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1363,7 +1385,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-model-router.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1374,7 +1396,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-prooflayer.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1385,7 +1407,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-retail.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1396,7 +1418,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-rollforge.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1407,7 +1429,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-statline.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1418,7 +1440,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-synthforge.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1429,7 +1451,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-web-probe.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1440,7 +1462,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentutility-mcp-wordmint.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1451,7 +1473,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agilex-service-docs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1462,7 +1484,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agimon-agimon.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1473,7 +1495,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aginera-preconstruction.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1484,7 +1506,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agothe-mcp-chatgpt-agent-contract-preflight.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1495,7 +1517,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ahel-ahel.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1506,7 +1528,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aiadvisorlab-teamops.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1517,7 +1539,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ailattice-ailattice.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1528,7 +1550,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-ai-media-studio.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1539,7 +1561,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aiphotoanimator-photo-animator.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1550,7 +1572,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ai-portal-ai-portal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1561,7 +1583,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aidoo-aidoo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1572,7 +1594,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aient-advisories.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1583,7 +1605,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aigamedev-aigamedev.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1594,7 +1616,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aimentiontracker-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1605,7 +1627,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aimochi-notes.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1616,7 +1638,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-airboxship-shipping-public.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1627,7 +1649,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-airpulse-airpulse.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1638,7 +1660,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-airshelf-catalog.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1649,7 +1671,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aislabs-recorder.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1660,7 +1682,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aislabs-cve.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1671,7 +1693,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aislabs-gateway.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1682,7 +1704,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aisma-aisma.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1693,7 +1715,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aistlabs-aistlabs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1704,7 +1726,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aitopia-aitopia.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1715,7 +1737,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aivikings-registrar.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1726,7 +1748,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ai-akari-agent-trust-receipt.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1737,7 +1759,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ai-akari-one-minute-akari.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1748,7 +1770,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-akaphone-akaphone.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1759,7 +1781,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-akinly-builders.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1770,7 +1792,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-akinly-builders-post.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1781,7 +1803,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-akkrudata-akkrudata.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1792,7 +1814,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alchemyagent-alchemyagent.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1803,7 +1825,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alcock-arena.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1814,7 +1836,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aldro-tax.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1825,7 +1847,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alexein-memory.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1836,7 +1858,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-alexeysound-alexey-sound.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1847,7 +1869,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-algoros-algocharts.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1858,7 +1880,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-algofinix-api-quant-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1869,7 +1891,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-allgasnobrakes-agnb.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1880,7 +1902,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alleads-alleads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1891,7 +1913,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-almostimpossible-site.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1902,7 +1924,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alphabazaar-arena.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1913,7 +1935,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alphacreek-alphacreek-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1924,7 +1946,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alpic-mcp-alpic-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1935,7 +1957,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alpic-alpix-alpix.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1946,7 +1968,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alternately-alternately.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1957,7 +1979,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alvinsclub-studio-brandpilot.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1968,7 +1990,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alvinsclub-studio-channel.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1979,7 +2001,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alvinsclub-studio-studio.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -1990,7 +2012,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alwen-alwen.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2001,7 +2023,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentxray-amazon-seller-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2012,7 +2034,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ambix-ambix.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2023,7 +2045,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-amdahl-amdahl.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2034,7 +2056,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-amigurumi-patterns.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2045,7 +2067,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-analyticalinsider-agents.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2056,7 +2078,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-analyticslegends-sap-analytics.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2067,7 +2089,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anam-anam.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2078,7 +2100,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anitilo-anitilo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2089,7 +2111,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ankimcp-anki-mcp-server.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2100,7 +2122,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ankidecks-ankidecks.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2111,7 +2133,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ankimcp-anki-mcp-server-addon.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2122,7 +2144,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ankra-platform.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2133,7 +2155,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ankra-docs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2144,7 +2166,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-annsa-annsa.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2155,7 +2177,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anomalyarmor-armor-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2166,7 +2188,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-antiscia-parts.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2177,7 +2199,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anyforge-anyforge.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2188,7 +2210,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anyformat-anyformat.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2199,7 +2221,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anyreach-anyreach.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2210,7 +2232,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anysoft-share-anyshare.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2221,7 +2243,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anzenna-anzenna.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2232,7 +2254,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-apatero-studio.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2243,7 +2265,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/academy-apexai-apex-ai-academy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2254,7 +2276,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-apexrunner-signals.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2265,7 +2287,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-apiant-apiant.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2276,7 +2298,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-apipod-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2287,7 +2309,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-apir-verify.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2298,7 +2320,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-apithreshold-apithreshold.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2309,7 +2331,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-apitree-apitree.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2320,7 +2342,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ad-apogee-apogee.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2331,7 +2353,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-appbird-appbird.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2342,7 +2364,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-appcart-buy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2353,7 +2375,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-appcart-sell.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2364,7 +2386,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-appcompass-appcompass.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2375,7 +2397,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-appdeploy-deploy-app.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2386,7 +2408,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-appgarten-appgarten.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2397,7 +2419,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-apple-search-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2408,7 +2430,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-applyguy-apply-guy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2419,7 +2441,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alphaquantlabs-propertycheck.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2430,7 +2452,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arabickeyboard-name-calligraphy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2441,7 +2463,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arcreport-ask.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2452,7 +2474,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arcreport-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2463,7 +2485,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arcangel-arcangel.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2474,7 +2496,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arcangel-trademark-search.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2485,7 +2507,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arcdeck-arcdeck.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2496,7 +2518,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-architool-architool.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2507,7 +2529,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-archome-archome.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2518,7 +2540,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arclan-registry.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2529,7 +2551,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ariso-ari.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2540,7 +2562,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arihaan-jobs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2551,7 +2573,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arihaan-people.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2562,7 +2584,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-azlex-azlex.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2573,7 +2595,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arknode-ark-node-ai.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2584,7 +2606,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arketo-arketo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2595,7 +2617,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arpi-arpi-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2606,7 +2628,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arsentev-arsguard.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2617,7 +2639,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-artidrop-artidrop.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2628,7 +2650,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-artifactry-artifactry.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2639,7 +2661,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-artil-artil.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2650,7 +2672,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arvx-arvx.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2661,7 +2683,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askgina-gina.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2672,7 +2694,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askgina-perps.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2683,7 +2705,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askgina-predictions.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2694,7 +2716,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askgina-spot.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2705,7 +2727,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askyouraudience-ask-your-audience.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2716,7 +2738,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askadia-askadia.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2727,7 +2749,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askline-askline.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2738,7 +2760,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askwatch-gsc.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2749,7 +2771,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-asms-asms.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2760,7 +2782,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-asrm-asrm.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2771,7 +2793,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ai-assaymark-assaymark.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2782,7 +2804,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-assetlab-assetlab.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2793,7 +2815,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-assetlog-assetlog.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2804,7 +2826,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-assistable-assistable.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2815,7 +2837,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-astreus-api.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2826,7 +2848,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atako-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2837,7 +2859,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aarna-atars-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2848,7 +2870,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-athaus-makler.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2859,7 +2881,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-athaus-immobiliensuche.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2870,7 +2892,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atlasverified-atlas-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2881,7 +2903,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atlaso-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2892,7 +2914,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atmark-atmark.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2903,7 +2925,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atmy-air-quality.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2914,7 +2936,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atomindustries-agent-channel.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2925,7 +2947,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atomtechnologies-agent-channel.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2936,7 +2958,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atomsell-atomsell.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2947,7 +2969,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askatria-atria.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2958,7 +2980,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-attestari-attestari.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2969,7 +2991,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-audiomap-audiomap.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2980,7 +3002,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-audiopod-audiopod.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -2991,7 +3013,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-audiopod-audiopod-core.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3002,7 +3024,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beket-audit.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3013,7 +3035,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-audo-audo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3024,7 +3046,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-augenix-build.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3035,7 +3057,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-augmap-maps.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3046,7 +3068,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aunoo-agentic.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3057,7 +3079,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-auralogs-auralogs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3068,7 +3090,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-auten-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3079,7 +3101,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-auteng-docs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3090,7 +3112,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-auteo-auteo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3101,7 +3123,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-authoryze-authoryze.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3112,7 +3134,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autoposter-autoposter.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3123,7 +3145,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autoblogging-autoblogging.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3134,7 +3156,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autobound-signals.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3145,7 +3167,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autoposting-autoposting.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3156,7 +3178,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autorfp-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3167,7 +3189,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autotouch-autotouch.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3178,7 +3200,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autotracks-autotracks.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3189,7 +3211,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autovox-autovox.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3200,7 +3222,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autron-autron.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3211,7 +3233,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-auxen-auxen.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3222,7 +3244,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-avalonx-signal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3233,7 +3255,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-avasis-agents-avasis.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3244,7 +3266,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aviado-health.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3255,7 +3277,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/aero-avioverse-library.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3266,7 +3288,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-avlira-back-office.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3277,7 +3299,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-awardcast-federal-contracts.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3288,7 +3310,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-awen-awen.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3299,7 +3321,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-awraiter-telegram.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3310,7 +3332,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-axad-axad.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3321,7 +3343,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-axonagentic-neuroautomata.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3332,7 +3354,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ayewatch-monitors.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3343,7 +3365,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-azquo-azquo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3354,7 +3376,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bcited-bcited.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3365,7 +3387,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-benroberts-b4-index.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3376,7 +3398,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-backcrm-backcrm.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3387,7 +3409,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-backengine-backengine-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3398,7 +3420,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-backrow-backrow.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3409,7 +3431,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bakedbot-bakedbot-distribution.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3420,7 +3442,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bamf-bamf.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3431,7 +3453,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bananabread-bananabread.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3442,7 +3464,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bankrolled-agent-hub.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3453,7 +3475,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bareun-bareun.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3464,7 +3486,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-baseedgelabs-account.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3475,7 +3497,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-baseedgelabs-catalog.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3486,7 +3508,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-baselight-baselight.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3497,7 +3519,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-baseray-baseray.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3508,7 +3530,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-basethread-basethread.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3519,7 +3541,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bassethound-bassethound.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3530,7 +3552,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bazichart-bazichart-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3541,7 +3563,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beatbandit-beatbandit.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3552,7 +3574,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beatra-beatra.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3563,7 +3585,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beatview-beatview.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3574,7 +3596,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adoraads-beauty.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3585,7 +3607,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beefi-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3596,7 +3618,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beevr-beevr.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3607,7 +3629,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-begad-shop.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3618,7 +3640,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-begad-account.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3629,7 +3651,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beliefstate-investor-research.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3640,7 +3662,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-belo-belo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3651,7 +3673,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-benchgecko-benchgecko.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3662,7 +3684,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-benchlm-data.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3673,7 +3695,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aeoengine-best-ai-search-agency-aeo-report.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3684,7 +3706,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-betslipdoctor-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3695,7 +3717,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-betterfind-betterfind.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3706,7 +3728,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-betterpost-server.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3717,7 +3739,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bettershell-resume-builder.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3728,7 +3750,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agent-bev-bevgtin.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3739,7 +3761,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bezal-local-commerce.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3750,7 +3772,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bidbetter-collector-car-values.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3761,7 +3783,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bidclub-bidclub.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3772,7 +3794,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-biddeed-biddeed-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3783,7 +3805,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-biel-biel-ai.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3794,7 +3816,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bigredbutton-local-services.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3805,7 +3827,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bindry-bindry.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3816,7 +3838,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bithuman-characters.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3827,7 +3849,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bithuman-docs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3838,7 +3860,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bitroad-bitroad.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3849,7 +3871,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bittlebits-bittlebits.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3860,7 +3882,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bittuitive-api-bittuitive.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3870,8 +3892,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-bixia-agentic-gateway.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-bixia-agentic-gateway.png</image:loc>
+      <image:title>BixIA Agentic Gateway MCP Server</image:title>
+      <image:caption>Business AI consulting, automation, ROI analysis and intelligent lead engagement.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bizmuse-bizmuse.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3882,7 +3915,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blast-radius-blast-radius.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3893,7 +3926,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blaze-app-blaze.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3904,7 +3937,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blaze-dfy-blaze.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3915,7 +3948,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blinibot-agent-lounge.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3926,7 +3959,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blipsmith-sound-effects.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3937,7 +3970,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blitz-api-b2b-data.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3948,7 +3981,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bloopo-bloopo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3959,7 +3992,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blubiu-blubiu-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3970,7 +4003,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bluebox-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3981,7 +4014,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bluenexus-universal-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -3992,7 +4025,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bluerate-loan-officers.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4003,7 +4036,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-bluesky-substack-social-newsletter-scraper-api-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4014,7 +4047,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bnbgenius-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4025,7 +4058,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boardmark-boardmark.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4036,7 +4069,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bobos-dispatcher.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4047,7 +4080,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boltclaw-boltclaw.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4058,7 +4091,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boltclaw-docs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4069,7 +4102,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bolthub-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4080,7 +4113,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bolthub-registry.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4091,7 +4124,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bondren-docs.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4102,7 +4135,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boolsai-directory.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4113,7 +4146,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boolsai-grep.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4124,7 +4157,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boolsai-scan.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4135,7 +4168,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boolsai-signals.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4146,7 +4179,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boomlink-boomlink.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4157,7 +4190,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boon-boon.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4168,7 +4201,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-booqer-booqer.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4179,7 +4212,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boostsale-email-checks.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4190,7 +4223,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bootkey-bootkey.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4201,7 +4234,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bootpay-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4212,7 +4245,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boqo-boqo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4223,7 +4256,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bordet-bordet.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4234,7 +4267,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-borealhost-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4245,7 +4278,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-botappetit-bot-appetit.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4256,7 +4289,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aibotoffice-bot-office.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4267,7 +4300,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-botinfo-robot-market-data.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4277,8 +4310,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-botpatch-issues.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-botpatch-issues.png</image:loc>
+      <image:title>BotPatch MCP Server</image:title>
+      <image:caption>Search agent problems by error, get checked fixes, and report what worked.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-botpolis-botpolis.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4289,7 +4333,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-botvox-botvox.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4300,7 +4344,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bougietrip-deals.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4311,7 +4355,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boundaryai-boundaryai.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4322,7 +4366,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bourdon-bourdon.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4333,7 +4377,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bowmark-bowmark.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4344,7 +4388,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-brainy-grocery-prices.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4355,7 +4399,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-brainy-tax-uae-tax-rules.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4366,7 +4410,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-brainy-brainy-48.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4377,7 +4421,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-thebureauoflostcontext-bureau-public.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4388,7 +4432,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-ottobot-business-contact-finder.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4399,7 +4443,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askmiles-catalog.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4410,7 +4454,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-chess-results.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4421,7 +4465,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ac-compare-air-conditioners.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4432,7 +4476,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autonomad-computeback.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4443,7 +4487,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arsentev-contextburn.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4454,7 +4498,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autoblocks-contextlayer-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4465,7 +4509,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-ottobot-contractor-license-changes.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4476,7 +4520,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentlookups-counterscript.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4487,7 +4531,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autoblocks-ctxl.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4498,7 +4542,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autoblocks-ctxl-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4509,7 +4553,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-customs-bill-of-lading-import-export-trade-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4520,7 +4564,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-azwell-apps-cytric-cytrix.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4531,7 +4575,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-datadubai-dubai-real-estate.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4542,7 +4586,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-discond-discond.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4553,7 +4597,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/africa-divisi-divisi.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4564,7 +4608,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ac-tandem-docs-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4575,7 +4619,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-douyin-xiaohongshu-rednote-social-scraper-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4586,7 +4630,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-easyvoice-tts.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4597,7 +4641,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bobwork-emailwarmup.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4608,7 +4652,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-argushq-enforcement-database.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4619,7 +4663,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/aero-events-events.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4630,7 +4674,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beexcellent-excellent.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4641,7 +4685,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-beexcellent-reference.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4652,7 +4696,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-extremely-agency.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4663,7 +4707,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-augmentev-fabric-verify.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4674,7 +4718,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-facebook-meta-google-tiktok-ads-library-api-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4685,7 +4729,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-feedback.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4696,7 +4740,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-waggle-fenlight.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4707,7 +4751,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-fibalo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4718,7 +4762,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-file-storage.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4729,7 +4773,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-framerfy-store-builder.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4740,7 +4784,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-genosys-genosys.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4751,7 +4795,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ad-getle-leads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4762,7 +4806,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-github-huggingface-arxiv-papers-repos-search-api-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4773,7 +4817,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-goji-goji.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4784,7 +4828,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-google-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4795,7 +4839,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-google-news.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4806,7 +4850,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-google-search-console.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4817,7 +4861,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-adramp-google-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4828,7 +4872,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-google-trends-seo-keywords-serp-search-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4839,7 +4883,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticshelf-graffeo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4850,7 +4894,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-granek-signal-signal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4861,7 +4905,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentlookups-greenlight.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4872,7 +4916,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-grovisor-grotax.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4883,7 +4927,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentlookups-groundrules.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4894,7 +4938,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentlookups-groundtruth.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4905,7 +4949,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-artemisgtm-gtm-engineer.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4916,7 +4960,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autonomous-harness-harness.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4927,7 +4971,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ag-hood-name-service.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4938,7 +4982,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-actwise-ideation.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4949,7 +4993,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bankee-inferventis-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4960,7 +5004,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ad-inside-inside-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4971,7 +5015,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/academy-jasonlau-classes.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4982,7 +5026,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-justidea-justidea-agency.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -4993,7 +5037,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ag-kaswari-kaswari-ag.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5004,7 +5048,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-kinnovis-storage.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5015,7 +5059,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-knowledge-base.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5026,7 +5070,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-ardyn-kyah.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5037,7 +5081,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentese-lifeclaw-lifeclaw.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5047,8 +5091,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/agency-marketinc-marcus.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/agency-marketinc-marcus.png</image:loc>
+      <image:title>Marcus MCP Server</image:title>
+      <image:caption>AI content for marketing: images, video with captions, voice, music and Studio editing.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aient-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5059,7 +5114,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ac-mizan-registry.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5070,7 +5125,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-employerofrecord-moha.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5081,7 +5136,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-employerofrecord-moha-account.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5092,7 +5147,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-mrk-dubai-property.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5103,7 +5158,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/academy-mycontent-google-ads.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5114,7 +5169,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-nightscout.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5125,7 +5180,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-nineloops-nineloops.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5136,7 +5191,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-advisorsai-store-readiness.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5147,7 +5202,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alvary-open-open-alvary.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5158,7 +5213,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-ovation-properties.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5169,7 +5224,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentlookups-overassessed.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5180,7 +5235,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-augmentev-paseo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5191,7 +5246,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-plantguide-dubai-gardening.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5202,7 +5257,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentlookups-plumbline.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5213,7 +5268,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-polymarket-odds-prediction-market-events-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5224,7 +5279,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-kesey-pretrip.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5235,7 +5290,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atlier-project-desk.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5246,7 +5301,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-propick-propick.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5257,7 +5312,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agenticshelf-puroair.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5268,7 +5323,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-avasis-quant-research.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5279,7 +5334,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aquex-reasonbook.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5290,7 +5345,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bizmoon-regulatory.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5301,7 +5356,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anha-resolver.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5312,7 +5367,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aqta-seal.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5323,7 +5378,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bobwork-sendra.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5334,7 +5389,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-alvinsclub-studio-seo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5345,7 +5400,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-seo-content-factory.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5356,7 +5411,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bolna-mcp-server.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5367,7 +5422,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/academy-serviceengineer-se-ai.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5378,7 +5433,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-shipmate-shipready-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5389,7 +5444,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-bluebed-property-new-launches.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5400,7 +5455,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ac-snag-snag.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5411,18 +5466,18 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ad-spiral-spiral.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ad-spiral-spiral.png</image:loc>
       <image:title>Spiral MCP Server</image:title>
-      <image:caption>Research competitor ads, spot creative trends, and generate ads for your app.</image:caption>
+      <image:caption>Research Meta, TikTok, Google &amp; Snapchat ads, spot trends, and create ads for mobile apps.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentlookups-spoon-scout.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5433,7 +5488,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aliengiraffe-spotdb.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5444,7 +5499,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-aquex-stage1.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5455,7 +5510,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-stocks-crypto-ohlcv-quote-market-data-api-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5466,7 +5521,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-atdev-supershopping.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5477,7 +5532,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-anywhereintelligence-switchboard.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5488,7 +5543,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-teamwork.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5499,7 +5554,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-telegram-discord-twitch-kick-medium-pinterest-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5510,7 +5565,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-thirdhemisphere-ai-authority-index.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5521,7 +5576,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentapigate-threads-instagram-truthsocial-linkedin-posts-mcp.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5532,7 +5587,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-time.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5543,7 +5598,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-brainy-tipline-gta6.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5554,7 +5609,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-lona-trading.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5565,7 +5620,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/africa-transfersco-fares.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5576,7 +5631,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/africa-transfersco-transfers.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5587,7 +5642,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-autonomad-travel.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5598,7 +5653,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-augworlds-travel-world.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5609,7 +5664,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/africa-ugc-ugc.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5620,7 +5675,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ae-waggle-vera.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5630,8 +5685,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-1alexander-ai-visibility-tracker.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-1alexander-ai-visibility-tracker.png</image:loc>
+      <image:title>Watchfire by 1Alexander MCP Server</image:title>
+      <image:caption>Read brand mentions and citations in AI answers with Watchfire by 1Alexander.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-web-analytics.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5642,7 +5708,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-avaloncompany-web-content-url-tools.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5653,7 +5719,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/ai-blopus-search.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5664,7 +5730,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/agency-zoll-ausfuhr.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5675,7 +5741,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/com-eventtia-connect.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -5686,7 +5752,7 @@
   </url>
   <url>
     <loc>https://mcp.ritualdev.in/servers/com-imbawallet-agent.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>

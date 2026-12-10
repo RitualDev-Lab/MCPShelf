@@ -336,6 +336,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Agent Firewall",
+    "repo": "https://github.com/App-Teck/agent-firewall-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @appteck/agent-firewall-mcp",
+    "goodFirstIssues": "https://github.com/App-Teck/agent-firewall-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-appteck-agent-firewall",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "agent-bev",
     "repo": "https://github.com/agent-bev/bev-door",
     "category": "AI Coding & MCP",

@@ -64,38 +64,6 @@
     }
   },
   {
-    "id": "ai.1alexander/ai-visibility-tracker",
-    "name": "ai.1alexander/ai-visibility-tracker",
-    "title": "1Alexander AI Visibility Tracker",
-    "description": "Track brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity & more.",
-    "version": "1.0.1",
-    "category": "developer-tools",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/1alexander-ai/ai-visibility-tracker-mcp",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-24T08:24:45.546633Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.1alexander/ai-visibility-tracker"
-    }
-  },
-  {
     "id": "ai.1court.state/court-directory",
     "name": "ai.1court.state/court-directory",
     "title": "1Court Directory",
@@ -6059,6 +6027,38 @@
     }
   },
   {
+    "id": "agency.marketinc/marcus",
+    "name": "agency.marketinc/marcus",
+    "title": "Marcus",
+    "description": "AI content for marketing: images, video with captions, voice, music and Studio editing.",
+    "version": "1.0.1",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/MarketINC/marcus-plugins",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-10T03:08:29.432227Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"marcus\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.marketinc/marcus\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"marcus\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.marketinc/marcus\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"marcus\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.marketinc/marcus\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y agency.marketinc/marcus"
+    }
+  },
+  {
     "id": "ac.mizan/registry",
     "name": "ac.mizan/registry",
     "title": "Mizan",
@@ -6859,6 +6859,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"ugc\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"africa.ugc/ugc\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"ugc\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"africa.ugc/ugc\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y africa.ugc/ugc"
+    }
+  },
+  {
+    "id": "ai.1alexander/ai-visibility-tracker",
+    "name": "ai.1alexander/ai-visibility-tracker",
+    "title": "Watchfire by 1Alexander",
+    "description": "Read brand mentions and citations in AI answers with Watchfire by 1Alexander.",
+    "version": "1.0.2",
+    "category": "developer-tools",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/1alexander-ai/ai-visibility-tracker-mcp",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-10T07:01:29.089958Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.1alexander/ai-visibility-tracker"
     }
   },
   {
