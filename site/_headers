@@ -1,0 +1,12 @@
+# Security headers for MCPShelf static site (audit fix 2026-12-11)
+# Applies to Cloudflare Pages / Workers static assets. GitHub Pages ignores
+# this file, so these headers are enforced again by the Worker (see
+# cloudflare/worker.ts SECURITY_HEADERS). Keep the two in sync.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https: https://cloudflareinsights.com; frame-ancestors 'self'; frame-src 'self' https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  X-Permitted-Cross-Domain-Policies: none
