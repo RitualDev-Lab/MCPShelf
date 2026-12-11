@@ -262,6 +262,39 @@
     }
   },
   {
+    "id": "ai.appteck/agent-firewall",
+    "name": "ai.appteck/agent-firewall",
+    "title": "Agent Firewall",
+    "description": "Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.",
+    "version": "0.1.4",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/App-Teck/agent-firewall-mcp",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-10T10:55:59.319574Z",
+    "trustScore": 9.3,
+    "securityRating": "Very High",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 2,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "packageIdentifier": "@appteck/agent-firewall-mcp",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y @appteck/agent-firewall-mcp"
+    }
+  },
+  {
     "id": "ai.agentplaybooks/agentplaybooks",
     "name": "ai.agentplaybooks/agentplaybooks",
     "title": "AgentPlaybooks",
