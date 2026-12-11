@@ -21,7 +21,7 @@
       "summary": "Enterprise Zero-Leak Secret Defense & Kernel Sandbox for Autonomous AI Agents",
       "content_html": "<p>Enterprise Zero-Leak Secret Defense &amp; Kernel Sandbox for Autonomous AI Agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-agentshield.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "security",
         "promoted",
@@ -35,7 +35,7 @@
       "summary": "Safety-first Database Guardrail & Sandboxing MCP Server for AI Coding Agents",
       "content_html": "<p>Safety-first Database Guardrail &amp; Sandboxing MCP Server for AI Coding Agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-dbshield.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "security",
         "promoted",
@@ -49,7 +49,7 @@
       "summary": "Zero-cost in-memory legal terms, API policy & NDA scanner for autonomous coding agents",
       "content_html": "<p>Zero-cost in-memory legal terms, API policy &amp; NDA scanner for autonomous coding agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-fineprint.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "security",
         "promoted",
@@ -63,7 +63,7 @@
       "summary": "Drop-in billing, paywalls, and capability token middleware for MCP servers.",
       "content_html": "<p>Drop-in billing, paywalls, and capability token middleware for MCP servers.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-mcp-monetize.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "monetization",
         "promoted",
@@ -77,7 +77,7 @@
       "summary": "Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents.",
       "content_html": "<p>Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-mcpshelf.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "security",
         "promoted",
@@ -91,7 +91,7 @@
       "summary": "Progressive Skill Disclosure, Semantic Tool Search & Context Optimizer for AI Agents",
       "content_html": "<p>Progressive Skill Disclosure, Semantic Tool Search &amp; Context Optimizer for AI Agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-skillprism.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents",
         "promoted",
@@ -105,7 +105,7 @@
       "summary": "Official remote MCP server for the Eventtia event management platform, maintained by Eventtia. Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. 51 tools (26 read, 22 write, 3 delete). Streamable HTTP endpoint https://connect-mcp.eventtia.com/mcp with OAuth 2.1 (dynamic client registration, scope api_access); no API key or local install. Docs: https://www.eventtia.com/mcp-server/ . Listed in the official MCP Registry as com.eventtia/connect.",
       "content_html": "<p>Official remote MCP server for the Eventtia event management platform, maintained by Eventtia. Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. 51 tools (26 read, 22 write, 3 delete). Streamable HTTP endpoint https://connect-mcp.eventtia.com/mcp with OAuth 2.1 (dynamic client registration, scope api_access); no API key or local install. Docs: https://www.eventtia.com/mcp-server/ . Listed in the official MCP Registry as com.eventtia/connect.</p><p>Trust Score: 8.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/com-eventtia-connect.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "productivity",
         "promoted",
@@ -119,7 +119,7 @@
       "summary": "Official MIT open-source Model Context Protocol server and Ed25519 REST API for IMBA Wallet. Exposes a keyless Streamable HTTP documentation server (`https://imbawallet.com/mcp/docs`, npm `@imba_wallet/agent-mcp-docs`) plus an Ed25519-authenticated commerce/spending server (`https://imbawallet.com/mcp/spend`, npm `@imba_wallet/agent-mcp`) allowing AI agents to query catalog/rates and programmatically issue virtual Visa/Mastercard cards (Apple Pay & Google Pay), activate travel eSIMs in 150+ countries, and purchase 20,000+ digital gift cards funded with USDT (TRC-20/TON), TON, or BTC. OpenAPI 3.0.3 spec: `https://imbawallet.com/openapi/agent.json`.",
       "content_html": "<p>Official MIT open-source Model Context Protocol server and Ed25519 REST API for IMBA Wallet. Exposes a keyless Streamable HTTP documentation server (`https://imbawallet.com/mcp/docs`, npm `@imba_wallet/agent-mcp-docs`) plus an Ed25519-authenticated commerce/spending server (`https://imbawallet.com/mcp/spend`, npm `@imba_wallet/agent-mcp`) allowing AI agents to query catalog/rates and programmatically issue virtual Visa/Mastercard cards (Apple Pay &amp; Google Pay), activate travel eSIMs in 150+ countries, and purchase 20,000+ digital gift cards funded with USDT (TRC-20/TON), TON, or BTC. OpenAPI 3.0.3 spec: `https://imbawallet.com/openapi/agent.json`.</p><p>Trust Score: 9/10</p>",
       "image": "https://mcp.ritualdev.in/og/com-imbawallet-agent.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "monetization",
         "promoted",
@@ -133,7 +133,7 @@
       "summary": "Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction & cache alignment.",
       "content_html": "<p>Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction &amp; cache alignment.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-ctxguard.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "security"
       ]
@@ -145,7 +145,7 @@
       "summary": "Discover 570+ developer tools, free APIs, AI agents, and open-source libraries.",
       "content_html": "<p>Discover 570+ developer tools, free APIs, AI agents, and open-source libraries.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-devshelf.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -157,7 +157,7 @@
       "summary": "Zero-cost relational mock DB and synthetic fixture generator with Kahn DAG integrity for AI agents",
       "content_html": "<p>Zero-cost relational mock DB and synthetic fixture generator with Kahn DAG integrity for AI agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-mockforge.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "databases"
       ]
@@ -169,7 +169,7 @@
       "summary": "Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).",
       "content_html": "<p>Universal polyglot dependency &amp; MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-poly.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "productivity"
       ]
@@ -181,7 +181,7 @@
       "summary": "Enterprise-grade AI vulnerability auditor for web applications, APIs, and codebases.",
       "content_html": "<p>Enterprise-grade AI vulnerability auditor for web applications, APIs, and codebases.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-web-sec-auditor.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "security"
       ]
@@ -193,7 +193,7 @@
       "summary": "Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool.",
       "content_html": "<p>Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool.</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-achromat-mcp-server.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -205,7 +205,7 @@
       "summary": "The world's largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.",
       "content_html": "<p>The world&apos;s largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agent-bev-bev-door.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -217,7 +217,7 @@
       "summary": "Identity, trust, and A2A orchestration for autonomous AI agents. Official A2A partner.",
       "content_html": "<p>Identity, trust, and A2A orchestration for autonomous AI agents. Official A2A partner.</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agenttrust-mcp-server.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -229,7 +229,7 @@
       "summary": "MCP server for the @agentutility agentops cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility agentops cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-agentops.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -241,7 +241,7 @@
       "summary": "MCP server for the @agentutility bestiary cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility bestiary cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-bestiary.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -253,7 +253,7 @@
       "summary": "MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…",
       "content_html": "<p>MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-browser-workflow.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -265,7 +265,7 @@
       "summary": "MCP server for the @agentutility compose cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility compose cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-compose.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -277,7 +277,7 @@
       "summary": "MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…",
       "content_html": "<p>MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-edge-finance.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -289,7 +289,7 @@
       "summary": "MCP server for the @agentutility edge-market cluster — pay-per-call x402 tools, no API keys, USDC…",
       "content_html": "<p>MCP server for the @agentutility edge-market cluster — pay-per-call x402 tools, no API keys, USDC…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-edge-market.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -301,7 +301,7 @@
       "summary": "MCP server for the @agentutility locale cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility locale cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-locale.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -313,7 +313,7 @@
       "summary": "MCP server for the @agentutility matchpoint cluster — pay-per-call x402 tools, no API keys, USDC…",
       "content_html": "<p>MCP server for the @agentutility matchpoint cluster — pay-per-call x402 tools, no API keys, USDC…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-matchpoint.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -325,7 +325,7 @@
       "summary": "MCP server for the @agentutility mediakit cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility mediakit cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-mediakit.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -337,7 +337,7 @@
       "summary": "MCP server for the @agentutility model-router cluster — pay-per-call x402 tools, no API keys, USDC…",
       "content_html": "<p>MCP server for the @agentutility model-router cluster — pay-per-call x402 tools, no API keys, USDC…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-model-router.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -349,7 +349,7 @@
       "summary": "MCP server for the @agentutility prooflayer cluster — pay-per-call x402 tools, no API keys, USDC…",
       "content_html": "<p>MCP server for the @agentutility prooflayer cluster — pay-per-call x402 tools, no API keys, USDC…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-prooflayer.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
@@ -361,7 +361,7 @@
       "summary": "MCP server for the @agentutility retail cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility retail cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-retail.png",
-      "date_published": "2026-12-09T09:04:49.985Z",
+      "date_published": "2026-12-11T17:43:44.757Z",
       "tags": [
         "ai-agents"
       ]
