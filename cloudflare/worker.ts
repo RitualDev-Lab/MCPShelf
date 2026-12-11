@@ -202,12 +202,46 @@ class BodyTooLargeError extends Error {
   }
 }
 
+/**
+ * Security headers applied to every response (audit fix, 2026-12-11).
+ * mcp.ritualdev.in previously graded C (55/100) in web-sec-auditor:
+ * missing CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy,
+ * Permissions-Policy, and HSTS without includeSubDomains.
+ */
+export const SECURITY_HEADERS: Record<string, string> = {
+  'Content-Security-Policy':
+    "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com " +
+    "https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
+    "font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; " +
+    "connect-src 'self' https: https://cloudflareinsights.com; frame-ancestors 'self'; " +
+    "frame-src 'self' https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'",
+  'Strict-Transport-Security': 'max-age=63072000; includeSubDomains; preload',
+  'X-Frame-Options': 'SAMEORIGIN',
+  'X-Content-Type-Options': 'nosniff',
+  'Referrer-Policy': 'strict-origin-when-cross-origin',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()',
+  'X-Permitted-Cross-Domain-Policies': 'none',
+};
+
+export function withSecurityHeaders(response: Response): Response {
+  const headers = new Headers(response.headers);
+  for (const [key, value] of Object.entries(SECURITY_HEADERS)) {
+    if (!headers.has(key)) headers.set(key, value);
+  }
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
 function jsonResponse(data: unknown, status = 200, extraHeaders: Record<string, string> = {}): Response {
   return new Response(JSON.stringify(data, null, 2), {
     status,
     headers: {
       'Content-Type': 'application/json',
       'Access-Control-Allow-Origin': '*',
+      ...SECURITY_HEADERS,
       ...extraHeaders,
     },
   });
@@ -1626,4 +1660,11 @@ export function createWorkerHandler() {
   };
 }
 
-export default createWorkerHandler();
+const workerHandler = createWorkerHandler();
+
+export default {
+  async fetch(request: Request, env: Env = {}): Promise<Response> {
+    const response = await workerHandler.fetch(request, env);
+    return withSecurityHeaders(response);
+  },
+};
