@@ -10,6 +10,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { loadMergedCatalog } from './community-dropins.js';
+import { filterActiveBoosts } from './boost-expiry.js';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -70,7 +71,8 @@ export function generateDigestFiles() {
   const catalog: ServerRecord[] = loadMergedCatalog<ServerRecord>(dataDir);
   const categories: Array<{ id: string; name: string; count?: number }> = JSON.parse(fs.readFileSync(categoriesPath, 'utf-8'));
   const sponsorsData = JSON.parse(fs.readFileSync(sponsorsPath, 'utf-8'));
-  const activeBoosts: BoostInfo[] = sponsorsData.activeBoosts || [];
+  // Phase 5: expired boosts never render (digest/feed).
+  const activeBoosts: BoostInfo[] = filterActiveBoosts(sponsorsData.activeBoosts || []);
 
   const boostMap = new Map<string, BoostInfo>();
   for (const b of activeBoosts) {

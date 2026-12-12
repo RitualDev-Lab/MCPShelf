@@ -143,6 +143,16 @@ const DEFAULT_BADGES: Record<BoostTier, string> = {
   partner: 'Verified Partner',
 };
 
+/**
+ * Phase 5: a boost renders only while unexpired. Missing/unparseable
+ * expiry fails closed (treated as expired) so a corrupt timestamp can
+ * never make a paid placement render forever.
+ */
+function isBoostActive(boost: { expiresAt?: unknown }, nowMs: number = Date.now()): boolean {
+  const expiresAt = Date.parse(String(boost?.expiresAt ?? ''));
+  return Number.isFinite(expiresAt) && expiresAt > nowMs;
+}
+
 const DEFAULT_ALLOWED_ORIGINS = new Set([
   'https://mcp.ritualdev.in',
   'https://ritualdev.in',
@@ -940,7 +950,10 @@ export function createWorkerHandler() {
           'sponsors_data',
           sponsorsJson as unknown as SponsorsData,
         );
-        return jsonResponse(sponsorsData, 200, rlHeaders);
+        // Phase 5: expired boosts never render, even if still in the ledger.
+        const nowMs = Date.now();
+        const activeBoosts = (sponsorsData.activeBoosts || []).filter((b) => isBoostActive(b, nowMs));
+        return jsonResponse({ ...sponsorsData, activeBoosts }, 200, rlHeaders);
       }
 
       // 7. Create Dodo Boost Checkout Session (POST /api/v1/boosts/checkout)
@@ -1109,6 +1122,23 @@ export function createWorkerHandler() {
         const serverId = typeof serverIdRaw === 'string' ? serverIdRaw.trim() : '';
 
         if (!serverId) {
+          // Phase 5: this event was recorded for replay protection above,
+          // before metadata was validated. Undo that record so a redelivery
+          // with corrected metadata can still fulfill instead of being
+          // rejected as a replay.
+          if (eventId && env.SPONSORS_KV) {
+            await env.SPONSORS_KV.delete(`webhook_event:${String(eventId)}`);
+            const processedState = await getStateJson<{ events: string[] }>(
+              env,
+              env.SPONSORS_KV,
+              'dodo_processed_events',
+              { events: [] },
+            );
+            await setStateJson(env, env.SPONSORS_KV, 'dodo_processed_events', {
+              events: (processedState.events || []).filter((e) => e !== String(eventId)),
+              updatedAt: new Date().toISOString(),
+            });
+          }
           return jsonResponse(
             {
               success: false,
@@ -1146,8 +1176,12 @@ export function createWorkerHandler() {
             : new Date(Date.now() + durationMonths * 30 * 86_400_000).toISOString();
           const badge = String(meta.badge || DEFAULT_BADGES[tier]);
           const customCallout = String(
-            meta.customCallout || meta.callout || `Verified ${badge} on MCPShelf Marketplace`,
+            meta.customCallout || meta.callout || `${badge} on MCPShelf Marketplace`,
           );
+          // Phase 5: payment buys placement, not an audit. New boosts start
+          // as 'pending-review'; 'audit-passed' is granted only after a real
+          // review flips it (spotlight-trial.ts / maintainer edit).
+          const verifiedStatus = 'pending-review';
 
           const existingIdx = sponsors.activeBoosts.findIndex(
             (b) => b.serverId.toLowerCase() === serverId.toLowerCase(),
@@ -1159,6 +1193,10 @@ export function createWorkerHandler() {
             existing.tier = tier;
             existing.badge = badge;
             existing.customCallout = customCallout;
+            // Keep an existing 'audit-passed'; never grant it on renewal.
+            if (!existing.verifiedStatus) {
+              existing.verifiedStatus = verifiedStatus;
+            }
             sponsors.activeBoosts[existingIdx] = existing;
           } else {
             sponsors.activeBoosts.push({
@@ -1168,7 +1206,7 @@ export function createWorkerHandler() {
               customCallout,
               startedAt: new Date().toISOString(),
               expiresAt,
-              verifiedStatus: 'audit-passed',
+              verifiedStatus,
             });
           }
 
