@@ -394,5 +394,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "com-imbawallet-agent"
+  },
+  {
+    "id": "sub_1796987910736",
+    "serverId": "io.github.ricciflow-api/soldfetch",
+    "title": "SoldFetch",
+    "submittedAt": "2026-12-11T11:18:30.736Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-ricciflow-api-soldfetch"
   }
 ]

@@ -111,6 +111,16 @@
       "expiresAt": "2026-12-22T13:05:47.104Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "io.github.ricciflow-api/soldfetch",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "SoldFetch — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-11T11:18:31.550Z",
+      "expiresAt": "2026-12-25T11:18:31.550Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }

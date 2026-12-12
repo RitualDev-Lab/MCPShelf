@@ -1,0 +1,7 @@
+{
+  "id": "io.github.ricciflow-api/soldfetch",
+  "title": "SoldFetch",
+  "description": "SoldFetch is a hosted Streamable HTTP MCP server at https://soldfetch.com/api/mcp. It searches public eBay sold and active listings, browses categories, and looks up individual items through `search_ebay_sold`, `search_ebay_category`, and `get_ebay_item`. A SoldFetch API key is required via `API-KEY` or `Authorization: Bearer`. New accounts include 100 free units. Displayed listing prices are not verified accepted-offer amounts. Not affiliated with eBay.",
+  "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required.",
+  "category": "developer-tools"
+}
