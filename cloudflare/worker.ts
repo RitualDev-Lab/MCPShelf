@@ -1424,7 +1424,7 @@ export function createWorkerHandler() {
           return_url: `https://mcp.ritualdev.in/boost.html?success=true&server=${encodeURIComponent(cleanId)}`,
         });
         const spotlightCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjONLXnMYR9e2SUlYJt?${qSpotlight.toString()}`;
-        const partnerAnnualCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjOOBcC8F0W9hJ5K9xN?${qPartner.toString()}`;
+        const partnerAnnualCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NrFSmrXT8zU2u5BKGJ7y?${qPartner.toString()}`;
 
         return jsonResponse(
           {
