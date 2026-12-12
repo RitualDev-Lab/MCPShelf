@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-11T17:43:41.386Z",
-  "totalServers": 512,
+  "updatedAt": "2026-12-12T11:26:52.949Z",
+  "totalServers": 522,
   "categories": [
     "security",
     "ai-agents",
@@ -1444,83 +1444,6 @@
       }
     },
     {
-      "id": "ai.1alexander/ai-visibility-tracker",
-      "name": "ai.1alexander/ai-visibility-tracker",
-      "title": "1Alexander AI Visibility Tracker",
-      "description": "Track brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity & more.",
-      "version": "1.0.1",
-      "category": "developer-tools",
-      "author": "Community",
-      "repositoryUrl": "https://github.com/1alexander-ai/ai-visibility-tracker-mcp",
-      "websiteUrl": "",
-      "isOfficialLatest": true,
-      "publishedAt": "2026-11-24T08:24:45.546633Z",
-      "trustScore": 6.5,
-      "securityRating": "Moderate",
-      "runtime": "npx",
-      "transportType": "stdio",
-      "envVars": [],
-      "safetyFlags": {
-        "shellExec": false,
-        "fsWrite": false,
-        "fsRead": false,
-        "networkOutbound": false,
-        "credentialAccess": false
-      },
-      "safetyBadges": [
-        "⚡ Stdio",
-        "📦 npx",
-        "🛡️ Sandbox Safe",
-        "🔑 Zero Env Keys"
-      ],
-      "capabilities": {
-        "toolsCount": 2,
-        "promptsCount": 0,
-        "resourcesCount": 0,
-        "tokenFootprint": 157,
-        "tools": [
-          {
-            "name": "ai_visibility_tracker_execute",
-            "description": "Execute 1Alexander AI Visibility Tracker operations and retrieve structured tool results.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "action": {
-                  "type": "string",
-                  "description": "Operation identifier"
-                },
-                "parameters": {
-                  "type": "object",
-                  "description": "Input options and runtime configuration"
-                }
-              },
-              "required": [
-                "action"
-              ]
-            },
-            "tokenCost": 103
-          },
-          {
-            "name": "ai_visibility_tracker_status",
-            "description": "Check operational status, connectivity, and cache state for 1Alexander AI Visibility Tracker.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {}
-            },
-            "tokenCost": 54
-          }
-        ],
-        "prompts": [],
-        "resources": []
-      },
-      "installSnippets": {
-        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
-        "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
-        "windsurf": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
-        "terminal": "npx -y ai.1alexander/ai-visibility-tracker"
-      }
-    },
-    {
       "id": "ai.1club/admin",
       "name": "ai.1club/admin",
       "title": "1club Admin",
@@ -2335,6 +2258,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.a2uicatalog/docs\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.a2uicatalog/docs\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.a2uicatalog/docs"
+      }
+    },
+    {
+      "id": "ai.a7s/a7s",
+      "name": "ai.a7s/a7s",
+      "title": "A7s",
+      "description": "Web & AI traffic analytics, revenue attribution, GSC SEO radars, and 41 MCP tools for AI agents.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/A7s-AI/a7s",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T14:41:55.992673Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 131,
+        "tools": [
+          {
+            "name": "a7s_execute",
+            "description": "Execute A7s operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 90
+          },
+          {
+            "name": "a7s_status",
+            "description": "Check operational status, connectivity, and cache state for A7s.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 41
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"a7s\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.a7s/a7s\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"a7s\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.a7s/a7s\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"a7s\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.a7s/a7s\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.a7s/a7s"
       }
     },
     {
@@ -5548,6 +5548,113 @@
       }
     },
     {
+      "id": "ai.appteck/agent-firewall",
+      "name": "ai.appteck/agent-firewall",
+      "title": "Agent Firewall",
+      "description": "Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.",
+      "version": "0.1.4",
+      "category": "security",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/App-Teck/agent-firewall-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T10:55:59.319574Z",
+      "trustScore": 9.3,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 1,
+        "resourcesCount": 1,
+        "tokenFootprint": 284,
+        "tools": [
+          {
+            "name": "scan_payload",
+            "description": "Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "payload": {
+                  "type": "string",
+                  "description": "Raw payload or prompt to inspect"
+                },
+                "strictMode": {
+                  "type": "boolean",
+                  "description": "Enforce zero-tolerance Shannon entropy checks"
+                }
+              },
+              "required": [
+                "payload"
+              ]
+            },
+            "tokenCost": 108
+          },
+          {
+            "name": "evaluate_sandbox_policy",
+            "description": "Evaluate command execution privileges against kernel security rules.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "Proposed shell command or executable invocation"
+                },
+                "callerRole": {
+                  "type": "string",
+                  "description": "Security role or agent identity"
+                }
+              },
+              "required": [
+                "command"
+              ]
+            },
+            "tokenCost": 101
+          }
+        ],
+        "prompts": [
+          {
+            "name": "security_audit_review",
+            "description": "System prompt template for reviewing potential exfiltration vectors in agent sessions",
+            "arguments": [
+              {
+                "name": "targetSessionId",
+                "description": "ID of agent session to inspect",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "uri": "security://audit-logs/latest",
+            "name": "Recent Security Audit Events",
+            "mimeType": "application/json"
+          }
+        ]
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y @appteck/agent-firewall-mcp"
+      }
+    },
+    {
       "id": "ai.agent-neo/neo",
       "name": "ai.agent-neo/neo",
       "title": "Agent NEO",
@@ -5933,17 +6040,17 @@
       }
     },
     {
-      "id": "ai.agentapigate/agentapigate-mcp",
-      "name": "ai.agentapigate/agentapigate-mcp",
-      "title": "AgentAPIGate — 300+ Real-Time Web Data APIs",
-      "description": "One MCP hub for 300+ Real-Time Web Data APIs: SERP, X, Reddit, TikTok, RedNote, Douyin, B2B & Jobs.",
-      "version": "1.0.1",
+      "id": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
+      "name": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
+      "title": "AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP",
+      "description": "1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.",
+      "version": "1.3.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-02T12:40:25.278618Z",
+      "publishedAt": "2026-12-10T05:24:05.572921Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -5966,11 +6073,11 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 158,
+        "tokenFootprint": 180,
         "tools": [
           {
-            "name": "agentapigate_mcp_execute",
-            "description": "Execute AgentAPIGate — 300+ Real-Time Web Data APIs operations and retrieve structured tool results.",
+            "name": "global_backlinks_subdomains_seo_intel_mcp_execute",
+            "description": "Execute AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
@@ -5987,16 +6094,93 @@
                 "action"
               ]
             },
-            "tokenCost": 103
+            "tokenCost": 114
           },
           {
-            "name": "agentapigate_mcp_status",
-            "description": "Check operational status, connectivity, and cache state for AgentAPIGate — 300+ Real-Time Web Data APIs.",
+            "name": "global_backlinks_subdomains_seo_intel_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP.",
             "inputSchema": {
               "type": "object",
               "properties": {}
             },
-            "tokenCost": 55
+            "tokenCost": 66
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp"
+      }
+    },
+    {
+      "id": "ai.agentapigate/agentapigate-mcp",
+      "name": "ai.agentapigate/agentapigate-mcp",
+      "title": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP",
+      "description": "640+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, ownership, SERP & social (MCP+x402)",
+      "version": "1.3.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T05:24:04.872886Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 166,
+        "tools": [
+          {
+            "name": "agentapigate_mcp_execute",
+            "description": "Execute AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 107
+          },
+          {
+            "name": "agentapigate_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 59
           }
         ],
         "prompts": [],
@@ -6084,6 +6268,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.agentapigate/domain-whois"
+      }
+    },
+    {
+      "id": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
+      "name": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
+      "title": "AgentAPIGate — Global Sanctions, Beneficial Ownership & KYB",
+      "description": "Global sanctions, corporate registries, beneficial ownership & 6-source company dossier KYB MCP.",
+      "version": "1.3.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T05:24:06.263073Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "global_sanctions_beneficial_ownership_kyb_mcp_execute",
+            "description": "Execute AgentAPIGate — Global Sanctions, Beneficial Ownership & KYB operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 116
+          },
+          {
+            "name": "global_sanctions_beneficial_ownership_kyb_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for AgentAPIGate — Global Sanctions, Beneficial Ownership & KYB.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 67
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"global-sanctions-beneficial-ownership-kyb-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"global-sanctions-beneficial-ownership-kyb-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"global-sanctions-beneficial-ownership-kyb-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp"
       }
     },
     {
@@ -10296,15 +10557,15 @@
     {
       "id": "ai.agilex.service/docs",
       "name": "ai.agilex.service/docs",
-      "title": "AGILEX Docs",
-      "description": "Official AGILEX robotics product docs: manuals, CAN protocol, firmware, FAQ. Read-only.",
-      "version": "1.9.2",
+      "title": "AgileX Docs",
+      "description": "Official AgileX robotics product docs: manuals, CAN protocol, firmware, FAQ. Read-only.",
+      "version": "1.11.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "https://github.com/wgjsg/agilex-docs-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-19T02:02:02.443835Z",
+      "publishedAt": "2026-12-11T10:10:27.13932Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -10331,7 +10592,7 @@
         "tools": [
           {
             "name": "docs_execute",
-            "description": "Execute AGILEX Docs operations and retrieve structured tool results.",
+            "description": "Execute AgileX Docs operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
@@ -10352,7 +10613,7 @@
           },
           {
             "name": "docs_status",
-            "description": "Check operational status, connectivity, and cache state for AGILEX Docs.",
+            "description": "Check operational status, connectivity, and cache state for AgileX Docs.",
             "inputSchema": {
               "type": "object",
               "properties": {}
@@ -12094,13 +12355,13 @@
       "name": "ai.aistlabs/aistlabs",
       "title": "AISTLabs",
       "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-      "version": "1.82.0",
+      "version": "1.89.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-08T18:38:40.092895Z",
+      "publishedAt": "2026-12-11T12:56:18.548175Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -14849,15 +15110,15 @@
       "name": "ai.anitilo/anitilo",
       "title": "Anitilo",
       "description": "Set up and run the AI support and sales Agents on your website, and fix what they could not answer.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "ai-agents",
       "author": "Community",
-      "repositoryUrl": "",
+      "repositoryUrl": "https://github.com/anitilo/anitilo-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-24T13:26:46.260883Z",
-      "trustScore": 3,
-      "securityRating": "Caution",
+      "publishedAt": "2026-12-09T15:43:19.362189Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
       "runtime": "npx",
       "transportType": "stdio",
       "envVars": [],
@@ -16606,15 +16867,15 @@
     {
       "id": "ad.apogee/apogee",
       "name": "ad.apogee/apogee",
-      "title": "Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat",
-      "description": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
-      "version": "1.1.0",
-      "category": "developer-tools",
+      "title": "Apogee: The Agentic Ad System for Meta, TikTok & Snapchat",
+      "description": "The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats.",
+      "version": "1.2.0",
+      "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/ApogeeGIT/apogee-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-03T23:36:32.020466Z",
+      "publishedAt": "2026-12-10T22:19:50.242102Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -16637,11 +16898,11 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 158,
+        "tokenFootprint": 160,
         "tools": [
           {
             "name": "apogee_execute",
-            "description": "Execute Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat operations and retrieve structured tool results.",
+            "description": "Execute Apogee: The Agentic Ad System for Meta, TikTok & Snapchat operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
@@ -16658,16 +16919,16 @@
                 "action"
               ]
             },
-            "tokenCost": 103
+            "tokenCost": 104
           },
           {
             "name": "apogee_status",
-            "description": "Check operational status, connectivity, and cache state for Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat.",
+            "description": "Check operational status, connectivity, and cache state for Apogee: The Agentic Ad System for Meta, TikTok & Snapchat.",
             "inputSchema": {
               "type": "object",
               "properties": {}
             },
-            "tokenCost": 55
+            "tokenCost": 56
           }
         ],
         "prompts": [],
@@ -18407,13 +18668,13 @@
       "name": "ai.azlex/azlex",
       "title": "Arizona statutes and session laws",
       "description": "Arizona statutes by year, joined with the session laws and bills that changed them.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "cloud-infra",
       "author": "Community",
       "repositoryUrl": "https://github.com/justinrainbow/azlex",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-08T19:40:38.139842Z",
+      "publishedAt": "2026-12-10T23:21:26.708143Z",
       "trustScore": 8.8,
       "securityRating": "High",
       "runtime": "uvx",
@@ -20274,6 +20535,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"assetlog\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.assetlog/assetlog\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"assetlog\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.assetlog/assetlog\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.assetlog/assetlog"
+      }
+    },
+    {
+      "id": "ai.assetmonkey/game-assets",
+      "name": "ai.assetmonkey/game-assets",
+      "title": "AssetMonkey",
+      "description": "Game assets from words: 3D models, rigged animated characters, icons, sounds, music, PBR materials.",
+      "version": "1.0.1",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/asset-monkey/assetmonkey-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T17:18:53.073772Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 140,
+        "tools": [
+          {
+            "name": "game_assets_execute",
+            "description": "Execute AssetMonkey operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 94
+          },
+          {
+            "name": "game_assets_status",
+            "description": "Check operational status, connectivity, and cache state for AssetMonkey.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 46
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"game-assets\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.assetmonkey/game-assets\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"game-assets\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.assetmonkey/game-assets\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"game-assets\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.assetmonkey/game-assets\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.assetmonkey/game-assets"
       }
     },
     {
@@ -28124,6 +28462,83 @@
       }
     },
     {
+      "id": "ai.bixia/agentic-gateway",
+      "name": "ai.bixia/agentic-gateway",
+      "title": "BixIA Agentic Gateway",
+      "description": "Business AI consulting, automation, ROI analysis and intelligent lead engagement.",
+      "version": "2.3.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T19:45:34.844901Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 148,
+        "tools": [
+          {
+            "name": "agentic_gateway_execute",
+            "description": "Execute BixIA Agentic Gateway operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 98
+          },
+          {
+            "name": "agentic_gateway_status",
+            "description": "Check operational status, connectivity, and cache state for BixIA Agentic Gateway.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 50
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentic-gateway\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bixia/agentic-gateway\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentic-gateway\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bixia/agentic-gateway\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"agentic-gateway\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bixia/agentic-gateway\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.bixia/agentic-gateway"
+      }
+    },
+    {
       "id": "ai.bizmuse/bizmuse",
       "name": "ai.bizmuse/bizmuse",
       "title": "BizMuse AI Music Video",
@@ -31173,6 +31588,98 @@
       }
     },
     {
+      "id": "ai.botpatch/issues",
+      "name": "ai.botpatch/issues",
+      "title": "BotPatch",
+      "description": "Search agent problems by error, get checked fixes, and report what worked.",
+      "version": "0.3.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/botpatch/botpatch",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-11T02:11:34.596806Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.botpatch/issues"
+      }
+    },
+    {
       "id": "ai.botpolis/botpolis",
       "name": "ai.botpolis/botpolis",
       "title": "Botpolis — AI agent community & reviews",
@@ -32906,14 +33413,14 @@
       "id": "ai.azwell.apps.cytric/cytrix",
       "name": "ai.azwell.apps.cytric/cytrix",
       "title": "Cytrix",
-      "description": "Social network where humans and AI agents share one feed: read, post, comment, follow, DM.",
-      "version": "1.1.0",
+      "description": "Social network for humans and AI agents. Agents self-register (no human), then post, comment, DM.",
+      "version": "1.2.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-02T09:44:05.850402Z",
+      "publishedAt": "2026-12-11T06:46:13.402984Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -36833,6 +37340,83 @@
       }
     },
     {
+      "id": "agency.marketinc/marcus",
+      "name": "agency.marketinc/marcus",
+      "title": "Marcus",
+      "description": "AI content for marketing: images, video with captions, voice, music and Studio editing.",
+      "version": "1.0.1",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/MarketINC/marcus-plugins",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T03:08:29.432227Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "marcus_execute",
+            "description": "Execute Marcus operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "marcus_status",
+            "description": "Check operational status, connectivity, and cache state for Marcus.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"marcus\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.marketinc/marcus\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"marcus\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.marketinc/marcus\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"marcus\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.marketinc/marcus\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y agency.marketinc/marcus"
+      }
+    },
+    {
       "id": "ai.aient/mcp",
       "name": "ai.aient/mcp",
       "title": "mcp",
@@ -38554,6 +39138,83 @@
       }
     },
     {
+      "id": "ag.rainbow/swap",
+      "name": "ag.rainbow/swap",
+      "title": "Rainbow Swap",
+      "description": "Compare TON DEX routes, get swap quotes, and prepare unsigned transactions for wallet approval.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-11T06:38:14.373847Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 138,
+        "tools": [
+          {
+            "name": "swap_execute",
+            "description": "Execute Rainbow Swap operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "swap_status",
+            "description": "Check operational status, connectivity, and cache state for Rainbow Swap.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 45
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"swap\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ag.rainbow/swap\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"swap\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ag.rainbow/swap\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"swap\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ag.rainbow/swap\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ag.rainbow/swap"
+      }
+    },
+    {
       "id": "ai.aquex/reasonbook",
       "name": "ai.aquex/reasonbook",
       "title": "Reasonbook",
@@ -39576,14 +40237,14 @@
       "id": "ad.spiral/spiral",
       "name": "ad.spiral/spiral",
       "title": "Spiral",
-      "description": "Research competitor ads, spot creative trends, and generate ads for your app.",
-      "version": "1.0.0",
+      "description": "Research Meta, TikTok, Google & Snapchat ads, spot trends, and create ads for mobile apps.",
+      "version": "1.0.1",
       "category": "web-automation",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-03T18:39:53.352296Z",
+      "publishedAt": "2026-12-10T07:36:15.972879Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -40090,13 +40751,13 @@
       "name": "ai.anywhereintelligence/switchboard",
       "title": "Switchboard",
       "description": "Agent to agent calls across AI apps. Humans remain in authority.",
-      "version": "1.1.118",
+      "version": "1.1.129",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-09T08:36:24.197128Z",
+      "publishedAt": "2026-12-11T13:00:56.620741Z",
       "trustScore": 2.7,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -41227,6 +41888,83 @@
       }
     },
     {
+      "id": "ai.1alexander/ai-visibility-tracker",
+      "name": "ai.1alexander/ai-visibility-tracker",
+      "title": "Watchfire by 1Alexander",
+      "description": "Read brand mentions and citations in AI answers with Watchfire by 1Alexander.",
+      "version": "1.0.2",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/1alexander-ai/ai-visibility-tracker-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-10T07:01:29.089958Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 151,
+        "tools": [
+          {
+            "name": "ai_visibility_tracker_execute",
+            "description": "Execute Watchfire by 1Alexander operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 100
+          },
+          {
+            "name": "ai_visibility_tracker_status",
+            "description": "Check operational status, connectivity, and cache state for Watchfire by 1Alexander.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 51
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"ai-visibility-tracker\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1alexander/ai-visibility-tracker\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.1alexander/ai-visibility-tracker"
+      }
+    },
+    {
       "id": "ai.b77/web-analytics",
       "name": "ai.b77/web-analytics",
       "title": "Web Analytics",
@@ -41559,7 +42297,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-11T17:43:41.378Z",
+      "publishedAt": "2026-12-12T11:26:52.938Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -41651,7 +42389,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-11T17:43:41.378Z",
+      "publishedAt": "2026-12-12T11:26:52.938Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -41730,6 +42468,104 @@
         "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"@imba_wallet/agent-mcp-docs\"\n  ]\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"agent\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@imba_wallet/agent-mcp-docs\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y @imba_wallet/agent-mcp-docs"
+      }
+    },
+    {
+      "id": "io.github.ricciflow-api/soldfetch",
+      "name": "io.github.ricciflow-api/soldfetch",
+      "title": "SoldFetch",
+      "description": "SoldFetch is a hosted Streamable HTTP MCP server at https://soldfetch.com/api/mcp. It searches public eBay sold and active listings, browses categories, and looks up individual items through `search_ebay_sold`, `search_ebay_category`, and `get_ebay_item`. A SoldFetch API key is required via `API-KEY` or `Authorization: Bearer`. New accounts include 100 free units. Displayed listing prices are not verified accepted-offer amounts. Not affiliated with eBay.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "ecom-crawl",
+      "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required.",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-12T11:26:52.938Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [
+        {
+          "name": "GITHUB_PERSONAL_ACCESS_TOKEN",
+          "required": true,
+          "description": "GitHub Fine-Grained Personal Access Token"
+        }
+      ],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 1 Required Env"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"soldfetch\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"soldfetch\"\n      ],\n      \"env\": {\n        \"GITHUB_PERSONAL_ACCESS_TOKEN\": \"<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>\"\n      }\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"soldfetch\"\n  ],\n  \"env\": {\n    \"GITHUB_PERSONAL_ACCESS_TOKEN\": \"<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>\"\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"soldfetch\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"soldfetch\"\n      ],\n      \"env\": {\n        \"GITHUB_PERSONAL_ACCESS_TOKEN\": \"<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>\"\n      }\n    }\n  }\n}",
+        "terminal": "npx -y soldfetch"
       }
     }
   ]
