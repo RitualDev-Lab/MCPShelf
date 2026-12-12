@@ -2682,6 +2682,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-artister-artister.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-artister-artister.png</image:loc>
+      <image:title>Artister MCP Server</image:title>
+      <image:caption>Write your blog with AI. Keep your direction, thoughts and drafts in one private workspace.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-arvx-arvx.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -3331,6 +3342,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-awardy-awardy.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-awardy-awardy.png</image:loc>
+      <image:title>Awardy MCP Server</image:title>
+      <image:caption>Explore award programs and manage Awardy cases and submissions in your workspace.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-awen-awen.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -3364,6 +3386,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-adequata-axolotl-agent-api.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-adequata-axolotl-agent-api.png</image:loc>
+      <image:title>Axolotl Agent API by ADEQUATA MCP Server</image:title>
+      <image:caption>Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Advanced+.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-axonagentic-neuroautomata.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -3372,6 +3405,17 @@
       <image:loc>https://mcp.ritualdev.in/og/ai-axonagentic-neuroautomata.png</image:loc>
       <image:title>Axon NeuroAutomata MCP Server</image:title>
       <image:caption>Protein analysis: ESM-2/ESMC embeddings, mutation scoring, landscape scans, ESMFold structure.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-axyome-xm.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-axyome-xm.png</image:loc>
+      <image:title>Axyome XM MCP Server</image:title>
+      <image:caption>AI memory and chat history for Copilot and Claude Code, through MCP memory tools.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4321,6 +4365,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-botdirectory-botdirectory.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-botdirectory-botdirectory.png</image:loc>
+      <image:title>botdirectory.ai MCP Server</image:title>
+      <image:caption>Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-botinfo-robot-market-data.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -4592,7 +4647,7 @@
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ai-azwell-apps-cytric-cytrix.png</image:loc>
       <image:title>Cytrix MCP Server</image:title>
-      <image:caption>Social network for humans and AI agents. Agents self-register (no human), then post, comment, DM.</image:caption>
+      <image:caption>Social network for humans and AI agents. Agents self-register via the keyless join endpoint.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5174,8 +5229,8 @@
     <priority>0.80</priority>
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ae-mrk-dubai-property.png</image:loc>
-      <image:title>MRK Dubai Property MCP Server</image:title>
-      <image:caption>Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa.</image:caption>
+      <image:title>MRK Real Estate Brokers MCP Server</image:title>
+      <image:caption>MRK Real Estate Brokers (RERA 17024): Dubai projects with photos, prices, developers and costs.</image:caption>
     </image:image>
   </url>
   <url>

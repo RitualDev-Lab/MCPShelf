@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:14:17.716Z",
+  "updatedAt": "2026-12-12T13:21:06.625Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -1477,6 +1477,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.artister/artister",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.arvx/arvx",
       "license": "MIT",
       "envKeys": [],
@@ -1834,6 +1840,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.awardy/awardy",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.awen/awen",
       "license": "MIT",
       "envKeys": [],
@@ -1852,7 +1864,19 @@
       "shellExec": false
     },
     {
+      "id": "ai.adequata/axolotl-agent-api",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.axonagentic/neuroautomata",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.axyome/xm",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2374,6 +2398,12 @@
     },
     {
       "id": "ai.aibotoffice/bot-office",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.botdirectory/botdirectory",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

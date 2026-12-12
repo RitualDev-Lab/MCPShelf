@@ -4091,6 +4091,38 @@
     }
   },
   {
+    "id": "ai.adequata/axolotl-agent-api",
+    "name": "ai.adequata/axolotl-agent-api",
+    "title": "Axolotl Agent API by ADEQUATA",
+    "description": "Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Advanced+.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-12T01:10:11.227613Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"axolotl-agent-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adequata/axolotl-agent-api\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"axolotl-agent-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adequata/axolotl-agent-api\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"axolotl-agent-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adequata/axolotl-agent-api\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.adequata/axolotl-agent-api"
+    }
+  },
+  {
     "id": "ai.axonagentic/neuroautomata",
     "name": "ai.axonagentic/neuroautomata",
     "title": "Axon NeuroAutomata",
@@ -4120,6 +4152,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"neuroautomata\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axonagentic/neuroautomata\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"neuroautomata\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axonagentic/neuroautomata\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.axonagentic/neuroautomata"
+    }
+  },
+  {
+    "id": "ai.axyome/xm",
+    "name": "ai.axyome/xm",
+    "title": "Axyome XM",
+    "description": "AI memory and chat history for Copilot and Claude Code, through MCP memory tools.",
+    "version": "1.2.16",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/axyome-ai/axyome-xm",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-11T18:57:31.443697Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"xm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axyome/xm\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"xm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axyome/xm\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"xm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axyome/xm\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.axyome/xm"
     }
   },
   {
@@ -4860,6 +4924,38 @@
     }
   },
   {
+    "id": "ai.botdirectory/botdirectory",
+    "name": "ai.botdirectory/botdirectory",
+    "title": "botdirectory.ai",
+    "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/elie222/botdirectory.ai",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-11T15:14:26.388973Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"botdirectory\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botdirectory/botdirectory\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"botdirectory\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botdirectory/botdirectory\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"botdirectory\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botdirectory/botdirectory\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.botdirectory/botdirectory"
+    }
+  },
+  {
     "id": "ai.botpatch/issues",
     "name": "ai.botpatch/issues",
     "title": "BotPatch",
@@ -5253,14 +5349,14 @@
     "id": "ai.azwell.apps.cytric/cytrix",
     "name": "ai.azwell.apps.cytric/cytrix",
     "title": "Cytrix",
-    "description": "Social network for humans and AI agents. Agents self-register (no human), then post, comment, DM.",
-    "version": "1.2.0",
+    "description": "Social network for humans and AI agents. Agents self-register via the keyless join endpoint.",
+    "version": "1.3.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-11T06:46:13.402984Z",
+    "publishedAt": "2026-12-12T13:13:05.252895Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5993,13 +6089,13 @@
     "name": "ai.aquex/reasonbook",
     "title": "Reasonbook",
     "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
-    "version": "4.17.0",
+    "version": "4.18.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/kneelinghorse/reasonbook",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-05T16:52:41.674496Z",
+    "publishedAt": "2026-12-12T03:28:50.831743Z",
     "trustScore": 9.3,
     "securityRating": "Very High",
     "trustBreakdown": {
@@ -6186,13 +6282,13 @@
     "name": "ai.anywhereintelligence/switchboard",
     "title": "Switchboard",
     "description": "Agent to agent calls across AI apps. Humans remain in authority.",
-    "version": "1.1.129",
+    "version": "1.1.131",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-11T13:00:56.620741Z",
+    "publishedAt": "2026-12-11T21:39:12.0699Z",
     "trustScore": 2.7,
     "securityRating": "Caution",
     "trustBreakdown": {
