@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import { generateDigestFiles } from './generate-digest.js';
 import { writeMcpOutboundTrackerFile } from './analytics.js';
 import { loadMergedCatalog } from './community-dropins.js';
+import { filterActiveBoosts } from './boost-expiry.js';
 
 interface EnrichedServer {
   id: string;
@@ -152,7 +153,8 @@ async function main() {
   const catalog: EnrichedServer[] = loadMergedCatalog<EnrichedServer>(dataDir);
   const categories: Category[] = JSON.parse(fs.readFileSync(path.join(dataDir, 'categories.json'), 'utf-8'));
   const sponsorsData = JSON.parse(fs.readFileSync(path.join(dataDir, 'sponsors.json'), 'utf-8'));
-  const activeBoosts: BoostInfo[] = sponsorsData.activeBoosts || [];
+  // Phase 5: expired boosts never render (homepage, catalog, sponsors.json).
+  const activeBoosts: BoostInfo[] = filterActiveBoosts(sponsorsData.activeBoosts || []);
 
   // Write CNAME
   fs.writeFileSync(path.join(siteDir, 'CNAME'), 'mcp.ritualdev.in\n');
@@ -3240,7 +3242,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
         <span class="text-2xl">🎉</span>
         <div class="text-left">
           <p class="font-bold">Boost Checkout Completed!</p>
-          <p class="text-xs text-emerald-400/80">Your Dodo Payments receipt has been issued. Forward your receipt or open a 1-line PR to <code>data/sponsors.json</code> with your Server ID for fast activation across MCPShelf.</p>
+          <p class="text-xs text-emerald-400/80">Your Dodo Payments receipt has been issued and your boost activates automatically via webhook (usually within a minute). If it has not appeared after a few minutes, forward your receipt to <code>security@ritualdev.in</code> with your Server ID and we will activate it manually.</p>
         </div>
       </div>
       <button onclick="document.getElementById('successBanner').classList.add('hidden')" class="text-emerald-400 hover:text-white text-xs px-2 py-1">✕</button>

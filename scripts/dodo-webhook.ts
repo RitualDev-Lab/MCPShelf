@@ -380,6 +380,26 @@ export class DodoWebhookProcessor {
   }
 
   /**
+   * Undo a replay record (Phase 5). Used when an event is recorded before
+   * metadata validation and then rejected (e.g. missing serverId), so a
+   * redelivery with corrected metadata can still fulfill instead of being
+   * rejected as a replay.
+   */
+  private async forgetEvent(eventId: string): Promise<void> {
+    this.processedEvents.delete(eventId);
+    if (this.stateStore) {
+      const stored = await this.stateStore.getJson<{ events?: string[] }>('dodo_processed_events', {
+        events: []
+      });
+      const events = (Array.isArray(stored?.events) ? stored.events : []).filter((id) => id !== eventId);
+      await this.stateStore.setJson('dodo_processed_events', {
+        events,
+        updatedAt: new Date().toISOString()
+      });
+    }
+  }
+
+  /**
    * Load current sponsors data from disk
    */
   public loadSponsors(): SponsorsData {
@@ -507,6 +527,11 @@ export class DodoWebhookProcessor {
     const { serverId, tier } = normalizeWebhookMetadata(data);
 
     if (!serverId) {
+      // Phase 5: un-record the event so a redelivery with corrected
+      // metadata can still fulfill (see forgetEvent).
+      if (eventId) {
+        await this.forgetEvent(eventId);
+      }
       return {
         success: false,
         statusCode: 422,
@@ -534,7 +559,10 @@ export class DodoWebhookProcessor {
       const customCallout =
         meta.customCallout ||
         meta.callout ||
-        `Verified ${badge} on MCPShelf Marketplace`;
+        `${badge} on MCPShelf Marketplace`;
+      // Phase 5: payment buys placement, not an audit. New boosts start as
+      // 'pending-review'; 'audit-passed' requires a real review.
+      const verifiedStatus = 'pending-review';
 
       // Check if server is already in activeBoosts
       const existingIdx = sponsors.activeBoosts.findIndex(b => b.serverId.toLowerCase() === serverId.toLowerCase());
@@ -548,6 +576,10 @@ export class DodoWebhookProcessor {
         existing.tier = tier;
         existing.badge = badge;
         if (customCallout) existing.customCallout = customCallout;
+        // Keep an existing 'audit-passed'; never grant it on renewal.
+        if (!existing.verifiedStatus) {
+          existing.verifiedStatus = verifiedStatus;
+        }
         sponsors.activeBoosts[existingIdx] = existing;
       } else {
         sponsors.activeBoosts.push({
@@ -557,7 +589,7 @@ export class DodoWebhookProcessor {
           customCallout,
           startedAt: new Date().toISOString(),
           expiresAt,
-          verifiedStatus: 'audit-passed'
+          verifiedStatus
         });
       }
 
