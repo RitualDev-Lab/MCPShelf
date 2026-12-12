@@ -336,6 +336,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Agent Firewall",
+    "repo": "https://github.com/App-Teck/agent-firewall-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @appteck/agent-firewall-mcp",
+    "goodFirstIssues": "https://github.com/App-Teck/agent-firewall-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-appteck-agent-firewall",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "agent-bev",
     "repo": "https://github.com/agent-bev/bev-door",
     "category": "AI Coding & MCP",
@@ -1256,6 +1277,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "com-imbawallet-agent",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "SoldFetch",
+    "repo": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required.",
+    "category": "AI Coding & MCP",
+    "description": "SoldFetch is a hosted Streamable HTTP MCP server at https://soldfetch.com/api/mcp. It searches public eBay sold and active listings, browses categories, and looks up individual items through `search_ebay_sold`, `search_ebay_category`, and `get_ebay_item`. A SoldFetch API key is required via `API-...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y soldfetch",
+    "goodFirstIssues": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required./issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-ricciflow-api-soldfetch",
     "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]

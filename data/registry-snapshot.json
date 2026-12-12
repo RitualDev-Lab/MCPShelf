@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:04:44.593Z",
+  "updatedAt": "2026-12-11T13:14:17.716Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -97,12 +97,6 @@
       "shellExec": false
     },
     {
-      "id": "ai.1alexander/ai-visibility-tracker",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
       "id": "ai.1club/admin",
       "license": "MIT",
       "envKeys": [],
@@ -159,6 +153,12 @@
     },
     {
       "id": "ai.a2uicatalog/docs",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.a7s/a7s",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -409,6 +409,13 @@
       "shellExec": false
     },
     {
+      "id": "ai.appteck/agent-firewall",
+      "packageIdentifier": "@appteck/agent-firewall-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.agent-neo/neo",
       "license": "MIT",
       "envKeys": [],
@@ -440,6 +447,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.agentapigate/agentapigate-mcp",
       "license": "MIT",
       "envKeys": [],
@@ -447,6 +460,12 @@
     },
     {
       "id": "ai.agentapigate/domain-whois",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1542,6 +1561,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.assetmonkey/game-assets",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.assistable/assistable",
       "license": "MIT",
       "envKeys": [],
@@ -2127,6 +2152,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.bixia/agentic-gateway",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.bizmuse/bizmuse",
       "packageIdentifier": "bizmuse-mcp",
       "license": "MIT",
@@ -2349,6 +2380,12 @@
     },
     {
       "id": "ai.botinfo/robot-market-data",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.botpatch/issues",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2783,6 +2820,12 @@
       "shellExec": false
     },
     {
+      "id": "agency.marketinc/marcus",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.aient/mcp",
       "license": "MIT",
       "envKeys": [],
@@ -2905,6 +2948,12 @@
     },
     {
       "id": "ai.avasis/quant-research",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ag.rainbow/swap",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3102,6 +3151,12 @@
     },
     {
       "id": "ae.waggle/vera",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.1alexander/ai-visibility-tracker",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
