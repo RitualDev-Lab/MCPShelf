@@ -1,0 +1,46 @@
+name: Security Header Self-Scan (scheduled)
+
+# P1 from the org audit: mcp.ritualdev.in graded C (55/100) before the
+# SECURITY_HEADERS fix. This weekly job re-scans the live domains with
+# web-sec-auditor so header regressions fail loudly instead of silently.
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  header-scan:
+    name: Scan ritualdev.in + mcp.ritualdev.in headers
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scan live domains
+        shell: bash
+        run: |
+          set +e
+          fail=0
+          for url in https://ritualdev.in https://mcp.ritualdev.in; do
+            echo "=== $url ==="
+            npx -y @ritualdev-lab/web-sec-auditor scan-url "$url" --format json > "/tmp/$(echo "$url" | sed 's#[^a-z0-9]#_#g').json" 2>/tmp/scan.err || true
+            cat /tmp/scan.err | head -5 || true
+            # Minimum bar: a grade below C fails the job.
+            GRADE=$(python3 -c "
+          import json,sys,glob
+          files=glob.glob('/tmp/*ritualdev_in*.json')
+          try:
+              d=json.load(open(files[-1])) if files else {}
+              print(d.get('grade','?'))
+          except Exception:
+              print('?')
+          " 2>/dev/null || echo "?")
+            echo "grade=$GRADE for $url"
+            case "$GRADE" in
+              A*|B*) : ;;
+              *) echo "::error::Security grade regressed below B for $url (got $GRADE)"; fail=1 ;;
+            esac
+          done
+          exit $fail
