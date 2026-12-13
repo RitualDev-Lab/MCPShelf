@@ -165,6 +165,15 @@ export async function processClaimAndActivateSpotlight(options: {
       ? `✅ **Verified Creator Claim Received** for **${serverTitle}** (${reason || 'listing verified'}).`
       : `🔎 Could not auto-match \`${parsed.serverIdOrUrl || '(empty)'}\` in \`data/catalog.json\`; a maintainer will review your claim shortly.`;
 
+  const outreach = buildMcpFounderOutreach({
+    serverId,
+    serverTitle,
+    outboundClicks: 0,
+    installCopies: 0,
+    maintainerHandle: options.submitterHandle,
+  });
+  const boostPortalUrl = `https://mcp.ritualdev.in/boost.html?server=${encodeURIComponent(serverId)}`;
+
   const commentMarkdown = [
     `Hey ${greeting}! 👋`,
     '',
@@ -182,6 +191,11 @@ export async function processClaimAndActivateSpotlight(options: {
     '```markdown',
     trustBadgeMarkdown,
     '```',
+    '',
+    '### 🚀 Lock In Top Placement After Your 14-Day Free Trial',
+    `- **[Open Boost Portal for ${serverTitle}](${boostPortalUrl})** — Category Spotlight ($19/mo), Homepage Hero ($49/mo), or Verified Partner ($99/yr)`,
+    `- **[Direct Category Spotlight Checkout ($19/mo)](${outreach.spotlightCheckoutUrl})**`,
+    `- **[Direct Verified Partner Checkout ($99/yr)](${outreach.partnerAnnualCheckoutUrl})**`,
     '',
     '### 📣 Instant Launch Shoutout',
     `- **[Share on X / Twitter](${shareXUrl})**`,

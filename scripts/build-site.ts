@@ -3306,7 +3306,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
             ${boostTiers.spotlight.perks.map((p: string) => `<li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>${p}</span></li>`).join('')}
           </ul>
         </div>
-        <button type="button" onclick="handleBoostCheckout('spotlight', 'pdt_0NpjONLXnMYR9e2SUlYJt')" class="w-full py-2.5 rounded-xl font-bold text-xs text-center bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition cursor-pointer">
+        <button type="button" data-boost-tier="spotlight" onclick="handleBoostCheckout('spotlight', 'pdt_0NpjONLXnMYR9e2SUlYJt', this)" class="w-full py-2.5 rounded-xl font-bold text-xs text-center bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition cursor-pointer">
           Activate Spotlight ($19)
         </button>
       </div>
@@ -3327,7 +3327,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
             ${boostTiers.hero.perks.map((p: string) => `<li class="flex items-start gap-2"><span class="text-amber-400">✓</span><span>${p}</span></li>`).join('')}
           </ul>
         </div>
-        <button type="button" onclick="handleBoostCheckout('hero', 'pdt_0NpjONNytUpW7gzjoDlYW')" class="w-full py-2.5 rounded-xl font-bold text-xs text-center bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-black transition shadow-lg cursor-pointer">
+        <button type="button" data-boost-tier="hero" onclick="handleBoostCheckout('hero', 'pdt_0NpjONNytUpW7gzjoDlYW', this)" class="w-full py-2.5 rounded-xl font-bold text-xs text-center bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-black transition shadow-lg cursor-pointer">
           Claim Homepage Hero ($49)
         </button>
       </div>
@@ -3345,7 +3345,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
             ${boostTiers.partner.perks.map((p: string) => `<li class="flex items-start gap-2"><span class="text-purple-400">✓</span><span>${p}</span></li>`).join('')}
           </ul>
         </div>
-        <button type="button" onclick="handleBoostCheckout('partner', 'pdt_0NrFSmrXT8zU2u5BKGJ7y')" class="w-full py-2.5 rounded-xl font-bold text-xs text-center bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition cursor-pointer">
+        <button type="button" data-boost-tier="partner" onclick="handleBoostCheckout('partner', 'pdt_0NrFSmrXT8zU2u5BKGJ7y', this)" class="w-full py-2.5 rounded-xl font-bold text-xs text-center bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition cursor-pointer">
           Partner Activation ($99)
         </button>
       </div>
@@ -3395,28 +3395,42 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
   </main>
 
   <script>
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('success') === 'true') {
+      document.getElementById('successBanner').classList.remove('hidden');
+    }
+    const requestedServer = (params.get('server') || '').trim();
+    if (requestedServer) {
+      const input = document.getElementById('serverInput');
+      if (input) input.value = requestedServer;
+    }
+    const requestedTier = (params.get('tier') || '').trim().toLowerCase();
+    if (requestedTier) {
+      const btn = document.querySelector(\`[data-boost-tier="\${CSS.escape(requestedTier)}"]\`);
+      if (btn && btn.parentElement) {
+        btn.parentElement.classList.add('ring-2', 'ring-emerald-400');
+      }
+    }
+
     fetch('/data.json')
       .then(r => r.json())
       .then(data => {
         const servers = Array.isArray(data) ? data : (data.servers || []);
         const list = document.getElementById('serversList');
+        const input = document.getElementById('serverInput');
+        const slugLower = requestedServer.toLowerCase();
         servers.forEach(s => {
           const opt = document.createElement('option');
           opt.value = s.id;
           opt.label = s.title ? \`\${s.title} (\${s.id})\` : s.id;
           list.appendChild(opt);
+          if (requestedServer && input) {
+            const sSlug = String(s.id || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+            if (sSlug === slugLower) input.value = s.id;
+          }
         });
       })
       .catch(() => {});
-
-    const params = new URLSearchParams(window.location.search);
-    if (params.get('success') === 'true') {
-      document.getElementById('successBanner').classList.remove('hidden');
-    }
-    if (params.get('server')) {
-      const input = document.getElementById('serverInput');
-      if (input) input.value = params.get('server');
-    }
 
     fetch('/api/v1/sponsors.json')
       .then(r => r.json())
@@ -3442,7 +3456,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
       })
       .catch(() => {});
 
-    async function handleBoostCheckout(tier, productId) {
+    async function handleBoostCheckout(tier, productId, btn) {
       const serverInput = document.getElementById('serverInput');
       const emailInput = document.getElementById('emailInput');
       const errorMsg = document.getElementById('serverError');
@@ -3459,15 +3473,24 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
       if (errorMsg) errorMsg.classList.add('hidden');
       if (serverInput) serverInput.classList.remove('border-rose-500');
 
+      const origLabel = btn ? btn.textContent : '';
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Redirecting to Dodo Checkout...';
+      }
+
       const email = emailInput ? emailInput.value.trim().toLowerCase() : '';
       const redirectUrl = window.location.origin + '/boost.html?success=true&server=' + encodeURIComponent(serverId);
       const apiBase = window.MCPSHELF_API_BASE || (window.location.hostname === 'mcp.ritualdev.in' ? 'https://api.ritualdev.in' : '');
 
       if (apiBase || window.location.protocol.startsWith('http')) {
         try {
+          const ctrl = new AbortController();
+          const timer = setTimeout(() => ctrl.abort(), 2500);
           const res = await fetch(apiBase + '/api/v1/boosts/checkout', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
+            signal: ctrl.signal,
             body: JSON.stringify({
               serverId: serverId.slice(0, 120),
               tier,
@@ -3475,6 +3498,7 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
               returnUrl: redirectUrl,
             }),
           });
+          clearTimeout(timer);
           if (res.ok) {
             const session = await res.json();
             if (session && session.checkoutUrl) {
@@ -3499,6 +3523,9 @@ function generateBoostHtml(categories: Category[], boostTiers: any): string {
         q.set('customer_email', email);
       }
       q.set('return_url', redirectUrl);
+      if (btn && origLabel) {
+        setTimeout(() => { btn.disabled = false; btn.textContent = origLabel; }, 4000);
+      }
       window.location.href = \`https://checkout.dodopayments.com/buy/\${productId}?\${q.toString()}\`;
     }
   </script>
@@ -4348,6 +4375,9 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         <div class="flex flex-wrap items-center gap-2.5 mb-5">
           <a href="${claimIssueUrl}" target="_blank" rel="noopener noreferrer" data-claim-action="claim_issue" data-server-id="${escapeHtml(server.id)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black transition shadow-sm">
             <span>🛡️ Claim / Fix Trust Score (${server.trustScore}/10)</span>
+          </a>
+          <a href="/boost.html?server=${encodeURIComponent(server.id)}" data-claim-action="boost_server" data-server-id="${escapeHtml(server.id)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 transition shadow-sm">
+            <span>🚀 Promote / Boost ($19+)</span>
           </a>
           <a href="${claimPrUrl}" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="${escapeHtml(server.id)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
             <span>⚡ Edit 5-Line Drop-In PR</span>
