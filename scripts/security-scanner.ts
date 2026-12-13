@@ -31,7 +31,7 @@ export interface SecurityAnalysis {
   safetyFlags: SafetyFlags;
   riskTier: RiskTier;
   safetyBadges: string[];
-  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary';
+  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote';
   transportType: 'stdio' | 'sse' | 'streamable-http';
   envVars: Array<{ name: string; required: boolean; description?: string }>;
   sandboxScore: number;
@@ -39,8 +39,14 @@ export interface SecurityAnalysis {
   sandboxChecks: SandboxChecks;
 }
 
-export function detectRuntime(server: any): 'npx' | 'uvx' | 'docker' | 'python' | 'binary' {
+export function detectRuntime(server: any): 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote' {
   const pkg = server.packages?.[0];
+  if (!pkg && Array.isArray(server.remotes) && server.remotes.length > 0 && !server.installCommand) {
+    return 'remote';
+  }
+  if (server.runtime === 'remote') {
+    return 'remote';
+  }
   const pkgId = (pkg?.identifier || server.packageIdentifier || server.name || '').toLowerCase();
   const installText = JSON.stringify(server.installSnippets || {}).toLowerCase();
   
@@ -60,7 +66,7 @@ export function detectRuntime(server: any): 'npx' | 'uvx' | 'docker' | 'python' 
 }
 
 export function detectTransport(server: any): 'stdio' | 'sse' | 'streamable-http' {
-  const rawTransport = (server.transportType || server.packages?.[0]?.transport?.type || 'stdio').toLowerCase();
+  const rawTransport = (server.transportType || server.remotes?.[0]?.type || server.packages?.[0]?.transport?.type || 'stdio').toLowerCase();
   if (rawTransport.includes('sse')) return 'sse';
   if (rawTransport.includes('http') || rawTransport.includes('stream')) return 'streamable-http';
   return 'stdio';
@@ -84,8 +90,9 @@ export function detectEnvVars(server: any): Array<{ name: string; required: bool
     }
   }
 
-  // 2. Heuristics based on server name, title, and description
-  const text = `${server.name} ${server.title || ''} ${server.description || ''}`.toLowerCase();
+  // 2. Heuristics based on server name (excluding reverse-DNS registry prefix like io.github.<owner>/), title, and description
+  const strippedName = String(server.name || '').replace(/^(io|com|org|net)\.[^/]+\//i, '');
+  const text = `${strippedName} ${server.title || ''} ${server.description || ''}`.toLowerCase();
 
   const knownEnvRules: Array<{ regex: RegExp; envName: string; desc: string; required: boolean }> = [
     { regex: /\bgithub\b/i, envName: 'GITHUB_PERSONAL_ACCESS_TOKEN', desc: 'GitHub Fine-Grained Personal Access Token', required: true },
@@ -123,7 +130,7 @@ export function detectEnvVars(server: any): Array<{ name: string; required: bool
 
 export function evaluateSandboxScore(params: {
   safetyFlags: SafetyFlags;
-  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary';
+  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote';
   transportType: 'stdio' | 'sse' | 'streamable-http';
   envCount: number;
   trustScore?: number;
@@ -224,6 +231,7 @@ export function scanSecurityRisks(server: any): SecurityAnalysis {
   else if (runtime === 'uvx') badges.push('🐍 uvx');
   else if (runtime === 'docker') badges.push('🐳 Docker');
   else if (runtime === 'python') badges.push('🐍 Python');
+  else if (runtime === 'remote') badges.push('☁️ Remote');
   else badges.push('⚙️ Binary');
 
   // Security & Sandbox Badges

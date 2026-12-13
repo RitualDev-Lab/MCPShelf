@@ -171,9 +171,16 @@ async function main() {
 
   const enrichedCatalog = catalog.map(s => {
     const sec = scanSecurityRisks(s);
+    const isRemoteOnlyServer = Boolean(
+      Array.isArray((s as any).remotes) &&
+        (s as any).remotes.length > 0 &&
+        ((s as any).runtime === 'remote' || !((s as any).packages?.length > 0)),
+    );
     const caps = (s as any).capabilities && (s as any).capabilities.tools?.length > 0
       ? (s as any).capabilities
-      : synthesizeCapabilitiesForServer(s);
+      : isRemoteOnlyServer
+        ? { tools: [], prompts: [], resources: [], tokenFootprint: 140 }
+        : synthesizeCapabilitiesForServer(s);
 
     const tokenFootprint = resolveTokenFootprint({ ...s, capabilities: caps }, caps.tokenFootprint || 140);
     const compactedTokenFootprint = estimateCompactedTokens(tokenFootprint);
@@ -3846,10 +3853,25 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
   const caps = getCapabilities(server);
   const related = catalog.filter((s: any) => s.category === server.category && s.id !== server.id).slice(0, 3);
 
+  const primaryRemote = Array.isArray(server.remotes) && server.remotes.length > 0 ? server.remotes[0] : null;
+  const isRemoteOnly = Boolean(
+    primaryRemote &&
+      (server.runtime === 'remote' || !server.packageIdentifier || String(server.packageIdentifier).startsWith('http')),
+  );
+  const remoteUrl = primaryRemote?.url ? String(primaryRemote.url) : '';
+  const setupGuideUrl = String(server.setupGuideUrl || server.websiteUrl || '').trim();
   const shortName = (server.name || server.id.split('/').pop() || 'mcp-server').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
   const pkgId = server.packageIdentifier || server.id;
-  const runtimeCmd = server.runtime === 'uvx' ? 'uvx' : (server.runtime === 'docker' ? 'docker' : (server.runtime === 'python' ? 'python' : 'npx'));
-  const runtimeArgs = runtimeCmd === 'npx' ? ['-y', pkgId] : (runtimeCmd === 'uvx' ? [pkgId] : [pkgId]);
+  const runtimeCmd = isRemoteOnly
+    ? 'remote'
+    : server.runtime === 'uvx'
+      ? 'uvx'
+      : server.runtime === 'docker'
+        ? 'docker'
+        : server.runtime === 'python'
+          ? 'python'
+          : 'npx';
+  const runtimeArgs = isRemoteOnly ? [] : runtimeCmd === 'npx' ? ['-y', pkgId] : (runtimeCmd === 'uvx' ? [pkgId] : [pkgId]);
 
   const defaultEnvObj: Record<string, string> = {};
   if (server.envVars && Array.isArray(server.envVars)) {
@@ -3909,7 +3931,9 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
     }
   }, null, 2);
 
-  const terminalSnippet = runtimeCmd === 'npx' ? ('npx -y ' + pkgId) : (runtimeCmd === 'uvx' ? ('uvx ' + pkgId) : (runtimeCmd + ' ' + pkgId));
+  const terminalSnippet = isRemoteOnly
+    ? remoteUrl
+    : (runtimeCmd === 'npx' ? ('npx -y ' + pkgId) : (runtimeCmd === 'uvx' ? ('uvx ' + pkgId) : (runtimeCmd + ' ' + pkgId)));
 
   // Creator Claim, Pre-Filled Issue/PR & Social Shoutout Links
   const serverPageUrl = `https://mcp.ritualdev.in/servers/${slug}.html`;
@@ -4424,41 +4448,70 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
       ` : ''}
 
       <!-- Multi-Client Installation Snippets & 1-Click Deep Links -->
-      <div class="mb-8">
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
-          <h2 class="text-base font-bold text-white flex items-center gap-2">
-            <span>⚡</span>
-            <span>1-Click Configuration for AI Clients</span>
-          </h2>
-          <div class="flex items-center gap-2">
-            <a id="cursorDeepLinkBtn" href="${cursorDeepLink}" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
-              <span>⚡ Install in Cursor</span>
-            </a>
-            <a id="vscodeDeepLinkBtn" href="${vscodeDeepLink}" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
-              <span>⚡ Install in VS Code</span>
-            </a>
+      ${isRemoteOnly ? `
+        <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h2 class="text-base font-bold text-white flex items-center gap-2">
+              <span>🌐</span>
+              <span>Remote MCP Connection (${escapeHtml(String(primaryRemote?.type || server.transportType || 'streamable-http'))} · OAuth)</span>
+            </h2>
+            ${setupGuideUrl ? `
+              <a href="${escapeHtml(setupGuideUrl)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
+                <span>Official Client Setup Guide &rarr;</span>
+              </a>
+            ` : ''}
           </div>
+          <p class="text-xs text-slate-300 leading-relaxed mb-4">
+            This server is hosted remotely over Streamable HTTP and authenticates via OAuth (your MCP client will prompt you to sign in to your workspace—no local <code class="text-emerald-400 font-mono">npx</code> package or personal access token is required).
+          </p>
+          <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-xs mb-3">
+            <span class="text-slate-400 block mb-1">Remote MCP Endpoint</span>
+            <code class="font-mono text-emerald-300 break-all">${escapeHtml(remoteUrl)}</code>
+          </div>
+          ${setupGuideUrl ? `
+            <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-xs">
+              <span class="text-slate-400 block mb-1">Client Setup Guide</span>
+              <a href="${escapeHtml(setupGuideUrl)}" target="_blank" rel="noopener" class="font-mono text-cyan-300 hover:text-cyan-200 underline break-all">${escapeHtml(setupGuideUrl)}</a>
+            </div>
+          ` : ''}
         </div>
+      ` : `
+        <div class="mb-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h2 class="text-base font-bold text-white flex items-center gap-2">
+              <span>⚡</span>
+              <span>1-Click Configuration for AI Clients</span>
+            </h2>
+            <div class="flex items-center gap-2">
+              <a id="cursorDeepLinkBtn" href="${cursorDeepLink}" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
+                <span>⚡ Install in Cursor</span>
+              </a>
+              <a id="vscodeDeepLinkBtn" href="${vscodeDeepLink}" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
+                <span>⚡ Install in VS Code</span>
+              </a>
+            </div>
+          </div>
 
-        <!-- Tabs -->
-        <div class="flex border-b border-slate-800 text-xs font-semibold mb-4 space-x-1 overflow-x-auto">
-          <button onclick="showConfigTab('claude')" id="btn-tab-claude" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Claude Desktop</button>
-          <button onclick="showConfigTab('cursor')" id="btn-tab-cursor" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cursor</button>
-          <button onclick="showConfigTab('windsurf')" id="btn-tab-windsurf" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Windsurf</button>
-          <button onclick="showConfigTab('cline')" id="btn-tab-cline" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cline</button>
-          <button onclick="showConfigTab('zed')" id="btn-tab-zed" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Zed</button>
-          <button onclick="showConfigTab('vscode')" id="btn-tab-vscode" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">VS Code</button>
-          <button onclick="showConfigTab('cli')" id="btn-tab-cli" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Terminal CLI</button>
-        </div>
+          <!-- Tabs -->
+          <div class="flex border-b border-slate-800 text-xs font-semibold mb-4 space-x-1 overflow-x-auto">
+            <button onclick="showConfigTab('claude')" id="btn-tab-claude" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Claude Desktop</button>
+            <button onclick="showConfigTab('cursor')" id="btn-tab-cursor" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cursor</button>
+            <button onclick="showConfigTab('windsurf')" id="btn-tab-windsurf" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Windsurf</button>
+            <button onclick="showConfigTab('cline')" id="btn-tab-cline" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cline</button>
+            <button onclick="showConfigTab('zed')" id="btn-tab-zed" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Zed</button>
+            <button onclick="showConfigTab('vscode')" id="btn-tab-vscode" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">VS Code</button>
+            <button onclick="showConfigTab('cli')" id="btn-tab-cli" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Terminal CLI</button>
+          </div>
 
-        <div class="relative">
-          <pre id="configBox" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">${claudeSnippet}</pre>
-          <button onclick="copyCurrentConfig()" id="detailCopyBtn" class="absolute top-3 right-3 px-3 py-1 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
-            Copy
-          </button>
+          <div class="relative">
+            <pre id="configBox" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">${claudeSnippet}</pre>
+            <button onclick="copyCurrentConfig()" id="detailCopyBtn" class="absolute top-3 right-3 px-3 py-1 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
+              Copy
+            </button>
+          </div>
+          <p id="configHelp" class="text-[11px] text-slate-400 mt-2">Paste into <code class="text-emerald-400 font-mono">claude_desktop_config.json</code> under <code class="text-emerald-400 font-mono">mcpServers</code>.</p>
         </div>
-        <p id="configHelp" class="text-[11px] text-slate-400 mt-2">Paste into <code class="text-emerald-400 font-mono">claude_desktop_config.json</code> under <code class="text-emerald-400 font-mono">mcpServers</code>.</p>
-      </div>
+      `}
 
       <!-- Introspected Exposed MCP Tools & Schema Table -->
       <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
@@ -4501,6 +4554,10 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
                 </div>
               `;
             }).join('')}
+          </div>
+        ` : isRemoteOnly ? `
+          <div class="p-4 rounded-xl bg-slate-900/40 border border-slate-800/60 text-xs text-slate-400">
+            Remote OAuth endpoint (<code class="text-emerald-300 font-mono">${escapeHtml(remoteUrl)}</code>). Tool schemas are discovered dynamically after signing in with your MCP client; no static fallback tool list is shown.
           </div>
         ` : `
           <div class="p-4 rounded-xl bg-slate-900/40 border border-slate-800/60 text-xs text-slate-400">

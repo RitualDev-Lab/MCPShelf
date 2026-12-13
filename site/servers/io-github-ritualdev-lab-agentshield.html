@@ -113,7 +113,7 @@
         "name": "How do I install AgentShield Enterprise Zero-Leak Secret Defense & Kernel Sandbox in Claude Desktop?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "To install AgentShield Enterprise Zero-Leak Secret Defense & Kernel Sandbox into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"io-github-ritualdev-lab-agentshield\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/agentshield\"\n      ],\n      \"env\": {\n        \"GITHUB_PERSONAL_ACCESS_TOKEN\": \"<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>\",\n        \"AGENTSHIELD_KEY\": \"<INSERT_AGENTSHIELD_KEY>\"\n      }\n    }\n  }\n}"
+          "text": "To install AgentShield Enterprise Zero-Leak Secret Defense & Kernel Sandbox into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"io-github-ritualdev-lab-agentshield\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/agentshield\"\n      ],\n      \"env\": {\n        \"AGENTSHIELD_KEY\": \"<INSERT_AGENTSHIELD_KEY>\"\n      }\n    }\n  }\n}"
         }
       },
       {
@@ -230,7 +230,7 @@
             </span>
           
             <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
-              🔑 2 Required Env
+              🔑 1 Required Env
             </span>
           
         </div>
@@ -427,26 +427,10 @@
               <span>🔑</span>
               <span>Required Environment Variables</span>
             </h3>
-            <span class="text-[11px] text-indigo-400 font-mono">2 keys required</span>
+            <span class="text-[11px] text-indigo-400 font-mono">1 keys required</span>
           </div>
           <p class="text-xs text-slate-400 mb-4">Enter your keys below to dynamically inject them into the 1-Click configurations:</p>
           <div class="space-y-3">
-            
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                <div class="min-w-0">
-                  <span class="font-mono text-xs font-bold text-indigo-300 block truncate">GITHUB_PERSONAL_ACCESS_TOKEN</span>
-                  <span class="text-[10px] text-slate-400">GitHub Fine-Grained Personal Access Token</span>
-                </div>
-                <input
-                  type="text"
-                  id="env-input-GITHUB_PERSONAL_ACCESS_TOKEN"
-                  data-env-key="GITHUB_PERSONAL_ACCESS_TOKEN"
-                  aria-label="GITHUB_PERSONAL_ACCESS_TOKEN"
-                  placeholder="Paste GITHUB_PERSONAL_ACCESS_TOKEN value"
-                  oninput="updateDetailConfigs()"
-                  class="bg-slate-950 border border-slate-700 text-white rounded-lg px-3 py-1.5 text-xs font-mono focus:border-indigo-500 focus:outline-none w-full sm:w-64"
-                />
-              </div>
             
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/80 border border-slate-800">
                 <div class="min-w-0">
@@ -469,35 +453,36 @@
       
 
       <!-- Multi-Client Installation Snippets & 1-Click Deep Links -->
-      <div class="mb-8">
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
-          <h2 class="text-base font-bold text-white flex items-center gap-2">
-            <span>⚡</span>
-            <span>1-Click Configuration for AI Clients</span>
-          </h2>
-          <div class="flex items-center gap-2">
-            <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=io-github-ritualdev-lab-agentshield&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22%40ritualdev-lab%2Fagentshield%22%0A%20%20%5D%2C%0A%20%20%22env%22%3A%20%7B%0A%20%20%20%20%22GITHUB_PERSONAL_ACCESS_TOKEN%22%3A%20%22%3CINSERT_GITHUB_PERSONAL_ACCESS_TOKEN%3E%22%2C%0A%20%20%20%20%22AGENTSHIELD_KEY%22%3A%20%22%3CINSERT_AGENTSHIELD_KEY%3E%22%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
-              <span>⚡ Install in Cursor</span>
-            </a>
-            <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=io-github-ritualdev-lab-agentshield&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22io-github-ritualdev-lab-agentshield%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22%40ritualdev-lab%2Fagentshield%22%0A%20%20%20%20%20%20%5D%2C%0A%20%20%20%20%20%20%22env%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%22GITHUB_PERSONAL_ACCESS_TOKEN%22%3A%20%22%3CINSERT_GITHUB_PERSONAL_ACCESS_TOKEN%3E%22%2C%0A%20%20%20%20%20%20%20%20%22AGENTSHIELD_KEY%22%3A%20%22%3CINSERT_AGENTSHIELD_KEY%3E%22%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
-              <span>⚡ Install in VS Code</span>
-            </a>
+      
+        <div class="mb-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h2 class="text-base font-bold text-white flex items-center gap-2">
+              <span>⚡</span>
+              <span>1-Click Configuration for AI Clients</span>
+            </h2>
+            <div class="flex items-center gap-2">
+              <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=io-github-ritualdev-lab-agentshield&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22%40ritualdev-lab%2Fagentshield%22%0A%20%20%5D%2C%0A%20%20%22env%22%3A%20%7B%0A%20%20%20%20%22AGENTSHIELD_KEY%22%3A%20%22%3CINSERT_AGENTSHIELD_KEY%3E%22%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
+                <span>⚡ Install in Cursor</span>
+              </a>
+              <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=io-github-ritualdev-lab-agentshield&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22io-github-ritualdev-lab-agentshield%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22%40ritualdev-lab%2Fagentshield%22%0A%20%20%20%20%20%20%5D%2C%0A%20%20%20%20%20%20%22env%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%22AGENTSHIELD_KEY%22%3A%20%22%3CINSERT_AGENTSHIELD_KEY%3E%22%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
+                <span>⚡ Install in VS Code</span>
+              </a>
+            </div>
           </div>
-        </div>
 
-        <!-- Tabs -->
-        <div class="flex border-b border-slate-800 text-xs font-semibold mb-4 space-x-1 overflow-x-auto">
-          <button onclick="showConfigTab('claude')" id="btn-tab-claude" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Claude Desktop</button>
-          <button onclick="showConfigTab('cursor')" id="btn-tab-cursor" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cursor</button>
-          <button onclick="showConfigTab('windsurf')" id="btn-tab-windsurf" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Windsurf</button>
-          <button onclick="showConfigTab('cline')" id="btn-tab-cline" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cline</button>
-          <button onclick="showConfigTab('zed')" id="btn-tab-zed" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Zed</button>
-          <button onclick="showConfigTab('vscode')" id="btn-tab-vscode" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">VS Code</button>
-          <button onclick="showConfigTab('cli')" id="btn-tab-cli" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Terminal CLI</button>
-        </div>
+          <!-- Tabs -->
+          <div class="flex border-b border-slate-800 text-xs font-semibold mb-4 space-x-1 overflow-x-auto">
+            <button onclick="showConfigTab('claude')" id="btn-tab-claude" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Claude Desktop</button>
+            <button onclick="showConfigTab('cursor')" id="btn-tab-cursor" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cursor</button>
+            <button onclick="showConfigTab('windsurf')" id="btn-tab-windsurf" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Windsurf</button>
+            <button onclick="showConfigTab('cline')" id="btn-tab-cline" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cline</button>
+            <button onclick="showConfigTab('zed')" id="btn-tab-zed" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Zed</button>
+            <button onclick="showConfigTab('vscode')" id="btn-tab-vscode" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">VS Code</button>
+            <button onclick="showConfigTab('cli')" id="btn-tab-cli" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Terminal CLI</button>
+          </div>
 
-        <div class="relative">
-          <pre id="configBox" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">{
+          <div class="relative">
+            <pre id="configBox" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">{
   "mcpServers": {
     "io-github-ritualdev-lab-agentshield": {
       "command": "npx",
@@ -506,18 +491,18 @@
         "@ritualdev-lab/agentshield"
       ],
       "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>",
         "AGENTSHIELD_KEY": "<INSERT_AGENTSHIELD_KEY>"
       }
     }
   }
 }</pre>
-          <button onclick="copyCurrentConfig()" id="detailCopyBtn" class="absolute top-3 right-3 px-3 py-1 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
-            Copy
-          </button>
+            <button onclick="copyCurrentConfig()" id="detailCopyBtn" class="absolute top-3 right-3 px-3 py-1 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
+              Copy
+            </button>
+          </div>
+          <p id="configHelp" class="text-[11px] text-slate-400 mt-2">Paste into <code class="text-emerald-400 font-mono">claude_desktop_config.json</code> under <code class="text-emerald-400 font-mono">mcpServers</code>.</p>
         </div>
-        <p id="configHelp" class="text-[11px] text-slate-400 mt-2">Paste into <code class="text-emerald-400 font-mono">claude_desktop_config.json</code> under <code class="text-emerald-400 font-mono">mcpServers</code>.</p>
-      </div>
+      
 
       <!-- Introspected Exposed MCP Tools & Schema Table -->
       <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
@@ -693,7 +678,7 @@
     }
   ],
   &quot;tokenFootprint&quot;: 284,
-  &quot;introspectedAt&quot;: &quot;2026-12-13T15:39:02.814Z&quot;,
+  &quot;introspectedAt&quot;: &quot;2026-12-13T17:33:39.344Z&quot;,
   &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
 }</pre>
         </details>
@@ -766,7 +751,7 @@
       runtimeCmd: "npx",
       runtimeArgs: ["-y","@ritualdev-lab/agentshield"],
       pkgId: "@ritualdev-lab/agentshield",
-      initialEnv: {"GITHUB_PERSONAL_ACCESS_TOKEN":"<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>","AGENTSHIELD_KEY":"<INSERT_AGENTSHIELD_KEY>"},
+      initialEnv: {"AGENTSHIELD_KEY":"<INSERT_AGENTSHIELD_KEY>"},
       tools: [{"name":"scan_payload","description":"Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.","inputSchema":{"type":"object","properties":{"payload":{"type":"string","description":"Raw payload or prompt to inspect"},"strictMode":{"type":"boolean","description":"Enforce zero-tolerance Shannon entropy checks"}},"required":["payload"]},"tokenCost":108},{"name":"evaluate_sandbox_policy","description":"Evaluate command execution privileges against kernel security rules.","inputSchema":{"type":"object","properties":{"command":{"type":"string","description":"Proposed shell command or executable invocation"},"callerRole":{"type":"string","description":"Security role or agent identity"}},"required":["command"]},"tokenCost":101}]
     };
 
