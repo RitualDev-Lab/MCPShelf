@@ -1233,7 +1233,12 @@ export function createWorkerHandler() {
           );
         }
 
-        if (eventType === 'subscription.cancelled' || eventType === 'payment.refunded') {
+        if (
+          eventType === 'subscription.cancelled' ||
+          eventType === 'subscription.expired' ||
+          eventType === 'refund.succeeded' ||
+          eventType === 'payment.refunded'
+        ) {
           const beforeCount = sponsors.activeBoosts.length;
           sponsors.activeBoosts = sponsors.activeBoosts.filter(
             (b) => b.serverId.toLowerCase() !== serverId.toLowerCase(),

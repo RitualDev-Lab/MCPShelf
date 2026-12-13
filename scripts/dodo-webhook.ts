@@ -607,7 +607,12 @@ export class DodoWebhookProcessor {
       };
     }
 
-    if (eventType === 'subscription.cancelled' || eventType === 'payment.refunded') {
+    if (
+      eventType === 'subscription.cancelled' ||
+      eventType === 'subscription.expired' ||
+      eventType === 'refund.succeeded' ||
+      eventType === 'payment.refunded'
+    ) {
       const initialCount = sponsors.activeBoosts.length;
       // Remove boost or set expiration to now
       sponsors.activeBoosts = sponsors.activeBoosts.filter(b => b.serverId.toLowerCase() !== serverId.toLowerCase());
