@@ -1,0 +1,22 @@
+{
+  "id": "io.github.nymphar-ai/lead-scorer",
+  "title": "Lead Scorer MCP",
+  "description": "Connect an AI agent to a B2B workspace over OAuth Streamable HTTP MCP (https://mcp.lead-scorer.com/mcp) to monitor market conversations, schedule approved LinkedIn content, score leads, and track sales opportunities. Guide: https://lead-scorer.com/docs/mcp .",
+  "repositoryUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "category": "productivity",
+  "websiteUrl": "https://lead-scorer.com/docs/mcp",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.github.nymphar-ai/lead-scorer",
+    "description": "Connect an AI agent to a B2B workspace over OAuth MCP to monitor market conversations, schedule approved LinkedIn content, score leads, and track sales opportunities.",
+    "title": "Lead Scorer MCP",
+    "version": "1.0.26",
+    "websiteUrl": "https://lead-scorer.com/docs/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.lead-scorer.com/mcp"
+      }
+    ]
+  }
+}
