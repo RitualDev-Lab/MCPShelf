@@ -1,7 +1,7 @@
 # MCPShelf Complete Catalog & Architectural Manifest
 Canonical Registry: https://mcp.ritualdev.in
 Total Verified Servers: 531
-Generated At: 2026-12-13T15:39:04.130Z
+Generated At: 2026-12-13T17:33:46.062Z
 
 ================================================================================
 INDEX OF ALL PRODUCTION MCP SERVERS
@@ -13176,10 +13176,10 @@ npx -y agency.zoll/ausfuhr
 
 --- [528/531] Eventtia MCP ---
 ID: com.eventtia/connect
-Package: connect
+Package: https://connect-mcp.eventtia.com/mcp
 Category: productivity
-Trust Score: 8.5/10 (High)
-Transport: stdio
+Trust Score: 9/10 (Very High)
+Transport: streamable-http
 Author: Eventtia
 Repository: https://github.com/Eventtia/connect-mcp-server
 URL: https://mcp.ritualdev.in/servers/com-eventtia-connect.html
@@ -13188,16 +13188,12 @@ Claude Desktop Snippet:
 {
   "mcpServers": {
     "connect": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "connect"
-      ]
+      "url": "https://connect-mcp.eventtia.com/mcp"
     }
   }
 }
 Direct Terminal Run:
-npx -y connect
+https://connect-mcp.eventtia.com/mcp
 
 --- [529/531] IMBA Wallet Agent MCP ---
 ID: com.imbawallet/agent
@@ -13226,10 +13222,10 @@ npx -y @imba_wallet/agent-mcp-docs
 
 --- [530/531] Lead Scorer MCP ---
 ID: io.github.nymphar-ai/lead-scorer
-Package: lead-scorer
+Package: https://mcp.lead-scorer.com/mcp
 Category: productivity
-Trust Score: 8.5/10 (High)
-Transport: stdio
+Trust Score: 9/10 (Very High)
+Transport: streamable-http
 Author: nymphar-ai
 Repository: https://github.com/nymphar-ai/lead-scorer-plugin
 URL: https://mcp.ritualdev.in/servers/io-github-nymphar-ai-lead-scorer.html
@@ -13238,19 +13234,12 @@ Claude Desktop Snippet:
 {
   "mcpServers": {
     "lead-scorer": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "lead-scorer"
-      ],
-      "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>"
-      }
+      "url": "https://mcp.lead-scorer.com/mcp"
     }
   }
 }
 Direct Terminal Run:
-npx -y lead-scorer
+https://mcp.lead-scorer.com/mcp
 
 --- [531/531] SoldFetch ---
 ID: io.github.ricciflow-api/soldfetch
@@ -13272,10 +13261,7 @@ Claude Desktop Snippet:
       "args": [
         "-y",
         "soldfetch"
-      ],
-      "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>"
-      }
+      ]
     }
   }
 }

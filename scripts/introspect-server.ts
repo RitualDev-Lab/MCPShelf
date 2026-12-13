@@ -271,7 +271,8 @@ export async function introspectSseServer(
  * credentials are not present in CI / static build environments.
  */
 export function synthesizeCapabilitiesForServer(server: any): ServerCapabilities {
-  const text = `${server.name} ${server.title || ''} ${server.description || ''}`.toLowerCase();
+  const strippedName = String(server.name || '').replace(/^(io|com|org|net)\.[^/]+\//i, '');
+  const text = `${strippedName} ${server.title || ''} ${server.description || ''}`.toLowerCase();
   const tools: ToolDefinition[] = [];
   const prompts: PromptDefinition[] = [];
   const resources: ResourceDefinition[] = [];

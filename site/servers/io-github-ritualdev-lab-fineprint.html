@@ -113,7 +113,7 @@
         "name": "How do I install FinePrint AI Legal Risk & Contract Audit MCP Server in Claude Desktop?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "To install FinePrint AI Legal Risk & Contract Audit MCP Server into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"io-github-ritualdev-lab-fineprint\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/fineprint\"\n      ],\n      \"env\": {\n        \"GITHUB_PERSONAL_ACCESS_TOKEN\": \"<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>\"\n      }\n    }\n  }\n}"
+          "text": "To install FinePrint AI Legal Risk & Contract Audit MCP Server into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"io-github-ritualdev-lab-fineprint\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/fineprint\"\n      ]\n    }\n  }\n}"
         }
       },
       {
@@ -193,8 +193,8 @@
           <span class="text-xs font-mono font-medium px-2.5 py-1 rounded-lg bg-cyan-950/60 text-cyan-300 border border-cyan-800/60">
             🪙 ~284 tok (99 w/ SkillPrism)
           </span>
-          <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-sky-300 bg-sky-500/15 border-sky-500/30">
-            🔒 Safe-for-Agents (8.7/10)
+          <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-emerald-300 bg-emerald-500/15 border-emerald-500/35">
+            🔒 Zero-Leak Verified (9.3/10)
           </span>
           <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg border text-emerald-300 bg-emerald-500/10 border-emerald-500/25">
             🩺 Maintenance Grade B
@@ -234,7 +234,7 @@
             </span>
           
             <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
-              🔑 1 Required Env
+              🔑 Zero Env Keys
             </span>
           
         </div>
@@ -413,10 +413,10 @@
           <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-semibold text-slate-300">Agent Sandbox Score Badge</span>
-              <img src="/api/v1/badges/sandbox/io-github-ritualdev-lab-fineprint.svg" alt="Safe-for-Agents (8.7/10)" class="h-6" />
+              <img src="/api/v1/badges/sandbox/io-github-ritualdev-lab-fineprint.svg" alt="Zero-Leak Verified (9.3/10)" class="h-6" />
             </div>
             <div class="relative mt-2">
-              <input type="text" readonly aria-label="Agent Sandbox Score badge markdown" value="[![Agent Sandbox: Safe-for-Agents](https://mcp.ritualdev.in/api/v1/badges/sandbox/io-github-ritualdev-lab-fineprint.svg)](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-fineprint.html)" id="badge-sandbox-io-github-ritualdev-lab-fineprint" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <input type="text" readonly aria-label="Agent Sandbox Score badge markdown" value="[![Agent Sandbox: Zero-Leak Verified](https://mcp.ritualdev.in/api/v1/badges/sandbox/io-github-ritualdev-lab-fineprint.svg)](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-fineprint.html)" id="badge-sandbox-io-github-ritualdev-lab-fineprint" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
               <button type="button" onclick="copyBadgeSnippet('badge-sandbox-io-github-ritualdev-lab-fineprint', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
             </div>
           </div>
@@ -425,86 +425,55 @@
 
       <!-- Environment Variables Setup (If required) -->
       
-        <div class="mb-8 p-5 rounded-2xl bg-indigo-950/20 border border-indigo-500/20">
-          <div class="flex items-center justify-between mb-3">
-            <h3 class="text-sm font-bold text-white flex items-center gap-2">
-              <span>🔑</span>
-              <span>Required Environment Variables</span>
-            </h3>
-            <span class="text-[11px] text-indigo-400 font-mono">1 keys required</span>
-          </div>
-          <p class="text-xs text-slate-400 mb-4">Enter your keys below to dynamically inject them into the 1-Click configurations:</p>
-          <div class="space-y-3">
-            
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                <div class="min-w-0">
-                  <span class="font-mono text-xs font-bold text-indigo-300 block truncate">GITHUB_PERSONAL_ACCESS_TOKEN</span>
-                  <span class="text-[10px] text-slate-400">GitHub Fine-Grained Personal Access Token</span>
-                </div>
-                <input
-                  type="text"
-                  id="env-input-GITHUB_PERSONAL_ACCESS_TOKEN"
-                  data-env-key="GITHUB_PERSONAL_ACCESS_TOKEN"
-                  aria-label="GITHUB_PERSONAL_ACCESS_TOKEN"
-                  placeholder="Paste GITHUB_PERSONAL_ACCESS_TOKEN value"
-                  oninput="updateDetailConfigs()"
-                  class="bg-slate-950 border border-slate-700 text-white rounded-lg px-3 py-1.5 text-xs font-mono focus:border-indigo-500 focus:outline-none w-full sm:w-64"
-                />
-              </div>
-            
-          </div>
-        </div>
-      
 
       <!-- Multi-Client Installation Snippets & 1-Click Deep Links -->
-      <div class="mb-8">
-        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
-          <h2 class="text-base font-bold text-white flex items-center gap-2">
-            <span>⚡</span>
-            <span>1-Click Configuration for AI Clients</span>
-          </h2>
-          <div class="flex items-center gap-2">
-            <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=io-github-ritualdev-lab-fineprint&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22%40ritualdev-lab%2Ffineprint%22%0A%20%20%5D%2C%0A%20%20%22env%22%3A%20%7B%0A%20%20%20%20%22GITHUB_PERSONAL_ACCESS_TOKEN%22%3A%20%22%3CINSERT_GITHUB_PERSONAL_ACCESS_TOKEN%3E%22%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
-              <span>⚡ Install in Cursor</span>
-            </a>
-            <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=io-github-ritualdev-lab-fineprint&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22io-github-ritualdev-lab-fineprint%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22%40ritualdev-lab%2Ffineprint%22%0A%20%20%20%20%20%20%5D%2C%0A%20%20%20%20%20%20%22env%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%22GITHUB_PERSONAL_ACCESS_TOKEN%22%3A%20%22%3CINSERT_GITHUB_PERSONAL_ACCESS_TOKEN%3E%22%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
-              <span>⚡ Install in VS Code</span>
-            </a>
+      
+        <div class="mb-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h2 class="text-base font-bold text-white flex items-center gap-2">
+              <span>⚡</span>
+              <span>1-Click Configuration for AI Clients</span>
+            </h2>
+            <div class="flex items-center gap-2">
+              <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=io-github-ritualdev-lab-fineprint&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22%40ritualdev-lab%2Ffineprint%22%0A%20%20%5D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
+                <span>⚡ Install in Cursor</span>
+              </a>
+              <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=io-github-ritualdev-lab-fineprint&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22io-github-ritualdev-lab-fineprint%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22%40ritualdev-lab%2Ffineprint%22%0A%20%20%20%20%20%20%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
+                <span>⚡ Install in VS Code</span>
+              </a>
+            </div>
           </div>
-        </div>
 
-        <!-- Tabs -->
-        <div class="flex border-b border-slate-800 text-xs font-semibold mb-4 space-x-1 overflow-x-auto">
-          <button onclick="showConfigTab('claude')" id="btn-tab-claude" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Claude Desktop</button>
-          <button onclick="showConfigTab('cursor')" id="btn-tab-cursor" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cursor</button>
-          <button onclick="showConfigTab('windsurf')" id="btn-tab-windsurf" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Windsurf</button>
-          <button onclick="showConfigTab('cline')" id="btn-tab-cline" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cline</button>
-          <button onclick="showConfigTab('zed')" id="btn-tab-zed" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Zed</button>
-          <button onclick="showConfigTab('vscode')" id="btn-tab-vscode" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">VS Code</button>
-          <button onclick="showConfigTab('cli')" id="btn-tab-cli" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Terminal CLI</button>
-        </div>
+          <!-- Tabs -->
+          <div class="flex border-b border-slate-800 text-xs font-semibold mb-4 space-x-1 overflow-x-auto">
+            <button onclick="showConfigTab('claude')" id="btn-tab-claude" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Claude Desktop</button>
+            <button onclick="showConfigTab('cursor')" id="btn-tab-cursor" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cursor</button>
+            <button onclick="showConfigTab('windsurf')" id="btn-tab-windsurf" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Windsurf</button>
+            <button onclick="showConfigTab('cline')" id="btn-tab-cline" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cline</button>
+            <button onclick="showConfigTab('zed')" id="btn-tab-zed" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Zed</button>
+            <button onclick="showConfigTab('vscode')" id="btn-tab-vscode" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">VS Code</button>
+            <button onclick="showConfigTab('cli')" id="btn-tab-cli" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Terminal CLI</button>
+          </div>
 
-        <div class="relative">
-          <pre id="configBox" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">{
+          <div class="relative">
+            <pre id="configBox" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">{
   "mcpServers": {
     "io-github-ritualdev-lab-fineprint": {
       "command": "npx",
       "args": [
         "-y",
         "@ritualdev-lab/fineprint"
-      ],
-      "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>"
-      }
+      ]
     }
   }
 }</pre>
-          <button onclick="copyCurrentConfig()" id="detailCopyBtn" class="absolute top-3 right-3 px-3 py-1 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
-            Copy
-          </button>
+            <button onclick="copyCurrentConfig()" id="detailCopyBtn" class="absolute top-3 right-3 px-3 py-1 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
+              Copy
+            </button>
+          </div>
+          <p id="configHelp" class="text-[11px] text-slate-400 mt-2">Paste into <code class="text-emerald-400 font-mono">claude_desktop_config.json</code> under <code class="text-emerald-400 font-mono">mcpServers</code>.</p>
         </div>
-        <p id="configHelp" class="text-[11px] text-slate-400 mt-2">Paste into <code class="text-emerald-400 font-mono">claude_desktop_config.json</code> under <code class="text-emerald-400 font-mono">mcpServers</code>.</p>
-      </div>
+      
 
       <!-- Introspected Exposed MCP Tools & Schema Table -->
       <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
@@ -680,7 +649,7 @@
     }
   ],
   &quot;tokenFootprint&quot;: 284,
-  &quot;introspectedAt&quot;: &quot;2026-12-13T15:39:02.815Z&quot;,
+  &quot;introspectedAt&quot;: &quot;2026-12-13T17:33:39.346Z&quot;,
   &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
 }</pre>
         </details>
@@ -753,7 +722,7 @@
       runtimeCmd: "npx",
       runtimeArgs: ["-y","@ritualdev-lab/fineprint"],
       pkgId: "@ritualdev-lab/fineprint",
-      initialEnv: {"GITHUB_PERSONAL_ACCESS_TOKEN":"<INSERT_GITHUB_PERSONAL_ACCESS_TOKEN>"},
+      initialEnv: {},
       tools: [{"name":"scan_payload","description":"Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.","inputSchema":{"type":"object","properties":{"payload":{"type":"string","description":"Raw payload or prompt to inspect"},"strictMode":{"type":"boolean","description":"Enforce zero-tolerance Shannon entropy checks"}},"required":["payload"]},"tokenCost":108},{"name":"evaluate_sandbox_policy","description":"Evaluate command execution privileges against kernel security rules.","inputSchema":{"type":"object","properties":{"command":{"type":"string","description":"Proposed shell command or executable invocation"},"callerRole":{"type":"string","description":"Security role or agent identity"}},"required":["command"]},"tokenCost":101}]
     };
 

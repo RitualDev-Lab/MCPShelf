@@ -315,7 +315,16 @@ export function generateAllBadges(): { count: number; outDir: string } {
     const score = typeof server.trustScore === 'number' ? server.trustScore : 8.0;
     const sec = scanSecurityRisks(server);
     const riskTier = server.riskTier || (score >= 8 ? 'Low' : (score >= 6 ? 'Moderate' : 'High'));
-    const caps = server.capabilities?.tools?.length > 0 ? server.capabilities : synthesizeCapabilitiesForServer(server);
+    const isRemoteOnlyServer = Boolean(
+      Array.isArray(server.remotes) &&
+        server.remotes.length > 0 &&
+        (server.runtime === 'remote' || !(server.packages?.length > 0)),
+    );
+    const caps = server.capabilities?.tools?.length > 0
+      ? server.capabilities
+      : isRemoteOnlyServer
+        ? { tools: [], prompts: [], resources: [] }
+        : synthesizeCapabilitiesForServer(server);
     const rawTokens = typeof server.tokenFootprint === 'number'
       ? server.tokenFootprint
       : (server.tokenFootprint?.totalTokensEstimated || caps.tokenFootprint || 140);

@@ -24,9 +24,12 @@ export interface CommunityDropinInput {
   installCommand?: string;
   packageIdentifier?: string;
   websiteUrl?: string;
+  setupGuideUrl?: string;
   version?: string;
   license?: string;
   author?: string;
+  remotes?: Array<{ type?: string; url?: string }>;
+  capabilities?: { tools?: any[]; prompts?: any[]; resources?: any[] };
   serverJson?: Record<string, any>;
 }
 
@@ -208,6 +211,20 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
   const websiteUrl = String(raw.websiteUrl || serverJson?.websiteUrl || '').trim();
   const author = String(raw.author || extractAuthorFromRepoUrl(repositoryUrl)).trim() || 'Community';
 
+  const remotes = Array.isArray(raw.remotes)
+    ? raw.remotes
+    : Array.isArray(serverJson?.remotes)
+      ? serverJson.remotes
+      : undefined;
+  const hasExplicitPackage = Boolean(
+    raw.packageIdentifier ||
+      (Array.isArray(serverJson?.packages) && serverJson.packages.length > 0) ||
+      raw.installCommand,
+  );
+  const isRemoteOnly = Boolean(Array.isArray(remotes) && remotes.length > 0 && !hasExplicitPackage);
+  const primaryRemoteUrl = isRemoteOnly ? String(remotes![0]?.url || '').trim() : '';
+  const primaryRemoteType = isRemoteOnly ? String(remotes![0]?.type || 'streamable-http').trim() : '';
+
   let packageId = String(raw.packageIdentifier || '').trim();
   let version = String(raw.version || serverJson?.version || '1.0.0').trim();
   if (!packageId && Array.isArray(serverJson?.packages) && serverJson.packages.length > 0) {
@@ -220,11 +237,13 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
     packageId = parsedInstall.packageIdentifier;
   }
   if (!packageId) {
-    packageId = serverId.startsWith('@')
-      ? serverId
-      : serverId.includes('/')
-        ? serverId.split('/').pop()!
-        : serverId;
+    packageId = isRemoteOnly
+      ? primaryRemoteUrl
+      : serverId.startsWith('@')
+        ? serverId
+        : serverId.includes('/')
+          ? serverId.split('/').pop()!
+          : serverId;
   }
 
   const secScan = scanSecurityRisks({
@@ -237,18 +256,27 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
     repositoryUrl,
     packageIdentifier: packageId,
     installCommand: raw.installCommand,
+    remotes,
+    transportType: primaryRemoteType || undefined,
+    runtime: isRemoteOnly ? 'remote' : undefined,
   });
 
-  const caps = synthesizeCapabilitiesForServer({
-    id: serverId,
-    name: serverId,
-    title,
-    description,
-    category,
-    author,
-    repositoryUrl,
-    packageIdentifier: packageId,
-  });
+  const caps = isRemoteOnly
+    ? {
+        tools: Array.isArray(raw.capabilities?.tools) ? raw.capabilities.tools : [],
+        prompts: Array.isArray(raw.capabilities?.prompts) ? raw.capabilities.prompts : [],
+        resources: Array.isArray(raw.capabilities?.resources) ? raw.capabilities.resources : [],
+      }
+    : synthesizeCapabilitiesForServer({
+        id: serverId,
+        name: serverId,
+        title,
+        description,
+        category,
+        author,
+        repositoryUrl,
+        packageIdentifier: packageId,
+      });
 
   const footprint = estimateTokenFootprint({
     tools: caps.tools,
@@ -272,69 +300,96 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
   });
 
   const shortName = (serverId.split('/').pop() || 'server').toLowerCase().replace(/[^a-z0-9_-]/g, '-');
-  const runtimeCmd =
-    parsedInstall?.runtimeCmd ||
-    (secScan.runtime === 'uvx'
-      ? 'uvx'
-      : secScan.runtime === 'docker'
-        ? 'docker'
-        : secScan.runtime === 'python'
-          ? 'python'
-          : 'npx');
-  const runtimeArgs = parsedInstall?.runtimeArgs || (runtimeCmd === 'npx' ? ['-y', packageId] : [packageId]);
+  const runtimeCmd = isRemoteOnly
+    ? 'remote'
+    : parsedInstall?.runtimeCmd ||
+      (secScan.runtime === 'uvx'
+        ? 'uvx'
+        : secScan.runtime === 'docker'
+          ? 'docker'
+          : secScan.runtime === 'python'
+            ? 'python'
+            : 'npx');
+  const runtimeArgs = isRemoteOnly
+    ? []
+    : parsedInstall?.runtimeArgs || (runtimeCmd === 'npx' ? ['-y', packageId] : [packageId]);
 
   const defaultEnvObj: Record<string, string> = {};
-  for (const ev of secScan.envVars) {
-    defaultEnvObj[ev.name] = `<INSERT_${ev.name}>`;
+  if (!isRemoteOnly) {
+    for (const ev of secScan.envVars) {
+      defaultEnvObj[ev.name] = `<INSERT_${ev.name}>`;
+    }
   }
 
   const envSpread = Object.keys(defaultEnvObj).length > 0 ? { env: defaultEnvObj } : {};
-  const terminal =
-    parsedInstall?.terminal ||
-    (runtimeCmd === 'npx'
-      ? `npx -y ${packageId}`
-      : runtimeCmd === 'uvx'
-        ? `uvx ${packageId}`
-        : `${runtimeCmd} ${packageId}`);
+  const terminal = isRemoteOnly
+    ? primaryRemoteUrl
+    : parsedInstall?.terminal ||
+      (runtimeCmd === 'npx'
+        ? `npx -y ${packageId}`
+        : runtimeCmd === 'uvx'
+          ? `uvx ${packageId}`
+          : `${runtimeCmd} ${packageId}`);
 
-  const installSnippets = {
-    claudeDesktop: JSON.stringify(
-      {
-        mcpServers: {
-          [shortName]: {
+  const remoteClientConfig = isRemoteOnly
+    ? JSON.stringify(
+        {
+          mcpServers: {
+            [shortName]: {
+              url: primaryRemoteUrl,
+            },
+          },
+        },
+        null,
+        2,
+      )
+    : '';
+
+  const installSnippets = isRemoteOnly
+    ? {
+        claudeDesktop: remoteClientConfig,
+        cursorMcp: JSON.stringify({ url: primaryRemoteUrl }, null, 2),
+        windsurf: remoteClientConfig,
+        terminal: primaryRemoteUrl,
+      }
+    : {
+        claudeDesktop: JSON.stringify(
+          {
+            mcpServers: {
+              [shortName]: {
+                command: runtimeCmd,
+                args: runtimeArgs,
+                ...envSpread,
+              },
+            },
+          },
+          null,
+          2,
+        ),
+        cursorMcp: JSON.stringify(
+          {
             command: runtimeCmd,
             args: runtimeArgs,
             ...envSpread,
           },
-        },
-      },
-      null,
-      2,
-    ),
-    cursorMcp: JSON.stringify(
-      {
-        command: runtimeCmd,
-        args: runtimeArgs,
-        ...envSpread,
-      },
-      null,
-      2,
-    ),
-    windsurf: JSON.stringify(
-      {
-        mcpServers: {
-          [shortName]: {
-            command: runtimeCmd,
-            args: runtimeArgs,
-            ...envSpread,
+          null,
+          2,
+        ),
+        windsurf: JSON.stringify(
+          {
+            mcpServers: {
+              [shortName]: {
+                command: runtimeCmd,
+                args: runtimeArgs,
+                ...envSpread,
+              },
+            },
           },
-        },
-      },
-      null,
-      2,
-    ),
-    terminal,
-  };
+          null,
+          2,
+        ),
+        terminal,
+      };
 
   return {
     id: serverId,
@@ -353,7 +408,7 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
     riskTier: secScan.riskTier,
     safetyBadges: secScan.safetyBadges,
     safetyFlags: secScan.safetyFlags,
-    envVars: secScan.envVars,
+    envVars: isRemoteOnly ? [] : secScan.envVars,
     capabilities: caps,
     tokenFootprint: footprint,
     trustBreakdown: trustEval.breakdown,
@@ -361,8 +416,10 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
     averageRating: 0,
     estimatedInstalls: 0,
     transportType: secScan.transportType,
-    runtime: parsedInstall?.runtimeCmd || secScan.runtime,
+    runtime: isRemoteOnly ? 'remote' : (parsedInstall?.runtimeCmd || secScan.runtime),
     packageIdentifier: packageId,
+    ...(remotes ? { remotes } : {}),
+    ...(websiteUrl ? { setupGuideUrl: websiteUrl } : {}),
     installSnippets,
     communityDropin: true,
   };
