@@ -20,18 +20,18 @@
       "perks": [
         "Featured in top Hero banner across the entire marketplace",
         "Prominent card highlighting on all search queries",
-        "Weekly spotlight in developer newsletter (5,000+ engineers)",
+        "Weekly spotlight in the MCPShelf developer digest",
         "Verified installation badge"
       ]
     },
     "partner": {
-      "name": "Enterprise Verified Partner",
+      "name": "Enterprise Partner",
       "priceUSD": 99,
       "badge": "Verified Partner",
       "searchMultiplier": 5,
       "perks": [
-        "Official Gold Shield Verification Checkmark",
-        "Dedicated Security Audit & Compliance verification badge",
+        "Prominent Verified Partner badge placement",
+        "Security review: boosts start as 'pending-review' and earn 'audit-passed' only after a real review (payment alone never grants it)",
         "Inclusion in Enterprise AI Agent recommended stack",
         "Priority developer support and direct partnership link"
       ]
