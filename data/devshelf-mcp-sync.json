@@ -1280,6 +1280,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Lead Scorer MCP",
+    "repo": "https://github.com/nymphar-ai/lead-scorer-plugin",
+    "category": "AI Coding & MCP",
+    "description": "Connect an AI agent to a B2B workspace over OAuth Streamable HTTP MCP (https://mcp.lead-scorer.com/mcp) to monitor market conversations, schedule approved LinkedIn content, score leads, and track sales opportunities. Guide: https://lead-scorer.com/docs/mcp .",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y lead-scorer",
+    "goodFirstIssues": "https://github.com/nymphar-ai/lead-scorer-plugin/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-nymphar-ai-lead-scorer",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "SoldFetch",
     "repo": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required.",
     "category": "AI Coding & MCP",

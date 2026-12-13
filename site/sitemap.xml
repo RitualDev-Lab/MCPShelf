@@ -5883,6 +5883,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/io-github-nymphar-ai-lead-scorer.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/io-github-nymphar-ai-lead-scorer.png</image:loc>
+      <image:title>Lead Scorer MCP MCP Server</image:title>
+      <image:caption>Connect an AI agent to a B2B workspace over OAuth Streamable HTTP MCP (https://mcp.lead-scorer.com/mcp) to monitor market conversations, schedule approved Linke</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ricciflow-api-soldfetch.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
