@@ -1,36 +1,34 @@
 name = "ritualdev-submission-gateway"
 main = "worker.ts"
 compatibility_date = "2024-11-01"
+workers_dev = true
+routes = [
+  { pattern = "api.ritualdev.in", custom_domain = true }
+]
 
 [vars]
-MCPSHELF_ALLOWED_ORIGINS = "https://mcp.ritualdev.in,https://ritualdev.in,https://www.ritualdev.in"
+MCPSHELF_ALLOWED_ORIGINS = "https://mcp.ritualdev.in,https://devshelf.ritualdev.in,https://ritualdev.in,https://www.ritualdev.in"
 MCPSHELF_MAX_BODY_BYTES = "65536"
 MCPSHELF_RATE_LIMIT_MAX = "120"
 MCPSHELF_RATE_LIMIT_WINDOW_MS = "60000"
 
-# Bindings provisioned in Cloudflare Dashboard / Wrangler CLI:
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "mcpshelf-state"
-# database_id = "<YOUR_D1_DATABASE_ID>"
-#
-# [[kv_namespaces]]
-# binding = "SUBMISSIONS_KV"
-# id = "<YOUR_SUBMISSIONS_KV_ID>"
-#
-# [[kv_namespaces]]
-# binding = "SPONSORS_KV"
-# id = "<YOUR_SPONSORS_KV_ID>"
-#
-# [[kv_namespaces]]
-# binding = "ANALYTICS_KV"
-# id = "<YOUR_ANALYTICS_KV_ID>"
-#
-# [[kv_namespaces]]
-# binding = "RATE_LIMIT_KV"
-# id = "<YOUR_RATE_LIMIT_KV_ID>"
-#
-# To deploy custom domain:
-# routes = [
-#   { pattern = "api.ritualdev.in/api/*", zone_name = "ritualdev.in" }
-# ]
+[[d1_databases]]
+binding = "DB"
+database_name = "mcpshelf-state"
+database_id = "f86db3ef-f738-4044-bbe5-b4c63faa3787"
+
+[[kv_namespaces]]
+binding = "SUBMISSIONS_KV"
+id = "c2588b3a89384e15a2b646aee18cc0ad"
+
+[[kv_namespaces]]
+binding = "SPONSORS_KV"
+id = "28216c290ec9447f898820bee6c010af"
+
+[[kv_namespaces]]
+binding = "ANALYTICS_KV"
+id = "4c0cfe54eaac4d60949083a192850dd3"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "53287e9a7e9a4acab80a2f21da8c63d7"
