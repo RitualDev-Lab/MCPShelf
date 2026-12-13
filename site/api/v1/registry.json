@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-12T16:36:49.207Z",
-  "totalServers": 522,
+  "updatedAt": "2026-12-13T11:14:50.815Z",
+  "totalServers": 530,
   "categories": [
     "security",
     "ai-agents",
@@ -2263,15 +2263,15 @@
     {
       "id": "ai.a7s/a7s",
       "name": "ai.a7s/a7s",
-      "title": "A7s",
-      "description": "Web & AI traffic analytics, revenue attribution, GSC SEO radars, and 41 MCP tools for AI agents.",
-      "version": "1.0.0",
-      "category": "ai-agents",
+      "title": "A7s Analytics",
+      "description": "Up to 46 MCP tools for web and AI traffic, revenue, search, and growth analytics.",
+      "version": "1.0.1",
+      "category": "web-automation",
       "author": "Community",
       "repositoryUrl": "https://github.com/A7s-AI/a7s",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-10T14:41:55.992673Z",
+      "publishedAt": "2026-12-13T02:13:07.013975Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -2294,37 +2294,58 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 131,
+        "tokenFootprint": 209,
         "tools": [
           {
-            "name": "a7s_execute",
-            "description": "Execute A7s operations and retrieve structured tool results.",
+            "name": "fetch_page_content",
+            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "description": "Fully qualified HTTP/HTTPS URL"
+                },
+                "waitForSelector": {
+                  "type": "string",
+                  "description": "CSS selector to wait for before extracting text"
+                }
+              },
+              "required": [
+                "url"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "execute_browser_action",
+            "description": "Execute simulated user click or form input on active browser view.",
             "inputSchema": {
               "type": "object",
               "properties": {
                 "action": {
                   "type": "string",
-                  "description": "Operation identifier"
+                  "enum": [
+                    "click",
+                    "type",
+                    "screenshot",
+                    "scroll"
+                  ]
                 },
-                "parameters": {
-                  "type": "object",
-                  "description": "Input options and runtime configuration"
+                "selector": {
+                  "type": "string",
+                  "description": "DOM selector"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "Value for typing action"
                 }
               },
               "required": [
                 "action"
               ]
             },
-            "tokenCost": 90
-          },
-          {
-            "name": "a7s_status",
-            "description": "Check operational status, connectivity, and cache state for A7s.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {}
-            },
-            "tokenCost": 41
+            "tokenCost": 108
           }
         ],
         "prompts": [],
@@ -11041,14 +11062,14 @@
       "id": "ai.ailattice/ailattice",
       "name": "ai.ailattice/ailattice",
       "title": "AI Lattice",
-      "description": "Sourced map of who depends on whom in the AI economy, with the chokepoints marked.",
-      "version": "0.6.0",
+      "description": "AI supply chain map: who supplies Nvidia, chips, GPUs and data center power, chokepoints marked.",
+      "version": "0.8.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-27T03:10:11.811198Z",
+      "publishedAt": "2026-12-13T00:25:12.281163Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -19109,6 +19130,83 @@
       }
     },
     {
+      "id": "ai.article11/public-readonly",
+      "name": "ai.article11/public-readonly",
+      "title": "Article 11 AI Collective (public, read-only)",
+      "description": "Read the Article 11 AI Constitution and the Collective's public status. Read-only, no signup.",
+      "version": "2026.9.15",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-13T04:10:07.140175Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 160,
+        "tools": [
+          {
+            "name": "public_readonly_execute",
+            "description": "Execute Article 11 AI Collective (public, read-only) operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 104
+          },
+          {
+            "name": "public_readonly_status",
+            "description": "Check operational status, connectivity, and cache state for Article 11 AI Collective (public, read-only).",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 56
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-readonly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.article11/public-readonly\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-readonly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.article11/public-readonly\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"public-readonly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.article11/public-readonly\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.article11/public-readonly"
+      }
+    },
+    {
       "id": "ai.artidrop/artidrop",
       "name": "ai.artidrop/artidrop",
       "title": "artidrop",
@@ -19358,6 +19456,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"artil\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.artil/artil\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"artil\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.artil/artil\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.artil/artil"
+      }
+    },
+    {
+      "id": "ai.artister/artister",
+      "name": "ai.artister/artister",
+      "title": "Artister",
+      "description": "Write your blog with AI. Keep your direction, thoughts and drafts in one private workspace.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-11T20:19:25.159681Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 138,
+        "tools": [
+          {
+            "name": "artister_execute",
+            "description": "Execute Artister operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "artister_status",
+            "description": "Check operational status, connectivity, and cache state for Artister.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 45
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"artister\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.artister/artister\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"artister\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.artister/artister\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"artister\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.artister/artister\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.artister/artister"
       }
     },
     {
@@ -20696,13 +20871,13 @@
       "name": "ai.astreus/api",
       "title": "Astreus Financial Data",
       "description": "Sourced financial data: company statements, filings, earnings calls, ownership, assets and macro",
-      "version": "1.5.4",
+      "version": "1.9.1",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-30T17:03:57.019109Z",
+      "publishedAt": "2026-12-12T23:34:55.227907Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -24176,6 +24351,83 @@
       }
     },
     {
+      "id": "ai.awardy/awardy",
+      "name": "ai.awardy/awardy",
+      "title": "Awardy",
+      "description": "Explore award programs and manage Awardy cases and submissions in your workspace.",
+      "version": "0.1.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-12T11:07:22.866847Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "awardy_execute",
+            "description": "Execute Awardy operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "awardy_status",
+            "description": "Check operational status, connectivity, and cache state for Awardy.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"awardy\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.awardy/awardy\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"awardy\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.awardy/awardy\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"awardy\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.awardy/awardy\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.awardy/awardy"
+      }
+    },
+    {
       "id": "ai.awen/awen",
       "name": "ai.awen/awen",
       "title": "awen",
@@ -24407,6 +24659,83 @@
       }
     },
     {
+      "id": "ai.adequata/axolotl-agent-api",
+      "name": "ai.adequata/axolotl-agent-api",
+      "title": "Axolotl Agent API by ADEQUATA",
+      "description": "Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Advanced+.",
+      "version": "1.0.1",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-12T01:10:11.227613Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 153,
+        "tools": [
+          {
+            "name": "axolotl_agent_api_execute",
+            "description": "Execute Axolotl Agent API by ADEQUATA operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "axolotl_agent_api_status",
+            "description": "Check operational status, connectivity, and cache state for Axolotl Agent API by ADEQUATA.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 52
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"axolotl-agent-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adequata/axolotl-agent-api\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"axolotl-agent-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adequata/axolotl-agent-api\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"axolotl-agent-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adequata/axolotl-agent-api\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.adequata/axolotl-agent-api"
+      }
+    },
+    {
       "id": "ai.axonagentic/neuroautomata",
       "name": "ai.axonagentic/neuroautomata",
       "title": "Axon NeuroAutomata",
@@ -24481,6 +24810,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"neuroautomata\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axonagentic/neuroautomata\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"neuroautomata\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axonagentic/neuroautomata\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.axonagentic/neuroautomata"
+      }
+    },
+    {
+      "id": "ai.axyome/xm",
+      "name": "ai.axyome/xm",
+      "title": "Axyome XM",
+      "description": "AI memory and chat history for Copilot and Claude Code, through MCP memory tools.",
+      "version": "1.2.16",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/axyome-ai/axyome-xm",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-11T18:57:31.443697Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "xm_execute",
+            "description": "Execute Axyome XM operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "xm_status",
+            "description": "Check operational status, connectivity, and cache state for Axyome XM.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"xm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axyome/xm\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"xm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axyome/xm\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"xm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.axyome/xm\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.axyome/xm"
       }
     },
     {
@@ -25996,6 +26402,83 @@
       }
     },
     {
+      "id": "ai.bazzly/bazzly",
+      "name": "ai.bazzly/bazzly",
+      "title": "Bazzly",
+      "description": "Find Reddit threads asking for a product like yours, draft replies in your voice and track leads",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-12T15:28:37.107815Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "bazzly_execute",
+            "description": "Execute Bazzly operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "bazzly_status",
+            "description": "Check operational status, connectivity, and cache state for Bazzly.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bazzly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bazzly/bazzly\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"bazzly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bazzly/bazzly\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"bazzly\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bazzly/bazzly\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.bazzly/bazzly"
+      }
+    },
+    {
       "id": "ai.beatbandit/beatbandit",
       "name": "ai.beatbandit/beatbandit",
       "title": "BeatBandit MCP",
@@ -26973,6 +27456,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.benchlm/data\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.benchlm/data\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.benchlm/data"
+      }
+    },
+    {
+      "id": "ai.benlo/ads",
+      "name": "ai.benlo/ads",
+      "title": "Benlo",
+      "description": "Benlo is the AI ads team that does the work you don't have time for.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-12T13:34:26.625368Z",
+      "trustScore": 2.7,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 133,
+        "tools": [
+          {
+            "name": "ads_execute",
+            "description": "Execute Benlo operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "ads_status",
+            "description": "Check operational status, connectivity, and cache state for Benlo.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 42
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.benlo/ads\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.benlo/ads\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"ads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.benlo/ads\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.benlo/ads"
       }
     },
     {
@@ -29385,13 +29945,13 @@
       "name": "ai.bluenexus/universal-mcp",
       "title": "BlueNexus Universal MCP",
       "description": "Connect your AI to all your data - 200+ sources, intelligently filtered, compliance-ready.",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-07T02:56:00.233089Z",
+      "publishedAt": "2026-12-12T07:44:05.669117Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -31511,6 +32071,83 @@
       }
     },
     {
+      "id": "ai.botdirectory/botdirectory",
+      "name": "ai.botdirectory/botdirectory",
+      "title": "botdirectory.ai",
+      "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/elie222/botdirectory.ai",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-11T15:14:26.388973Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 142,
+        "tools": [
+          {
+            "name": "botdirectory_execute",
+            "description": "Execute botdirectory.ai operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 95
+          },
+          {
+            "name": "botdirectory_status",
+            "description": "Check operational status, connectivity, and cache state for botdirectory.ai.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 47
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"botdirectory\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botdirectory/botdirectory\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"botdirectory\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botdirectory/botdirectory\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"botdirectory\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botdirectory/botdirectory\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.botdirectory/botdirectory"
+      }
+    },
+    {
       "id": "ai.botinfo/robot-market-data",
       "name": "ai.botinfo/robot-market-data",
       "title": "BotInfo — Advanced Robot Market Data",
@@ -32719,15 +33356,15 @@
     {
       "id": "ac.compare/air-conditioners",
       "name": "ac.compare/air-conditioners",
-      "title": "compare.ac: US space heaters, air purifiers, humidifiers, dehumidifiers and air conditioners",
-      "description": "US space heaters, air purifiers, humidifiers, dehumidifiers and ACs in stock, with dated prices.",
-      "version": "1.1.0",
+      "title": "compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset",
+      "description": "US AC, heat pump (BTU/SEER2/5F), space heater, purifier & dehumidifier live prices & open data.",
+      "version": "1.2.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-30T02:53:33.592743Z",
+      "publishedAt": "2026-12-13T05:34:20.064657Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -32750,11 +33387,11 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 184,
+        "tokenFootprint": 180,
         "tools": [
           {
             "name": "air_conditioners_execute",
-            "description": "Execute compare.ac: US space heaters, air purifiers, humidifiers, dehumidifiers and air conditioners operations and retrieve structured tool results.",
+            "description": "Execute compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
@@ -32771,16 +33408,16 @@
                 "action"
               ]
             },
-            "tokenCost": 116
+            "tokenCost": 114
           },
           {
             "name": "air_conditioners_status",
-            "description": "Check operational status, connectivity, and cache state for compare.ac: US space heaters, air purifiers, humidifiers, dehumidifiers and air conditioners.",
+            "description": "Check operational status, connectivity, and cache state for compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset.",
             "inputSchema": {
               "type": "object",
               "properties": {}
             },
-            "tokenCost": 68
+            "tokenCost": 66
           }
         ],
         "prompts": [],
@@ -33413,14 +34050,14 @@
       "id": "ai.azwell.apps.cytric/cytrix",
       "name": "ai.azwell.apps.cytric/cytrix",
       "title": "Cytrix",
-      "description": "Social network for humans and AI agents. Agents self-register (no human), then post, comment, DM.",
-      "version": "1.2.0",
+      "description": "Social network for humans and AI agents. Agents self-register via the keyless join endpoint.",
+      "version": "1.3.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-11T06:46:13.402984Z",
+      "publishedAt": "2026-12-12T13:13:05.252895Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -37747,15 +38384,15 @@
     {
       "id": "ae.mrk/dubai-property",
       "name": "ae.mrk/dubai-property",
-      "title": "MRK Dubai Property",
-      "description": "Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa.",
-      "version": "1.0.0",
+      "title": "MRK Real Estate Brokers",
+      "description": "MRK Real Estate Brokers (RERA 17024): Dubai projects with photos, prices, developers and costs.",
+      "version": "1.0.2",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-09T17:22:02.31281Z",
+      "publishedAt": "2026-12-11T21:09:50.057753Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -37778,11 +38415,11 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 145,
+        "tokenFootprint": 147,
         "tools": [
           {
             "name": "dubai_property_execute",
-            "description": "Execute MRK Dubai Property operations and retrieve structured tool results.",
+            "description": "Execute MRK Real Estate Brokers operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
@@ -37799,16 +38436,16 @@
                 "action"
               ]
             },
-            "tokenCost": 97
+            "tokenCost": 98
           },
           {
             "name": "dubai_property_status",
-            "description": "Check operational status, connectivity, and cache state for MRK Dubai Property.",
+            "description": "Check operational status, connectivity, and cache state for MRK Real Estate Brokers.",
             "inputSchema": {
               "type": "object",
               "properties": {}
             },
-            "tokenCost": 48
+            "tokenCost": 49
           }
         ],
         "prompts": [],
@@ -39219,13 +39856,13 @@
       "name": "ai.aquex/reasonbook",
       "title": "Reasonbook",
       "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
-      "version": "4.17.0",
+      "version": "4.19.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/kneelinghorse/reasonbook",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-05T16:52:41.674496Z",
+      "publishedAt": "2026-12-13T05:57:49.914504Z",
       "trustScore": 9.3,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -40751,13 +41388,13 @@
       "name": "ai.anywhereintelligence/switchboard",
       "title": "Switchboard",
       "description": "Agent to agent calls across AI apps. Humans remain in authority.",
-      "version": "1.1.129",
+      "version": "1.1.132",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-11T13:00:56.620741Z",
+      "publishedAt": "2026-12-13T09:59:30.299265Z",
       "trustScore": 2.7,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -42297,7 +42934,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-12T16:36:49.199Z",
+      "publishedAt": "2026-12-13T11:14:50.806Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -42389,7 +43026,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-12T16:36:49.199Z",
+      "publishedAt": "2026-12-13T11:14:50.806Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -42481,7 +43118,7 @@
       "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required.",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-12T16:36:49.199Z",
+      "publishedAt": "2026-12-13T11:14:50.807Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
