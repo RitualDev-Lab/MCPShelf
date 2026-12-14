@@ -4,6 +4,7 @@
  * MCPShelf CLI - Terminal Interface for Model Context Protocol Registry
  * Usage:
  *   npx @ritualdev-lab/mcpshelf search <query>
+ *   npx @ritualdev-lab/mcpshelf compare <slug1> <slug2> [slug3]
  *   npx @ritualdev-lab/mcpshelf install <serverId>
  *   npx @ritualdev-lab/mcpshelf audit <serverId>
  *   npx @ritualdev-lab/mcpshelf submit <file>
@@ -13,59 +14,27 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { launchExplorer } from './explorer.js';
+import {
+  buildAuditReport,
+  buildComparisonReport,
+  buildSearchReport,
+  findServer,
+  getCollectionShareUrl,
+  getInstallCta,
+  getPackageVersion,
+  getServerPageUrl,
+  loadCatalog,
+} from './lib/cli-helpers.js';
 import { installServer } from './lib/ide-installer.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-function loadCatalog() {
-  try {
-    const dataDir = path.join(__dirname, '..', 'data');
-    const catalogPath = path.join(dataDir, 'catalog.json');
-    const catalog = fs.existsSync(catalogPath)
-      ? JSON.parse(fs.readFileSync(catalogPath, 'utf-8'))
-      : [];
-    const communityDir = path.join(dataDir, 'community');
-    if (fs.existsSync(communityDir)) {
-      const files = fs.readdirSync(communityDir).filter((f) => f.endsWith('.json')).sort();
-      for (const file of files) {
-        try {
-          const dropin = JSON.parse(fs.readFileSync(path.join(communityDir, file), 'utf-8'));
-          const id = String(dropin.id || dropin.name || '').trim();
-          if (!id || !dropin.title) continue;
-          const exists = catalog.some((s) => String(s.id || '').toLowerCase() === id.toLowerCase());
-          if (!exists) {
-            catalog.push({
-              id,
-              name: id,
-              title: dropin.title,
-              description: dropin.description || '',
-              category: dropin.category || 'developer-tools',
-              author: dropin.author || 'Community',
-              repositoryUrl: dropin.repositoryUrl || '',
-              trustScore: typeof dropin.trustScore === 'number' ? dropin.trustScore : 7.5,
-              installSnippets: dropin.installSnippets || (dropin.installCommand ? { terminal: dropin.installCommand } : {}),
-            });
-          }
-        } catch {}
-      }
-    }
-    return catalog;
-  } catch (err) {}
-  return [];
-}
-
 const args = process.argv.slice(2);
 const command = args[0] || 'help';
 
-if (command === '--version' || command === '-v') {
-  try {
-    const pkgPath = path.join(__dirname, '..', 'package.json');
-    const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf-8'));
-    console.log(`@ritualdev-lab/mcpshelf v${pkg.version}`);
-  } catch {
-    console.log('@ritualdev-lab/mcpshelf v1.3.3');
-  }
+if (command === '--version' || command === '-v' || command === 'version') {
+  console.log(`@ritualdev-lab/mcpshelf v${getPackageVersion()}`);
   process.exit(0);
 }
 
@@ -78,10 +47,14 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
   if (command === 'explore' || command === 'tui') {
     launchExplorer(catalog);
   } else if (command === 'search') {
-    const query = args.slice(1).filter(a => !a.startsWith('--')).join(' ').toLowerCase().trim();
+    const query = args.slice(1).filter(a => !a.startsWith('-')).join(' ').toLowerCase().trim();
     const tokens = query.split(/\s+/).filter(Boolean);
+    const jsonOutput = args.includes('--json');
+    const markdownOutput = args.includes('--markdown');
+    const shareOutput = args.includes('--share');
+
     if (tokens.length === 0) {
-      console.log('Usage: mcpshelf search <query>');
+      console.log('Usage: mcpshelf search <query> [--markdown] [--share] [--json]');
       process.exit(1);
     }
 
@@ -90,12 +63,50 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       return tokens.every(tok => text.includes(tok));
     });
 
-    console.log(`\n🔍 Found ${matches.length} matching MCP server(s) for "${query}":\n`);
-    for (const s of matches.slice(0, 10)) {
-      console.log(`⚡ \x1b[1m${s.title}\x1b[0m (\x1b[36m${s.id}\x1b[0m)`);
-      console.log(`   ${s.description}`);
-      console.log(`   🛡️ Trust: \x1b[32m${s.trustScore}/10\x1b[0m | Installs: ${s.estimatedInstalls.toLocaleString()} | Category: ${s.category}`);
-      console.log(`   Install: \x1b[33m${s.installSnippets.terminal}\x1b[0m\n`);
+    if (jsonOutput) {
+      console.log(JSON.stringify(buildSearchReport(query, matches), null, 2));
+    } else if (markdownOutput) {
+      console.log(buildSearchReport(query, matches).markdown);
+    } else {
+      console.log(`\n🔍 Found ${matches.length} matching MCP server(s) for "${query}":\n`);
+      const shown = matches.slice(0, 10);
+      for (const s of shown) {
+        const installs = Number(s.estimatedInstalls || 0).toLocaleString();
+        const installCmd = s.installSnippets?.terminal || getInstallCta(s);
+        console.log(`⚡ \x1b[1m${s.title}\x1b[0m (\x1b[36m${s.id}\x1b[0m)`);
+        console.log(`   ${s.description}`);
+        console.log(`   🛡️ Trust: \x1b[32m${s.trustScore}/10\x1b[0m | Installs: ${installs} | Category: ${s.category}`);
+        console.log(`   Install: \x1b[33m${installCmd}\x1b[0m\n`);
+      }
+      if (shareOutput && shown.length > 0) {
+        console.log(`🔗 Share collection: ${getCollectionShareUrl(shown)}`);
+        console.log(`⚡ Next step: ${getInstallCta(shown[0])}\n`);
+      }
+    }
+  } else if (command === 'compare') {
+    const slugs = args.slice(1).filter(a => !a.startsWith('-'));
+    const jsonOutput = args.includes('--json');
+
+    if (slugs.length < 2) {
+      console.log('Usage: mcpshelf compare <slug1> <slug2> [slug3] [--markdown|--json]');
+      process.exit(1);
+    }
+
+    const selected = [];
+    for (const slug of slugs.slice(0, 4)) {
+      const s = findServer(catalog, slug);
+      if (!s) {
+        console.error(`\x1b[31mError: Server "${slug}" not found in MCPShelf catalog.\x1b[0m`);
+        process.exit(1);
+      }
+      selected.push(s);
+    }
+
+    const report = buildComparisonReport(selected);
+    if (jsonOutput) {
+      console.log(JSON.stringify(report, null, 2));
+    } else {
+      console.log(report.markdown);
     }
   } else if (command === 'install') {
     const id = args.slice(1).find(a => !a.startsWith('--'));
@@ -114,7 +125,7 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       process.exit(1);
     }
 
-    const s = catalog.find(x => x.id === id || x.id.toLowerCase().includes(id.toLowerCase()));
+    const s = findServer(catalog, id);
     if (!s) {
       console.error(`\x1b[31mError: Server "${id}" not found in MCPShelf catalog.\x1b[0m`);
       process.exit(1);
@@ -165,32 +176,47 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       }
     }
   } else if (command === 'audit') {
-    const id = args[1];
+    const id = args.slice(1).find(a => !a.startsWith('-'));
+    const jsonOutput = args.includes('--json');
+    const markdownOutput = args.includes('--markdown');
+    const shareOutput = args.includes('--share');
+
     if (!id) {
-      console.log('Usage: mcpshelf audit <serverId>');
+      console.log('Usage: mcpshelf audit <serverId> [--markdown] [--share] [--json]');
       process.exit(1);
     }
 
-    const s = catalog.find(x => x.id === id || x.id.toLowerCase().includes(id.toLowerCase()));
+    const s = findServer(catalog, id);
     if (!s) {
       console.error(`\x1b[31mError: Server "${id}" not found.\x1b[0m`);
       process.exit(1);
     }
 
-    console.log(`\n🛡️  Security Audit Report for \x1b[1m${s.title}\x1b[0m`);
-    console.log(`   Identifier: ${s.id} (v${s.version})`);
-    console.log(`   Trust Score: \x1b[32m${s.trustScore}/10 (${s.securityRating})\x1b[0m`);
-    console.log(`   Source Repository: ${s.repositoryUrl || 'None'}`);
-    console.log(`   Package: ${s.packageIdentifier || 'None'} (${s.transportType} transport)`);
-    if (s.trustBreakdown) {
-      console.log(`   Audit Breakdown:`);
-      console.log(`   • Code Provenance: ${s.trustBreakdown.codeProvenance ?? 2.0} / 2.0`);
-      console.log(`   • Package Distribution: ${s.trustBreakdown.packageVerification ?? 1.5} / 1.5`);
-      console.log(`   • Permission Sandboxing: ${s.trustBreakdown.permissionSandboxing ?? 1.5} / 1.5`);
-      console.log(`   • Documentation & Schema: ${s.trustBreakdown.documentationCompliance ?? 1.0} / 1.0`);
-      console.log(`   • Automated Security Scan: ${s.trustBreakdown.securityAudit ?? 2.0} / 2.0`);
+    if (jsonOutput) {
+      console.log(JSON.stringify(buildAuditReport(s), null, 2));
+    } else if (markdownOutput) {
+      console.log(buildAuditReport(s).markdown);
+    } else {
+      console.log(`\n🛡️  Security Audit Report for \x1b[1m${s.title}\x1b[0m`);
+      console.log(`   Identifier: ${s.id} (v${s.version})`);
+      console.log(`   Trust Score: \x1b[32m${s.trustScore}/10 (${s.securityRating})\x1b[0m`);
+      console.log(`   Source Repository: ${s.repositoryUrl || 'None'}`);
+      console.log(`   Package: ${s.packageIdentifier || 'None'} (${s.transportType} transport)`);
+      if (s.trustBreakdown) {
+        console.log(`   Audit Breakdown:`);
+        console.log(`   • Code Provenance: ${s.trustBreakdown.codeProvenance ?? 2.0} / 2.5`);
+        console.log(`   • Package Distribution: ${s.trustBreakdown.packageVerification ?? 1.5} / 2.0`);
+        console.log(`   • Permission Sandboxing: ${s.trustBreakdown.permissionSandboxing ?? 1.5} / 2.0`);
+        console.log(`   • Documentation & Schema: ${s.trustBreakdown.documentationCompliance ?? 1.0} / 1.5`);
+        console.log(`   • Automated Security Scan: ${s.trustBreakdown.securityAudit ?? 2.0} / 2.0`);
+      }
+      console.log(`   Recommendation: ${s.trustScore >= 8.0 ? '\x1b[32mVERIFIED SAFE\x1b[0m' : s.trustScore >= 6.0 ? '\x1b[33mREVIEW PERMISSIONS\x1b[0m' : '\x1b[31mUNVERIFIED / PROCEED WITH CAUTION\x1b[0m'}`);
+      if (shareOutput) {
+        console.log(`   🔗 Shareable Audit: ${getServerPageUrl(s)}`);
+        console.log(`   ⚡ Next Step: ${getInstallCta(s)}`);
+      }
+      console.log('');
     }
-    console.log(`   Recommendation: ${s.trustScore >= 8.0 ? '\x1b[32mVERIFIED SAFE\x1b[0m' : s.trustScore >= 6.0 ? '\x1b[33mREVIEW PERMISSIONS\x1b[0m' : '\x1b[31mUNVERIFIED / PROCEED WITH CAUTION\x1b[0m'}\n`);
   } else if (command === 'serve-api' || command === 'api') {
     const portArg = args.find(a => a.startsWith('--port='))?.split('=')[1];
     const port = Number(portArg) || Number(process.env.PORT) || 4000;
@@ -336,9 +362,10 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
 Usage:
   mcpshelf mcp                        Launch stdio Model Context Protocol (MCP) server
   mcpshelf explore                    Launch interactive keyboard-driven TUI explorer
-  mcpshelf search <query>             Search verified MCP servers
+  mcpshelf search <query>             Search verified MCP servers (--markdown, --share, --json)
+  mcpshelf compare <s1> <s2> [s3]     Compare 2-3 servers side-by-side (--markdown, --json)
   mcpshelf install <serverId>         Get 1-click install snippets (Claude / Cursor / Windsurf / Zed / VS Code)
-  mcpshelf audit <serverId>           Run trust score & granular audit breakdown
+  mcpshelf audit <serverId>           Run trust score & granular audit breakdown (--markdown, --share, --json)
   mcpshelf submit <file.json>         Submit to MCPShelf or DevShelf (--target, --api-url, --api-key, --dry-run)
   mcpshelf serve-api [--port=4000]    Launch unified REST API for MCPShelf & DevShelf
   mcpshelf --version                  Print installed version

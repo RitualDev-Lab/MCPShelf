@@ -20,8 +20,8 @@
 
 ```bash
 npx -y @ritualdev-lab/mcpshelf search postgres
-# Expected output:
-# [1] @modelcontextprotocol/server-postgres  Trust Score: 9.2/10 (Low Risk)
+# Compare 2-3 servers side-by-side as a copy-pasteable Trust Score Markdown table:
+npx -y @ritualdev-lab/mcpshelf compare agentshield dbshield --markdown
 # Minimal MCP config (~/.cursor/mcp.json):
 # { "mcpServers": { "mcpshelf": { "command": "npx", "args": ["-y", "@ritualdev-lab/mcpshelf-mcp"] } } }
 ```
@@ -185,14 +185,17 @@ npx @ritualdev-lab/mcpshelf mcp
 # Launch interactive keyboard-driven terminal explorer (TUI)
 npx @ritualdev-lab/mcpshelf explore
 
-# Instant search across all verified MCP servers
-npx @ritualdev-lab/mcpshelf search <query>
+# Instant search across all verified MCP servers (--markdown, --share, --json)
+npx @ritualdev-lab/mcpshelf search <query> [--markdown] [--share] [--json]
+
+# Compare 2-3 servers side-by-side with Trust Score breakdown + shareable link
+npx @ritualdev-lab/mcpshelf compare <slug1> <slug2> [slug3] [--markdown|--json]
 
 # Generate 1-click install snippets for Claude, Cursor, Windsurf, Zed, or VS Code
 npx @ritualdev-lab/mcpshelf install <server-id> [--client=claude|cursor|windsurf|zed|vscode|terminal]
 
 # Run trust & multi-factor security compliance audit (see TRUST_SCORE.md)
-npx @ritualdev-lab/mcpshelf audit <server-id>
+npx @ritualdev-lab/mcpshelf audit <server-id> [--markdown] [--share] [--json]
 ```
 
 ## ⚙️ Configuration (Cursor, Claude Desktop, Windsurf, VS Code)
