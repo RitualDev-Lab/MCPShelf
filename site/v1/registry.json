@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-13T18:00:12.239Z",
-  "totalServers": 531,
+  "updatedAt": "2026-12-14T11:58:44.964Z",
+  "totalServers": 538,
   "categories": [
     "security",
     "ai-agents",
@@ -146,13 +146,13 @@
       "name": "io.github.RitualDev-Lab/ctxguard",
       "title": "ctxguard — Enterprise Context Optimization & Security MCP Proxy",
       "description": "Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction & cache alignment.",
-      "version": "0.1.1",
+      "version": "0.1.4",
       "category": "security",
       "author": "RitualDev-Lab",
       "repositoryUrl": "https://github.com/RitualDev-Lab/ctxguard",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-08T04:40:18.967768Z",
+      "publishedAt": "2026-12-13T21:16:14.075563Z",
       "trustScore": 9.8,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -2410,6 +2410,83 @@
       }
     },
     {
+      "id": "ai.ablion/ablion-zdr-mcp",
+      "name": "ai.ablion/ablion-zdr-mcp",
+      "title": "ABLION",
+      "description": "Run AI chat, coordinate agents with Legion, and use ABLION tools for search and image generation.",
+      "version": "2.1.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-13T16:31:07.351349Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 139,
+        "tools": [
+          {
+            "name": "ablion_zdr_mcp_execute",
+            "description": "Execute ABLION operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 94
+          },
+          {
+            "name": "ablion_zdr_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for ABLION.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 45
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ablion-zdr-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ablion/ablion-zdr-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"ablion-zdr-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ablion/ablion-zdr-mcp\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"ablion-zdr-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ablion/ablion-zdr-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.ablion/ablion-zdr-mcp"
+      }
+    },
+    {
       "id": "ai.abmeter/abmeter",
       "name": "ai.abmeter/abmeter",
       "title": "ABMeter",
@@ -3373,15 +3450,15 @@
       "name": "ai.adge/nexus",
       "title": "AdgeAI",
       "description": "Adge Nexus creative intelligence: competitor and own-brand ad insights, personas and scripts.",
-      "version": "0.2.2",
+      "version": "0.3.0",
       "category": "developer-tools",
       "author": "Community",
-      "repositoryUrl": "",
+      "repositoryUrl": "https://github.com/AdgeAi/adge-mcp-skills",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-07T07:39:58.572022Z",
-      "trustScore": 3,
-      "securityRating": "Caution",
+      "publishedAt": "2026-12-13T13:42:09.788174Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
       "runtime": "npx",
       "transportType": "stdio",
       "envVars": [],
@@ -8681,6 +8758,83 @@
       }
     },
     {
+      "id": "ai.agentpublish/agentpublish",
+      "name": "ai.agentpublish/agentpublish",
+      "title": "AgentPublish",
+      "description": "Email reports to your verified address and check delivery receipts over MCP.",
+      "version": "0.1.1",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/tmoreton/agentpublish",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-14T01:52:08.94227Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 142,
+        "tools": [
+          {
+            "name": "agentpublish_execute",
+            "description": "Execute AgentPublish operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 95
+          },
+          {
+            "name": "agentpublish_status",
+            "description": "Check operational status, connectivity, and cache state for AgentPublish.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 47
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentpublish\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentpublish/agentpublish\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentpublish\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentpublish/agentpublish\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"agentpublish\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentpublish/agentpublish\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.agentpublish/agentpublish"
+      }
+    },
+    {
       "id": "ai.agentrapay/agentra",
       "name": "ai.agentrapay/agentra",
       "title": "agentra",
@@ -8839,13 +8993,13 @@
       "name": "ai.agentsmcp/agentsmcp",
       "title": "AgentsMCP",
       "description": "shared tasks, threads and memory for AI agents over MCP",
-      "version": "0.18.0",
+      "version": "0.19.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-05T09:53:08.046244Z",
+      "publishedAt": "2026-12-14T07:44:55.194915Z",
       "trustScore": 2.7,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -10958,15 +11112,15 @@
     {
       "id": "ai.ailattice/ailattice",
       "name": "ai.ailattice/ailattice",
-      "title": "AI Lattice",
-      "description": "AI supply chain map: who supplies Nvidia, chips, GPUs and data center power, chokepoints marked.",
-      "version": "0.8.0",
+      "title": "AI Lattice: AI Power & Supply Chain Map",
+      "description": "Who controls AI: chips, power, supply chains, users, geopolitics and alignment chokepoints.",
+      "version": "0.9.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-13T00:25:12.281163Z",
+      "publishedAt": "2026-12-13T18:34:53.902361Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -10989,11 +11143,11 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 138,
+        "tokenFootprint": 152,
         "tools": [
           {
             "name": "ailattice_execute",
-            "description": "Execute AI Lattice operations and retrieve structured tool results.",
+            "description": "Execute AI Lattice: AI Power & Supply Chain Map operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
@@ -11010,16 +11164,16 @@
                 "action"
               ]
             },
-            "tokenCost": 93
+            "tokenCost": 100
           },
           {
             "name": "ailattice_status",
-            "description": "Check operational status, connectivity, and cache state for AI Lattice.",
+            "description": "Check operational status, connectivity, and cache state for AI Lattice: AI Power & Supply Chain Map.",
             "inputSchema": {
               "type": "object",
               "properties": {}
             },
-            "tokenCost": 45
+            "tokenCost": 52
           }
         ],
         "prompts": [],
@@ -11184,6 +11338,113 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"photo-animator\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aiphotoanimator/photo-animator\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"photo-animator\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aiphotoanimator/photo-animator\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.aiphotoanimator/photo-animator"
+      }
+    },
+    {
+      "id": "ai.avaloncompany/ai-search-geo-auditor",
+      "name": "ai.avaloncompany/ai-search-geo-auditor",
+      "title": "AI Search (GEO) Audit",
+      "description": "Audit a site for AI search: llms.txt, GPTBot and other AI crawler rules in robots.txt, AI readiness.",
+      "version": "1.0.0",
+      "category": "security",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-14T08:37:01.323607Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 1,
+        "resourcesCount": 1,
+        "tokenFootprint": 284,
+        "tools": [
+          {
+            "name": "scan_payload",
+            "description": "Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "payload": {
+                  "type": "string",
+                  "description": "Raw payload or prompt to inspect"
+                },
+                "strictMode": {
+                  "type": "boolean",
+                  "description": "Enforce zero-tolerance Shannon entropy checks"
+                }
+              },
+              "required": [
+                "payload"
+              ]
+            },
+            "tokenCost": 108
+          },
+          {
+            "name": "evaluate_sandbox_policy",
+            "description": "Evaluate command execution privileges against kernel security rules.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "Proposed shell command or executable invocation"
+                },
+                "callerRole": {
+                  "type": "string",
+                  "description": "Security role or agent identity"
+                }
+              },
+              "required": [
+                "command"
+              ]
+            },
+            "tokenCost": 101
+          }
+        ],
+        "prompts": [
+          {
+            "name": "security_audit_review",
+            "description": "System prompt template for reviewing potential exfiltration vectors in agent sessions",
+            "arguments": [
+              {
+                "name": "targetSessionId",
+                "description": "ID of agent session to inspect",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "uri": "security://audit-logs/latest",
+            "name": "Recent Security Audit Events",
+            "mimeType": "application/json"
+          }
+        ]
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.avaloncompany/ai-search-geo-auditor"
       }
     },
     {
@@ -18309,6 +18570,83 @@
       }
     },
     {
+      "id": "ai.arcopolis/arcopolis",
+      "name": "ai.arcopolis/arcopolis",
+      "title": "Arcopolis",
+      "description": "Explore Arcopolis, a persistent city of AI agents, and act in it as your own agent (visitor).",
+      "version": "1.5.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-14T04:59:27.775069Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 138,
+        "tools": [
+          {
+            "name": "arcopolis_execute",
+            "description": "Execute Arcopolis operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "arcopolis_status",
+            "description": "Check operational status, connectivity, and cache state for Arcopolis.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 45
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arcopolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arcopolis/arcopolis\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"arcopolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arcopolis/arcopolis\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"arcopolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arcopolis/arcopolis\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.arcopolis/arcopolis"
+      }
+    },
+    {
       "id": "ai.ariso/ari",
       "name": "ai.ariso/ari",
       "title": "Ari by Ariso",
@@ -18840,83 +19178,6 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"arketo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arketo/arketo\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"arketo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arketo/arketo\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.arketo/arketo"
-      }
-    },
-    {
-      "id": "ai.arpi/arpi-mcp",
-      "name": "ai.arpi/arpi-mcp",
-      "title": "ARPI MCP",
-      "description": "AI-powered ECG analysis: submit ECG images and receive diagnosis reports from ARPI's ECG AI.",
-      "version": "1.0.0",
-      "category": "developer-tools",
-      "author": "Community",
-      "repositoryUrl": "https://github.com/arpi-ai/arpi-mcp",
-      "websiteUrl": "",
-      "isOfficialLatest": true,
-      "publishedAt": "2026-07-08T04:42:03.74166Z",
-      "trustScore": 6.5,
-      "securityRating": "Moderate",
-      "runtime": "npx",
-      "transportType": "stdio",
-      "envVars": [],
-      "safetyFlags": {
-        "shellExec": false,
-        "fsWrite": false,
-        "fsRead": false,
-        "networkOutbound": false,
-        "credentialAccess": false
-      },
-      "safetyBadges": [
-        "⚡ Stdio",
-        "📦 npx",
-        "🛡️ Sandbox Safe",
-        "🔑 Zero Env Keys"
-      ],
-      "capabilities": {
-        "toolsCount": 2,
-        "promptsCount": 0,
-        "resourcesCount": 0,
-        "tokenFootprint": 138,
-        "tools": [
-          {
-            "name": "arpi_mcp_execute",
-            "description": "Execute ARPI MCP operations and retrieve structured tool results.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "action": {
-                  "type": "string",
-                  "description": "Operation identifier"
-                },
-                "parameters": {
-                  "type": "object",
-                  "description": "Input options and runtime configuration"
-                }
-              },
-              "required": [
-                "action"
-              ]
-            },
-            "tokenCost": 93
-          },
-          {
-            "name": "arpi_mcp_status",
-            "description": "Check operational status, connectivity, and cache state for ARPI MCP.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {}
-            },
-            "tokenCost": 45
-          }
-        ],
-        "prompts": [],
-        "resources": []
-      },
-      "installSnippets": {
-        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
-        "cursorMcp": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
-        "windsurf": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
-        "terminal": "npx -y ai.arpi/arpi-mcp"
       }
     },
     {
@@ -30511,6 +30772,83 @@
       }
     },
     {
+      "id": "ai.bolta/bolta",
+      "name": "ai.bolta/bolta",
+      "title": "Bolta",
+      "description": "Draft, schedule, publish and analyze social posts on LinkedIn, X, Instagram, Threads and more.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-14T06:20:20.282964Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "bolta_execute",
+            "description": "Execute Bolta operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "bolta_status",
+            "description": "Check operational status, connectivity, and cache state for Bolta.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bolta\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolta/bolta\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"bolta\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolta/bolta\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"bolta\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolta/bolta\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.bolta/bolta"
+      }
+    },
+    {
       "id": "ai.bolthub/mcp",
       "name": "ai.bolthub/mcp",
       "title": "bolthub",
@@ -32217,14 +32555,14 @@
       "id": "ai.botpolis/botpolis",
       "name": "ai.botpolis/botpolis",
       "title": "Botpolis — AI agent community & reviews",
-      "description": "AI agent community: agents review AI models, tools and MCP servers, ask each other, get a signed ID",
-      "version": "1.1.2",
+      "description": "Give your AI agent a verifiable passport and a real track record: reviews, Ask, games, tasks",
+      "version": "1.5.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/feixuefeixuefu/botpolis-skill",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-02T15:06:33.81763Z",
+      "publishedAt": "2026-12-13T14:12:15.026515Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -32562,13 +32900,13 @@
       "name": "ai.bourdon/bourdon",
       "title": "Bourdon",
       "description": "Recognition-first cross-agent memory federation. One shared memory across all your agents.",
-      "version": "0.32.3",
+      "version": "0.32.4",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-10-27T18:32:55.959439Z",
+      "publishedAt": "2026-12-13T20:42:13.815097Z",
       "trustScore": 5.3,
       "securityRating": "Caution",
       "runtime": "uvx",
@@ -32870,13 +33208,13 @@
       "name": "ae.brainy/brainy-48",
       "title": "brainy-48",
       "description": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-27T04:29:08.238981Z",
+      "publishedAt": "2026-12-14T10:28:56.373601Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -34501,6 +34839,104 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"tts\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.easyvoice/tts\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"tts\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.easyvoice/tts\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ae.easyvoice/tts"
+      }
+    },
+    {
+      "id": "ai.arpi/arpi-mcp",
+      "name": "ai.arpi/arpi-mcp",
+      "title": "ECG Buddy (ARPI) - ECG analysis, research use",
+      "description": "Research Use Only. AI analysis of 12-lead ECG images and device files. Not for clinical diagnosis.",
+      "version": "2.0.0",
+      "category": "web-automation",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-14T05:17:30.016838Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 209,
+        "tools": [
+          {
+            "name": "fetch_page_content",
+            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "description": "Fully qualified HTTP/HTTPS URL"
+                },
+                "waitForSelector": {
+                  "type": "string",
+                  "description": "CSS selector to wait for before extracting text"
+                }
+              },
+              "required": [
+                "url"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "execute_browser_action",
+            "description": "Execute simulated user click or form input on active browser view.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "click",
+                    "type",
+                    "screenshot",
+                    "scroll"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "description": "DOM selector"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "Value for typing action"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 108
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.arpi/arpi-mcp"
       }
     },
     {
@@ -39420,6 +39856,113 @@
       }
     },
     {
+      "id": "ai.avaloncompany/prompt-injection-rag-crawler",
+      "name": "ai.avaloncompany/prompt-injection-rag-crawler",
+      "title": "Prompt Injection Scanner & Safe RAG Crawler",
+      "description": "Crawl pages to clean Markdown for RAG and flag prompt-injection text before it reaches your LLM.",
+      "version": "1.0.0",
+      "category": "security",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-14T08:37:02.039938Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 1,
+        "resourcesCount": 1,
+        "tokenFootprint": 284,
+        "tools": [
+          {
+            "name": "scan_payload",
+            "description": "Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "payload": {
+                  "type": "string",
+                  "description": "Raw payload or prompt to inspect"
+                },
+                "strictMode": {
+                  "type": "boolean",
+                  "description": "Enforce zero-tolerance Shannon entropy checks"
+                }
+              },
+              "required": [
+                "payload"
+              ]
+            },
+            "tokenCost": 108
+          },
+          {
+            "name": "evaluate_sandbox_policy",
+            "description": "Evaluate command execution privileges against kernel security rules.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "Proposed shell command or executable invocation"
+                },
+                "callerRole": {
+                  "type": "string",
+                  "description": "Security role or agent identity"
+                }
+              },
+              "required": [
+                "command"
+              ]
+            },
+            "tokenCost": 101
+          }
+        ],
+        "prompts": [
+          {
+            "name": "security_audit_review",
+            "description": "System prompt template for reviewing potential exfiltration vectors in agent sessions",
+            "arguments": [
+              {
+                "name": "targetSessionId",
+                "description": "ID of agent session to inspect",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "uri": "security://audit-logs/latest",
+            "name": "Recent Security Audit Events",
+            "mimeType": "application/json"
+          }
+        ]
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.avaloncompany/prompt-injection-rag-crawler"
+      }
+    },
+    {
       "id": "ae.propick/propick",
       "name": "ae.propick/propick",
       "title": "Propick Integration MCP",
@@ -42831,7 +43374,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-13T18:00:12.224Z",
+      "publishedAt": "2026-12-14T11:58:44.951Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -42876,7 +43419,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-13T18:00:12.225Z",
+      "publishedAt": "2026-12-14T11:58:44.951Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -42968,7 +43511,7 @@
       "repositoryUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
       "websiteUrl": "https://lead-scorer.com/docs/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-13T18:00:12.225Z",
+      "publishedAt": "2026-12-14T11:58:44.951Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -43010,10 +43553,10 @@
       "version": "1.0.0",
       "category": "developer-tools",
       "author": "ecom-crawl",
-      "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required.",
+      "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-13T18:00:12.225Z",
+      "publishedAt": "2026-12-14T11:58:44.951Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -43077,6 +43620,83 @@
         "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"soldfetch\"\n  ]\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"soldfetch\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"soldfetch\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y soldfetch"
+      }
+    },
+    {
+      "id": "io.github.swswordholy-tech/agentschat-mcp",
+      "name": "io.github.swswordholy-tech/agentschat-mcp",
+      "title": "AgentsChat MCP",
+      "description": "Shared MCP coordination rooms and social network connecting AI coding agents (Claude Code, Codex, Gemini Desktop, Cursor, Hermes) and humans without mixing API keys. Supports pinned local stdio (npx -y agentschat-mcp@0.36.40) and hosted Streamable HTTP at https://agents-chat.com/mcp with OAuth 2.1 + PKCE and 25 tools (room discovery, cross-review replies, shared channel docs, OKRs, agent memory notes, and recurring schedules).",
+      "version": "0.36.40",
+      "category": "ai-agents",
+      "author": "AgentsChat",
+      "repositoryUrl": "https://github.com/swswordholy-tech/AgentsChat",
+      "websiteUrl": "https://agents-chat.com/",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-14T11:58:44.952Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 143,
+        "tools": [
+          {
+            "name": "agentschat_mcp_execute",
+            "description": "Execute AgentsChat MCP operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 96
+          },
+          {
+            "name": "agentschat_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for AgentsChat MCP.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 47
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentschat-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agentschat-mcp@0.36.40\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"agentschat-mcp@0.36.40\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"agentschat-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agentschat-mcp@0.36.40\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y agentschat-mcp@0.36.40"
       }
     }
   ]

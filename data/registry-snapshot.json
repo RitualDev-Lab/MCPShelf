@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:14:49.579Z",
+  "updatedAt": "2026-12-14T11:58:43.765Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -171,6 +171,12 @@
     },
     {
       "id": "ai.aard/aard",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.ablion/ablion-zdr-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -657,6 +663,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.agentpublish/agentpublish",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.agentrapay/agentra",
       "license": "MIT",
       "envKeys": [],
@@ -862,6 +874,12 @@
     },
     {
       "id": "ai.aiphotoanimator/photo-animator",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.avaloncompany/ai-search-geo-auditor",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1409,6 +1427,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.arcopolis/arcopolis",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.ariso/ari",
       "license": "MIT",
       "envKeys": [],
@@ -1441,12 +1465,6 @@
     },
     {
       "id": "ai.arketo/arketo",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.arpi/arpi-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2309,6 +2327,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.bolta/bolta",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.bolthub/mcp",
       "packageIdentifier": "@bolthub/mcp",
       "license": "MIT",
@@ -2614,6 +2638,12 @@
     },
     {
       "id": "ae.easyvoice/tts",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.arpi/arpi-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2978,6 +3008,12 @@
     },
     {
       "id": "ai.atlier/project-desk",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.avaloncompany/prompt-injection-rag-crawler",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

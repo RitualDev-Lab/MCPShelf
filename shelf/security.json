@@ -37,13 +37,13 @@
     "name": "io.github.RitualDev-Lab/ctxguard",
     "title": "ctxguard — Enterprise Context Optimization & Security MCP Proxy",
     "description": "Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction & cache alignment.",
-    "version": "0.1.1",
+    "version": "0.1.4",
     "category": "security",
     "author": "RitualDev-Lab",
     "repositoryUrl": "https://github.com/RitualDev-Lab/ctxguard",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-08T04:40:18.967768Z",
+    "publishedAt": "2026-12-13T21:16:14.075563Z",
     "trustScore": 9.8,
     "securityRating": "Very High",
     "trustBreakdown": {
@@ -324,6 +324,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentplaybooks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentplaybooks/agentplaybooks\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"agentplaybooks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentplaybooks/agentplaybooks\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.agentplaybooks/agentplaybooks"
+    }
+  },
+  {
+    "id": "ai.avaloncompany/ai-search-geo-auditor",
+    "name": "ai.avaloncompany/ai-search-geo-auditor",
+    "title": "AI Search (GEO) Audit",
+    "description": "Audit a site for AI search: llms.txt, GPTBot and other AI crawler rules in robots.txt, AI readiness.",
+    "version": "1.0.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-14T08:37:01.323607Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.avaloncompany/ai-search-geo-auditor"
     }
   },
   {
@@ -645,6 +677,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"kyah\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ardyn/kyah\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"kyah\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ardyn/kyah\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.ardyn/kyah"
+    }
+  },
+  {
+    "id": "ai.avaloncompany/prompt-injection-rag-crawler",
+    "name": "ai.avaloncompany/prompt-injection-rag-crawler",
+    "title": "Prompt Injection Scanner & Safe RAG Crawler",
+    "description": "Crawl pages to clean Markdown for RAG and flag prompt-injection text before it reaches your LLM.",
+    "version": "1.0.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-14T08:37:02.039938Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.avaloncompany/prompt-injection-rag-crawler"
     }
   },
   {
