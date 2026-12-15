@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:14:49.579Z",
+  "updatedAt": "2026-12-15T17:56:57.278Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -128,6 +128,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.51studio/studio",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.69ai/69ai",
       "license": "MIT",
       "envKeys": [],
@@ -171,6 +177,12 @@
     },
     {
       "id": "ai.aard/aard",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.ablion/ablion-zdr-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -392,6 +404,13 @@
     },
     {
       "id": "ai.afmr/discovery",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agami/agami-core",
+      "packageIdentifier": "agami-core",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -657,6 +676,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.agentpublish/agentpublish",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.agentrapay/agentra",
       "license": "MIT",
       "envKeys": [],
@@ -867,6 +892,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.avaloncompany/ai-search-geo-auditor",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.ai-portal/ai-portal",
       "license": "MIT",
       "envKeys": [],
@@ -1043,6 +1074,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.alison/alison-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.allgasnobrakes/agnb",
       "license": "MIT",
       "envKeys": [],
@@ -1056,6 +1093,12 @@
     },
     {
       "id": "agency.almostimpossible/site",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.almutun/library",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1391,6 +1434,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.architecturestudio/architecture-studio",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.architool/architool",
       "license": "MIT",
       "envKeys": [],
@@ -1404,6 +1453,12 @@
     },
     {
       "id": "ai.arclan/registry",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.arcopolis/arcopolis",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1441,12 +1496,6 @@
     },
     {
       "id": "ai.arketo/arketo",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.arpi/arpi-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2309,6 +2358,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.bolta/bolta",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.bolthub/mcp",
       "packageIdentifier": "@bolthub/mcp",
       "license": "MIT",
@@ -2614,6 +2669,12 @@
     },
     {
       "id": "ae.easyvoice/tts",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.arpi/arpi-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2978,6 +3039,12 @@
     },
     {
       "id": "ai.atlier/project-desk",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.avaloncompany/prompt-injection-rag-crawler",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
