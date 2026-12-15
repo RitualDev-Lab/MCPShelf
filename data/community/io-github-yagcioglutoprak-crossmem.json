@@ -1,0 +1,7 @@
+{
+  "id": "io.github.yagcioglutoprak/crossmem",
+  "title": "crossmem",
+  "description": "Use Claude Code's Markdown project notes from Codex. The local stdio server exposes memory_index, memory_read, memory_search, memory_save and memory_forget. It checks for similar notes before creating a new one and moves forgotten files to a local trash folder. Install with brew install yagcioglutoprak/tap/crossmem, then run crossmem mcp. No API key is required for the server.",
+  "repositoryUrl": "https://github.com/yagcioglutoprak/crossmem",
+  "category": "developer-tools"
+}
