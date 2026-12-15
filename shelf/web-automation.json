@@ -34,7 +34,7 @@
   {
     "id": "ai.4ai/domains",
     "name": "ai.4ai/domains",
-    "title": "4ai – premium .ai domains for sale",
+    "title": "4ai \u2013 premium .ai domains for sale",
     "description": "Find a premium .ai domain for an AI startup: search names, value estimates, real sales, offers.",
     "version": "1.2.0",
     "category": "web-automation",
@@ -291,7 +291,7 @@
     "id": "ai.applyguy/apply-guy",
     "name": "ai.applyguy/apply-guy",
     "title": "Apply Guy: AI Job Search & 1-Click Apply",
-    "description": "Search millions of jobs and apply in one click. Submits real job applications with your résumé.",
+    "description": "Search millions of jobs and apply in one click. Submits real job applications with your r\u00e9sum\u00e9.",
     "version": "1.0.1",
     "category": "web-automation",
     "author": "Community",
@@ -835,7 +835,7 @@
     "id": "ai.bidclub/bidclub",
     "name": "ai.bidclub/bidclub",
     "title": "bidclub",
-    "description": "Search 45+ investor podcasts and read transcripts, TL;DRs, digests — bilingual EN/中文, keyless.",
+    "description": "Search 45+ investor podcasts and read transcripts, TL;DRs, digests \u2014 bilingual EN/\u4e2d\u6587, keyless.",
     "version": "1.0.0",
     "category": "web-automation",
     "author": "Community",
@@ -930,7 +930,7 @@
   {
     "id": "ai.bloopo/bloopo",
     "name": "ai.bloopo/bloopo",
-    "title": "Bloopo — Creative MCP",
+    "title": "Bloopo \u2014 Creative MCP",
     "description": "Create and edit images, video and audio. Research brands and manage saved creative assets.",
     "version": "0.1.2",
     "category": "web-automation",
@@ -1027,7 +1027,7 @@
     "id": "ai.boolsai/signals",
     "name": "ai.boolsai/signals",
     "title": "Boolsai Signals",
-    "description": "Quant-research MCP — tradeable signals from public-company website stack changes. 7 tools.",
+    "description": "Quant-research MCP \u2014 tradeable signals from public-company website stack changes. 7 tools.",
     "version": "1.0.0",
     "category": "web-automation",
     "author": "Community",
@@ -1155,7 +1155,7 @@
     "id": "ai.b77/google-search-console",
     "name": "ai.b77/google-search-console",
     "title": "Google Search Console",
-    "description": "Search rankings, clicks, and indexing for your site — in chat.",
+    "description": "Search rankings, clicks, and indexing for your site \u2014 in chat.",
     "version": "1.0.0",
     "category": "web-automation",
     "author": "Community",
@@ -1373,6 +1373,23 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"spiral\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ad.spiral/spiral\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"spiral\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ad.spiral/spiral\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ad.spiral/spiral"
+    }
+  },
+  {
+    "id": "io.github.joenayer/computer-use-mini",
+    "name": "io.github.joenayer/computer-use-mini",
+    "title": "computer-use-mini",
+    "description": "Single safe Rust MCP binary (8.6 MB, ~8 MB idle RAM, zero Node/Docker) for local computer use, persistent PTY shells, background GUI automation, and real signed-in Chrome tab control.",
+    "version": "0.10.27",
+    "category": "web-automation",
+    "author": "joenayer",
+    "repositoryUrl": "https://github.com/joenayer/computer-use-mini",
+    "websiteUrl": "https://joenayer.github.io/computer-use-mini/",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-15T12:00:00Z",
+    "transportType": "streamable-http",
+    "installSnippets": {
+      "terminal": "mini-mcpd --gui"
     }
   }
 ]
