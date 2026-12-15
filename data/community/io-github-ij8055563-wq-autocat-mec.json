@@ -1,0 +1,10 @@
+{
+  "id": "io.github.ij8055563-wq/autocat-mcp",
+  "title": "AutoCat MCP",
+  "description": "Read-only Solana token data for AI agents: price, market cap, FDV, liquidity, 24h volume, holders, mint and freeze authority, LP locked, top holder, the Token-2022 transfer fee, and the RugCheck score with its open risk flags, plus 50 decoded Solana errors. Stdio server, MIT, zero dependencies, no wallet, API key or sign-up.",
+  "repositoryUrl": "https://github.com/ij8055563-wq/Autocat-mec",
+  "category": "security",
+  "websiteUrl": "https://autocatsol.com/",
+  "installCommand": "npx -y github:ij8055563-wq/Autocat-mec",
+  "license": "MIT"
+}
