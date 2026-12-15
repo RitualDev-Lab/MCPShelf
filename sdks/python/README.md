@@ -29,11 +29,11 @@ uvx mcpshelf search secret
 ```
 
 ```python
-from mcpshelf import search_servers, audit_server
+from mcpshelf import search_servers
 
 results = search_servers("postgres")
-report = audit_server("io.github.RitualDev-Lab/agentshield")
-print(report)
+filtered = search_servers("postgres", category="databases", min_trust=8.0)
+print(filtered)
 ```
 
 ## Features
