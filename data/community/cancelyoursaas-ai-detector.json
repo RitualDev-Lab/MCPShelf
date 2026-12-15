@@ -1,0 +1,12 @@
+{
+  "id": "io.github.CancelYourSaas/ai-detector",
+  "title": "AI Detector",
+  "description": "Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos using explainable tell rules and a local open-weights classifier.",
+  "repositoryUrl": "https://github.com/CancelYourSaas/ai-detector",
+  "category": "developer-tools",
+  "installCommand": "npx -y @cancelyoursaas/ai-detector",
+  "packageIdentifier": "@cancelyoursaas/ai-detector",
+  "websiteUrl": "https://cancelyoursaas.com",
+  "license": "MIT",
+  "author": "CancelYourSaas"
+}
