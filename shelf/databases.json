@@ -65,6 +65,39 @@
     }
   },
   {
+    "id": "ai.agami/agami-core",
+    "name": "ai.agami/agami-core",
+    "title": "Agami",
+    "description": "Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.",
+    "version": "0.10.0",
+    "category": "databases",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/AgamiAI/agami-core",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-15T08:48:18.35739Z",
+    "trustScore": 8.8,
+    "securityRating": "High",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 1.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "packageIdentifier": "agami-core",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agami-core\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"agami-core\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agami-core\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"agami-core\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"agami-core\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"agami-core\"\n      ]\n    }\n  }\n}",
+      "terminal": "uvx agami-core"
+    }
+  },
+  {
     "id": "ai.annsa/annsa",
     "name": "ai.annsa/annsa",
     "title": "Annsa",
