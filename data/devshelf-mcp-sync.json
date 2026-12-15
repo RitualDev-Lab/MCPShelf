@@ -1302,14 +1302,14 @@
   },
   {
     "name": "SoldFetch",
-    "repo": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required.",
+    "repo": "https://github.com/ecom-crawl/soldfetch-mcp",
     "category": "AI Coding & MCP",
     "description": "SoldFetch is a hosted Streamable HTTP MCP server at https://soldfetch.com/api/mcp. It searches public eBay sold and active listings, browses categories, and looks up individual items through `search_ebay_sold`, `search_ebay_category`, and `get_ebay_item`. A SoldFetch API key is required via `API-...",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
     "featured": false,
     "mcpCommand": "npx -y soldfetch",
-    "goodFirstIssues": "https://github.com/ecom-crawl/soldfetch-mcp\n\nThe public repository contains the server metadata and connection examples. The service runs remotely. No local package or install command is required./issues",
+    "goodFirstIssues": "https://github.com/ecom-crawl/soldfetch-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
@@ -1319,6 +1319,48 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ricciflow-api-soldfetch",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "AgentsChat MCP",
+    "repo": "https://github.com/swswordholy-tech/AgentsChat",
+    "category": "AI Coding & MCP",
+    "description": "Shared MCP coordination rooms and social network connecting AI coding agents (Claude Code, Codex, Gemini Desktop, Cursor, Hermes) and humans without mixing API keys. Supports pinned local stdio (npx -y agentschat-mcp@0.36.40) and hosted Streamable HTTP at https://agents-chat.com/mcp with OAuth 2....",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y agentschat-mcp",
+    "goodFirstIssues": "https://github.com/swswordholy-tech/AgentsChat/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-swswordholy-tech-agentschat-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "crossmem",
+    "repo": "https://github.com/yagcioglutoprak/crossmem",
+    "category": "AI Coding & MCP",
+    "description": "Use Claude Code's Markdown project notes from Codex. The local stdio server exposes memory_index, memory_read, memory_search, memory_save and memory_forget. It checks for similar notes before creating a new one and moves forgotten files to a local trash folder. Install with brew install yagcioglu...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y crossmem",
+    "goodFirstIssues": "https://github.com/yagcioglutoprak/crossmem/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-yagcioglutoprak-crossmem",
     "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]

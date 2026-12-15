@@ -121,6 +121,16 @@
       "expiresAt": "2026-12-25T11:18:31.550Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "io.github.yagcioglutoprak/crossmem",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "crossmem — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-14T14:16:59.259Z",
+      "expiresAt": "2026-12-28T14:16:59.259Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
