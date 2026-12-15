@@ -768,6 +768,38 @@
     }
   },
   {
+    "id": "ai.bareun/bareun",
+    "name": "ai.bareun/bareun",
+    "title": "Bareun — Korean NLP & Spell/Grammar Checking",
+    "description": "Korean NLP: POS tagging, tokenization, spelling & spacing correction, Urimalsaem dictionary search",
+    "version": "3.0.2",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/gih2yun/bareun-mcp",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-15T00:00:04.212754Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bareun\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bareun/bareun\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"bareun\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bareun/bareun\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"bareun\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bareun/bareun\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.bareun/bareun"
+    }
+  },
+  {
     "id": "ae.begad/shop",
     "name": "ae.begad/shop",
     "title": "Begad (UAE marketplace)",
@@ -1085,6 +1117,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"deals\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bougietrip/deals\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.bougietrip/deals"
+    }
+  },
+  {
+    "id": "ai.arpi/arpi-mcp",
+    "name": "ai.arpi/arpi-mcp",
+    "title": "ECG Buddy (ARPI) - ECG analysis, research use",
+    "description": "Research Use Only. AI analysis of 12-lead ECG images and device files. Not for clinical diagnosis.",
+    "version": "2.0.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-14T05:17:30.016838Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"arpi-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arpi/arpi-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.arpi/arpi-mcp"
     }
   },
   {

@@ -1,0 +1,22 @@
+{
+  "id": "com.healthvietnam/mcp",
+  "title": "Health Vietnam MCP",
+  "description": "Zero-auth read-only Streamable HTTP MCP server (https://healthvietnam.com/mcp) exposing 5 clinical and knowledge tools: 8-language medical guide search, 2-level medical knowledge graph, topic index across 28 specialties, clinical methodology metadata, and 37 stateless calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, AHA PREVENT, HbA1c, lipids, blood pressure). Informational, non-diagnostic reference paired with 5 CC BY 4.0 SKILL.md skills.",
+  "repositoryUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "category": "ai-agents",
+  "websiteUrl": "https://healthvietnam.com/en/ai-agent",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.healthvietnam/mcp",
+    "title": "Health Vietnam MCP",
+    "description": "Zero-auth read-only Streamable HTTP MCP server exposing 5 medical knowledge and clinical-calculator tools (37 calculators, 8 languages). Informational, non-diagnostic reference.",
+    "version": "1.0.0",
+    "websiteUrl": "https://healthvietnam.com/en/ai-agent",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://healthvietnam.com/mcp"
+      }
+    ]
+  }
+}
