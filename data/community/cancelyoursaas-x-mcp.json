@@ -1,0 +1,12 @@
+{
+  "id": "io.github.CancelYourSaas/x-mcp",
+  "title": "X MCP",
+  "description": "Free MIT MCP server that finds top posts and reply opportunities on X, then drafts, schedules and posts through a Chrome extension in your own logged-in browser.",
+  "repositoryUrl": "https://github.com/CancelYourSaas/x-mcp",
+  "category": "productivity",
+  "installCommand": "npx -y @cancelyoursaas/x-mcp",
+  "packageIdentifier": "@cancelyoursaas/x-mcp",
+  "websiteUrl": "https://cancelyoursaas.com",
+  "license": "MIT",
+  "author": "CancelYourSaas"
+}
