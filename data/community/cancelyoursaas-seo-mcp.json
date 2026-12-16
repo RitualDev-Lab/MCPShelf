@@ -1,0 +1,12 @@
+{
+  "id": "io.github.CancelYourSaas/seo-mcp",
+  "title": "SEO MCP",
+  "description": "Free MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.",
+  "repositoryUrl": "https://github.com/CancelYourSaas/seo-mcp",
+  "category": "productivity",
+  "installCommand": "npx -y @cancelyoursaas/seo-mcp",
+  "packageIdentifier": "@cancelyoursaas/seo-mcp",
+  "websiteUrl": "https://cancelyoursaas.com",
+  "license": "MIT",
+  "author": "CancelYourSaas"
+}
