@@ -412,5 +412,14 @@
     "status": "pending_pr",
     "trustScore": 8.5,
     "slug": "io-github-yagcioglutoprak-crossmem"
+  },
+  {
+    "id": "sub_1797422493965",
+    "serverId": "io.github.Pocketaigc/seedtopic-mcp",
+    "title": "SeedTopic MCP — Reddit Subreddit Rule Precheck & Compliant Publishing Server",
+    "submittedAt": "2026-12-16T12:01:33.965Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-pocketaigc-seedtopic-mcp"
   }
 ]
