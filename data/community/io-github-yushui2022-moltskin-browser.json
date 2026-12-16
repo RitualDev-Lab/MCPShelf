@@ -1,0 +1,8 @@
+{
+  "id": "io.github.yushui2022/moltskin-browser",
+  "title": "Moltskin Browser",
+  "description": "Local stdio MCP server for the Moltskin Chromium fingerprint browser. With the desktop app running, agents can inspect pages, capture screenshots and compare test accounts in isolated profiles.",
+  "repositoryUrl": "https://github.com/yushui2022/Moltskin-Browser",
+  "category": "web-automation",
+  "installCommand": "uvx moltskin mcp"
+}
