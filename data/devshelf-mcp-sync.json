@@ -1259,6 +1259,132 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "AI Detector",
+    "repo": "https://github.com/CancelYourSaas/ai-detector",
+    "category": "AI Coding & MCP",
+    "description": "Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos using explainable tell rules and a local open-weights classifier.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @cancelyoursaas/ai-detector",
+    "goodFirstIssues": "https://github.com/CancelYourSaas/ai-detector/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-cancelyoursaas-ai-detector",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Hookcut",
+    "repo": "https://github.com/CancelYourSaas/hookcut-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Free MIT MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments. Exposes tools for transcription, clip selection and vertical rendering. Runs locally; requires uv.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @cancelyoursaas/hookcut-mcp",
+    "goodFirstIssues": "https://github.com/CancelYourSaas/hookcut-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-cancelyoursaas-hookcut-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Publishr",
+    "repo": "https://github.com/CancelYourSaas/publishr-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Free MIT MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. Runs locally; requires uv.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @cancelyoursaas/publishr-mcp",
+    "goodFirstIssues": "https://github.com/CancelYourSaas/publishr-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-cancelyoursaas-publishr-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "SEO MCP",
+    "repo": "https://github.com/CancelYourSaas/seo-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Free MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @cancelyoursaas/seo-mcp",
+    "goodFirstIssues": "https://github.com/CancelYourSaas/seo-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-cancelyoursaas-seo-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Slidecut",
+    "repo": "https://github.com/CancelYourSaas/slidecut-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Free MIT MCP server that makes TikTok and Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Runs locally; requires uv.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @cancelyoursaas/slidecut-mcp",
+    "goodFirstIssues": "https://github.com/CancelYourSaas/slidecut-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-cancelyoursaas-slidecut-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "X MCP",
+    "repo": "https://github.com/CancelYourSaas/x-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Free MIT MCP server that finds top posts and reply opportunities on X, then drafts, schedules and posts through a Chrome extension in your own logged-in browser.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @cancelyoursaas/x-mcp",
+    "goodFirstIssues": "https://github.com/CancelYourSaas/x-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-cancelyoursaas-x-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "Eventtia MCP",
     "repo": "https://github.com/Eventtia/connect-mcp-server",
     "category": "AI Coding & MCP",
@@ -1280,6 +1406,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Health Vietnam MCP",
+    "repo": "https://github.com/healthvietnam/healthvietnam.com",
+    "category": "AI Coding & MCP",
+    "description": "Zero-auth read-only Streamable HTTP MCP server (https://healthvietnam.com/mcp) exposing 5 clinical and knowledge tools: 8-language medical guide search, 2-level medical knowledge graph, topic index across 28 specialties, clinical methodology metadata, and 37 stateless calculators (WHO Asia-Pacifi...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y https://healthvietnam.com/mcp",
+    "goodFirstIssues": "https://github.com/healthvietnam/healthvietnam.com/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-healthvietnam-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "IMBA Wallet Agent MCP",
     "repo": "https://github.com/IMBAwallet/agent-mcp",
     "category": "AI Coding & MCP",
@@ -1298,6 +1445,48 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "com-imbawallet-agent",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "AutoCat MCP",
+    "repo": "https://github.com/ij8055563-wq/Autocat-mec",
+    "category": "AI Coding & MCP",
+    "description": "Read-only Solana token data for AI agents: price, market cap, FDV, liquidity, 24h volume, holders, mint and freeze authority, LP locked, top holder, the Token-2022 transfer fee, and the RugCheck score with its open risk flags, plus 50 decoded Solana errors. Stdio server, MIT, zero dependencies, n...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y github:ij8055563-wq/Autocat-mec",
+    "goodFirstIssues": "https://github.com/ij8055563-wq/Autocat-mec/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-ij8055563-wq-autocat-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Kleap",
+    "repo": "https://github.com/kleaphq/cli",
+    "category": "AI Coding & MCP",
+    "description": "Kleap builds a live website or app from a plain-language description, then hosts it. Hosted Streamable HTTP MCP server at https://kleap.co/api/mcp with OAuth, plus a local stdio server via npx -y kleap-cli. Tools let an AI assistant create and edit sites, read and change site files, publish with...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y kleap-cli",
+    "goodFirstIssues": "https://github.com/kleaphq/cli/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-kleaphq-kleap",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -1343,6 +1532,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Robot Speed",
+    "repo": "https://github.com/robot-speed/mcp",
+    "category": "AI Coding & MCP",
+    "description": "Robot Speed gives an AI assistant SEO tools for websites. The free Streamable HTTP endpoint at https://www.robot-speed.com/api/mcp/free needs no account, is rate-limited and read-only, and covers SEO audits, SEO score, meta tags, page speed, broken links, schema, readability, noindex checks, AI v...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y https://www.robot-speed.com/api/mcp",
+    "goodFirstIssues": "https://github.com/robot-speed/mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-robot-speed-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "AgentsChat MCP",
     "repo": "https://github.com/swswordholy-tech/AgentsChat",
     "category": "AI Coding & MCP",
@@ -1361,6 +1571,48 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-swswordholy-tech-agentschat-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "crossmem",
+    "repo": "https://github.com/yagcioglutoprak/crossmem",
+    "category": "AI Coding & MCP",
+    "description": "Use Claude Code's Markdown project notes from Codex. The local stdio server exposes memory_index, memory_read, memory_search, memory_save and memory_forget. It checks for similar notes before creating a new one and moves forgotten files to a local trash folder. Install with brew install yagcioglu...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y crossmem",
+    "goodFirstIssues": "https://github.com/yagcioglutoprak/crossmem/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-yagcioglutoprak-crossmem",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Moltskin Browser",
+    "repo": "https://github.com/yushui2022/Moltskin-Browser",
+    "category": "AI Coding & MCP",
+    "description": "Local stdio MCP server for the Moltskin Chromium fingerprint browser. With the desktop app running, agents can inspect pages, capture screenshots and compare test accounts in isolated profiles.",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx moltskin",
+    "goodFirstIssues": "https://github.com/yushui2022/Moltskin-Browser/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-yushui2022-moltskin-browser",
     "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]
