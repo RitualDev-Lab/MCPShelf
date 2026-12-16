@@ -98,6 +98,38 @@
     }
   },
   {
+    "id": "ai.agami/public-data",
+    "name": "ai.agami/public-data",
+    "title": "Agami Public Data",
+    "description": "Query public education data with governed SQL. Built on agami-core, #2 on BIRD LiveSQLBench Large.",
+    "version": "1.0.0",
+    "category": "databases",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-16T09:29:21.432362Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agami/public-data"
+    }
+  },
+  {
     "id": "ai.annsa/annsa",
     "name": "ai.annsa/annsa",
     "title": "Annsa",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:56:57.278Z",
+  "updatedAt": "2026-12-16T10:49:20.921Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -92,6 +92,12 @@
     },
     {
       "id": "ai.1325/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.14all/14all",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -411,6 +417,12 @@
     {
       "id": "ai.agami/agami-core",
       "packageIdentifier": "agami-core",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agami/public-data",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2858,6 +2870,12 @@
     {
       "id": "ai.autonomous.harness/harness",
       "packageIdentifier": "@autonomous-ai/harness-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ae.hirevana/hirevana",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

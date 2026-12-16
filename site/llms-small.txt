@@ -1,5 +1,5 @@
 # MCPShelf (Compact)
-> Verified Model Context Protocol (MCP) Registry & Agent Stack Builder (543+ servers).
+> Verified Model Context Protocol (MCP) Registry & Agent Stack Builder (558+ servers).
 
 Canonical URL: https://mcp.ritualdev.in/
 Repository: https://github.com/RitualDev-Lab/MCPShelf
@@ -20,4 +20,4 @@ OpenAPI Spec: https://mcp.ritualdev.in/openapi.json
 - [Poly](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-poly.html): Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS). (9.8/10)
 - [SkillPrism MCP Context Optimizer & Tool Search Proxy](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-skillprism.html): Progressive Skill Disclosure, Semantic Tool Search & Context Optimizer for AI Agents (9.8/10)
 - [WebSecAuditor AI Cybersecurity & Vulnerability Auditor](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-web-sec-auditor.html): Enterprise-grade AI vulnerability auditor for web applications, APIs, and codebases. (9.8/10)
-- [Achromat Machine Operational Memory](https://mcp.ritualdev.in/servers/ai-achromat-mcp-server.html): Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool. (9.3/10)
+- [AI Detector](https://mcp.ritualdev.in/servers/io-github-cancelyoursaas-ai-detector.html): Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos using explainable tell rules and a local open-weights classifier. (9.5/10)
