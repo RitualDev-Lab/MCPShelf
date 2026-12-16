@@ -131,6 +131,16 @@
       "expiresAt": "2026-12-28T14:16:59.259Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "io.github.Pocketaigc/seedtopic-mcp",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "SeedTopic MCP — Reddit Subreddit Rule Precheck & Compliant Publishing Server — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-16T12:01:34.676Z",
+      "expiresAt": "2026-12-30T12:01:34.676Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
