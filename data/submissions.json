@@ -412,5 +412,14 @@
     "status": "pending_pr",
     "trustScore": 8.5,
     "slug": "io-github-yagcioglutoprak-crossmem"
+  },
+  {
+    "id": "sub_1797444312627",
+    "serverId": "io.github.Felixdunn/exit-reality",
+    "title": "Exit Reality",
+    "submittedAt": "2026-12-16T18:05:12.627Z",
+    "status": "pending_pr",
+    "trustScore": 9,
+    "slug": "io-github-felixdunn-exit-reality"
   }
 ]

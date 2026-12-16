@@ -1,0 +1,18 @@
+{
+  "id": "io.github.Felixdunn/exit-reality",
+  "title": "Exit Reality",
+  "description": "Exit Reality is a hosted Streamable HTTP MCP server (endpoint `https://exitreality.archlinuxonthinkpad.workers.dev/mcp`, no install, no account) that prices the sell side of Solana tokens. It quotes the buy, then the sell of the exact tokens received, at the size named, and reads the mint account for Token-2022 exit risks (transfer fee, transfer hook, permanent delegate, pause). It returns a verdict (`clean`, `costly`, `sell_taxed`, `sell_risk`, `no_exit`, `no_entry`), round-trip cost, both legs, policy and a size sweep.\n\nTools (9): `launch_board`, `launch_exit`, `exit_quote`, `exit_batch`, `exit_pressure`, `exit_radar`, `wallet_scan`, `free_trial`, `prepay`. `exit_radar` and `wallet_scan` are free with no arguments; new clients get a 10-call trial; paid calls are 0.005 USDC via x402 v2 on Solana. Source: MIT at https://github.com/5xbb/exitreality-mcp (also contains a dependency-free stdio bridge). Docs: https://exitreality.archlinuxonthinkpad.workers.dev/llms.txt",
+  "repositoryUrl": "https://github.com/5xbb/exitreality-mcp",
+  "category": "ai-agents",
+  "serverJson": {
+    "name": "io.github.Felixdunn/exit-reality",
+    "version": "1.0.1",
+    "description": "Sell-side exit pricing for Solana tokens: round-trip cost, Token-2022 exit risks, and a size sweep.",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://exitreality.archlinuxonthinkpad.workers.dev/mcp"
+      }
+    ]
+  }
+}
