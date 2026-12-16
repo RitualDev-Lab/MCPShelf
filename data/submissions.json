@@ -412,5 +412,14 @@
     "status": "pending_pr",
     "trustScore": 8.5,
     "slug": "io-github-yagcioglutoprak-crossmem"
+  },
+  {
+    "id": "sub_1797453643207",
+    "serverId": "io.github.wdhens/paid-data-feeds",
+    "title": "Paid Data Feeds (x402) for AI agents",
+    "submittedAt": "2026-12-16T20:40:43.207Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-wdhens-paid-data-feeds"
   }
 ]

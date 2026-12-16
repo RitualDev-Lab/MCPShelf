@@ -1,0 +1,7 @@
+{
+  "id": "io.github.wdhens/paid-data-feeds",
+  "title": "Paid Data Feeds (x402) for AI agents",
+  "description": "Remote MCP server (streamable HTTP) at https://strawberryking.synology.me/mcp. Pay-per-call data feeds for AI agents, paid in USDC on Base via x402: crypto signals, DeFi and stablecoin yields, CVE/package risk, Dutch/EU energy data. Compact fixed-shape JSON answers; free trial calls.",
+  "repositoryUrl": "https://github.com/wdhens/trading-bot-nas",
+  "category": "ai-agents"
+}
