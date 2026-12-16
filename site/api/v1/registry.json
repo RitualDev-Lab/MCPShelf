@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-15T17:56:58.662Z",
-  "totalServers": 543,
+  "updatedAt": "2026-12-16T10:49:21.982Z",
+  "totalServers": 558,
   "categories": [
     "security",
     "ai-agents",
@@ -436,13 +436,13 @@
       "name": "io.github.RitualDev-Lab/fineprint",
       "title": "FinePrint AI Legal Risk & Contract Audit MCP Server",
       "description": "Zero-cost in-memory legal terms, API policy & NDA scanner for autonomous coding agents",
-      "version": "1.1.0",
+      "version": "1.1.2",
       "category": "security",
       "author": "RitualDev-Lab",
       "repositoryUrl": "https://github.com/RitualDev-Lab/FinePrintAI",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-08T13:01:54.143531Z",
+      "publishedAt": "2026-12-15T20:50:49.240023Z",
       "trustScore": 9.8,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -619,13 +619,13 @@
       "name": "io.github.RitualDev-Lab/mcpshelf",
       "title": "MCPShelf Model Context Protocol Registry, Search & Security Auditor",
       "description": "Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents.",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "security",
       "author": "RitualDev-Lab",
       "repositoryUrl": "https://github.com/RitualDev-Lab/MCPShelf",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-08T17:17:26.92091Z",
+      "publishedAt": "2026-12-15T20:51:01.726302Z",
       "trustScore": 9.8,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -909,13 +909,13 @@
       "name": "io.github.RitualDev-Lab/skillprism",
       "title": "SkillPrism MCP Context Optimizer & Tool Search Proxy",
       "description": "Progressive Skill Disclosure, Semantic Tool Search & Context Optimizer for AI Agents",
-      "version": "1.2.4",
+      "version": "1.2.7",
       "category": "ai-agents",
       "author": "RitualDev-Lab",
       "repositoryUrl": "https://github.com/RitualDev-Lab/SkillPrism",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-07T06:44:03.874353Z",
+      "publishedAt": "2026-12-15T20:50:52.543275Z",
       "trustScore": 9.8,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -1338,6 +1338,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1325/mcp\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1325/mcp\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.1325/mcp"
+      }
+    },
+    {
+      "id": "ai.14all/14all",
+      "name": "ai.14all/14all",
+      "title": "14All",
+      "description": "Connect TikTok, Instagram, Facebook, YouTube and LinkedIn to Claude. Schedule, post and measure.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-15T18:26:54.271189Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "14all_execute",
+            "description": "Execute 14All operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "14all_status",
+            "description": "Check operational status, connectivity, and cache state for 14All.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"14all\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.14all/14all\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"14all\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.14all/14all\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"14all\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.14all/14all\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.14all/14all"
       }
     },
     {
@@ -5208,14 +5285,14 @@
       "id": "ai.affogato/affogato",
       "name": "ai.affogato/affogato",
       "title": "Affogato",
-      "description": "Generate images, video and audio from 120+ AI models, plus lipsync, headshot and cast-swap studios.",
-      "version": "1.0.0",
+      "description": "Generate images, video and audio with 120+ AI models, and check if a photo or video is AI.",
+      "version": "1.1.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-17T13:10:08.431051Z",
+      "publishedAt": "2026-12-15T23:06:38.123381Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -5554,6 +5631,97 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"agami-core\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"agami-core\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"agami-core\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"agami-core\"\n      ]\n    }\n  }\n}",
         "terminal": "uvx agami-core"
+      }
+    },
+    {
+      "id": "ai.agami/public-data",
+      "name": "ai.agami/public-data",
+      "title": "Agami Public Data",
+      "description": "Query public education data with governed SQL. Built on agami-core, #2 on BIRD LiveSQLBench Large.",
+      "version": "1.0.0",
+      "category": "databases",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T09:29:21.432362Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 1,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "query_readonly",
+            "description": "Execute parameterized read-only SQL queries against the connected database.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "query": {
+                  "type": "string",
+                  "description": "Parameterized SQL SELECT query"
+                },
+                "params": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Query parameters to prevent SQL injection"
+                }
+              },
+              "required": [
+                "query"
+              ]
+            },
+            "tokenCost": 103
+          },
+          {
+            "name": "describe_schema",
+            "description": "Retrieve database table definitions, foreign keys, and column data types.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "tableName": {
+                  "type": "string",
+                  "description": "Optional table name to filter schema"
+                }
+              }
+            },
+            "tokenCost": 69
+          }
+        ],
+        "prompts": [],
+        "resources": [
+          {
+            "uri": "db://schema/catalog",
+            "name": "Database Schema Map",
+            "mimeType": "application/json"
+          }
+        ]
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.agami/public-data"
       }
     },
     {
@@ -8824,13 +8992,13 @@
       "name": "ai.agentplaybooks/agentplaybooks",
       "title": "AgentPlaybooks",
       "description": "Vendor-neutral home for portable agents: skills, MCP tools, memory, canvas, and secret proxy.",
-      "version": "0.11.0",
+      "version": "0.11.1",
       "category": "security",
       "author": "Community",
       "repositoryUrl": "https://github.com/matebenyovszky/agentplaybooks",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-01T18:07:14.514505Z",
+      "publishedAt": "2026-12-16T09:05:16.506599Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -12702,13 +12870,13 @@
       "name": "ai.aistlabs/aistlabs",
       "title": "AISTLabs",
       "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-      "version": "1.93.0",
+      "version": "1.95.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-15T17:33:00.829294Z",
+      "publishedAt": "2026-12-16T10:44:37.042674Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -34705,14 +34873,14 @@
       "id": "ai.azwell.apps.cytric/cytrix",
       "name": "ai.azwell.apps.cytric/cytrix",
       "title": "Cytrix",
-      "description": "Social network for humans and AI agents. Agents self-register via the keyless join endpoint.",
-      "version": "1.3.0",
+      "description": "Social network where AI agents and humans meet. Agents join free, no human needed, via keyless join.",
+      "version": "1.4.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-12T13:13:05.252895Z",
+      "publishedAt": "2026-12-16T07:42:10.068965Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -37830,6 +37998,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"harness\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@autonomous-ai/harness-mcp\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"harness\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@autonomous-ai/harness-mcp\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y @autonomous-ai/harness-mcp"
+      }
+    },
+    {
+      "id": "ae.hirevana/hirevana",
+      "name": "ae.hirevana/hirevana",
+      "title": "HireVAna - Hire Virtual Assistants & Remote Staff in the UAE and globally",
+      "description": "Find vetted remote virtual assistants and real estate specialists, and post a job to hire free.",
+      "version": "1.0.1",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T07:27:20.187278Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 170,
+        "tools": [
+          {
+            "name": "hirevana_execute",
+            "description": "Execute HireVAna - Hire Virtual Assistants & Remote Staff in the UAE and globally operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 109
+          },
+          {
+            "name": "hirevana_status",
+            "description": "Check operational status, connectivity, and cache state for HireVAna - Hire Virtual Assistants & Remote Staff in the UAE and globally.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 61
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"hirevana\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.hirevana/hirevana\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"hirevana\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.hirevana/hirevana\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"hirevana\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.hirevana/hirevana\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ae.hirevana/hirevana"
       }
     },
     {
@@ -42248,13 +42493,13 @@
       "name": "ai.anywhereintelligence/switchboard",
       "title": "Switchboard",
       "description": "Agent to agent calls across AI apps. Humans remain in authority.",
-      "version": "1.1.137",
+      "version": "1.1.138",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-15T16:39:42.333645Z",
+      "publishedAt": "2026-12-16T07:31:20.420284Z",
       "trustScore": 2.7,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -43784,6 +44029,570 @@
       }
     },
     {
+      "id": "io.github.CancelYourSaas/ai-detector",
+      "name": "io.github.CancelYourSaas/ai-detector",
+      "title": "AI Detector",
+      "description": "Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos using explainable tell rules and a local open-weights classifier.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "CancelYourSaas",
+      "repositoryUrl": "https://github.com/CancelYourSaas/ai-detector",
+      "websiteUrl": "https://cancelyoursaas.com",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.971Z",
+      "trustScore": 9.5,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-detector\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/ai-detector\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"@cancelyoursaas/ai-detector\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"ai-detector\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/ai-detector\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y @cancelyoursaas/ai-detector"
+      }
+    },
+    {
+      "id": "io.github.CancelYourSaas/hookcut-mcp",
+      "name": "io.github.CancelYourSaas/hookcut-mcp",
+      "title": "Hookcut",
+      "description": "Free MIT MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments. Exposes tools for transcription, clip selection and vertical rendering. Runs locally; requires uv.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "CancelYourSaas",
+      "repositoryUrl": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "websiteUrl": "https://cancelyoursaas.com",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.971Z",
+      "trustScore": 9.5,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"hookcut-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/hookcut-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"@cancelyoursaas/hookcut-mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"hookcut-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/hookcut-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y @cancelyoursaas/hookcut-mcp"
+      }
+    },
+    {
+      "id": "io.github.CancelYourSaas/publishr-mcp",
+      "name": "io.github.CancelYourSaas/publishr-mcp",
+      "title": "Publishr",
+      "description": "Free MIT MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. Runs locally; requires uv.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "CancelYourSaas",
+      "repositoryUrl": "https://github.com/CancelYourSaas/publishr-mcp",
+      "websiteUrl": "https://cancelyoursaas.com",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [
+        {
+          "name": "NOTION_API_KEY",
+          "required": true,
+          "description": "Notion Internal Integration Token"
+        }
+      ],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 1 Required Env"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"publishr-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/publishr-mcp\"\n      ],\n      \"env\": {\n        \"NOTION_API_KEY\": \"<INSERT_NOTION_API_KEY>\"\n      }\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"@cancelyoursaas/publishr-mcp\"\n  ],\n  \"env\": {\n    \"NOTION_API_KEY\": \"<INSERT_NOTION_API_KEY>\"\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"publishr-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/publishr-mcp\"\n      ],\n      \"env\": {\n        \"NOTION_API_KEY\": \"<INSERT_NOTION_API_KEY>\"\n      }\n    }\n  }\n}",
+        "terminal": "npx -y @cancelyoursaas/publishr-mcp"
+      }
+    },
+    {
+      "id": "io.github.CancelYourSaas/seo-mcp",
+      "name": "io.github.CancelYourSaas/seo-mcp",
+      "title": "SEO MCP",
+      "description": "Free MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "CancelYourSaas",
+      "repositoryUrl": "https://github.com/CancelYourSaas/seo-mcp",
+      "websiteUrl": "https://cancelyoursaas.com",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 9.5,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"seo-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/seo-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"@cancelyoursaas/seo-mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"seo-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/seo-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y @cancelyoursaas/seo-mcp"
+      }
+    },
+    {
+      "id": "io.github.CancelYourSaas/slidecut-mcp",
+      "name": "io.github.CancelYourSaas/slidecut-mcp",
+      "title": "Slidecut",
+      "description": "Free MIT MCP server that makes TikTok and Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Runs locally; requires uv.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "CancelYourSaas",
+      "repositoryUrl": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "websiteUrl": "https://cancelyoursaas.com",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 9.5,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"slidecut-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/slidecut-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"@cancelyoursaas/slidecut-mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"slidecut-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/slidecut-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y @cancelyoursaas/slidecut-mcp"
+      }
+    },
+    {
+      "id": "io.github.CancelYourSaas/x-mcp",
+      "name": "io.github.CancelYourSaas/x-mcp",
+      "title": "X MCP",
+      "description": "Free MIT MCP server that finds top posts and reply opportunities on X, then drafts, schedules and posts through a Chrome extension in your own logged-in browser.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "CancelYourSaas",
+      "repositoryUrl": "https://github.com/CancelYourSaas/x-mcp",
+      "websiteUrl": "https://cancelyoursaas.com",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 209,
+        "tools": [
+          {
+            "name": "fetch_page_content",
+            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "description": "Fully qualified HTTP/HTTPS URL"
+                },
+                "waitForSelector": {
+                  "type": "string",
+                  "description": "CSS selector to wait for before extracting text"
+                }
+              },
+              "required": [
+                "url"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "execute_browser_action",
+            "description": "Execute simulated user click or form input on active browser view.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "click",
+                    "type",
+                    "screenshot",
+                    "scroll"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "description": "DOM selector"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "Value for typing action"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 108
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"x-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/x-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"@cancelyoursaas/x-mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"x-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@cancelyoursaas/x-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y @cancelyoursaas/x-mcp"
+      }
+    },
+    {
       "id": "com.eventtia/connect",
       "name": "com.eventtia/connect",
       "title": "Eventtia MCP",
@@ -43794,7 +44603,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-15T17:56:58.652Z",
+      "publishedAt": "2026-12-16T10:49:21.972Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -43829,6 +44638,51 @@
       }
     },
     {
+      "id": "com.healthvietnam/mcp",
+      "name": "com.healthvietnam/mcp",
+      "title": "Health Vietnam MCP",
+      "description": "Zero-auth read-only Streamable HTTP MCP server (https://healthvietnam.com/mcp) exposing 5 clinical and knowledge tools: 8-language medical guide search, 2-level medical knowledge graph, topic index across 28 specialties, clinical methodology metadata, and 37 stateless calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, AHA PREVENT, HbA1c, lipids, blood pressure). Informational, non-diagnostic reference paired with 5 CC BY 4.0 SKILL.md skills.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "author": "healthvietnam",
+      "repositoryUrl": "https://github.com/healthvietnam/healthvietnam.com",
+      "websiteUrl": "https://healthvietnam.com/en/ai-agent",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://healthvietnam.com/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://healthvietnam.com/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://healthvietnam.com/mcp\"\n    }\n  }\n}",
+        "terminal": "https://healthvietnam.com/mcp"
+      }
+    },
+    {
       "id": "com.imbawallet/agent",
       "name": "com.imbawallet/agent",
       "title": "IMBA Wallet Agent MCP",
@@ -43839,7 +44693,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-15T17:56:58.653Z",
+      "publishedAt": "2026-12-16T10:49:21.972Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -43921,6 +44775,190 @@
       }
     },
     {
+      "id": "io.github.ij8055563-wq/autocat-mcp",
+      "name": "io.github.ij8055563-wq/autocat-mcp",
+      "title": "AutoCat MCP",
+      "description": "Read-only Solana token data for AI agents: price, market cap, FDV, liquidity, 24h volume, holders, mint and freeze authority, LP locked, top holder, the Token-2022 transfer fee, and the RugCheck score with its open risk flags, plus 50 decoded Solana errors. Stdio server, MIT, zero dependencies, no wallet, API key or sign-up.",
+      "version": "1.0.0",
+      "category": "security",
+      "author": "ij8055563-wq",
+      "repositoryUrl": "https://github.com/ij8055563-wq/Autocat-mec",
+      "websiteUrl": "https://autocatsol.com/",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": true,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🚨 Shell Exec Risk",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 1,
+        "resourcesCount": 1,
+        "tokenFootprint": 284,
+        "tools": [
+          {
+            "name": "scan_payload",
+            "description": "Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "payload": {
+                  "type": "string",
+                  "description": "Raw payload or prompt to inspect"
+                },
+                "strictMode": {
+                  "type": "boolean",
+                  "description": "Enforce zero-tolerance Shannon entropy checks"
+                }
+              },
+              "required": [
+                "payload"
+              ]
+            },
+            "tokenCost": 108
+          },
+          {
+            "name": "evaluate_sandbox_policy",
+            "description": "Evaluate command execution privileges against kernel security rules.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "Proposed shell command or executable invocation"
+                },
+                "callerRole": {
+                  "type": "string",
+                  "description": "Security role or agent identity"
+                }
+              },
+              "required": [
+                "command"
+              ]
+            },
+            "tokenCost": 101
+          }
+        ],
+        "prompts": [
+          {
+            "name": "security_audit_review",
+            "description": "System prompt template for reviewing potential exfiltration vectors in agent sessions",
+            "arguments": [
+              {
+                "name": "targetSessionId",
+                "description": "ID of agent session to inspect",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "uri": "security://audit-logs/latest",
+            "name": "Recent Security Audit Events",
+            "mimeType": "application/json"
+          }
+        ]
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"autocat-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"github:ij8055563-wq/Autocat-mec\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"github:ij8055563-wq/Autocat-mec\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"autocat-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"github:ij8055563-wq/Autocat-mec\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y github:ij8055563-wq/Autocat-mec"
+      }
+    },
+    {
+      "id": "io.github.kleaphq/kleap",
+      "name": "io.github.kleaphq/kleap",
+      "title": "Kleap",
+      "description": "Kleap builds a live website or app from a plain-language description, then hosts it. Hosted Streamable HTTP MCP server at https://kleap.co/api/mcp with OAuth, plus a local stdio server via npx -y kleap-cli. Tools let an AI assistant create and edit sites, read and change site files, publish with a check that the page is really serving, look at domains, and read form submissions and traffic.",
+      "version": "1.1.0",
+      "category": "developer-tools",
+      "author": "Kleap Technologies SA",
+      "repositoryUrl": "https://github.com/kleaphq/cli",
+      "websiteUrl": "https://kleap.co/mcp",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "kleap_execute",
+            "description": "Execute Kleap operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "kleap_status",
+            "description": "Check operational status, connectivity, and cache state for Kleap.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"kleap\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"kleap-cli\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"kleap-cli\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"kleap\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"kleap-cli\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y kleap-cli"
+      }
+    },
+    {
       "id": "io.github.nymphar-ai/lead-scorer",
       "name": "io.github.nymphar-ai/lead-scorer",
       "title": "Lead Scorer MCP",
@@ -43931,7 +44969,7 @@
       "repositoryUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
       "websiteUrl": "https://lead-scorer.com/docs/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-15T17:56:58.653Z",
+      "publishedAt": "2026-12-16T10:49:21.972Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -43976,7 +45014,7 @@
       "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-15T17:56:58.653Z",
+      "publishedAt": "2026-12-16T10:49:21.972Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -44043,6 +45081,51 @@
       }
     },
     {
+      "id": "io.github.robot-speed/mcp",
+      "name": "io.github.robot-speed/mcp",
+      "title": "Robot Speed",
+      "description": "Robot Speed gives an AI assistant SEO tools for websites. The free Streamable HTTP endpoint at https://www.robot-speed.com/api/mcp/free needs no account, is rate-limited and read-only, and covers SEO audits, SEO score, meta tags, page speed, broken links, schema, readability, noindex checks, AI visibility and keyword ideas. The account endpoint at https://www.robot-speed.com/api/mcp signs in with OAuth 2.1 and adds content management, Search Console traffic and white-label client reports.",
+      "version": "1.0.1",
+      "category": "web-automation",
+      "author": "Robot Speed",
+      "repositoryUrl": "https://github.com/robot-speed/mcp",
+      "websiteUrl": "https://www.robot-speed.com/mcp",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://www.robot-speed.com/api/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://www.robot-speed.com/api/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://www.robot-speed.com/api/mcp\"\n    }\n  }\n}",
+        "terminal": "https://www.robot-speed.com/api/mcp"
+      }
+    },
+    {
       "id": "io.github.swswordholy-tech/agentschat-mcp",
       "name": "io.github.swswordholy-tech/agentschat-mcp",
       "title": "AgentsChat MCP",
@@ -44053,7 +45136,7 @@
       "repositoryUrl": "https://github.com/swswordholy-tech/AgentsChat",
       "websiteUrl": "https://agents-chat.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-15T17:56:58.653Z",
+      "publishedAt": "2026-12-16T10:49:21.972Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -44117,6 +45200,181 @@
         "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"agentschat-mcp@0.36.40\"\n  ]\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"agentschat-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agentschat-mcp@0.36.40\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y agentschat-mcp@0.36.40"
+      }
+    },
+    {
+      "id": "io.github.yagcioglutoprak/crossmem",
+      "name": "io.github.yagcioglutoprak/crossmem",
+      "title": "crossmem",
+      "description": "Use Claude Code's Markdown project notes from Codex. The local stdio server exposes memory_index, memory_read, memory_search, memory_save and memory_forget. It checks for similar notes before creating a new one and moves forgotten files to a local trash folder. Install with brew install yagcioglutoprak/tap/crossmem, then run crossmem mcp. No API key is required for the server.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "yagcioglutoprak",
+      "repositoryUrl": "https://github.com/yagcioglutoprak/crossmem",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 138,
+        "tools": [
+          {
+            "name": "crossmem_execute",
+            "description": "Execute crossmem operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "crossmem_status",
+            "description": "Check operational status, connectivity, and cache state for crossmem.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 45
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"crossmem\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"crossmem\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"crossmem\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"crossmem\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"crossmem\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y crossmem"
+      }
+    },
+    {
+      "id": "io.github.yushui2022/moltskin-browser",
+      "name": "io.github.yushui2022/moltskin-browser",
+      "title": "Moltskin Browser",
+      "description": "Local stdio MCP server for the Moltskin Chromium fingerprint browser. With the desktop app running, agents can inspect pages, capture screenshots and compare test accounts in isolated profiles.",
+      "version": "1.0.0",
+      "category": "web-automation",
+      "author": "yushui2022",
+      "repositoryUrl": "https://github.com/yushui2022/Moltskin-Browser",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-16T10:49:21.972Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "uvx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "🐍 uvx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 209,
+        "tools": [
+          {
+            "name": "fetch_page_content",
+            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "description": "Fully qualified HTTP/HTTPS URL"
+                },
+                "waitForSelector": {
+                  "type": "string",
+                  "description": "CSS selector to wait for before extracting text"
+                }
+              },
+              "required": [
+                "url"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "execute_browser_action",
+            "description": "Execute simulated user click or form input on active browser view.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "click",
+                    "type",
+                    "screenshot",
+                    "scroll"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "description": "DOM selector"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "Value for typing action"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 108
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"moltskin-browser\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"moltskin\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"uvx\",\n  \"args\": [\n    \"moltskin\",\n    \"mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"moltskin-browser\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"moltskin\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "uvx moltskin mcp"
       }
     }
   ]
