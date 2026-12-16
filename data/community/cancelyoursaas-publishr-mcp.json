@@ -1,0 +1,12 @@
+{
+  "id": "io.github.CancelYourSaas/publishr-mcp",
+  "title": "Publishr",
+  "description": "Free MIT MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. Runs locally; requires uv.",
+  "repositoryUrl": "https://github.com/CancelYourSaas/publishr-mcp",
+  "category": "productivity",
+  "installCommand": "npx -y @cancelyoursaas/publishr-mcp",
+  "packageIdentifier": "@cancelyoursaas/publishr-mcp",
+  "websiteUrl": "https://cancelyoursaas.com",
+  "license": "MIT",
+  "author": "CancelYourSaas"
+}

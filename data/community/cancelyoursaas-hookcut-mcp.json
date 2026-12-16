@@ -1,0 +1,12 @@
+{
+  "id": "io.github.CancelYourSaas/hookcut-mcp",
+  "title": "Hookcut",
+  "description": "Free MIT MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments. Exposes tools for transcription, clip selection and vertical rendering. Runs locally; requires uv.",
+  "repositoryUrl": "https://github.com/CancelYourSaas/hookcut-mcp",
+  "category": "productivity",
+  "installCommand": "npx -y @cancelyoursaas/hookcut-mcp",
+  "packageIdentifier": "@cancelyoursaas/hookcut-mcp",
+  "websiteUrl": "https://cancelyoursaas.com",
+  "license": "MIT",
+  "author": "CancelYourSaas"
+}

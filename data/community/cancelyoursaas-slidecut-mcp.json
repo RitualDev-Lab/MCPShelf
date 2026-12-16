@@ -1,0 +1,12 @@
+{
+  "id": "io.github.CancelYourSaas/slidecut-mcp",
+  "title": "Slidecut",
+  "description": "Free MIT MCP server that makes TikTok and Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Runs locally; requires uv.",
+  "repositoryUrl": "https://github.com/CancelYourSaas/slidecut-mcp",
+  "category": "productivity",
+  "installCommand": "npx -y @cancelyoursaas/slidecut-mcp",
+  "packageIdentifier": "@cancelyoursaas/slidecut-mcp",
+  "websiteUrl": "https://cancelyoursaas.com",
+  "license": "MIT",
+  "author": "CancelYourSaas"
+}
