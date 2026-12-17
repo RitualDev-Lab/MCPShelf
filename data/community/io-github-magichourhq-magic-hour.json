@@ -1,0 +1,28 @@
+{
+  "id": "io.github.magichourhq/magic-hour",
+  "title": "Magic Hour MCP",
+  "description": "Official hosted Streamable HTTP MCP server for Magic Hour (https://mcp.magichour.ai/), a browser-based AI video, image, and audio creation and editing platform. Exposes Magic Hour API workflows for text-to-video, image-to-video, lip sync, AI image generation/editing, and AI voice generation with OAuth 2.1 or Bearer API key auth. Listed in the official MCP Registry as io.github.magichourhq/magic-hour.",
+  "repositoryUrl": "https://github.com/magichourhq/magic-hour-mcp",
+  "category": "ai-agents",
+  "websiteUrl": "https://magichour.ai/mcp",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "Magic Hour",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.github.magichourhq/magic-hour",
+    "title": "Magic Hour",
+    "description": "Create and edit images, videos, and audio through Magic Hour's hosted Streamable HTTP MCP server.",
+    "version": "0.1.0",
+    "repository": {
+      "url": "https://github.com/magichourhq/magic-hour-mcp",
+      "source": "github"
+    },
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.magichour.ai/"
+      }
+    ]
+  }
+}
