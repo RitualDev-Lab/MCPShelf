@@ -141,6 +141,16 @@
       "expiresAt": "2026-12-30T12:01:34.676Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "com.packpasseu.einvoice/eu-einvoice-preflight",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "EU E-Invoice Pre-Flight Validator & Parser MCP Server — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-17T08:00:12.276Z",
+      "expiresAt": "2026-12-31T08:00:12.276Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
