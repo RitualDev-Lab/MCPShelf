@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>seal - Model Context Protocol (MCP) Server Security Audit & Install</title>
-  <meta name="description" content="Verify Seal AI decision receipts: signed evidence anyone can check, no account needed. Install seal into Cursor, Claude Desktop, Windsurf, Cline, and Zed. Verified Trust Score: 3/10. Context footprint: ~134 tokens.">
+  <meta name="description" content="Verify signed records, try a payment check or request signed authorisation with a sandbox key. Install seal into Cursor, Claude Desktop, Windsurf, Cline, and Zed. Verified Trust Score: 3/10. Context footprint: ~284 tokens.">
   <link rel="canonical" href="https://mcp.ritualdev.in/servers/ai-aqta-seal.html">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/favicon.png">
 
   <!-- Advanced SEO & GEO Meta Tags -->
-  <meta name="keywords" content="seal, developer-tools, model context protocol, mcp server, claude desktop, cursor ide, windsurf ai, cline, zed editor, ritualdev">
+  <meta name="keywords" content="seal, security, model context protocol, mcp server, claude desktop, cursor ide, windsurf ai, cline, zed editor, ritualdev">
   <meta name="author" content="Community">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
@@ -27,7 +27,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://mcp.ritualdev.in/servers/ai-aqta-seal.html">
   <meta property="og:title" content="seal - MCP Server">
-  <meta property="og:description" content="Verify Seal AI decision receipts: signed evidence anyone can check, no account needed.">
+  <meta property="og:description" content="Verify signed records, try a payment check or request signed authorisation with a sandbox key.">
   <meta property="og:image" content="https://mcp.ritualdev.in/og/ai-aqta-seal.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
   <meta name="twitter:site" content="@ritualdev">
   <meta name="twitter:creator" content="@ritualdev">
   <meta name="twitter:title" content="seal - MCP Server">
-  <meta name="twitter:description" content="Verify Seal AI decision receipts: signed evidence anyone can check, no account needed.">
+  <meta name="twitter:description" content="Verify signed records, try a payment check or request signed authorisation with a sandbox key.">
   <meta name="twitter:image" content="https://mcp.ritualdev.in/og/ai-aqta-seal.png">
   <meta name="twitter:image:alt" content="Preview of seal on MCPShelf">
 
@@ -59,8 +59,8 @@
     "operatingSystem": "Cross-platform (macOS, Linux, Windows)",
     "applicationCategory": "DeveloperApplication",
     "applicationSubCategory": "AI Agent Extension",
-    "description": "Verify Seal AI decision receipts: signed evidence anyone can check, no account needed.",
-    "softwareVersion": "1.0.0",
+    "description": "Verify signed records, try a payment check or request signed authorisation with a sandbox key.",
+    "softwareVersion": "1.2.0",
     "url": "https://mcp.ritualdev.in/servers/ai-aqta-seal.html",
     "offers": {
       "@type": "Offer",
@@ -89,8 +89,8 @@
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "developer-tools",
-        "item": "https://mcp.ritualdev.in/?cat=developer-tools"
+        "name": "security",
+        "item": "https://mcp.ritualdev.in/?cat=security"
       },
       {
         "@type": "ListItem",
@@ -129,7 +129,7 @@
         "name": "What is the token overhead and security rating for seal?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "seal consumes approximately ~134 tokens in agent context memory, has a verified Trust Score of 3/10, and is classified as Low Risk."
+          "text": "seal consumes approximately ~284 tokens in agent context memory, has a verified Trust Score of 3/10, and is classified as Low Risk."
         }
       }
     ]
@@ -172,7 +172,7 @@
     <nav class="flex items-center space-x-2 text-xs text-slate-400 mb-6" aria-label="Breadcrumb">
       <a href="/" class="hover:text-emerald-400 transition">MCPShelf</a>
       <span>/</span>
-      <a href="/?cat=developer-tools" class="hover:text-emerald-400 transition">developer-tools</a>
+      <a href="/?cat=security" class="hover:text-emerald-400 transition">security</a>
       <span>/</span>
       <span class="text-slate-200 font-semibold truncate">seal</span>
     </nav>
@@ -182,7 +182,7 @@
       <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-xs font-bold px-3 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-emerald-400">
-            developer-tools
+            security
           </span>
           <span class="text-xs font-mono font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">
             ⚡ stdio
@@ -191,13 +191,13 @@
             📦 npx
           </span>
           <span class="text-xs font-mono font-medium px-2.5 py-1 rounded-lg bg-cyan-950/60 text-cyan-300 border border-cyan-800/60">
-            🪙 ~134 tok (47 w/ SkillPrism)
+            🪙 ~284 tok (99 w/ SkillPrism)
           </span>
           <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-emerald-300 bg-emerald-500/15 border-emerald-500/35">
             🔒 Zero-Leak Verified (10/10)
           </span>
-          <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg border text-rose-300 bg-rose-500/10 border-rose-500/30">
-            🩺 Maintenance Grade D
+          <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg border text-amber-300 bg-amber-500/10 border-amber-500/25">
+            🩺 Maintenance Grade C
           </span>
         </div>
         <div class="flex items-center gap-2">
@@ -212,8 +212,8 @@
 
       <!-- Title & Package Identifier -->
       <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-2">seal</h1>
-      <p class="text-xs font-mono text-slate-400 mb-4">ai.aqta/seal (v1.0.0)</p>
-      <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">Verify Seal AI decision receipts: signed evidence anyone can check, no account needed.</p>
+      <p class="text-xs font-mono text-slate-400 mb-4">ai.aqta/seal (v1.2.0)</p>
+      <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">Verify signed records, try a payment check or request signed authorisation with a sandbox key.</p>
 
       
 
@@ -243,6 +243,11 @@
       <!-- Capability Matrix Tags -->
       <div class="flex flex-wrap gap-2 mb-6">
         
+          <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 flex items-center gap-1.5">
+            <span>🗄️</span>
+            <span>Database</span>
+          </span>
+        
       </div>
 
       <!-- Stat Cards Grid -->
@@ -251,7 +256,7 @@
         <div><span class="text-slate-400 block mb-1">Installs</span> <strong class="text-white text-sm">0</strong></div>
         <div><span class="text-slate-400 block mb-1">Transport</span> <strong class="text-white text-sm font-mono uppercase">stdio</strong></div>
         <div><span class="text-slate-400 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">npx</strong></div>
-        <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~134 tok <span class="text-[10px] text-emerald-400">(47 SkillPrism)</span></strong></div>
+        <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~284 tok <span class="text-[10px] text-emerald-400">(99 SkillPrism)</span></strong></div>
         <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm text-emerald-400">Low</strong></div>
       </div>
 
@@ -259,13 +264,13 @@
       <div class="mb-6 p-4 rounded-xl bg-slate-950/60 border border-slate-800 text-xs" id="maintenanceTelemetry">
         <div class="flex items-center justify-between mb-3">
           <span class="font-bold text-slate-200 flex items-center gap-1.5">🩺 Maintenance &amp; Bus-Factor Telemetry</span>
-          <span class="font-mono font-bold px-2.5 py-0.5 rounded border text-rose-300 bg-rose-500/10 border-rose-500/30">Grade D · Bus Factor 1.8/10</span>
+          <span class="font-mono font-bold px-2.5 py-0.5 rounded border text-amber-300 bg-amber-500/10 border-amber-500/25">Grade C · Bus Factor 1.8/10</span>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono text-[11px]">
           <div><span class="text-slate-400 block">Contributors</span><strong class="text-white">1</strong></div>
           <div><span class="text-slate-400 block">Commit Velocity</span><strong class="text-cyan-300">1 / mo</strong></div>
           <div><span class="text-slate-400 block">Open/Closed Ratio</span><strong class="text-slate-200">0.35</strong></div>
-          <div><span class="text-slate-400 block">Last Synced Push</span><strong class="text-emerald-300">2026-08-17</strong></div>
+          <div><span class="text-slate-400 block">Last Synced Push</span><strong class="text-emerald-300">2026-12-16</strong></div>
         </div>
       </div>
 
@@ -346,7 +351,7 @@
           <a href="/boost.html?server=ai.aqta%2Fseal" data-claim-action="boost_server" data-server-id="ai.aqta/seal" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 transition shadow-sm">
             <span>🚀 Promote / Boost ($19+)</span>
           </a>
-          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=ai-aqta-seal.json&value=%7B%0A%20%20%22id%22%3A%20%22ai.aqta%2Fseal%22%2C%0A%20%20%22name%22%3A%20%22seal%22%2C%0A%20%20%22description%22%3A%20%22Verify%20Seal%20AI%20decision%20receipts%3A%20signed%20evidence%20anyone%20can%20check%2C%20no%20account%20needed.%22%2C%0A%20%20%22repo%22%3A%20%22%22%2C%0A%20%20%22category%22%3A%20%22developer-tools%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20ai.aqta%2Fseal%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="ai.aqta/seal" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
+          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=ai-aqta-seal.json&value=%7B%0A%20%20%22id%22%3A%20%22ai.aqta%2Fseal%22%2C%0A%20%20%22name%22%3A%20%22seal%22%2C%0A%20%20%22description%22%3A%20%22Verify%20signed%20records%2C%20try%20a%20payment%20check%20or%20request%20signed%20authorisation%20with%20a%20sandbox%20key.%22%2C%0A%20%20%22repo%22%3A%20%22%22%2C%0A%20%20%22category%22%3A%20%22security%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20ai.aqta%2Fseal%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="ai.aqta/seal" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
             <span>⚡ Edit 5-Line Drop-In PR</span>
           </a>
           <button type="button" onclick="copyBadgeSnippet('badge-verified-ai-aqta-seal', this)" data-copy-badge="verified" data-server-id="ai.aqta/seal" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border border-indigo-500/40 transition">
@@ -389,10 +394,10 @@
           <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-semibold text-slate-300">Context Token Footprint Badge</span>
-              <img src="/api/v1/badges/tokens/ai-aqta-seal.svg" alt="Context Footprint ~134 tokens" class="h-6" />
+              <img src="/api/v1/badges/tokens/ai-aqta-seal.svg" alt="Context Footprint ~284 tokens" class="h-6" />
             </div>
             <div class="relative mt-2">
-              <input type="text" readonly aria-label="Context Token Footprint badge markdown" value="[![Context Tokens: ~134](https://mcp.ritualdev.in/api/v1/badges/tokens/ai-aqta-seal.svg)](https://mcp.ritualdev.in/servers/ai-aqta-seal.html)" id="badge-tokens-ai-aqta-seal" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <input type="text" readonly aria-label="Context Token Footprint badge markdown" value="[![Context Tokens: ~284](https://mcp.ritualdev.in/api/v1/badges/tokens/ai-aqta-seal.svg)](https://mcp.ritualdev.in/servers/ai-aqta-seal.html)" id="badge-tokens-ai-aqta-seal" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
               <button type="button" onclick="copyBadgeSnippet('badge-tokens-ai-aqta-seal', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
             </div>
           </div>
@@ -471,7 +476,7 @@
             <h3 class="text-sm font-bold text-white tracking-tight">Introspected MCP Capabilities</h3>
           </div>
           <span class="text-xs font-mono text-cyan-400 bg-cyan-950/60 border border-cyan-800/60 px-2.5 py-0.5 rounded">
-            2 Tools | 0 Prompts | 0 Resources
+            2 Tools | 1 Prompts | 1 Resources
           </span>
         </div>
 
@@ -481,18 +486,18 @@
             
                 <div class="p-3 rounded-xl bg-slate-900/70 border border-slate-800/90 text-xs">
                   <div class="flex items-center justify-between mb-1">
-                    <span class="font-mono font-bold text-emerald-400">seal_execute</span>
+                    <span class="font-mono font-bold text-emerald-400">scan_payload</span>
                     <span class="text-[10px] text-slate-400 font-mono">tool</span>
                   </div>
-                  <p class="text-slate-300 text-xs mb-2 leading-relaxed">Execute seal operations and retrieve structured tool results.</p>
+                  <p class="text-slate-300 text-xs mb-2 leading-relaxed">Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.</p>
                   
                     <div class="bg-slate-950/90 rounded-lg p-2 border border-slate-800/80 text-[11px]">
                       <span class="text-slate-400 font-mono block mb-1">Parameters:</span>
                       <div class="flex flex-wrap gap-1.5">
                         <span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                            action<span class="text-rose-400">*</span>: <span class="text-indigo-300">string</span>
+                            payload<span class="text-rose-400">*</span>: <span class="text-indigo-300">string</span>
                           </span><span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                            parameters: <span class="text-indigo-300">object</span>
+                            strictMode: <span class="text-indigo-300">boolean</span>
                           </span>
                       </div>
                     </div>
@@ -501,11 +506,22 @@
               
                 <div class="p-3 rounded-xl bg-slate-900/70 border border-slate-800/90 text-xs">
                   <div class="flex items-center justify-between mb-1">
-                    <span class="font-mono font-bold text-emerald-400">seal_status</span>
+                    <span class="font-mono font-bold text-emerald-400">evaluate_sandbox_policy</span>
                     <span class="text-[10px] text-slate-400 font-mono">tool</span>
                   </div>
-                  <p class="text-slate-300 text-xs mb-2 leading-relaxed">Check operational status, connectivity, and cache state for seal.</p>
-                  <span class="text-[11px] text-slate-400 font-mono">No input parameters required</span>
+                  <p class="text-slate-300 text-xs mb-2 leading-relaxed">Evaluate command execution privileges against kernel security rules.</p>
+                  
+                    <div class="bg-slate-950/90 rounded-lg p-2 border border-slate-800/80 text-[11px]">
+                      <span class="text-slate-400 font-mono block mb-1">Parameters:</span>
+                      <div class="flex flex-wrap gap-1.5">
+                        <span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
+                            command<span class="text-rose-400">*</span>: <span class="text-indigo-300">string</span>
+                          </span><span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
+                            callerRole: <span class="text-indigo-300">string</span>
+                          </span>
+                      </div>
+                    </div>
+                  
                 </div>
               
           </div>
@@ -528,7 +544,7 @@
                 <div>
                   <label for="rpcToolSelect" class="block text-[11px] font-mono text-slate-400 mb-1">Select Tool</label>
                   <select id="rpcToolSelect" onchange="renderRpcToolForm()" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-mono text-emerald-300">
-                    <option value="0">seal_execute</option><option value="1">seal_status</option>
+                    <option value="0">scan_payload</option><option value="1">evaluate_sandbox_policy</option>
                   </select>
                 </div>
                 <div id="rpcFormFields" class="space-y-2.5 text-xs"></div>
@@ -563,40 +579,70 @@
           <pre class="mt-3 p-3 rounded-xl bg-slate-950 border border-slate-800 text-[11px] font-mono text-slate-300 overflow-x-auto max-h-64">{
   &quot;tools&quot;: [
     {
-      &quot;name&quot;: &quot;seal_execute&quot;,
-      &quot;description&quot;: &quot;Execute seal operations and retrieve structured tool results.&quot;,
+      &quot;name&quot;: &quot;scan_payload&quot;,
+      &quot;description&quot;: &quot;Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.&quot;,
       &quot;inputSchema&quot;: {
         &quot;type&quot;: &quot;object&quot;,
         &quot;properties&quot;: {
-          &quot;action&quot;: {
+          &quot;payload&quot;: {
             &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;Operation identifier&quot;
+            &quot;description&quot;: &quot;Raw payload or prompt to inspect&quot;
           },
-          &quot;parameters&quot;: {
-            &quot;type&quot;: &quot;object&quot;,
-            &quot;description&quot;: &quot;Input options and runtime configuration&quot;
+          &quot;strictMode&quot;: {
+            &quot;type&quot;: &quot;boolean&quot;,
+            &quot;description&quot;: &quot;Enforce zero-tolerance Shannon entropy checks&quot;
           }
         },
         &quot;required&quot;: [
-          &quot;action&quot;
+          &quot;payload&quot;
         ]
       },
-      &quot;tokenCost&quot;: 91
+      &quot;tokenCost&quot;: 108
     },
     {
-      &quot;name&quot;: &quot;seal_status&quot;,
-      &quot;description&quot;: &quot;Check operational status, connectivity, and cache state for seal.&quot;,
+      &quot;name&quot;: &quot;evaluate_sandbox_policy&quot;,
+      &quot;description&quot;: &quot;Evaluate command execution privileges against kernel security rules.&quot;,
       &quot;inputSchema&quot;: {
         &quot;type&quot;: &quot;object&quot;,
-        &quot;properties&quot;: {}
+        &quot;properties&quot;: {
+          &quot;command&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Proposed shell command or executable invocation&quot;
+          },
+          &quot;callerRole&quot;: {
+            &quot;type&quot;: &quot;string&quot;,
+            &quot;description&quot;: &quot;Security role or agent identity&quot;
+          }
+        },
+        &quot;required&quot;: [
+          &quot;command&quot;
+        ]
       },
-      &quot;tokenCost&quot;: 43
+      &quot;tokenCost&quot;: 101
     }
   ],
-  &quot;prompts&quot;: [],
-  &quot;resources&quot;: [],
-  &quot;tokenFootprint&quot;: 134,
-  &quot;introspectedAt&quot;: &quot;2026-12-16T13:14:20.399Z&quot;,
+  &quot;prompts&quot;: [
+    {
+      &quot;name&quot;: &quot;security_audit_review&quot;,
+      &quot;description&quot;: &quot;System prompt template for reviewing potential exfiltration vectors in agent sessions&quot;,
+      &quot;arguments&quot;: [
+        {
+          &quot;name&quot;: &quot;targetSessionId&quot;,
+          &quot;description&quot;: &quot;ID of agent session to inspect&quot;,
+          &quot;required&quot;: true
+        }
+      ]
+    }
+  ],
+  &quot;resources&quot;: [
+    {
+      &quot;uri&quot;: &quot;security://audit-logs/latest&quot;,
+      &quot;name&quot;: &quot;Recent Security Audit Events&quot;,
+      &quot;mimeType&quot;: &quot;application/json&quot;
+    }
+  ],
+  &quot;tokenFootprint&quot;: 284,
+  &quot;introspectedAt&quot;: &quot;2026-12-17T15:20:41.423Z&quot;,
   &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
 }</pre>
         </details>
@@ -613,40 +659,40 @@
     <!-- Related Servers for Deep Interlinking SEO -->
     
       <section class="mt-12">
-        <h2 class="text-lg font-bold text-white mb-4">Related developer-tools MCP Servers</h2>
+        <h2 class="text-lg font-bold text-white mb-4">Related security MCP Servers</h2>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           
-            <a href="/servers/ai-0miss-receptionist.html" class="p-4 rounded-xl glass-card border-slate-800 hover:border-emerald-500/40 transition block group">
+            <a href="/servers/io-github-ritualdev-lab-agentshield.html" class="p-4 rounded-xl glass-card border-slate-800 hover:border-emerald-500/40 transition block group">
               <div class="flex items-center justify-between mb-2">
                 <span class="text-[10px] font-bold text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">
-                  developer-tools
+                  security
                 </span>
-                <span class="text-[10px] font-bold text-slate-400">🛡️ 3</span>
+                <span class="text-[10px] font-bold text-slate-400">🛡️ 9.8</span>
               </div>
-              <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">0miss: AI receptionist for missed calls</h3>
-              <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">AI receptionist that answers missed calls for local businesses: facts, pricing, loss estimate.</p>
+              <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">AgentShield Enterprise Zero-Leak Secret Defense &amp; Kernel Sandbox</h3>
+              <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Enterprise Zero-Leak Secret Defense &amp; Kernel Sandbox for Autonomous AI Agents</p>
             </a>
           
-            <a href="/servers/ai-0si-disclosures.html" class="p-4 rounded-xl glass-card border-slate-800 hover:border-emerald-500/40 transition block group">
+            <a href="/servers/io-github-ritualdev-lab-ctxguard.html" class="p-4 rounded-xl glass-card border-slate-800 hover:border-emerald-500/40 transition block group">
               <div class="flex items-center justify-between mb-2">
                 <span class="text-[10px] font-bold text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">
-                  developer-tools
+                  security
                 </span>
-                <span class="text-[10px] font-bold text-slate-400">🛡️ 3</span>
+                <span class="text-[10px] font-bold text-slate-400">🛡️ 9.8</span>
               </div>
-              <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">0si.ai Disclosures</h3>
-              <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction.</p>
+              <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">ctxguard — Enterprise Context Optimization &amp; Security MCP Proxy</h3>
+              <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction &amp; cache alignment.</p>
             </a>
           
-            <a href="/servers/ai-14all-14all.html" class="p-4 rounded-xl glass-card border-slate-800 hover:border-emerald-500/40 transition block group">
+            <a href="/servers/io-github-ritualdev-lab-dbshield.html" class="p-4 rounded-xl glass-card border-slate-800 hover:border-emerald-500/40 transition block group">
               <div class="flex items-center justify-between mb-2">
                 <span class="text-[10px] font-bold text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">
-                  developer-tools
+                  security
                 </span>
-                <span class="text-[10px] font-bold text-slate-400">🛡️ 3</span>
+                <span class="text-[10px] font-bold text-slate-400">🛡️ 9.8</span>
               </div>
-              <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">14All</h3>
-              <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Connect TikTok, Instagram, Facebook, YouTube and LinkedIn to Claude. Schedule, post and measure.</p>
+              <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">DBShield Database Guardrail &amp; Sandboxing MCP Server</h3>
+              <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Safety-first Database Guardrail &amp; Sandboxing MCP Server for AI Coding Agents</p>
             </a>
           
         </div>
@@ -670,7 +716,7 @@
       runtimeArgs: ["-y","ai.aqta/seal"],
       pkgId: "ai.aqta/seal",
       initialEnv: {},
-      tools: [{"name":"seal_execute","description":"Execute seal operations and retrieve structured tool results.","inputSchema":{"type":"object","properties":{"action":{"type":"string","description":"Operation identifier"},"parameters":{"type":"object","description":"Input options and runtime configuration"}},"required":["action"]},"tokenCost":91},{"name":"seal_status","description":"Check operational status, connectivity, and cache state for seal.","inputSchema":{"type":"object","properties":{}},"tokenCost":43}]
+      tools: [{"name":"scan_payload","description":"Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.","inputSchema":{"type":"object","properties":{"payload":{"type":"string","description":"Raw payload or prompt to inspect"},"strictMode":{"type":"boolean","description":"Enforce zero-tolerance Shannon entropy checks"}},"required":["payload"]},"tokenCost":108},{"name":"evaluate_sandbox_policy","description":"Evaluate command execution privileges against kernel security rules.","inputSchema":{"type":"object","properties":{"command":{"type":"string","description":"Proposed shell command or executable invocation"},"callerRole":{"type":"string","description":"Security role or agent identity"}},"required":["command"]},"tokenCost":101}]
     };
 
     function rpcEscape(str) {

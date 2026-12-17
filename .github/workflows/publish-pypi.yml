@@ -58,7 +58,7 @@ jobs:
   publish-pypi:
     name: Publish mcpshelf to PyPI
     needs: [build-and-test]
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/python-v')
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/python-v') || startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     permissions:
       id-token: write

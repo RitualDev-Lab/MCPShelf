@@ -421,5 +421,23 @@
     "status": "pending_pr",
     "trustScore": 8.5,
     "slug": "io-github-pocketaigc-seedtopic-mcp"
+  },
+  {
+    "id": "sub_1797494411647",
+    "serverId": "com.packpasseu.einvoice/eu-einvoice-preflight",
+    "title": "EU E-Invoice Pre-Flight Validator & Parser MCP Server",
+    "submittedAt": "2026-12-17T08:00:11.647Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "com-packpasseu-einvoice-eu-einvoice-preflight"
+  },
+  {
+    "id": "sub_1797496591911",
+    "serverId": "io.github.uniqueopensource/twinfork",
+    "title": "TwinFork",
+    "submittedAt": "2026-12-17T08:36:31.911Z",
+    "status": "pending_pr",
+    "trustScore": 9.5,
+    "slug": "io-github-uniqueopensource-twinfork"
   }
 ]
