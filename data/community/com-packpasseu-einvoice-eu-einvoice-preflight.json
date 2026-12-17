@@ -1,0 +1,31 @@
+{
+  "id": "com.packpasseu.einvoice/eu-einvoice-preflight",
+  "title": "EU E-Invoice Pre-Flight Validator & Parser MCP Server",
+  "description": "Deterministic Streamable-HTTP Remote MCP server (`https://einvoice.packpasseu.com/mcp`), REST API, and MIT CLI for pre-flight validation, XML-to-JSON parsing, and JSON-to-UBL/CII generation across EN 16931, German XRechnung 3.0 (`BR-DE-*`), Peppol BIS Billing 3.0, Factur-X CII, and Polish KSeF FA(3). Exposes 4 MCP tools (`validate_einvoice`, `parse_einvoice`, `generate_einvoice`, `list_profiles`) with zero payload storage and a permanent 50 req/day free tier (no credit card required). Operated by techrelis Sp. z o.o. (`mikolaj@techrelis.com`). Technical pre-flight validation tool only; not a certified Peppol Access Point, Polish MF KSeF gateway, or legal/tax advisory service.",
+  "repositoryUrl": "https://github.com/MikolajGolowski/eu-einvoice-cli",
+  "category": "developer-tools",
+  "installCommand": "npx -y eu-einvoice-cli",
+  "websiteUrl": "https://einvoice.packpasseu.com",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.packpasseu.einvoice/eu-einvoice-preflight",
+    "title": "EU E-Invoice Pre-Flight Validator & Parser MCP",
+    "description": "EU e-invoice pre-flight validator, XML parser & generator (XRechnung, Peppol, Factur-X, KSeF).",
+    "version": "0.2.0",
+    "websiteUrl": "https://einvoice.packpasseu.com",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://einvoice.packpasseu.com/mcp",
+        "headers": [
+          {
+            "name": "X-API-Key",
+            "description": "Optional API key (50 free calls/day without a key; generate a free key via POST /v1/keys/free)",
+            "isRequired": false,
+            "isSecret": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:49:20.921Z",
+  "updatedAt": "2026-12-17T04:18:22.609Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -318,6 +318,18 @@
     },
     {
       "id": "ai.adplane/google-ads",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.adplay/maker",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.adplay/research",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -953,6 +965,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.aircaps/docs",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.airpulse/airpulse",
       "license": "MIT",
       "envKeys": [],
@@ -1194,6 +1212,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.amz666/amz666-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.analyticalinsider/agents",
       "license": "MIT",
       "envKeys": [],
@@ -1251,6 +1275,12 @@
     {
       "id": "ai.annsa/annsa",
       "packageIdentifier": "annsa",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.ainativeoperators/design-hub",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3241,6 +3271,12 @@
     },
     {
       "id": "ae.brainy.tipline/gta6",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.airshelf.mcp/toolbox",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

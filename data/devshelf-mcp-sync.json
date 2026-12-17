@@ -1448,6 +1448,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "EU E-Invoice Pre-Flight Validator & Parser MCP Server",
+    "repo": "https://github.com/MikolajGolowski/eu-einvoice-cli",
+    "category": "AI Coding & MCP",
+    "description": "Deterministic Streamable-HTTP Remote MCP server (`https://einvoice.packpasseu.com/mcp`), REST API, and MIT CLI for pre-flight validation, XML-to-JSON parsing, and JSON-to-UBL/CII generation across EN 16931, German XRechnung 3.0 (`BR-DE-*`), Peppol BIS Billing 3.0, Factur-X CII, and Polish KSeF FA...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y eu-einvoice-cli",
+    "goodFirstIssues": "https://github.com/MikolajGolowski/eu-einvoice-cli/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-packpasseu-einvoice-eu-einvoice-preflight",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "AutoCat MCP",
     "repo": "https://github.com/ij8055563-wq/Autocat-mec",
     "category": "AI Coding & MCP",
@@ -1511,6 +1532,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "SeedTopic MCP — Reddit Subreddit Rule Precheck & Compliant Publishing Server",
+    "repo": "https://github.com/Pocketaigc/seedtopic-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Zero-dependency Python 3.10+ stdio Model Context Protocol (MCP) server for SeedTopic (https://seedtopic.com/en/home). Exposes 7 tools (5 read-only + 2 write) for AI agents including Claude Desktop, Cursor, Windsurf, and Antigravity: subreddit rule prechecks, flair lookup, pre-publish risk advisor...",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx --from",
+    "goodFirstIssues": "https://github.com/Pocketaigc/seedtopic-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-pocketaigc-seedtopic-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "SoldFetch",
     "repo": "https://github.com/ecom-crawl/soldfetch-mcp",
     "category": "AI Coding & MCP",
@@ -1571,6 +1613,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-swswordholy-tech-agentschat-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "TwinFork",
+    "repo": "https://github.com/uniqueopensource/TwinFork",
+    "category": "AI Coding & MCP",
+    "description": "TwinFork gives MCP clients a disposable local test environment. Compare a fork with its baseline, check invariants, and shrink or replay a failing trace. The bundled synthetic checkout example demonstrates this without a hosted account. UniqueOSS maintains TwinFork.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y ghcr.io/uniqueopensource/twinfork:0.1.0",
+    "goodFirstIssues": "https://github.com/uniqueopensource/TwinFork/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: docker",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-uniqueopensource-twinfork",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
