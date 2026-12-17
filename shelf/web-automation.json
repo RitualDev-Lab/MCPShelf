@@ -160,6 +160,38 @@
     }
   },
   {
+    "id": "ai.adplay/research",
+    "name": "ai.adplay/research",
+    "title": "AdPlay Research",
+    "description": "Search millions of real Facebook and Instagram ads, then run your Meta, TikTok and Google ads.",
+    "version": "1.0.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-16T13:18:55.897343Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"research\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adplay/research\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"research\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adplay/research\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"research\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adplay/research\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.adplay/research"
+    }
+  },
+  {
     "id": "ai.adrio/adrio",
     "name": "ai.adrio/adrio",
     "title": "Adrio",
@@ -253,6 +285,70 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"notes\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aimochi/notes\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"notes\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aimochi/notes\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.aimochi/notes"
+    }
+  },
+  {
+    "id": "ai.aircaps/docs",
+    "name": "ai.aircaps/docs",
+    "title": "AirCaps AI Docs",
+    "description": "Search the AirCaps AI speech-to-text, diarization and speaker-ID API docs.",
+    "version": "1.0.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-17T02:46:39.973497Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aircaps/docs\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aircaps/docs\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aircaps/docs\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.aircaps/docs"
+    }
+  },
+  {
+    "id": "ai.amz666/amz666-mcp",
+    "name": "ai.amz666/amz666-mcp",
+    "title": "AMZ666 Amazon Research MCP",
+    "description": "Remote MCP for Amazon US product research, reviews, ABA trends, 1688 sourcing & FBA fee estimation.",
+    "version": "1.0.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/amz666-ai/amz666-mcp",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-16T11:30:56.730274Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"amz666-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.amz666/amz666-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"amz666-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.amz666/amz666-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"amz666-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.amz666/amz666-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.amz666/amz666-mcp"
     }
   },
   {
