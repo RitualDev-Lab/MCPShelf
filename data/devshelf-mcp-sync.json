@@ -1511,6 +1511,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "SeedTopic MCP — Reddit Subreddit Rule Precheck & Compliant Publishing Server",
+    "repo": "https://github.com/Pocketaigc/seedtopic-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Zero-dependency Python 3.10+ stdio Model Context Protocol (MCP) server for SeedTopic (https://seedtopic.com/en/home). Exposes 7 tools (5 read-only + 2 write) for AI agents including Claude Desktop, Cursor, Windsurf, and Antigravity: subreddit rule prechecks, flair lookup, pre-publish risk advisor...",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx --from",
+    "goodFirstIssues": "https://github.com/Pocketaigc/seedtopic-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-pocketaigc-seedtopic-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "SoldFetch",
     "repo": "https://github.com/ecom-crawl/soldfetch-mcp",
     "category": "AI Coding & MCP",

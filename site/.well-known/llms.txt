@@ -6,7 +6,7 @@
 - **Canonical URL**: https://mcp.ritualdev.in
 - **Repository**: https://github.com/RitualDev-Lab/MCPShelf
 - **Organization**: RitualDev Lab (https://ritualdev.in)
-- **Catalog Size**: 558+ verified production MCP servers
+- **Catalog Size**: 559+ verified production MCP servers
 - **Categories**: 8 curated categories
 - **Security Auditing**: 0.0 to 10.0 Trust Score with automated JSON schema validation and permission sandboxing
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
@@ -97,7 +97,7 @@ Container orchestration, serverless execution, Helm charts, and infrastructure a
 - [Arizona statutes and session laws](https://mcp.ritualdev.in/servers/ai-azlex-azlex.html): Arizona statutes by year, joined with the session laws and bills that changed them. (Score: 8.8/10, Transport: stdio)
 - [AskWatch Google Search Console MCP](https://mcp.ritualdev.in/servers/ai-askwatch-gsc.html): Ask Google Search Console in plain language. Hosted, free, no Google Cloud project. (Score: 3/10, Transport: stdio)
 
-### ⚡ Productivity & Collaboration (21 tools)
+### ⚡ Productivity & Collaboration (22 tools)
 GitHub, Jira, Linear, Slack, and Google Workspace integrations for autonomous workflows.
 
 - [Poly](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-poly.html): Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS). (Score: 9.8/10, Transport: stdio)
@@ -116,4 +116,4 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [AdCtrl: Google Ads & Meta Ads MCP for Claude and ChatGPT](https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html): Google Ads, Meta (Facebook) Ads, GA4, Tag Manager and Search Console MCP for Claude and ChatGPT. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
-For full, unabridged schemas, install configs, and permission details for all 558 servers, query https://mcp.ritualdev.in/llms-full.txt
+For full, unabridged schemas, install configs, and permission details for all 559 servers, query https://mcp.ritualdev.in/llms-full.txt
