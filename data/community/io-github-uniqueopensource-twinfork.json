@@ -1,0 +1,28 @@
+{
+  "id": "io.github.uniqueopensource/twinfork",
+  "title": "TwinFork",
+  "description": "TwinFork gives MCP clients a disposable local test environment. Compare a fork with its baseline, check invariants, and shrink or replay a failing trace. The bundled synthetic checkout example demonstrates this without a hosted account. UniqueOSS maintains TwinFork.",
+  "repositoryUrl": "https://github.com/uniqueopensource/TwinFork",
+  "category": "developer-tools",
+  "installCommand": "docker run --rm -i ghcr.io/uniqueopensource/twinfork:0.1.0 mcp",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.github.uniqueopensource/twinfork",
+    "title": "TwinFork",
+    "description": "Branch and replay local test data, verify migrations and compare behavior.",
+    "repository": {
+      "url": "https://github.com/uniqueopensource/TwinFork",
+      "source": "github"
+    },
+    "version": "0.1.0",
+    "packages": [
+      {
+        "registryType": "oci",
+        "identifier": "ghcr.io/uniqueopensource/twinfork:0.1.0",
+        "transport": {
+          "type": "stdio"
+        }
+      }
+    ]
+  }
+}
