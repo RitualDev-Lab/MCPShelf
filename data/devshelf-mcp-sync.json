@@ -1469,6 +1469,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "VoltPass — EU Battery Passport & DIN DKE SPEC 99100 Validator MCP",
+    "repo": "https://github.com/MikolajGolowski/voltpass",
+    "category": "AI Coding & MCP",
+    "description": "Deterministic Streamable-HTTP Remote MCP server (`https://voltpass.techrelis.com/mcp`), OpenAPI 3.1 REST API (`https://voltpass.techrelis.com/openapi.json`), and MIT CLI (`pip install voltpass` / `npx voltpass-cli`) for EU Battery Regulation (EU) 2023/1542 and DIN DKE SPEC 99100:2025-02 complianc...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y voltpass-cli",
+    "goodFirstIssues": "https://github.com/MikolajGolowski/voltpass/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-techrelis-voltpass-eu-battery-passport",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "AutoCat MCP",
     "repo": "https://github.com/ij8055563-wq/Autocat-mec",
     "category": "AI Coding & MCP",
@@ -1508,6 +1529,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-kleaphq-kleap",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Magic Hour MCP",
+    "repo": "https://github.com/magichourhq/magic-hour-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Official hosted Streamable HTTP MCP server for Magic Hour (https://mcp.magichour.ai/), a browser-based AI video, image, and audio creation and editing platform. Exposes Magic Hour API workflows for text-to-video, image-to-video, lip sync, AI image generation/editing, and AI voice generation with...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://mcp.magichour.ai/",
+    "goodFirstIssues": "https://github.com/magichourhq/magic-hour-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-magichourhq-magic-hour",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
