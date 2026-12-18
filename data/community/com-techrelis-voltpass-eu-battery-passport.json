@@ -1,0 +1,35 @@
+{
+  "id": "com.techrelis.voltpass/eu-battery-passport",
+  "title": "VoltPass — EU Battery Passport & DIN DKE SPEC 99100 Validator MCP",
+  "description": "Deterministic Streamable-HTTP Remote MCP server (`https://voltpass.techrelis.com/mcp`), OpenAPI 3.1 REST API (`https://voltpass.techrelis.com/openapi.json`), and MIT CLI (`pip install voltpass` / `npx voltpass-cli`) for EU Battery Regulation (EU) 2023/1542 and DIN DKE SPEC 99100:2025-02 compliance checks. Exposes 6 MCP tools (`classify_battery_scope`, `validate_battery_passport`, `audit_annex_xiii_tiers`, `validate_gs1_digital_link`, `generate_passport_skeleton`, and Pro `compile_split_tier_passport`) covering ~90 DIN 99100 attributes across 7 clusters, Annex XIII 3-tier access-control leakage checks, and GS1 Digital Link (ISO/IEC 18975) QR validation. Zero payload storage; 50 free calls/day without a key. Operated by techrelis Sp. z o.o. (`mikolaj@techrelis.com`). Technical engineering validator only; not legal advice under German RDG § 2 or an official EU DPP Registry.",
+  "repositoryUrl": "https://github.com/MikolajGolowski/voltpass",
+  "category": "developer-tools",
+  "installCommand": "npx -y voltpass-cli",
+  "websiteUrl": "https://voltpass.techrelis.com",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.techrelis.voltpass/eu-battery-passport",
+    "title": "VoltPass — EU Battery Passport & DIN DKE SPEC 99100 MCP",
+    "description": "EU Battery Passport (Reg. 2023/1542 & DIN 99100) validator, Annex XIII auditor & GS1 QR MCP.",
+    "version": "1.0.0",
+    "websiteUrl": "https://voltpass.techrelis.com",
+    "repository": {
+      "url": "https://github.com/MikolajGolowski/voltpass",
+      "source": "github"
+    },
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://voltpass.techrelis.com/mcp",
+        "headers": [
+          {
+            "name": "Authorization",
+            "description": "Optional Bearer VPASS1 license key (50 free calls/day without a key; $39 one-time Pro key for 10,000 credits)",
+            "isRequired": false,
+            "isSecret": true
+          }
+        ]
+      }
+    ]
+  }
+}

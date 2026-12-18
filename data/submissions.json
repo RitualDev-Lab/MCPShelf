@@ -439,5 +439,14 @@
     "status": "pending_pr",
     "trustScore": 9.5,
     "slug": "io-github-uniqueopensource-twinfork"
+  },
+  {
+    "id": "sub_1797565241528",
+    "serverId": "com.techrelis.voltpass/eu-battery-passport",
+    "title": "VoltPass — EU Battery Passport & DIN DKE SPEC 99100 Validator MCP",
+    "submittedAt": "2026-12-18T03:40:41.528Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "com-techrelis-voltpass-eu-battery-passport"
   }
 ]
