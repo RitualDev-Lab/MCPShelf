@@ -63,5 +63,37 @@
       "windsurf": "{\n  \"mcpServers\": {\n    \"gsc\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askwatch/gsc\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.askwatch/gsc"
     }
+  },
+  {
+    "id": "ai.automater/automater-cloud",
+    "name": "ai.automater/automater-cloud",
+    "title": "AUTOMATER.ai",
+    "description": "Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks.",
+    "version": "5.0.0",
+    "category": "cloud-infra",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-17T07:16:21.416588Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automater/automater-cloud\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automater/automater-cloud\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automater/automater-cloud\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.automater/automater-cloud"
+    }
   }
 ]

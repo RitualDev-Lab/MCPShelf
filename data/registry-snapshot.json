@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:18:22.609Z",
+  "updatedAt": "2026-12-18T03:38:31.340Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -1859,6 +1859,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.automater/automater-cloud",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.autoposting/autoposting",
       "license": "MIT",
       "envKeys": [],
@@ -2027,6 +2033,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.bakeragent/baker",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.bamf/bamf",
       "license": "MIT",
       "envKeys": [],
@@ -2034,6 +2046,12 @@
     },
     {
       "id": "ai.bananabread/bananabread",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.bankanalysis/bankanalysis",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
