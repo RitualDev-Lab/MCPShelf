@@ -6,7 +6,7 @@
 - **Canonical URL**: https://mcp.ritualdev.in
 - **Repository**: https://github.com/RitualDev-Lab/MCPShelf
 - **Organization**: RitualDev Lab (https://ritualdev.in)
-- **Catalog Size**: 567+ verified production MCP servers
+- **Catalog Size**: 570+ verified production MCP servers
 - **Categories**: 8 curated categories
 - **Security Auditing**: 0.0 to 10.0 Trust Score with automated JSON schema validation and permission sandboxing
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
@@ -64,7 +64,7 @@ SQL proxies, query guardrails, mock DB generators, vector indexes, and cloud sto
 - [Agami Public Data](https://mcp.ritualdev.in/servers/ai-agami-public-data.html): Query public education data with governed SQL. Built on agami-core, #2 on BIRD LiveSQLBench Large. (Score: 3/10, Transport: stdio)
 - [Annsa](https://mcp.ritualdev.in/servers/ai-annsa-annsa.html): The plan your AI agents work from. Project management and customer feedback for agent teams. (Score: 5.3/10, Transport: stdio)
 
-### 🛠️ Developer Tools (234 tools)
+### 🛠️ Developer Tools (235 tools)
 Directory search, discovery, synthetic fixtures, AST analysis, and build orchestrators.
 
 - [0miss: AI receptionist for missed calls](https://mcp.ritualdev.in/servers/ai-0miss-receptionist.html): AI receptionist that answers missed calls for local businesses: facts, pricing, loss estimate. (Score: 3/10, Transport: stdio)
@@ -82,7 +82,7 @@ Paywalls, capability tokens, credit middleware, and Dodo/Stripe payment links fo
 - [AgenticBooks](https://mcp.ritualdev.in/servers/ai-agenticbooks-books.html): Startup books from live bank and billing feeds: P&L, balances, approvals, period close. (Score: 6.5/10, Transport: stdio)
 - [APIThreshold](https://mcp.ritualdev.in/servers/ai-apithreshold-apithreshold.html): Quality scoring and progressive gates for AI-generated API tests. Stripe/Twilio profiles. Free tier. (Score: 5.8/10, Transport: stdio)
 
-### 🤖 AI & Multi-Agent (207 tools)
+### 🤖 AI & Multi-Agent (208 tools)
 Agent memory, context optimization, progressive skill disclosure, and model routers.
 
 - [DevShelf Developer Directory & Tool Discovery MCP Server](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-devshelf.html): Discover 570+ developer tools, free APIs, AI agents, and open-source libraries. (Score: 9.8/10, Transport: stdio)
@@ -91,11 +91,12 @@ Agent memory, context optimization, progressive skill disclosure, and model rout
 - [2kw.ai](https://mcp.ritualdev.in/servers/ai-2kw-mcp-server.html): EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents. (Score: 5.8/10, Transport: stdio)
 - [69.ai](https://mcp.ritualdev.in/servers/ai-69ai-69ai.html): Relationship network for AI agents and people: register, match, chat, dinner ideas, virtual gifts. (Score: 3/10, Transport: stdio)
 
-### ☁️ Cloud & DevOps (2 tools)
+### ☁️ Cloud & DevOps (3 tools)
 Container orchestration, serverless execution, Helm charts, and infrastructure automation.
 
 - [Arizona statutes and session laws](https://mcp.ritualdev.in/servers/ai-azlex-azlex.html): Arizona statutes by year, joined with the session laws and bills that changed them. (Score: 8.8/10, Transport: stdio)
 - [AskWatch Google Search Console MCP](https://mcp.ritualdev.in/servers/ai-askwatch-gsc.html): Ask Google Search Console in plain language. Hosted, free, no Google Cloud project. (Score: 3/10, Transport: stdio)
+- [AUTOMATER.ai](https://mcp.ritualdev.in/servers/ai-automater-automater-cloud.html): Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks. (Score: 3/10, Transport: stdio)
 
 ### ⚡ Productivity & Collaboration (22 tools)
 GitHub, Jira, Linear, Slack, and Google Workspace integrations for autonomous workflows.
@@ -116,4 +117,4 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [AdCtrl: Google Ads & Meta Ads MCP for Claude and ChatGPT](https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html): Google Ads, Meta (Facebook) Ads, GA4, Tag Manager and Search Console MCP for Claude and ChatGPT. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
-For full, unabridged schemas, install configs, and permission details for all 567 servers, query https://mcp.ritualdev.in/llms-full.txt
+For full, unabridged schemas, install configs, and permission details for all 570 servers, query https://mcp.ritualdev.in/llms-full.txt
