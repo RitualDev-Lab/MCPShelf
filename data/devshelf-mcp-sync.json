@@ -1719,5 +1719,26 @@
     "shelfCategory": "ai-tools",
     "id": "io-github-yushui2022-moltskin-browser",
     "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Leadsets",
+    "repo": "https://github.com/leadsets/leadsets-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Leadsets remote MCP server and REST API for B2B people and company data. Tools: search_people, search_companies, enrich_person, enrich_company, verify_email, scrape_company, scrape_jobs, get_usage. Hosted endpoint: https://mcp.leadsets.ai (API key required).",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y leadsets",
+    "goodFirstIssues": "https://github.com/leadsets/leadsets-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-leadsets-leadsets",
+    "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]
