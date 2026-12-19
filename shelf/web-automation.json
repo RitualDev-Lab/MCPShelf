@@ -1408,38 +1408,6 @@
     }
   },
   {
-    "id": "ae.ovation/properties",
-    "name": "ae.ovation/properties",
-    "title": "Ovation Properties",
-    "description": "Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights, call requests.",
-    "version": "0.1.1",
-    "category": "web-automation",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-09T07:37:55.341641Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"properties\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.ovation/properties\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"properties\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.ovation/properties\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"properties\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.ovation/properties\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ae.ovation/properties"
-    }
-  },
-  {
     "id": "ae.plantguide/dubai-gardening",
     "name": "ae.plantguide/dubai-gardening",
     "title": "Plant Guide: Dubai gardening research",

@@ -872,5 +872,37 @@
       "windsurf": "{\n  \"mcpServers\": {\n    \"spotdb\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"docker.io/aliengiraffe/spotdb:0.1.0\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y docker.io/aliengiraffe/spotdb:0.1.0"
     }
+  },
+  {
+    "id": "ai.01010101/tools-capability-map",
+    "name": "ai.01010101/tools-capability-map",
+    "title": "百工箱·能力地图 (01010101.ai tools)",
+    "description": "Read-only security checks plus a pending-review submission draft queue. No account, no key.",
+    "version": "1.0.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-18T14:13:12.791535Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.01010101/tools-capability-map"
+    }
   }
 ]

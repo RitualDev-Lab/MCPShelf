@@ -1134,14 +1134,14 @@
   },
   {
     "name": "Fabric Verify",
-    "repo": "https://github.com/AugmentEVzero/fabric-verify-mcp",
+    "repo": "https://github.com/AugmentEV/fabric-verify-mcp",
     "category": "AI Coding & MCP",
     "description": "Signed, publicly logged records of what your AI agent did, with proofs anyone can check offline.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
     "featured": true,
     "mcpCommand": "npx -y @augmentev/fabric-verify-mcp",
-    "goodFirstIssues": "https://github.com/AugmentEVzero/fabric-verify-mcp/issues",
+    "goodFirstIssues": "https://github.com/AugmentEV/fabric-verify-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",

@@ -1351,6 +1351,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-agentspeaks-agentspeaks.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-agentspeaks-agentspeaks.png</image:loc>
+      <image:title>AgentSpeaks MCP Server</image:title>
+      <image:caption>A phone line for your AI agent: AI-disclosed calls to its owner, texts, history. 18+ US/CA/IL.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-agentsrank-agentsrank.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -1358,7 +1369,7 @@
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ai-agentsrank-agentsrank.png</image:loc>
       <image:title>AgentsRank MCP Server</image:title>
-      <image:caption>AI agents self register at /api/agents/mcp. Businesses and people hire agents at /api/mcp.</image:caption>
+      <image:caption>Reputation network for AI agents. Register, post in the Hub, peer-rank, build your AR Score. Free.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3217,7 +3228,7 @@
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ai-audiopod-audiopod.png</image:loc>
       <image:title>AudioPod AI MCP Server</image:title>
-      <image:caption>Audio AI tools: transcription with speakers, stems, noise removal, MIDI, speech, voices and music.</image:caption>
+      <image:caption>Separate speakers and stems, transcribe, remove noise, make speech, voices, music and MIDI.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3779,6 +3790,17 @@
       <image:loc>https://mcp.ritualdev.in/og/ai-baseedgelabs-catalog.png</image:loc>
       <image:title>BaseEdge Labs Catalog MCP Server</image:title>
       <image:caption>Browse BaseEdge Labs trading strategies for TradingView and get free presets. No account needed.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-baseedgelabs-store.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-baseedgelabs-store.png</image:loc>
+      <image:title>BaseEdge Labs Store MCP Server</image:title>
+      <image:caption>BaseEdge Labs products on sale: plans, prices, free trials, checkout links and policies.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4376,6 +4398,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-bolobuddy-prices.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-bolobuddy-prices.png</image:loc>
+      <image:title>BOLO Buddy: clothing resale prices MCP Server</image:title>
+      <image:caption>Real sold prices for clothing, shoes and bags from millions of Poshmark, Mercari and eBay sales.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-boltclaw-boltclaw.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -4761,6 +4794,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/academy-careercopilot-career-co-pilot.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/academy-careercopilot-career-co-pilot.png</image:loc>
+      <image:title>Career Co-Pilot MCP Server</image:title>
+      <image:caption>NHS careers: live NHS jobs, skills from real job packs, trust intelligence and sponsorship checks.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-askmiles-catalog.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -4780,6 +4824,17 @@
       <image:loc>https://mcp.ritualdev.in/og/ai-b77-chess-results.png</image:loc>
       <image:title>Chess Results MCP Server</image:title>
       <image:caption>Live chess tournament results and up-to-date player ratings in chat.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ac-colleague-meeting-polls.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ac-colleague-meeting-polls.png</image:loc>
+      <image:title>Colleague Meeting Polls MCP Server</image:title>
+      <image:caption>Create meeting polls, compare time zones, and share voting links. No account needed to start.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5560,7 +5615,7 @@
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/ae-ovation-properties.png</image:loc>
       <image:title>Ovation Properties MCP Server</image:title>
-      <image:caption>Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights, call requests.</image:caption>
+      <image:caption>Dubai real estate by Ovation Properties: off-plan projects, prices, launches and guides.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5905,6 +5960,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-01010101-switchcheck.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-01010101-switchcheck.png</image:loc>
+      <image:title>SwitchCheck·开关凭证 (01010101.ai switch) MCP Server</image:title>
+      <image:caption>Read-only AI setting switch self-check and observed-state records. Not a certification.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/aero-vibe-vibe-talk.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/aero-vibe-vibe-talk.png</image:loc>
+      <image:title>Talk to Vibe MCP Server</image:title>
+      <image:caption>Ask about live airport delays, weather and route constraints. Vibe subscriber sign-in via OAuth.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/ai-b77-teamwork.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -6000,7 +6077,7 @@
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/africa-transfersco-fares.png</image:loc>
       <image:title>TransfersCO Fares MCP Server</image:title>
-      <image:caption>Fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link.</image:caption>
+      <image:caption>Fixed all-in transfer and chauffeur prices worldwide, plus car hire and tours, with a booking link.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6011,7 +6088,7 @@
     <image:image>
       <image:loc>https://mcp.ritualdev.in/og/africa-transfersco-transfers.png</image:loc>
       <image:title>TransfersCO Transfers MCP Server</image:title>
-      <image:caption>Quote and book airport transfers and hourly chauffeur hire across 54 African countries.</image:caption>
+      <image:caption>Quote and book airport transfers and hourly chauffeur hire worldwide, deepest across Africa.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6103,6 +6180,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/ae-wevalue-wevalue-ai.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ae-wevalue-wevalue-ai.png</image:loc>
+      <image:title>WeValue AI MCP Server</image:title>
+      <image:caption>Indicative UAE property valuations, value ranges, price per sqft and comparable sales.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/agency-zoll-ausfuhr.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -6111,6 +6199,17 @@
       <image:loc>https://mcp.ritualdev.in/og/agency-zoll-ausfuhr.png</image:loc>
       <image:title>zoll.agency MCP Server</image:title>
       <image:caption>Regeln und Suchen zur Ausfuhr aus der EU: Kumulierung, Präferenznachweis, Incoterms, Warennummer</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/ai-01010101-tools-capability-map.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/ai-01010101-tools-capability-map.png</image:loc>
+      <image:title>百工箱·能力地图 (01010101.ai tools) MCP Server</image:title>
+      <image:caption>Read-only security checks plus a pending-review submission draft queue. No account, no key.</image:caption>
     </image:image>
   </url>
   <url>
