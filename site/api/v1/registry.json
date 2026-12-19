@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-18T07:50:28.129Z",
-  "totalServers": 572,
+  "updatedAt": "2026-12-19T07:30:55.227Z",
+  "totalServers": 573,
   "categories": [
     "security",
     "ai-agents",
@@ -44825,7 +44825,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/ai-detector",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.217Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -44917,7 +44917,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/hookcut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.217Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45009,7 +45009,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/publishr-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.217Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45107,7 +45107,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/seo-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45199,7 +45199,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/slidecut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45291,7 +45291,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/x-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45389,7 +45389,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -45434,7 +45434,7 @@
       "repositoryUrl": "https://github.com/healthvietnam/healthvietnam.com",
       "websiteUrl": "https://healthvietnam.com/en/ai-agent",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45479,7 +45479,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45571,7 +45571,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/eu-einvoice-cli",
       "websiteUrl": "https://einvoice.packpasseu.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45648,7 +45648,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/voltpass",
       "websiteUrl": "https://voltpass.techrelis.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.115Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45755,7 +45755,7 @@
       "repositoryUrl": "https://github.com/ij8055563-wq/Autocat-mec",
       "websiteUrl": "https://autocatsol.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45862,7 +45862,7 @@
       "repositoryUrl": "https://github.com/kleaphq/cli",
       "websiteUrl": "https://kleap.co/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45939,7 +45939,7 @@
       "repositoryUrl": "https://github.com/magichourhq/magic-hour-mcp",
       "websiteUrl": "https://magichour.ai/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -45990,7 +45990,7 @@
       "repositoryUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
       "websiteUrl": "https://lead-scorer.com/docs/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -46035,7 +46035,7 @@
       "repositoryUrl": "https://github.com/Pocketaigc/seedtopic-mcp",
       "websiteUrl": "https://seedtopic.com/api-docs#mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -46127,7 +46127,7 @@
       "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -46204,7 +46204,7 @@
       "repositoryUrl": "https://github.com/robot-speed/mcp",
       "websiteUrl": "https://www.robot-speed.com/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -46249,7 +46249,7 @@
       "repositoryUrl": "https://github.com/swswordholy-tech/AgentsChat",
       "websiteUrl": "https://agents-chat.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -46326,7 +46326,7 @@
       "repositoryUrl": "https://github.com/uniqueopensource/TwinFork",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "docker",
@@ -46403,7 +46403,7 @@
       "repositoryUrl": "https://github.com/yagcioglutoprak/crossmem",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -46480,7 +46480,7 @@
       "repositoryUrl": "https://github.com/yushui2022/Moltskin-Browser",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T07:50:28.116Z",
+      "publishedAt": "2026-12-19T07:30:55.218Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -46565,6 +46565,104 @@
         "cursorMcp": "{\n  \"command\": \"uvx\",\n  \"args\": [\n    \"moltskin\",\n    \"mcp\"\n  ]\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"moltskin-browser\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"moltskin\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
         "terminal": "uvx moltskin mcp"
+      }
+    },
+    {
+      "id": "io.github.leadsets/leadsets",
+      "name": "io.github.leadsets/leadsets",
+      "title": "Leadsets",
+      "description": "Leadsets remote MCP server and REST API for B2B people and company data. Tools: search_people, search_companies, enrich_person, enrich_company, verify_email, scrape_company, scrape_jobs, get_usage. Hosted endpoint: https://mcp.leadsets.ai (API key required).",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "author": "leadsets",
+      "repositoryUrl": "https://github.com/leadsets/leadsets-mcp",
+      "websiteUrl": "https://www.leadsets.ai",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 209,
+        "tools": [
+          {
+            "name": "fetch_page_content",
+            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "description": "Fully qualified HTTP/HTTPS URL"
+                },
+                "waitForSelector": {
+                  "type": "string",
+                  "description": "CSS selector to wait for before extracting text"
+                }
+              },
+              "required": [
+                "url"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "execute_browser_action",
+            "description": "Execute simulated user click or form input on active browser view.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "click",
+                    "type",
+                    "screenshot",
+                    "scroll"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "description": "DOM selector"
+                },
+                "value": {
+                  "type": "string",
+                  "description": "Value for typing action"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 108
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"leadsets\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"leadsets\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"leadsets\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"leadsets\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"leadsets\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y leadsets"
       }
     }
   ]
