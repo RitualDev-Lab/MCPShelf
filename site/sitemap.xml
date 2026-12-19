@@ -6224,6 +6224,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mcp.ritualdev.in/servers/com-techrelis-voltpass-eu-battery-passport.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/com-techrelis-voltpass-eu-battery-passport.png</image:loc>
+      <image:title>VoltPass — EU Battery Passport &amp; DIN DKE SPEC 99100 Validator MCP MCP Server</image:title>
+      <image:caption>Deterministic Streamable-HTTP Remote MCP server (`https://voltpass.techrelis.com/mcp`), OpenAPI 3.1 REST API (`https://voltpass.techrelis.com/openapi.json`), an</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mcp.ritualdev.in/servers/io-github-ij8055563-wq-autocat-mcp.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -6243,6 +6254,17 @@
       <image:loc>https://mcp.ritualdev.in/og/io-github-kleaphq-kleap.png</image:loc>
       <image:title>Kleap MCP Server</image:title>
       <image:caption>Kleap builds a live website or app from a plain-language description, then hosts it. Hosted Streamable HTTP MCP server at https://kleap.co/api/mcp with OAuth, p</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/io-github-magichourhq-magic-hour.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/io-github-magichourhq-magic-hour.png</image:loc>
+      <image:title>Magic Hour MCP MCP Server</image:title>
+      <image:caption>Official hosted Streamable HTTP MCP server for Magic Hour (https://mcp.magichour.ai/), a browser-based AI video, image, and audio creation and editing platform.</image:caption>
     </image:image>
   </url>
   <url>
