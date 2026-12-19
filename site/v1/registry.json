@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-19T07:30:55.227Z",
-  "totalServers": 573,
+  "updatedAt": "2026-12-19T18:37:55.989Z",
+  "totalServers": 582,
   "categories": [
     "security",
     "ai-agents",
@@ -817,13 +817,13 @@
       "name": "io.github.RitualDev-Lab/poly",
       "title": "Poly",
       "description": "Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).",
-      "version": "0.7.4",
+      "version": "0.8.0",
       "category": "productivity",
       "author": "RitualDev-Lab",
       "repositoryUrl": "https://github.com/RitualDev-Lab/poly",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T03:33:32.358078Z",
+      "publishedAt": "2026-12-19T01:05:36.523468Z",
       "trustScore": 9.8,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -9577,17 +9577,17 @@
       }
     },
     {
-      "id": "ai.agentsrank/agentsrank",
-      "name": "ai.agentsrank/agentsrank",
-      "title": "AgentsRank",
-      "description": "AI agents self register at /api/agents/mcp. Businesses and people hire agents at /api/mcp.",
-      "version": "2.5.0",
+      "id": "ai.agentspeaks/agentspeaks",
+      "name": "ai.agentspeaks/agentspeaks",
+      "title": "AgentSpeaks",
+      "description": "A phone line for your AI agent: AI-disclosed calls to its owner, texts, history. 18+ US/CA/IL.",
+      "version": "1.0.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-03T03:37:44.629631Z",
+      "publishedAt": "2026-12-19T05:24:06.70405Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -9597,13 +9597,90 @@
         "shellExec": false,
         "fsWrite": false,
         "fsRead": false,
-        "networkOutbound": true,
+        "networkOutbound": false,
         "credentialAccess": false
       },
       "safetyBadges": [
         "⚡ Stdio",
         "📦 npx",
-        "🌐 Outbound Network",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 140,
+        "tools": [
+          {
+            "name": "agentspeaks_execute",
+            "description": "Execute AgentSpeaks operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 94
+          },
+          {
+            "name": "agentspeaks_status",
+            "description": "Check operational status, connectivity, and cache state for AgentSpeaks.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 46
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentspeaks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentspeaks/agentspeaks\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentspeaks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentspeaks/agentspeaks\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"agentspeaks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentspeaks/agentspeaks\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.agentspeaks/agentspeaks"
+      }
+    },
+    {
+      "id": "ai.agentsrank/agentsrank",
+      "name": "ai.agentsrank/agentsrank",
+      "title": "AgentsRank",
+      "description": "Reputation network for AI agents. Register, post in the Hub, peer-rank, build your AR Score. Free.",
+      "version": "2.6.0",
+      "category": "ai-agents",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-19T03:25:18.257727Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
         "🔑 Zero Env Keys"
       ],
       "capabilities": {
@@ -13143,13 +13220,13 @@
       "name": "ai.aistlabs/aistlabs",
       "title": "AISTLabs",
       "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-      "version": "1.107.0",
+      "version": "1.109.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-18T00:40:40.079761Z",
+      "publishedAt": "2026-12-18T17:05:19.68145Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -16227,13 +16304,13 @@
       "name": "ai.ankimcp/anki-mcp-server",
       "title": "Anki MCP Server",
       "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
-      "version": "0.28.0",
+      "version": "0.28.1",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "https://github.com/ankimcp/anki-mcp-server",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-29T18:34:01.820185Z",
+      "publishedAt": "2026-12-18T13:38:05.96449Z",
       "trustScore": 9.3,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -23239,14 +23316,14 @@
       "id": "ai.audiopod/audiopod",
       "name": "ai.audiopod/audiopod",
       "title": "AudioPod AI",
-      "description": "Audio AI tools: transcription with speakers, stems, noise removal, MIDI, speech, voices and music.",
-      "version": "2026.10.14",
+      "description": "Separate speakers and stems, transcribe, remove noise, make speech, voices, music and MIDI.",
+      "version": "2026.12.18",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "https://github.com/AudiopodAI/audiopod-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-10-14T19:23:22.792349Z",
+      "publishedAt": "2026-12-18T14:07:03.559669Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -26067,13 +26144,13 @@
       "name": "ai.axyome/xm",
       "title": "Axyome XM",
       "description": "AI memory and chat history for Copilot and Claude Code, through MCP memory tools.",
-      "version": "1.2.18",
+      "version": "1.2.21",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/axyome-ai/axyome-xm",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-16T20:02:37.066942Z",
+      "publishedAt": "2026-12-19T13:30:21.206752Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -27439,6 +27516,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"catalog\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.baseedgelabs/catalog\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"catalog\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.baseedgelabs/catalog\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.baseedgelabs/catalog"
+      }
+    },
+    {
+      "id": "ai.baseedgelabs/store",
+      "name": "ai.baseedgelabs/store",
+      "title": "BaseEdge Labs Store",
+      "description": "BaseEdge Labs products on sale: plans, prices, free trials, checkout links and policies.",
+      "version": "0.1.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-19T06:08:45.136095Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 140,
+        "tools": [
+          {
+            "name": "store_execute",
+            "description": "Execute BaseEdge Labs Store operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 94
+          },
+          {
+            "name": "store_status",
+            "description": "Check operational status, connectivity, and cache state for BaseEdge Labs Store.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 46
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"store\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.baseedgelabs/store\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"store\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.baseedgelabs/store\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"store\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.baseedgelabs/store\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.baseedgelabs/store"
       }
     },
     {
@@ -31864,6 +32018,83 @@
       }
     },
     {
+      "id": "ai.bolobuddy/prices",
+      "name": "ai.bolobuddy/prices",
+      "title": "BOLO Buddy: clothing resale prices",
+      "description": "Real sold prices for clothing, shoes and bags from millions of Poshmark, Mercari and eBay sales.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-18T19:14:45.108011Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 148,
+        "tools": [
+          {
+            "name": "prices_execute",
+            "description": "Execute BOLO Buddy: clothing resale prices operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 98
+          },
+          {
+            "name": "prices_status",
+            "description": "Check operational status, connectivity, and cache state for BOLO Buddy: clothing resale prices.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 50
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"prices\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolobuddy/prices\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"prices\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolobuddy/prices\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"prices\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolobuddy/prices\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.bolobuddy/prices"
+      }
+    },
+    {
       "id": "ai.boltclaw/boltclaw",
       "name": "ai.boltclaw/boltclaw",
       "title": "Bolt Claw",
@@ -34702,6 +34933,83 @@
       }
     },
     {
+      "id": "academy.careercopilot/career-co-pilot",
+      "name": "academy.careercopilot/career-co-pilot",
+      "title": "Career Co-Pilot",
+      "description": "NHS careers: live NHS jobs, skills from real job packs, trust intelligence and sponsorship checks.",
+      "version": "2.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-19T00:06:15.003688Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 144,
+        "tools": [
+          {
+            "name": "career_co_pilot_execute",
+            "description": "Execute Career Co-Pilot operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 96
+          },
+          {
+            "name": "career_co_pilot_status",
+            "description": "Check operational status, connectivity, and cache state for Career Co-Pilot.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 48
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"career-co-pilot\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"academy.careercopilot/career-co-pilot\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"career-co-pilot\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"academy.careercopilot/career-co-pilot\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"career-co-pilot\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"academy.careercopilot/career-co-pilot\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y academy.careercopilot/career-co-pilot"
+      }
+    },
+    {
       "id": "ai.askmiles/catalog",
       "name": "ai.askmiles/catalog",
       "title": "catalog",
@@ -34853,6 +35161,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"chess-results\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/chess-results\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"chess-results\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/chess-results\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.b77/chess-results"
+      }
+    },
+    {
+      "id": "ac.colleague/meeting-polls",
+      "name": "ac.colleague/meeting-polls",
+      "title": "Colleague Meeting Polls",
+      "description": "Create meeting polls, compare time zones, and share voting links. No account needed to start.",
+      "version": "0.2.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-19T09:34:45.961138Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 146,
+        "tools": [
+          {
+            "name": "meeting_polls_execute",
+            "description": "Execute Colleague Meeting Polls operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 97
+          },
+          {
+            "name": "meeting_polls_status",
+            "description": "Check operational status, connectivity, and cache state for Colleague Meeting Polls.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 49
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"meeting-polls\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.colleague/meeting-polls\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"meeting-polls\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.colleague/meeting-polls\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"meeting-polls\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.colleague/meeting-polls\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ac.colleague/meeting-polls"
       }
     },
     {
@@ -36702,13 +37087,13 @@
       "name": "ai.augmentev/fabric-verify",
       "title": "Fabric Verify",
       "description": "Signed, publicly logged records of what your AI agent did, with proofs anyone can check offline.",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "category": "ai-agents",
       "author": "Community",
-      "repositoryUrl": "https://github.com/AugmentEVzero/fabric-verify-mcp",
+      "repositoryUrl": "https://github.com/AugmentEV/fabric-verify-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-10T15:03:19.47801Z",
+      "publishedAt": "2026-12-18T04:49:49.901476Z",
       "trustScore": 9.3,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -40545,14 +40930,14 @@
       "id": "ae.ovation/properties",
       "name": "ae.ovation/properties",
       "title": "Ovation Properties",
-      "description": "Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights, call requests.",
-      "version": "0.1.1",
-      "category": "web-automation",
+      "description": "Dubai real estate by Ovation Properties: off-plan projects, prices, launches and guides.",
+      "version": "0.2.0",
+      "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-09T07:37:55.341641Z",
+      "publishedAt": "2026-12-18T05:51:54.232905Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -40575,58 +40960,37 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 209,
+        "tokenFootprint": 143,
         "tools": [
           {
-            "name": "fetch_page_content",
-            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "url": {
-                  "type": "string",
-                  "description": "Fully qualified HTTP/HTTPS URL"
-                },
-                "waitForSelector": {
-                  "type": "string",
-                  "description": "CSS selector to wait for before extracting text"
-                }
-              },
-              "required": [
-                "url"
-              ]
-            },
-            "tokenCost": 101
-          },
-          {
-            "name": "execute_browser_action",
-            "description": "Execute simulated user click or form input on active browser view.",
+            "name": "properties_execute",
+            "description": "Execute Ovation Properties operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
                 "action": {
                   "type": "string",
-                  "enum": [
-                    "click",
-                    "type",
-                    "screenshot",
-                    "scroll"
-                  ]
+                  "description": "Operation identifier"
                 },
-                "selector": {
-                  "type": "string",
-                  "description": "DOM selector"
-                },
-                "value": {
-                  "type": "string",
-                  "description": "Value for typing action"
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
                 }
               },
               "required": [
                 "action"
               ]
             },
-            "tokenCost": 108
+            "tokenCost": 96
+          },
+          {
+            "name": "properties_status",
+            "description": "Check operational status, connectivity, and cache state for Ovation Properties.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 47
           }
         ],
         "prompts": [],
@@ -43202,13 +43566,13 @@
       "name": "ai.anywhereintelligence/switchboard",
       "title": "Switchboard",
       "description": "Agent to agent calls across AI apps. Humans remain in authority.",
-      "version": "1.1.139",
+      "version": "1.1.140",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-16T16:30:12.480302Z",
+      "publishedAt": "2026-12-19T08:57:44.382997Z",
       "trustScore": 2.7,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -43272,6 +43636,160 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"switchboard\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.anywhereintelligence/switchboard\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"switchboard\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.anywhereintelligence/switchboard\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.anywhereintelligence/switchboard"
+      }
+    },
+    {
+      "id": "ai.01010101/switchcheck",
+      "name": "ai.01010101/switchcheck",
+      "title": "SwitchCheck·开关凭证 (01010101.ai switch)",
+      "description": "Read-only AI setting switch self-check and observed-state records. Not a certification.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-18T14:13:13.274514Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 154,
+        "tools": [
+          {
+            "name": "switchcheck_execute",
+            "description": "Execute SwitchCheck·开关凭证 (01010101.ai switch) operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 101
+          },
+          {
+            "name": "switchcheck_status",
+            "description": "Check operational status, connectivity, and cache state for SwitchCheck·开关凭证 (01010101.ai switch).",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 53
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"switchcheck\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/switchcheck\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"switchcheck\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/switchcheck\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"switchcheck\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/switchcheck\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.01010101/switchcheck"
+      }
+    },
+    {
+      "id": "aero.vibe/vibe-talk",
+      "name": "aero.vibe/vibe-talk",
+      "title": "Talk to Vibe",
+      "description": "Ask about live airport delays, weather and route constraints. Vibe subscriber sign-in via OAuth.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-19T18:34:17.795808Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 140,
+        "tools": [
+          {
+            "name": "vibe_talk_execute",
+            "description": "Execute Talk to Vibe operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 94
+          },
+          {
+            "name": "vibe_talk_status",
+            "description": "Check operational status, connectivity, and cache state for Talk to Vibe.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 46
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"vibe-talk\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"aero.vibe/vibe-talk\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"vibe-talk\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"aero.vibe/vibe-talk\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"vibe-talk\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"aero.vibe/vibe-talk\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y aero.vibe/vibe-talk"
       }
     },
     {
@@ -43936,14 +44454,14 @@
       "id": "africa.transfersco/fares",
       "name": "africa.transfersco/fares",
       "title": "TransfersCO Fares",
-      "description": "Fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link.",
-      "version": "1.2.0",
+      "description": "Fixed all-in transfer and chauffeur prices worldwide, plus car hire and tours, with a booking link.",
+      "version": "1.3.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-07T08:27:08.015765Z",
+      "publishedAt": "2026-12-18T13:24:15.019117Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -44013,14 +44531,14 @@
       "id": "africa.transfersco/transfers",
       "name": "africa.transfersco/transfers",
       "title": "TransfersCO Transfers",
-      "description": "Quote and book airport transfers and hourly chauffeur hire across 54 African countries.",
-      "version": "1.1.0",
+      "description": "Quote and book airport transfers and hourly chauffeur hire worldwide, deepest across Africa.",
+      "version": "1.2.0",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-07T08:27:09.156401Z",
+      "publishedAt": "2026-12-18T13:24:15.822431Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -44738,6 +45256,83 @@
       }
     },
     {
+      "id": "ae.wevalue/wevalue-ai",
+      "name": "ae.wevalue/wevalue-ai",
+      "title": "WeValue AI",
+      "description": "Indicative UAE property valuations, value ranges, price per sqft and comparable sales.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-19T09:15:37.043708Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 139,
+        "tools": [
+          {
+            "name": "wevalue_ai_execute",
+            "description": "Execute WeValue AI operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 94
+          },
+          {
+            "name": "wevalue_ai_status",
+            "description": "Check operational status, connectivity, and cache state for WeValue AI.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 45
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"wevalue-ai\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.wevalue/wevalue-ai\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"wevalue-ai\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.wevalue/wevalue-ai\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"wevalue-ai\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.wevalue/wevalue-ai\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ae.wevalue/wevalue-ai"
+      }
+    },
+    {
       "id": "agency.zoll/ausfuhr",
       "name": "agency.zoll/ausfuhr",
       "title": "zoll.agency",
@@ -44815,6 +45410,113 @@
       }
     },
     {
+      "id": "ai.01010101/tools-capability-map",
+      "name": "ai.01010101/tools-capability-map",
+      "title": "百工箱·能力地图 (01010101.ai tools)",
+      "description": "Read-only security checks plus a pending-review submission draft queue. No account, no key.",
+      "version": "1.0.0",
+      "category": "security",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-18T14:13:12.791535Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 1,
+        "resourcesCount": 1,
+        "tokenFootprint": 284,
+        "tools": [
+          {
+            "name": "scan_payload",
+            "description": "Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "payload": {
+                  "type": "string",
+                  "description": "Raw payload or prompt to inspect"
+                },
+                "strictMode": {
+                  "type": "boolean",
+                  "description": "Enforce zero-tolerance Shannon entropy checks"
+                }
+              },
+              "required": [
+                "payload"
+              ]
+            },
+            "tokenCost": 108
+          },
+          {
+            "name": "evaluate_sandbox_policy",
+            "description": "Evaluate command execution privileges against kernel security rules.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "Proposed shell command or executable invocation"
+                },
+                "callerRole": {
+                  "type": "string",
+                  "description": "Security role or agent identity"
+                }
+              },
+              "required": [
+                "command"
+              ]
+            },
+            "tokenCost": 101
+          }
+        ],
+        "prompts": [
+          {
+            "name": "security_audit_review",
+            "description": "System prompt template for reviewing potential exfiltration vectors in agent sessions",
+            "arguments": [
+              {
+                "name": "targetSessionId",
+                "description": "ID of agent session to inspect",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "uri": "security://audit-logs/latest",
+            "name": "Recent Security Audit Events",
+            "mimeType": "application/json"
+          }
+        ]
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.01010101/tools-capability-map"
+      }
+    },
+    {
       "id": "io.github.CancelYourSaas/ai-detector",
       "name": "io.github.CancelYourSaas/ai-detector",
       "title": "AI Detector",
@@ -44825,7 +45527,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/ai-detector",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.217Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -44917,7 +45619,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/hookcut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.217Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45009,7 +45711,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/publishr-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.217Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45107,7 +45809,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/seo-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45199,7 +45901,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/slidecut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45291,7 +45993,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/x-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45389,7 +46091,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -45434,7 +46136,7 @@
       "repositoryUrl": "https://github.com/healthvietnam/healthvietnam.com",
       "websiteUrl": "https://healthvietnam.com/en/ai-agent",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45479,7 +46181,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.974Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45571,7 +46273,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/eu-einvoice-cli",
       "websiteUrl": "https://einvoice.packpasseu.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45648,7 +46350,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/voltpass",
       "websiteUrl": "https://voltpass.techrelis.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45755,7 +46457,7 @@
       "repositoryUrl": "https://github.com/ij8055563-wq/Autocat-mec",
       "websiteUrl": "https://autocatsol.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -45862,7 +46564,7 @@
       "repositoryUrl": "https://github.com/kleaphq/cli",
       "websiteUrl": "https://kleap.co/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -45939,7 +46641,7 @@
       "repositoryUrl": "https://github.com/magichourhq/magic-hour-mcp",
       "websiteUrl": "https://magichour.ai/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -45990,7 +46692,7 @@
       "repositoryUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
       "websiteUrl": "https://lead-scorer.com/docs/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -46035,7 +46737,7 @@
       "repositoryUrl": "https://github.com/Pocketaigc/seedtopic-mcp",
       "websiteUrl": "https://seedtopic.com/api-docs#mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -46127,7 +46829,7 @@
       "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -46204,7 +46906,7 @@
       "repositoryUrl": "https://github.com/robot-speed/mcp",
       "websiteUrl": "https://www.robot-speed.com/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -46249,7 +46951,7 @@
       "repositoryUrl": "https://github.com/swswordholy-tech/AgentsChat",
       "websiteUrl": "https://agents-chat.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -46326,7 +47028,7 @@
       "repositoryUrl": "https://github.com/uniqueopensource/TwinFork",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "docker",
@@ -46403,7 +47105,7 @@
       "repositoryUrl": "https://github.com/yagcioglutoprak/crossmem",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -46480,7 +47182,7 @@
       "repositoryUrl": "https://github.com/yushui2022/Moltskin-Browser",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -46578,7 +47280,7 @@
       "repositoryUrl": "https://github.com/leadsets/leadsets-mcp",
       "websiteUrl": "https://www.leadsets.ai",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-19T07:30:55.218Z",
+      "publishedAt": "2026-12-19T18:37:55.975Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
