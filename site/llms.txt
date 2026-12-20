@@ -114,7 +114,7 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [4ai – premium .ai domains for sale](https://mcp.ritualdev.in/servers/ai-4ai-domains.html): Find a premium .ai domain for an AI startup: search names, value estimates, real sales, offers. (Score: 3/10, Transport: stdio)
 - [A2UI Atomic Catalog docs](https://mcp.ritualdev.in/servers/ai-a2uicatalog-docs.html): Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface. (Score: 6.5/10, Transport: stdio)
 - [A7s Analytics](https://mcp.ritualdev.in/servers/ai-a7s-a7s.html): Up to 46 MCP tools for web and AI traffic, revenue, search, and growth analytics. (Score: 6.5/10, Transport: stdio)
-- [AdCtrl: Google Ads & Meta Ads MCP for Claude and ChatGPT](https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html): Google Ads, Meta (Facebook) Ads, GA4, Tag Manager and Search Console MCP for Claude and ChatGPT. (Score: 3/10, Transport: stdio)
+- [AdCtrl | Google, Meta, TikTok & Snapchat Ads MCP](https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html): Google Ads, Meta Ads, TikTok Ads, Snapchat Ads, GA4, GTM and Search Console in Claude and ChatGPT. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
 For full, unabridged schemas, install configs, and permission details for all 582 servers, query https://mcp.ritualdev.in/llms-full.txt
