@@ -6465,4 +6465,15 @@
       <image:caption>Leadsets remote MCP server and REST API for B2B people and company data. Tools: search_people, search_companies, enrich_person, enrich_company, verify_email, sc</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://mcp.ritualdev.in/servers/com-linkedcamp-mcp.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://mcp.ritualdev.in/og/com-linkedcamp-mcp.png</image:loc>
+      <image:title>LinkedCamp MCP MCP Server</image:title>
+      <image:caption>LinkedCamp MCP is the official hosted remote MCP server for LinkedIn and email outreach from an AI assistant. Tool groups cover campaigns, flows and sequences, </image:caption>
+    </image:image>
+  </url>
 </urlset>

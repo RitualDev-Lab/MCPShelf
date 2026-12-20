@@ -1740,5 +1740,25 @@
     "shelfCategory": "ai-tools",
     "id": "io-github-leadsets-leadsets",
     "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "LinkedCamp MCP",
+    "repo": "https://github.com/LinkedCamp/linkedcamp-mcp",
+    "category": "AI Coding & MCP",
+    "description": "LinkedCamp MCP is the official hosted remote MCP server for LinkedIn and email outreach from an AI assistant. Tool groups cover campaigns, flows and sequences, leads and activities, sending accounts, the unified inbox, analytics, templates and more. Hosted endpoint: https://mcp.linkedcamp.com/mcp...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y mcp",
+    "goodFirstIssues": "https://github.com/LinkedCamp/linkedcamp-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-linkedcamp-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]
