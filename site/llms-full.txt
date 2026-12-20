@@ -1,7 +1,7 @@
 # MCPShelf Complete Catalog & Architectural Manifest
 Canonical Registry: https://mcp.ritualdev.in
 Total Verified Servers: 582
-Generated At: 2026-12-19T18:37:56.611Z
+Generated At: 2026-12-20T03:15:30.277Z
 
 ================================================================================
 INDEX OF ALL PRODUCTION MCP SERVERS
@@ -1007,7 +1007,7 @@ Claude Desktop Snippet:
 Direct Terminal Run:
 npx -y ai.adaptionlabs/adaption
 
---- [41/582] AdCtrl: Google Ads & Meta Ads MCP for Claude and ChatGPT ---
+--- [41/582] AdCtrl | Google, Meta, TikTok & Snapchat Ads MCP ---
 ID: ai.adctrl/adctrl
 Package: N/A
 Category: web-automation
@@ -1016,7 +1016,7 @@ Transport: stdio
 Author: Community
 Repository: N/A
 URL: https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html
-Description: Google Ads, Meta (Facebook) Ads, GA4, Tag Manager and Search Console MCP for Claude and ChatGPT.
+Description: Google Ads, Meta Ads, TikTok Ads, Snapchat Ads, GA4, GTM and Search Console in Claude and ChatGPT.
 Claude Desktop Snippet:
 {
   "mcpServers": {
@@ -13432,7 +13432,7 @@ Transport: stdio
 Author: Community
 Repository: N/A
 URL: https://mcp.ritualdev.in/servers/aero-vibe-vibe-talk.html
-Description: Ask about live airport delays, weather and route constraints. Vibe subscriber sign-in via OAuth.
+Description: Track flights and analyze airport delays, weather, EDCTs, fleets and reroutes. Vibe OAuth sign-in.
 Claude Desktop Snippet:
 {
   "mcpServers": {
