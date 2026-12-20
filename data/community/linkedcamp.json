@@ -1,0 +1,8 @@
+{
+  "id": "com.linkedcamp/mcp",
+  "title": "LinkedCamp MCP",
+  "description": "LinkedCamp MCP is the official hosted remote MCP server for LinkedIn and email outreach from an AI assistant. Tool groups cover campaigns, flows and sequences, leads and activities, sending accounts, the unified inbox, analytics, templates and more. Hosted endpoint: https://mcp.linkedcamp.com/mcp (Streamable HTTP; OAuth 2.1 + PKCE or API key). Requires a LinkedCamp Pro or Agency plan. Docs: https://docs.linkedcamp.com/mcp/overview",
+  "repositoryUrl": "https://github.com/LinkedCamp/linkedcamp-mcp",
+  "websiteUrl": "https://www.linkedcamp.com/mcp",
+  "category": "productivity"
+}
