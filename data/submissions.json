@@ -448,5 +448,14 @@
     "status": "pending_pr",
     "trustScore": 8.5,
     "slug": "com-techrelis-voltpass-eu-battery-passport"
+  },
+  {
+    "id": "sub_1797766906801",
+    "serverId": "",
+    "title": "",
+    "submittedAt": "2026-12-20T11:41:46.801Z",
+    "status": "pending_pr",
+    "trustScore": 2.9,
+    "slug": ""
   }
 ]
