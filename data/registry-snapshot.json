@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:15:28.330Z",
+  "updatedAt": "2026-12-21T03:38:06.742Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -1128,6 +1128,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.allgas/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "agency.almostimpossible/site",
       "license": "MIT",
       "envKeys": [],
@@ -1683,6 +1689,18 @@
     },
     {
       "id": "ai.astreus/api",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.astrocodex/engine",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.astrocodex/charts",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2729,6 +2747,12 @@
     },
     {
       "id": "ae.datadubai/dubai-real-estate",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.alvinsclub.deal/deal",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
