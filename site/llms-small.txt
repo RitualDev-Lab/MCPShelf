@@ -1,5 +1,5 @@
 # MCPShelf (Compact)
-> Verified Model Context Protocol (MCP) Registry & Agent Stack Builder (587+ servers).
+> Verified Model Context Protocol (MCP) Registry & Agent Stack Builder (596+ servers).
 
 Canonical URL: https://mcp.ritualdev.in/
 Repository: https://github.com/RitualDev-Lab/MCPShelf

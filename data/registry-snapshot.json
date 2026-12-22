@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:38:06.742Z",
+  "updatedAt": "2026-12-22T05:11:11.834Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -123,6 +123,12 @@
     {
       "id": "ai.2kw/mcp-server",
       "packageIdentifier": "@2kw/ai-mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.40rty/docs",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -538,6 +544,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp",
       "license": "MIT",
       "envKeys": [],
@@ -557,12 +569,6 @@
     },
     {
       "id": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -592,7 +598,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+      "id": "ai.agentapihub/youtube-transcript-video-subtitles-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -617,6 +623,12 @@
     },
     {
       "id": "ai.agentdm/agentdm",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agenternet/agenternet",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -677,6 +689,12 @@
     },
     {
       "id": "ai.agenticcart/agenticcart",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.40rty/audit",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -923,6 +941,12 @@
     },
     {
       "id": "ai.avaloncompany/ai-search-geo-auditor",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.aivideomaker/ai-video-maker",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1195,6 +1219,12 @@
     },
     {
       "id": "ai.alwen/alwen",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.amavie/characters",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1737,6 +1767,13 @@
     },
     {
       "id": "ai.atlaso/mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.atlaspad/atlaspad",
+      "packageIdentifier": "atlaspad",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2297,6 +2334,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.bigo/engineering",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.bindry/bindry",
       "license": "MIT",
       "envKeys": [],
@@ -2572,6 +2615,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.botchi/botchi",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.botdirectory/botdirectory",
       "license": "MIT",
       "envKeys": [],
@@ -2759,6 +2808,12 @@
     },
     {
       "id": "ae.discond/discond",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
