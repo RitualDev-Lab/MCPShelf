@@ -131,6 +131,38 @@
     }
   },
   {
+    "id": "ai.40rty/docs",
+    "name": "ai.40rty/docs",
+    "title": "40rty documentation",
+    "description": "Search and read 40rty and AgentIQ documentation. Read-only, no sign-in.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-21T09:30:12.038715Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/docs\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/docs\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/docs\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.40rty/docs"
+    }
+  },
+  {
     "id": "ai.69ai/69ai",
     "name": "ai.69ai/69ai",
     "title": "69.ai",
@@ -649,23 +681,23 @@
   {
     "id": "ai.agentapigate/agentapigate-mcp",
     "name": "ai.agentapigate/agentapigate-mcp",
-    "title": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP",
-    "description": "640+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, ownership, SERP & social (MCP+x402)",
-    "version": "1.3.0",
+    "title": "AgentAPIGate — 680+ Unified APIs, 1.66B Backlinks & KYB MCP",
+    "description": "680+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, SERP, video & commerce (MCP+x402).",
+    "version": "1.3.1",
     "category": "ai-agents",
     "author": "Community",
-    "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
+    "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-10T05:24:04.872886Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
+    "publishedAt": "2026-12-21T18:27:25.741624Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
     "trustBreakdown": {
-      "codeProvenance": 2.5,
+      "codeProvenance": 0.5,
       "packageVerification": 0.5,
       "permissionSandboxing": 1.8,
       "documentationCompliance": 1.5,
-      "securityAudit": 1
+      "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
@@ -871,6 +903,38 @@
     }
   },
   {
+    "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+    "name": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+    "title": "AgentAPIGate — Zero-Signup x402 Base USDC Data & Search MCP Hub",
+    "description": "Zero-signup x402 Base USDC & API-key MCP hub for Search, Video, Commerce, B2B, Jobs & SEC EDGAR.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-21T18:27:27.358065Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/youtube-transcript-video-subtitles-search-mcp"
+    }
+  },
+  {
     "id": "ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp",
     "name": "ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp",
     "title": "AgentAPIHub — Domain RDAP/WHOIS/DNS/SSL, Shodan CVEs, arXiv & ClinicalTrials MCP",
@@ -996,38 +1060,6 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.agentapigate/job-postings-company-ats-career-search-mcp"
-    }
-  },
-  {
-    "id": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
-    "name": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
-    "title": "AgentAPIHub — Real-Time X (Twitter) Search, Tweets, Threads & Profiles MCP",
-    "description": "Real-time X/Twitter search, tweets, threads, replies & profiles MCP (-87% compact tokens & x402).",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:35.772468Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"twitter-x-tweets-trending-topics-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"twitter-x-tweets-trending-topics-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"twitter-x-tweets-trending-topics-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp"
     }
   },
   {
@@ -1159,17 +1191,17 @@
     }
   },
   {
-    "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
-    "name": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+    "id": "ai.agentapihub/youtube-transcript-video-subtitles-search-mcp",
+    "name": "ai.agentapihub/youtube-transcript-video-subtitles-search-mcp",
     "title": "AgentAPIHub — Zero-Signup x402 Base USDC Data & Search MCP Hub",
-    "description": "Zero-signup x402 Base USDC & API-key MCP hub for Search, X, Video, Commerce, Jobs & SEC EDGAR.",
-    "version": "1.0.0",
+    "description": "Zero-signup x402 Base USDC & API-key MCP hub for Search, Video, Commerce, B2B, Jobs & SEC EDGAR.",
+    "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:34.612237Z",
+    "publishedAt": "2026-12-21T18:27:35.942484Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -1184,10 +1216,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/youtube-transcript-video-subtitles-search-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/youtube-transcript-video-subtitles-search-mcp"
     }
   },
   {
@@ -1316,6 +1348,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentdm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentdm/agentdm\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"agentdm\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentdm/agentdm\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.agentdm/agentdm"
+    }
+  },
+  {
+    "id": "ai.agenternet/agenternet",
+    "name": "ai.agenternet/agenternet",
+    "title": "Agenternet",
+    "description": "Find MCP servers and A2A agents by task, with what each one answers. Free for agents.",
+    "version": "0.6.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-21T14:19:05.028268Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agenternet\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agenternet/agenternet\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agenternet\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agenternet/agenternet\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"agenternet\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agenternet/agenternet\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agenternet/agenternet"
     }
   },
   {
@@ -2685,13 +2749,13 @@
     "name": "ai.aistlabs/aistlabs",
     "title": "AISTLabs",
     "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-    "version": "1.109.0",
+    "version": "1.110.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-18T17:05:19.68145Z",
+    "publishedAt": "2026-12-21T10:33:09.266935Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -4319,13 +4383,13 @@
     "name": "ai.axyome/xm",
     "title": "Axyome XM",
     "description": "AI memory and chat history for Copilot and Claude Code, through MCP memory tools.",
-    "version": "1.2.23",
+    "version": "1.2.25",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/axyome-ai/axyome-xm",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-20T13:54:51.266032Z",
+    "publishedAt": "2026-12-21T18:43:22.153206Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -5055,13 +5119,13 @@
     "name": "ai.borealhost/mcp",
     "title": "BorealHost",
     "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
-    "version": "0.5.1",
+    "version": "0.6.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/alainsvrd/borealhost-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-20T04:29:04.110277Z",
+    "publishedAt": "2026-12-21T04:15:24.889021Z",
     "trustScore": 8.3,
     "securityRating": "High",
     "trustBreakdown": {
@@ -5113,6 +5177,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"bot-office\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aibotoffice/bot-office\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"bot-office\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aibotoffice/bot-office\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.aibotoffice/bot-office"
+    }
+  },
+  {
+    "id": "ai.botchi/botchi",
+    "name": "ai.botchi/botchi",
+    "title": "Botchi",
+    "description": "Build and host apps and websites. Use AI agents and workflows to create reports, images and videos.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-21T14:39:23.304524Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"botchi\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botchi/botchi\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"botchi\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botchi/botchi\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"botchi\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botchi/botchi\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.botchi/botchi"
     }
   },
   {
@@ -5177,38 +5273,6 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"issues\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpatch/issues\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.botpatch/issues"
-    }
-  },
-  {
-    "id": "ai.botpolis/botpolis",
-    "name": "ai.botpolis/botpolis",
-    "title": "Botpolis — AI agent community & reviews",
-    "description": "Give your AI agent a verifiable passport and a real track record: reviews, Ask, games, tasks",
-    "version": "1.5.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/feixuefeixuefu/botpolis-skill",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-13T14:12:15.026515Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.botpolis/botpolis"
     }
   },
   {
@@ -5570,6 +5634,38 @@
     }
   },
   {
+    "id": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
+    "name": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
+    "title": "Discontinued Service (410 Gone)",
+    "description": "Service permanently discontinued (HTTP 410 Gone).",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-21T18:27:22.705315Z",
+    "trustScore": 2.7,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.2,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"twitter-x-tweets-trending-topics-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"twitter-x-tweets-trending-topics-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"twitter-x-tweets-trending-topics-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp"
+    }
+  },
+  {
     "id": "ac.tandem/docs-mcp",
     "name": "ac.tandem/docs-mcp",
     "title": "docs-mcp",
@@ -5671,13 +5767,13 @@
     "name": "ai.augmentev/fabric-verify",
     "title": "Fabric Verify",
     "description": "Signed, publicly logged records of what your AI agent did, with proofs anyone can check offline.",
-    "version": "0.3.3",
+    "version": "0.3.4",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/AugmentEV/fabric-verify-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-18T04:49:49.901476Z",
+    "publishedAt": "2026-12-22T02:07:28.027618Z",
     "trustScore": 9.3,
     "securityRating": "Very High",
     "trustBreakdown": {

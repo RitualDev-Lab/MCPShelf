@@ -295,6 +295,38 @@
     }
   },
   {
+    "id": "ai.40rty/audit",
+    "name": "ai.40rty/audit",
+    "title": "AgentIQ Audit",
+    "description": "Score how ready an online store is for AI shopping agents. Free, no sign-in.",
+    "version": "1.0.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-21T09:30:13.443481Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/audit\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/audit\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/audit\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.40rty/audit"
+    }
+  },
+  {
     "id": "ai.agentplaybooks/agentplaybooks",
     "name": "ai.agentplaybooks/agentplaybooks",
     "title": "AgentPlaybooks",
@@ -645,6 +677,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeoengine/best-ai-search-agency-aeo-report\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeoengine/best-ai-search-agency-aeo-report\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.aeoengine/best-ai-search-agency-aeo-report"
+    }
+  },
+  {
+    "id": "ai.botpolis/botpolis",
+    "name": "ai.botpolis/botpolis",
+    "title": "Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts",
+    "description": "Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID",
+    "version": "1.6.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/feixuefeixuefu/botpolis-skill",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-21T08:23:46.135847Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.botpolis/botpolis"
     }
   },
   {
