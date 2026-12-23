@@ -448,5 +448,14 @@
     "status": "pending_pr",
     "trustScore": 8.5,
     "slug": "com-techrelis-voltpass-eu-battery-passport"
+  },
+  {
+    "id": "sub_1797930739335",
+    "serverId": "@usex/mikrotik-mcp",
+    "title": "MikroTik MCP",
+    "submittedAt": "2026-12-22T09:12:19.335Z",
+    "status": "pending_pr",
+    "trustScore": 9,
+    "slug": "-usex-mikrotik-mcp"
   }
 ]

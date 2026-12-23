@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2026-12-22T05:11:12.707Z",
-  "totalServers": 596,
+  "updatedAt": "2026-12-23T04:34:42.626Z",
+  "totalServers": 602,
   "categories": [
     "security",
     "ai-agents",
@@ -1728,6 +1728,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"mcp-server\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@2kw/ai-mcp-server\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"mcp-server\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@2kw/ai-mcp-server\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y @2kw/ai-mcp-server"
+      }
+    },
+    {
+      "id": "ai.3droomdesign/3droomdesign-mcp",
+      "name": "ai.3droomdesign/3droomdesign-mcp",
+      "title": "3D Room Design",
+      "description": "Generate floor plans, interior designs, architectural renders, 3D tours, videos and CAD.",
+      "version": "0.3.9",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/3droomdesign/3droomdesign-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-23T03:17:39.208216Z",
+      "trustScore": 6.5,
+      "securityRating": "Moderate",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 144,
+        "tools": [
+          {
+            "name": "3droomdesign_mcp_execute",
+            "description": "Execute 3D Room Design operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 96
+          },
+          {
+            "name": "3droomdesign_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for 3D Room Design.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 48
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"3droomdesign-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.3droomdesign/3droomdesign-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"3droomdesign-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.3droomdesign/3droomdesign-mcp\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"3droomdesign-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.3droomdesign/3droomdesign-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.3droomdesign/3droomdesign-mcp"
       }
     },
     {
@@ -4219,14 +4296,14 @@
       "id": "ai.adneuron/ads",
       "name": "ai.adneuron/ads",
       "title": "Adneuron",
-      "description": "Run Google, Meta, Amazon, LinkedIn and TikTok Ads from your AI assistant. You approve every change.",
-      "version": "1.0.0",
+      "description": "Run Google, Meta, Amazon, LinkedIn, TikTok and Pinterest Ads from your AI assistant. You approve.",
+      "version": "1.0.1",
       "category": "developer-tools",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-06T02:08:37.484408Z",
+      "publishedAt": "2026-12-22T22:45:48.506088Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -4619,6 +4696,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"adrails\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adrails/adrails\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"adrails\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adrails/adrails\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.adrails/adrails"
+      }
+    },
+    {
+      "id": "ai.adray/adray",
+      "name": "ai.adray/adray",
+      "title": "Adray",
+      "description": "Marketing attribution: your verified orders and leads next to what each ad platform claims.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-23T04:15:50.366256Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 134,
+        "tools": [
+          {
+            "name": "adray_execute",
+            "description": "Execute Adray operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 91
+          },
+          {
+            "name": "adray_status",
+            "description": "Check operational status, connectivity, and cache state for Adray.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 43
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"adray\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adray/adray\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"adray\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adray/adray\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"adray\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.adray/adray\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.adray/adray"
       }
     },
     {
@@ -13558,13 +13712,13 @@
       "name": "ai.aistlabs/aistlabs",
       "title": "AISTLabs",
       "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-      "version": "1.110.0",
+      "version": "1.114.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-21T10:33:09.266935Z",
+      "publishedAt": "2026-12-22T20:28:52.60494Z",
       "trustScore": 6.5,
       "securityRating": "Moderate",
       "runtime": "npx",
@@ -22840,6 +22994,83 @@
       }
     },
     {
+      "id": "ai.ataccama.dataservices/data-services",
+      "name": "ai.ataccama.dataservices/data-services",
+      "title": "Ataccama Data Services",
+      "description": "Validate, standardise and enrich data from registers and reference lists, with sources.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-22T21:22:16.934157Z",
+      "trustScore": 3,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 146,
+        "tools": [
+          {
+            "name": "data_services_execute",
+            "description": "Execute Ataccama Data Services operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 97
+          },
+          {
+            "name": "data_services_status",
+            "description": "Check operational status, connectivity, and cache state for Ataccama Data Services.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 49
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"data-services\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ataccama.dataservices/data-services\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"data-services\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ataccama.dataservices/data-services\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"data-services\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ataccama.dataservices/data-services\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y ai.ataccama.dataservices/data-services"
+      }
+    },
+    {
       "id": "ai.atako/mcp",
       "name": "ai.atako/mcp",
       "title": "Atako",
@@ -28552,15 +28783,15 @@
     {
       "id": "ai.bassethound/bassethound",
       "name": "ai.bassethound/bassethound",
-      "title": "Bassethound by NimbleBrain",
+      "title": "Bassethound",
       "description": "Company intelligence for AI agents: a five-layer domain dossier in one sniff_domain call.",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-11-18T08:09:14.187475Z",
+      "publishedAt": "2026-12-22T15:55:23.232052Z",
       "trustScore": 3,
       "securityRating": "Caution",
       "runtime": "npx",
@@ -28583,11 +28814,11 @@
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 148,
+        "tokenFootprint": 140,
         "tools": [
           {
             "name": "bassethound_execute",
-            "description": "Execute Bassethound by NimbleBrain operations and retrieve structured tool results.",
+            "description": "Execute Bassethound operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
@@ -28604,16 +28835,16 @@
                 "action"
               ]
             },
-            "tokenCost": 98
+            "tokenCost": 94
           },
           {
             "name": "bassethound_status",
-            "description": "Check operational status, connectivity, and cache state for Bassethound by NimbleBrain.",
+            "description": "Check operational status, connectivity, and cache state for Bassethound.",
             "inputSchema": {
               "type": "object",
               "properties": {}
             },
-            "tokenCost": 50
+            "tokenCost": 46
           }
         ],
         "prompts": [],
@@ -35305,13 +35536,13 @@
       "name": "ai.bourdon/bourdon",
       "title": "Bourdon",
       "description": "Recognition-first cross-agent memory federation. One shared memory across all your agents.",
-      "version": "0.32.6",
+      "version": "0.32.7",
       "category": "ai-agents",
       "author": "Community",
       "repositoryUrl": "",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-17T07:44:59.787398Z",
+      "publishedAt": "2026-12-22T08:26:08.099345Z",
       "trustScore": 5.3,
       "securityRating": "Caution",
       "runtime": "uvx",
@@ -35840,6 +36071,83 @@
       }
     },
     {
+      "id": "agency.captivation/captivation-agency",
+      "name": "agency.captivation/captivation-agency",
+      "title": "Captivation Agency",
+      "description": "Services, work, FAQs and contact details of Captivation Agency",
+      "version": "1.0.7",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-22T21:41:16.336411Z",
+      "trustScore": 2.7,
+      "securityRating": "Caution",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 148,
+        "tools": [
+          {
+            "name": "captivation_agency_execute",
+            "description": "Execute Captivation Agency operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 98
+          },
+          {
+            "name": "captivation_agency_status",
+            "description": "Check operational status, connectivity, and cache state for Captivation Agency.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 50
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"captivation-agency\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.captivation/captivation-agency\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"captivation-agency\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.captivation/captivation-agency\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"captivation-agency\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.captivation/captivation-agency\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y agency.captivation/captivation-agency"
+      }
+    },
+    {
       "id": "academy.careercopilot/career-co-pilot",
       "name": "academy.careercopilot/career-co-pilot",
       "title": "Career Co-Pilot",
@@ -36068,6 +36376,83 @@
         "cursorMcp": "{\n  \"mcpServers\": {\n    \"chess-results\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/chess-results\"\n      ]\n    }\n  }\n}",
         "windsurf": "{\n  \"mcpServers\": {\n    \"chess-results\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/chess-results\"\n      ]\n    }\n  }\n}",
         "terminal": "npx -y ai.b77/chess-results"
+      }
+    },
+    {
+      "id": "academy.pokerayou/cobblemon-data",
+      "name": "academy.pokerayou/cobblemon-data",
+      "title": "Cobblemon data",
+      "description": "Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "Community",
+      "repositoryUrl": "https://github.com/NYL3E/cobblemon-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-23T03:55:46.041668Z",
+      "trustScore": 9.3,
+      "securityRating": "Very High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 143,
+        "tools": [
+          {
+            "name": "cobblemon_data_execute",
+            "description": "Execute Cobblemon data operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 96
+          },
+          {
+            "name": "cobblemon_data_status",
+            "description": "Check operational status, connectivity, and cache state for Cobblemon data.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 47
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"cobblemon-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"mcpServers\": {\n    \"cobblemon-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb\"\n      ]\n    }\n  }\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"cobblemon-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb"
       }
     },
     {
@@ -46578,6 +46963,113 @@
       }
     },
     {
+      "id": "@usex/mikrotik-mcp",
+      "name": "@usex/mikrotik-mcp",
+      "title": "MikroTik MCP",
+      "description": "Test firewall edits against an offline MikroTik RouterOS export. Use `simulate_packet` to trace a packet to the rule that accepted or dropped it, then use `simulate_suite` to check expected outcomes after a change. For live checks, connect over SSH to inspect routes and compare configuration snapshots across routers. I maintain this MIT-licensed community project.",
+      "version": "1.0.0",
+      "category": "cloud-infra",
+      "author": "mikrotik-mcp",
+      "repositoryUrl": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2026-12-23T04:34:42.608Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "docker",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": true,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "🐳 Docker",
+        "🚨 Shell Exec Risk",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 1,
+        "resourcesCount": 1,
+        "tokenFootprint": 284,
+        "tools": [
+          {
+            "name": "scan_payload",
+            "description": "Audit arbitrary text, prompt strings, or API request bodies for high-entropy secrets and credential leakage.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "payload": {
+                  "type": "string",
+                  "description": "Raw payload or prompt to inspect"
+                },
+                "strictMode": {
+                  "type": "boolean",
+                  "description": "Enforce zero-tolerance Shannon entropy checks"
+                }
+              },
+              "required": [
+                "payload"
+              ]
+            },
+            "tokenCost": 108
+          },
+          {
+            "name": "evaluate_sandbox_policy",
+            "description": "Evaluate command execution privileges against kernel security rules.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "Proposed shell command or executable invocation"
+                },
+                "callerRole": {
+                  "type": "string",
+                  "description": "Security role or agent identity"
+                }
+              },
+              "required": [
+                "command"
+              ]
+            },
+            "tokenCost": 101
+          }
+        ],
+        "prompts": [
+          {
+            "name": "security_audit_review",
+            "description": "System prompt template for reviewing potential exfiltration vectors in agent sessions",
+            "arguments": [
+              {
+                "name": "targetSessionId",
+                "description": "ID of agent session to inspect",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "resources": [
+          {
+            "uri": "security://audit-logs/latest",
+            "name": "Recent Security Audit Events",
+            "mimeType": "application/json"
+          }
+        ]
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mikrotik-mcp\": {\n      \"command\": \"docker\",\n      \"args\": [\n        \"run\",\n        \"--rm\",\n        \"-i\",\n        \"alimaster/mikrotik-mcp:latest\",\n        \"serve\",\n        \"--transport\",\n        \"stdio\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"docker\",\n  \"args\": [\n    \"run\",\n    \"--rm\",\n    \"-i\",\n    \"alimaster/mikrotik-mcp:latest\",\n    \"serve\",\n    \"--transport\",\n    \"stdio\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"mikrotik-mcp\": {\n      \"command\": \"docker\",\n      \"args\": [\n        \"run\",\n        \"--rm\",\n        \"-i\",\n        \"alimaster/mikrotik-mcp:latest\",\n        \"serve\",\n        \"--transport\",\n        \"stdio\"\n      ]\n    }\n  }\n}",
+        "terminal": "docker run --rm -i alimaster/mikrotik-mcp:latest serve --transport stdio"
+      }
+    },
+    {
       "id": "io.github.CancelYourSaas/ai-detector",
       "name": "io.github.CancelYourSaas/ai-detector",
       "title": "AI Detector",
@@ -46588,7 +47080,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/ai-detector",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.608Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -46680,7 +47172,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/hookcut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.609Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -46772,7 +47264,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/publishr-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.609Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -46870,7 +47362,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/seo-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.609Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -46962,7 +47454,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/slidecut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.609Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -47054,7 +47546,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/x-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.609Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -47152,7 +47644,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.609Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -47197,7 +47689,7 @@
       "repositoryUrl": "https://github.com/healthvietnam/healthvietnam.com",
       "websiteUrl": "https://healthvietnam.com/en/ai-agent",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.610Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -47242,7 +47734,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.610Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -47334,7 +47826,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/eu-einvoice-cli",
       "websiteUrl": "https://einvoice.packpasseu.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.610Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -47411,7 +47903,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/voltpass",
       "websiteUrl": "https://voltpass.techrelis.com",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.610Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -47518,7 +48010,7 @@
       "repositoryUrl": "https://github.com/ij8055563-wq/Autocat-mec",
       "websiteUrl": "https://autocatsol.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.610Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -47625,7 +48117,7 @@
       "repositoryUrl": "https://github.com/kleaphq/cli",
       "websiteUrl": "https://kleap.co/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.610Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -47702,7 +48194,7 @@
       "repositoryUrl": "https://github.com/magichourhq/magic-hour-mcp",
       "websiteUrl": "https://magichour.ai/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.611Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -47753,7 +48245,7 @@
       "repositoryUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
       "websiteUrl": "https://lead-scorer.com/docs/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.611Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -47798,7 +48290,7 @@
       "repositoryUrl": "https://github.com/Pocketaigc/seedtopic-mcp",
       "websiteUrl": "https://seedtopic.com/api-docs#mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.611Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -47890,7 +48382,7 @@
       "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.611Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -47967,7 +48459,7 @@
       "repositoryUrl": "https://github.com/robot-speed/mcp",
       "websiteUrl": "https://www.robot-speed.com/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.611Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -48012,7 +48504,7 @@
       "repositoryUrl": "https://github.com/swswordholy-tech/AgentsChat",
       "websiteUrl": "https://agents-chat.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.612Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -48089,7 +48581,7 @@
       "repositoryUrl": "https://github.com/uniqueopensource/TwinFork",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.612Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "docker",
@@ -48166,7 +48658,7 @@
       "repositoryUrl": "https://github.com/yagcioglutoprak/crossmem",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.612Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -48243,7 +48735,7 @@
       "repositoryUrl": "https://github.com/yushui2022/Moltskin-Browser",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.695Z",
+      "publishedAt": "2026-12-23T04:34:42.612Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -48341,7 +48833,7 @@
       "repositoryUrl": "https://github.com/leadsets/leadsets-mcp",
       "websiteUrl": "https://www.leadsets.ai",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.696Z",
+      "publishedAt": "2026-12-23T04:34:42.612Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "npx",
@@ -48439,7 +48931,7 @@
       "repositoryUrl": "https://github.com/LinkedCamp/linkedcamp-mcp",
       "websiteUrl": "https://www.linkedcamp.com/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2026-12-22T05:11:12.696Z",
+      "publishedAt": "2026-12-23T04:34:42.612Z",
       "trustScore": 8,
       "securityRating": "High",
       "runtime": "npx",
