@@ -6,7 +6,7 @@
 - **Canonical URL**: https://mcp.ritualdev.in
 - **Repository**: https://github.com/RitualDev-Lab/MCPShelf
 - **Organization**: RitualDev Lab (https://ritualdev.in)
-- **Catalog Size**: 596+ verified production MCP servers
+- **Catalog Size**: 602+ verified production MCP servers
 - **Categories**: 8 curated categories
 - **Security Auditing**: 0.0 to 10.0 Trust Score with automated JSON schema validation and permission sandboxing
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
@@ -64,14 +64,14 @@ SQL proxies, query guardrails, mock DB generators, vector indexes, and cloud sto
 - [Agami Public Data](https://mcp.ritualdev.in/servers/ai-agami-public-data.html): Query public education data with governed SQL. Built on agami-core, #2 on BIRD LiveSQLBench Large. (Score: 3/10, Transport: stdio)
 - [Annsa](https://mcp.ritualdev.in/servers/ai-annsa-annsa.html): The plan your AI agents work from. Project management and customer feedback for agent teams. (Score: 5.3/10, Transport: stdio)
 
-### 🛠️ Developer Tools (251 tools)
+### 🛠️ Developer Tools (256 tools)
 Directory search, discovery, synthetic fixtures, AST analysis, and build orchestrators.
 
 - [0miss: AI receptionist for missed calls](https://mcp.ritualdev.in/servers/ai-0miss-receptionist.html): AI receptionist that answers missed calls for local businesses: facts, pricing, loss estimate. (Score: 3/10, Transport: stdio)
 - [0si.ai Disclosures](https://mcp.ritualdev.in/servers/ai-0si-disclosures.html): Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction. (Score: 3/10, Transport: stdio)
 - [14All](https://mcp.ritualdev.in/servers/ai-14all-14all.html): Connect TikTok, Instagram, Facebook, YouTube and LinkedIn to Claude. Schedule, post and measure. (Score: 3/10, Transport: stdio)
 - [1Court Directory](https://mcp.ritualdev.in/servers/ai-1court-state-court-directory.html): US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup. (Score: 3/10, Transport: stdio)
-- [51Studio: AI video production](https://mcp.ritualdev.in/servers/ai-51studio-studio.html): AI video production: scripts, characters, storyboards, shots and long films. Needs an API key. (Score: 3/10, Transport: stdio)
+- [3D Room Design](https://mcp.ritualdev.in/servers/ai-3droomdesign-3droomdesign-mcp.html): Generate floor plans, interior designs, architectural renders, 3D tours, videos and CAD. (Score: 6.5/10, Transport: stdio)
 
 ### 💳 Billing & Monetization (12 tools)
 Paywalls, capability tokens, credit middleware, and Dodo/Stripe payment links for AI agents.
@@ -91,12 +91,13 @@ Agent memory, context optimization, progressive skill disclosure, and model rout
 - [2kw.ai](https://mcp.ritualdev.in/servers/ai-2kw-mcp-server.html): EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents. (Score: 5.8/10, Transport: stdio)
 - [40rty documentation](https://mcp.ritualdev.in/servers/ai-40rty-docs.html): Search and read 40rty and AgentIQ documentation. Read-only, no sign-in. (Score: 3/10, Transport: stdio)
 
-### ☁️ Cloud & DevOps (3 tools)
+### ☁️ Cloud & DevOps (4 tools)
 Container orchestration, serverless execution, Helm charts, and infrastructure automation.
 
 - [Arizona statutes and session laws](https://mcp.ritualdev.in/servers/ai-azlex-azlex.html): Arizona statutes by year, joined with the session laws and bills that changed them. (Score: 8.8/10, Transport: stdio)
 - [AskWatch Google Search Console MCP](https://mcp.ritualdev.in/servers/ai-askwatch-gsc.html): Ask Google Search Console in plain language. Hosted, free, no Google Cloud project. (Score: 3/10, Transport: stdio)
 - [AUTOMATER.ai](https://mcp.ritualdev.in/servers/ai-automater-automater-cloud.html): Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks. (Score: 3/10, Transport: stdio)
+- [MikroTik MCP](https://mcp.ritualdev.in/servers/-usex-mikrotik-mcp.html): Test firewall edits against an offline MikroTik RouterOS export. Use `simulate_packet` to trace a packet to the rule that accepted or dropped it, then use `simulate_suite` to check expected outcomes after a change. For live checks, connect over SSH to inspect routes and compare configuration snapshots across routers. I maintain this MIT-licensed community project. (Score: 9/10, Transport: stdio)
 
 ### ⚡ Productivity & Collaboration (23 tools)
 GitHub, Jira, Linear, Slack, and Google Workspace integrations for autonomous workflows.
@@ -117,4 +118,4 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [AdCtrl | Google, Meta, TikTok & Snapchat Ads MCP](https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html): Google Ads, Meta Ads, TikTok Ads, Snapchat Ads, GA4, GTM and Search Console in Claude and ChatGPT. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
-For full, unabridged schemas, install configs, and permission details for all 596 servers, query https://mcp.ritualdev.in/llms-full.txt
+For full, unabridged schemas, install configs, and permission details for all 602 servers, query https://mcp.ritualdev.in/llms-full.txt

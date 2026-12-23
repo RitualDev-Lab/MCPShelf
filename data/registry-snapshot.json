@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:11:11.834Z",
+  "updatedAt": "2026-12-23T04:27:57.163Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -123,6 +123,12 @@
     {
       "id": "ai.2kw/mcp-server",
       "packageIdentifier": "@2kw/ai-mcp-server",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.3droomdesign/3droomdesign-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -342,6 +348,12 @@
     },
     {
       "id": "ai.adrails/adrails",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.adray/adray",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1736,6 +1748,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.ataccama.dataservices/data-services",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.atako/mcp",
       "license": "MIT",
       "envKeys": [],
@@ -2706,6 +2724,12 @@
       "shellExec": false
     },
     {
+      "id": "agency.captivation/captivation-agency",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "academy.careercopilot/career-co-pilot",
       "license": "MIT",
       "envKeys": [],
@@ -2719,6 +2743,13 @@
     },
     {
       "id": "ai.b77/chess-results",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "academy.pokerayou/cobblemon-data",
+      "packageIdentifier": "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

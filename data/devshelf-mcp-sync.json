@@ -1007,6 +1007,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Cobblemon data",
+    "repo": "https://github.com/NYL3E/cobblemon-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb",
+    "goodFirstIssues": "https://github.com/NYL3E/cobblemon-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "academy-pokerayou-cobblemon-data",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "computeback",
     "repo": "https://github.com/Autonomad1/computeback-mcp",
     "category": "AI Coding & MCP",
@@ -1256,6 +1277,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-autonomad-travel",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "MikroTik MCP",
+    "repo": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Test firewall edits against an offline MikroTik RouterOS export. Use `simulate_packet` to trace a packet to the rule that accepted or dropped it, then use `simulate_suite` to check expected outcomes after a change. For live checks, connect over SSH to inspect routes and compare configuration snap...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y stdio",
+    "goodFirstIssues": "https://github.com/mikrotik-mcp/mikrotik-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: docker",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "-usex-mikrotik-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {

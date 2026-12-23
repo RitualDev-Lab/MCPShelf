@@ -1,0 +1,8 @@
+{
+  "id": "@usex/mikrotik-mcp",
+  "title": "MikroTik MCP",
+  "description": "Test firewall edits against an offline MikroTik RouterOS export. Use `simulate_packet` to trace a packet to the rule that accepted or dropped it, then use `simulate_suite` to check expected outcomes after a change. For live checks, connect over SSH to inspect routes and compare configuration snapshots across routers. I maintain this MIT-licensed community project.",
+  "repositoryUrl": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+  "category": "cloud-infra",
+  "installCommand": "docker run --rm -i alimaster/mikrotik-mcp:latest serve --transport stdio"
+}

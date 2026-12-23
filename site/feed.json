@@ -21,7 +21,7 @@
       "summary": "Enterprise Zero-Leak Secret Defense & Kernel Sandbox for Autonomous AI Agents",
       "content_html": "<p>Enterprise Zero-Leak Secret Defense &amp; Kernel Sandbox for Autonomous AI Agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-agentshield.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "security",
         "promoted",
@@ -35,7 +35,7 @@
       "summary": "Safety-first Database Guardrail & Sandboxing MCP Server for AI Coding Agents",
       "content_html": "<p>Safety-first Database Guardrail &amp; Sandboxing MCP Server for AI Coding Agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-dbshield.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "security",
         "promoted",
@@ -49,7 +49,7 @@
       "summary": "Zero-cost in-memory legal terms, API policy & NDA scanner for autonomous coding agents",
       "content_html": "<p>Zero-cost in-memory legal terms, API policy &amp; NDA scanner for autonomous coding agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-fineprint.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "security",
         "promoted",
@@ -63,7 +63,7 @@
       "summary": "Drop-in billing, paywalls, and capability token middleware for MCP servers.",
       "content_html": "<p>Drop-in billing, paywalls, and capability token middleware for MCP servers.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-mcp-monetize.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "monetization",
         "promoted",
@@ -77,7 +77,7 @@
       "summary": "Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents.",
       "content_html": "<p>Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-mcpshelf.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "security",
         "promoted",
@@ -91,7 +91,7 @@
       "summary": "Progressive Skill Disclosure, Semantic Tool Search & Context Optimizer for AI Agents",
       "content_html": "<p>Progressive Skill Disclosure, Semantic Tool Search &amp; Context Optimizer for AI Agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-skillprism.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents",
         "promoted",
@@ -99,15 +99,15 @@
       ]
     },
     {
-      "id": "https://mcp.ritualdev.in/servers/com-imbawallet-agent.html",
-      "url": "https://mcp.ritualdev.in/servers/com-imbawallet-agent.html",
-      "title": "[14-Day Free Spotlight] IMBA Wallet Agent MCP",
-      "summary": "Official MIT open-source Model Context Protocol server and Ed25519 REST API for IMBA Wallet. Exposes a keyless Streamable HTTP documentation server (`https://imbawallet.com/mcp/docs`, npm `@imba_wallet/agent-mcp-docs`) plus an Ed25519-authenticated commerce/spending server (`https://imbawallet.com/mcp/spend`, npm `@imba_wallet/agent-mcp`) allowing AI agents to query catalog/rates and programmatically issue virtual Visa/Mastercard cards (Apple Pay & Google Pay), activate travel eSIMs in 150+ countries, and purchase 20,000+ digital gift cards funded with USDT (TRC-20/TON), TON, or BTC. OpenAPI 3.0.3 spec: `https://imbawallet.com/openapi/agent.json`.",
-      "content_html": "<p>Official MIT open-source Model Context Protocol server and Ed25519 REST API for IMBA Wallet. Exposes a keyless Streamable HTTP documentation server (`https://imbawallet.com/mcp/docs`, npm `@imba_wallet/agent-mcp-docs`) plus an Ed25519-authenticated commerce/spending server (`https://imbawallet.com/mcp/spend`, npm `@imba_wallet/agent-mcp`) allowing AI agents to query catalog/rates and programmatically issue virtual Visa/Mastercard cards (Apple Pay &amp; Google Pay), activate travel eSIMs in 150+ countries, and purchase 20,000+ digital gift cards funded with USDT (TRC-20/TON), TON, or BTC. OpenAPI 3.0.3 spec: `https://imbawallet.com/openapi/agent.json`.</p><p>Trust Score: 9/10</p>",
-      "image": "https://mcp.ritualdev.in/og/com-imbawallet-agent.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "id": "https://mcp.ritualdev.in/servers/-usex-mikrotik-mcp.html",
+      "url": "https://mcp.ritualdev.in/servers/-usex-mikrotik-mcp.html",
+      "title": "[14-Day Free Spotlight] MikroTik MCP",
+      "summary": "Test firewall edits against an offline MikroTik RouterOS export. Use `simulate_packet` to trace a packet to the rule that accepted or dropped it, then use `simulate_suite` to check expected outcomes after a change. For live checks, connect over SSH to inspect routes and compare configuration snapshots across routers. I maintain this MIT-licensed community project.",
+      "content_html": "<p>Test firewall edits against an offline MikroTik RouterOS export. Use `simulate_packet` to trace a packet to the rule that accepted or dropped it, then use `simulate_suite` to check expected outcomes after a change. For live checks, connect over SSH to inspect routes and compare configuration snapshots across routers. I maintain this MIT-licensed community project.</p><p>Trust Score: 9/10</p>",
+      "image": "https://mcp.ritualdev.in/og/-usex-mikrotik-mcp.png",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
-        "monetization",
+        "cloud-infra",
         "promoted",
         "spotlight"
       ]
@@ -119,7 +119,7 @@
       "summary": "Deterministic Streamable-HTTP Remote MCP server (`https://einvoice.packpasseu.com/mcp`), REST API, and MIT CLI for pre-flight validation, XML-to-JSON parsing, and JSON-to-UBL/CII generation across EN 16931, German XRechnung 3.0 (`BR-DE-*`), Peppol BIS Billing 3.0, Factur-X CII, and Polish KSeF FA(3). Exposes 4 MCP tools (`validate_einvoice`, `parse_einvoice`, `generate_einvoice`, `list_profiles`) with zero payload storage and a permanent 50 req/day free tier (no credit card required). Operated by techrelis Sp. z o.o. (`mikolaj@techrelis.com`). Technical pre-flight validation tool only; not a certified Peppol Access Point, Polish MF KSeF gateway, or legal/tax advisory service.",
       "content_html": "<p>Deterministic Streamable-HTTP Remote MCP server (`https://einvoice.packpasseu.com/mcp`), REST API, and MIT CLI for pre-flight validation, XML-to-JSON parsing, and JSON-to-UBL/CII generation across EN 16931, German XRechnung 3.0 (`BR-DE-*`), Peppol BIS Billing 3.0, Factur-X CII, and Polish KSeF FA(3). Exposes 4 MCP tools (`validate_einvoice`, `parse_einvoice`, `generate_einvoice`, `list_profiles`) with zero payload storage and a permanent 50 req/day free tier (no credit card required). Operated by techrelis Sp. z o.o. (`mikolaj@techrelis.com`). Technical pre-flight validation tool only; not a certified Peppol Access Point, Polish MF KSeF gateway, or legal/tax advisory service.</p><p>Trust Score: 8.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/com-packpasseu-einvoice-eu-einvoice-preflight.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "developer-tools",
         "promoted",
@@ -133,7 +133,7 @@
       "summary": "Deterministic Streamable-HTTP Remote MCP server (`https://voltpass.techrelis.com/mcp`), OpenAPI 3.1 REST API (`https://voltpass.techrelis.com/openapi.json`), and MIT CLI (`pip install voltpass` / `npx voltpass-cli`) for EU Battery Regulation (EU) 2023/1542 and DIN DKE SPEC 99100:2025-02 compliance checks. Exposes 6 MCP tools (`classify_battery_scope`, `validate_battery_passport`, `audit_annex_xiii_tiers`, `validate_gs1_digital_link`, `generate_passport_skeleton`, and Pro `compile_split_tier_passport`) covering ~90 DIN 99100 attributes across 7 clusters, Annex XIII 3-tier access-control leakage checks, and GS1 Digital Link (ISO/IEC 18975) QR validation. Zero payload storage; 50 free calls/day without a key. Operated by techrelis Sp. z o.o. (`mikolaj@techrelis.com`). Technical engineering validator only; not legal advice under German RDG § 2 or an official EU DPP Registry.",
       "content_html": "<p>Deterministic Streamable-HTTP Remote MCP server (`https://voltpass.techrelis.com/mcp`), OpenAPI 3.1 REST API (`https://voltpass.techrelis.com/openapi.json`), and MIT CLI (`pip install voltpass` / `npx voltpass-cli`) for EU Battery Regulation (EU) 2023/1542 and DIN DKE SPEC 99100:2025-02 compliance checks. Exposes 6 MCP tools (`classify_battery_scope`, `validate_battery_passport`, `audit_annex_xiii_tiers`, `validate_gs1_digital_link`, `generate_passport_skeleton`, and Pro `compile_split_tier_passport`) covering ~90 DIN 99100 attributes across 7 clusters, Annex XIII 3-tier access-control leakage checks, and GS1 Digital Link (ISO/IEC 18975) QR validation. Zero payload storage; 50 free calls/day without a key. Operated by techrelis Sp. z o.o. (`mikolaj@techrelis.com`). Technical engineering validator only; not legal advice under German RDG § 2 or an official EU DPP Registry.</p><p>Trust Score: 8.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/com-techrelis-voltpass-eu-battery-passport.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "developer-tools",
         "promoted",
@@ -147,7 +147,7 @@
       "summary": "Zero-dependency Python 3.10+ stdio Model Context Protocol (MCP) server for SeedTopic (https://seedtopic.com/en/home). Exposes 7 tools (5 read-only + 2 write) for AI agents including Claude Desktop, Cursor, Windsurf, and Antigravity: subreddit rule prechecks, flair lookup, pre-publish risk advisories, public logged-out post/comment survival verification, wallet balance checks, and compliant Reddit post/comment submission via the SeedTopic Customer REST API (https://seedtopic.com/api-docs#mcp). Includes non-root Dockerfile (UID 10001) and official server.json manifest.",
       "content_html": "<p>Zero-dependency Python 3.10+ stdio Model Context Protocol (MCP) server for SeedTopic (https://seedtopic.com/en/home). Exposes 7 tools (5 read-only + 2 write) for AI agents including Claude Desktop, Cursor, Windsurf, and Antigravity: subreddit rule prechecks, flair lookup, pre-publish risk advisories, public logged-out post/comment survival verification, wallet balance checks, and compliant Reddit post/comment submission via the SeedTopic Customer REST API (https://seedtopic.com/api-docs#mcp). Includes non-root Dockerfile (UID 10001) and official server.json manifest.</p><p>Trust Score: 8.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-pocketaigc-seedtopic-mcp.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "productivity",
         "promoted",
@@ -161,7 +161,7 @@
       "summary": "SoldFetch is a hosted Streamable HTTP MCP server at https://soldfetch.com/api/mcp. It searches public eBay sold and active listings, browses categories, and looks up individual items through `search_ebay_sold`, `search_ebay_category`, and `get_ebay_item`. A SoldFetch API key is required via `API-KEY` or `Authorization: Bearer`. New accounts include 100 free units. Displayed listing prices are not verified accepted-offer amounts. Not affiliated with eBay.",
       "content_html": "<p>SoldFetch is a hosted Streamable HTTP MCP server at https://soldfetch.com/api/mcp. It searches public eBay sold and active listings, browses categories, and looks up individual items through `search_ebay_sold`, `search_ebay_category`, and `get_ebay_item`. A SoldFetch API key is required via `API-KEY` or `Authorization: Bearer`. New accounts include 100 free units. Displayed listing prices are not verified accepted-offer amounts. Not affiliated with eBay.</p><p>Trust Score: 8.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ricciflow-api-soldfetch.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "developer-tools",
         "promoted",
@@ -175,7 +175,7 @@
       "summary": "TwinFork gives MCP clients a disposable local test environment. Compare a fork with its baseline, check invariants, and shrink or replay a failing trace. The bundled synthetic checkout example demonstrates this without a hosted account. UniqueOSS maintains TwinFork.",
       "content_html": "<p>TwinFork gives MCP clients a disposable local test environment. Compare a fork with its baseline, check invariants, and shrink or replay a failing trace. The bundled synthetic checkout example demonstrates this without a hosted account. UniqueOSS maintains TwinFork.</p><p>Trust Score: 9.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-uniqueopensource-twinfork.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "developer-tools",
         "promoted",
@@ -189,7 +189,7 @@
       "summary": "Use Claude Code's Markdown project notes from Codex. The local stdio server exposes memory_index, memory_read, memory_search, memory_save and memory_forget. It checks for similar notes before creating a new one and moves forgotten files to a local trash folder. Install with brew install yagcioglutoprak/tap/crossmem, then run crossmem mcp. No API key is required for the server.",
       "content_html": "<p>Use Claude Code&apos;s Markdown project notes from Codex. The local stdio server exposes memory_index, memory_read, memory_search, memory_save and memory_forget. It checks for similar notes before creating a new one and moves forgotten files to a local trash folder. Install with brew install yagcioglutoprak/tap/crossmem, then run crossmem mcp. No API key is required for the server.</p><p>Trust Score: 8.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-yagcioglutoprak-crossmem.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "developer-tools",
         "promoted",
@@ -203,7 +203,7 @@
       "summary": "Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction & cache alignment.",
       "content_html": "<p>Cut coding-agent token bloat 70%+ with AST skeletons, log dedup, secret redaction &amp; cache alignment.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-ctxguard.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "security"
       ]
@@ -215,7 +215,7 @@
       "summary": "Discover 570+ developer tools, free APIs, AI agents, and open-source libraries.",
       "content_html": "<p>Discover 570+ developer tools, free APIs, AI agents, and open-source libraries.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-devshelf.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -227,7 +227,7 @@
       "summary": "Zero-cost relational mock DB and synthetic fixture generator with Kahn DAG integrity for AI agents",
       "content_html": "<p>Zero-cost relational mock DB and synthetic fixture generator with Kahn DAG integrity for AI agents</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-mockforge.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "databases"
       ]
@@ -239,7 +239,7 @@
       "summary": "Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).",
       "content_html": "<p>Universal polyglot dependency &amp; MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-poly.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "productivity"
       ]
@@ -251,7 +251,7 @@
       "summary": "Enterprise-grade AI vulnerability auditor for web applications, APIs, and codebases.",
       "content_html": "<p>Enterprise-grade AI vulnerability auditor for web applications, APIs, and codebases.</p><p>Trust Score: 9.8/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-ritualdev-lab-web-sec-auditor.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "security"
       ]
@@ -263,7 +263,7 @@
       "summary": "Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos using explainable tell rules and a local open-weights classifier.",
       "content_html": "<p>Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos using explainable tell rules and a local open-weights classifier.</p><p>Trust Score: 9.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-cancelyoursaas-ai-detector.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "developer-tools"
       ]
@@ -275,7 +275,7 @@
       "summary": "Free MIT MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments. Exposes tools for transcription, clip selection and vertical rendering. Runs locally; requires uv.",
       "content_html": "<p>Free MIT MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments. Exposes tools for transcription, clip selection and vertical rendering. Runs locally; requires uv.</p><p>Trust Score: 9.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-cancelyoursaas-hookcut-mcp.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "productivity"
       ]
@@ -287,7 +287,7 @@
       "summary": "Free MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.",
       "content_html": "<p>Free MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.</p><p>Trust Score: 9.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-cancelyoursaas-seo-mcp.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "productivity"
       ]
@@ -299,7 +299,7 @@
       "summary": "Free MIT MCP server that makes TikTok and Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Runs locally; requires uv.",
       "content_html": "<p>Free MIT MCP server that makes TikTok and Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Runs locally; requires uv.</p><p>Trust Score: 9.5/10</p>",
       "image": "https://mcp.ritualdev.in/og/io-github-cancelyoursaas-slidecut-mcp.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "productivity"
       ]
@@ -311,7 +311,7 @@
       "summary": "Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool.",
       "content_html": "<p>Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool.</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-achromat-mcp-server.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -323,7 +323,7 @@
       "summary": "Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.",
       "content_html": "<p>Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-appteck-agent-firewall.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "security"
       ]
@@ -335,7 +335,7 @@
       "summary": "The world's largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.",
       "content_html": "<p>The world&apos;s largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agent-bev-bev-door.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -347,7 +347,7 @@
       "summary": "Identity, trust, and A2A orchestration for autonomous AI agents. Official A2A partner.",
       "content_html": "<p>Identity, trust, and A2A orchestration for autonomous AI agents. Official A2A partner.</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agenttrust-mcp-server.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -359,7 +359,7 @@
       "summary": "MCP server for the @agentutility agentops cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility agentops cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-agentops.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -371,7 +371,7 @@
       "summary": "MCP server for the @agentutility bestiary cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility bestiary cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-bestiary.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -383,7 +383,7 @@
       "summary": "MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…",
       "content_html": "<p>MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-browser-workflow.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -395,7 +395,7 @@
       "summary": "MCP server for the @agentutility compose cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility compose cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-compose.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -407,7 +407,7 @@
       "summary": "MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…",
       "content_html": "<p>MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-edge-finance.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -419,7 +419,7 @@
       "summary": "MCP server for the @agentutility edge-market cluster — pay-per-call x402 tools, no API keys, USDC…",
       "content_html": "<p>MCP server for the @agentutility edge-market cluster — pay-per-call x402 tools, no API keys, USDC…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-edge-market.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
@@ -431,7 +431,7 @@
       "summary": "MCP server for the @agentutility locale cluster — pay-per-call x402 tools, no API keys, USDC on…",
       "content_html": "<p>MCP server for the @agentutility locale cluster — pay-per-call x402 tools, no API keys, USDC on…</p><p>Trust Score: 9.3/10</p>",
       "image": "https://mcp.ritualdev.in/og/ai-agentutility-mcp-locale.png",
-      "date_published": "2026-12-22T05:11:15.953Z",
+      "date_published": "2026-12-23T04:34:54.048Z",
       "tags": [
         "ai-agents"
       ]
