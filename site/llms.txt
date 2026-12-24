@@ -6,7 +6,7 @@
 - **Canonical URL**: https://mcp.ritualdev.in
 - **Repository**: https://github.com/RitualDev-Lab/MCPShelf
 - **Organization**: RitualDev Lab (https://ritualdev.in)
-- **Catalog Size**: 602+ verified production MCP servers
+- **Catalog Size**: 604+ verified production MCP servers
 - **Categories**: 8 curated categories
 - **Security Auditing**: 0.0 to 10.0 Trust Score with automated JSON schema validation and permission sandboxing
 - **Stack Builder**: Multi-server bundle configuration generator for Claude, Cursor, Windsurf, and Zed
@@ -64,7 +64,7 @@ SQL proxies, query guardrails, mock DB generators, vector indexes, and cloud sto
 - [Agami Public Data](https://mcp.ritualdev.in/servers/ai-agami-public-data.html): Query public education data with governed SQL. Built on agami-core, #2 on BIRD LiveSQLBench Large. (Score: 3/10, Transport: stdio)
 - [Annsa](https://mcp.ritualdev.in/servers/ai-annsa-annsa.html): The plan your AI agents work from. Project management and customer feedback for agent teams. (Score: 5.3/10, Transport: stdio)
 
-### 🛠️ Developer Tools (256 tools)
+### 🛠️ Developer Tools (258 tools)
 Directory search, discovery, synthetic fixtures, AST analysis, and build orchestrators.
 
 - [0miss: AI receptionist for missed calls](https://mcp.ritualdev.in/servers/ai-0miss-receptionist.html): AI receptionist that answers missed calls for local businesses: facts, pricing, loss estimate. (Score: 3/10, Transport: stdio)
@@ -73,7 +73,7 @@ Directory search, discovery, synthetic fixtures, AST analysis, and build orchest
 - [1Court Directory](https://mcp.ritualdev.in/servers/ai-1court-state-court-directory.html): US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup. (Score: 3/10, Transport: stdio)
 - [3D Room Design](https://mcp.ritualdev.in/servers/ai-3droomdesign-3droomdesign-mcp.html): Generate floor plans, interior designs, architectural renders, 3D tours, videos and CAD. (Score: 6.5/10, Transport: stdio)
 
-### 💳 Billing & Monetization (12 tools)
+### 💳 Billing & Monetization (13 tools)
 Paywalls, capability tokens, credit middleware, and Dodo/Stripe payment links for AI agents.
 
 - [MCP Monetize - Drop-in Billing & Capability Token Engine](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-mcp-monetize.html): Drop-in billing, paywalls, and capability token middleware for MCP servers. (Score: 9.8/10, Transport: stdio)
@@ -82,7 +82,7 @@ Paywalls, capability tokens, credit middleware, and Dodo/Stripe payment links fo
 - [AgenticBooks](https://mcp.ritualdev.in/servers/ai-agenticbooks-books.html): Startup books from live bank and billing feeds: P&L, balances, approvals, period close. (Score: 6.5/10, Transport: stdio)
 - [APIThreshold](https://mcp.ritualdev.in/servers/ai-apithreshold-apithreshold.html): Quality scoring and progressive gates for AI-generated API tests. Stripe/Twilio profiles. Free tier. (Score: 5.8/10, Transport: stdio)
 
-### 🤖 AI & Multi-Agent (215 tools)
+### 🤖 AI & Multi-Agent (214 tools)
 Agent memory, context optimization, progressive skill disclosure, and model routers.
 
 - [DevShelf Developer Directory & Tool Discovery MCP Server](https://mcp.ritualdev.in/servers/io-github-ritualdev-lab-devshelf.html): Discover 570+ developer tools, free APIs, AI agents, and open-source libraries. (Score: 9.8/10, Transport: stdio)
@@ -118,4 +118,4 @@ Headless browsers, DOM interaction, search APIs, and live web scraping.
 - [AdCtrl | Google, Meta, TikTok & Snapchat Ads MCP](https://mcp.ritualdev.in/servers/ai-adctrl-adctrl.html): Google Ads, Meta Ads, TikTok Ads, Snapchat Ads, GA4, GTM and Search Console in Claude and ChatGPT. (Score: 3/10, Transport: stdio)
 
 ## Full Catalog Ingestion
-For full, unabridged schemas, install configs, and permission details for all 602 servers, query https://mcp.ritualdev.in/llms-full.txt
+For full, unabridged schemas, install configs, and permission details for all 604 servers, query https://mcp.ritualdev.in/llms-full.txt

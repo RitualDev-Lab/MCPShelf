@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:27:57.163Z",
+  "updatedAt": "2026-12-24T04:34:55.426Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -1159,12 +1159,6 @@
     },
     {
       "id": "ai.alleads/alleads",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.allgas/mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2736,12 +2730,6 @@
       "shellExec": false
     },
     {
-      "id": "ai.askmiles/catalog",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
       "id": "ai.b77/chess-results",
       "license": "MIT",
       "envKeys": [],
@@ -2749,7 +2737,7 @@
     },
     {
       "id": "academy.pokerayou/cobblemon-data",
-      "packageIdentifier": "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb",
+      "packageIdentifier": "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3147,6 +3135,18 @@
       "shellExec": false
     },
     {
+      "id": "ai.askmiles/wallet",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.askmiles/catalog",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ac.mizan/registry",
       "license": "MIT",
       "envKeys": [],
@@ -3172,6 +3172,12 @@
     },
     {
       "id": "academy.mycontent/google-ads",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "aero.nerd/data",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3208,12 +3214,6 @@
     },
     {
       "id": "ai.agentlookups/overassessed",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.augmentev/paseo",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3294,6 +3294,12 @@
     },
     {
       "id": "ai.anha/resolver",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.bizplug/consulting.rethink-labs",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3399,6 +3405,12 @@
     },
     {
       "id": "ai.01010101/switchcheck",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "agency.synapsea/ads",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
