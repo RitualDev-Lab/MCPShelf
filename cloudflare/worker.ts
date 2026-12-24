@@ -55,6 +55,9 @@ export interface Env {
   GITHUB_TOKEN?: string;
 }
 
+const APPLE_PAY_DOMAIN_ASSOCIATION =
+  '7b2276657273696f6e223a312c227073704964223a2243373135454146313845454544444535453039333135433836343534323530313846374442423431324242324631363943323132314246363830363541323339222c22637265617465644f6e223a313736373137303631313131357d';
+
 type BoostTier = 'spotlight' | 'hero' | 'partner';
 type GatewayRole = 'admin' | 'security_auditor' | 'developer';
 
@@ -728,6 +731,16 @@ export function createWorkerHandler() {
       const url = new URL(request.url);
       const pathname = url.pathname;
       const maxBodyBytes = Number(env.MCPSHELF_MAX_BODY_BYTES || 64 * 1024);
+
+      if (pathname === '/.well-known/apple-developer-merchantid-domain-association' && request.method === 'GET') {
+        return new Response(APPLE_PAY_DOMAIN_ASSOCIATION, {
+          status: 200,
+          headers: {
+            'Content-Type': 'text/plain; charset=utf-8',
+            'Cache-Control': 'public, max-age=3600',
+          },
+        });
+      }
 
       if (request.method === 'OPTIONS') {
         return new Response(null, {
