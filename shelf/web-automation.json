@@ -320,6 +320,38 @@
     }
   },
   {
+    "id": "ai.alwaysright/alwaysright",
+    "name": "ai.alwaysright/alwaysright",
+    "title": "AlwaysRight",
+    "description": "Google Ads, Search Console, GA4, SEO, competitor and social data for your marketing projects",
+    "version": "1.0.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-24T13:22:59.955671Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"alwaysright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alwaysright/alwaysright\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"alwaysright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alwaysright/alwaysright\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"alwaysright\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alwaysright/alwaysright\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.alwaysright/alwaysright"
+    }
+  },
+  {
     "id": "ai.amz666/amz666-mcp",
     "name": "ai.amz666/amz666-mcp",
     "title": "AMZ666 Amazon Research MCP",
