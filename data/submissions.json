@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798235870398",
+    "serverId": "com.runningcompass.mcp/runningcompass",
+    "title": "RunningCompass",
+    "submittedAt": "2026-12-25T21:57:50.398Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "com-runningcompass-mcp-runningcompass"
   }
 ]
