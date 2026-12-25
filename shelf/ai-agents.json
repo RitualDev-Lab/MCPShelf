@@ -518,6 +518,38 @@
     }
   },
   {
+    "id": "ai.agent-reach/agent-reach",
+    "name": "ai.agent-reach/agent-reach",
+    "title": "Agent Reach Cloud",
+    "description": "Search & read 30+ social, e-commerce, hiring & web platforms (Reddit, X, Xiaohongshu, Douyin).",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/LohseZSai/agent-reach-web",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-25T00:49:03.545943Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agent-reach\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agent-reach/agent-reach\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agent-reach\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agent-reach/agent-reach\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"agent-reach\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agent-reach/agent-reach\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agent-reach/agent-reach"
+    }
+  },
+  {
     "id": "ai.agenticplug/agent-ready-report",
     "name": "ai.agenticplug/agent-ready-report",
     "title": "Agent Ready Report",
@@ -1355,13 +1387,13 @@
     "name": "ai.agenternet/agenternet",
     "title": "Agenternet",
     "description": "Find MCP servers and A2A agents by task, with what each one answers. Free for agents.",
-    "version": "0.6.0",
+    "version": "0.7.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-21T14:19:05.028268Z",
+    "publishedAt": "2026-12-24T09:01:16.02257Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -2749,13 +2781,13 @@
     "name": "ai.aistlabs/aistlabs",
     "title": "AISTLabs",
     "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-    "version": "1.114.0",
+    "version": "1.116.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-22T20:28:52.60494Z",
+    "publishedAt": "2026-12-24T15:42:57.9467Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -2967,38 +2999,6 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"agnb\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.allgasnobrakes/agnb\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"agnb\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.allgasnobrakes/agnb\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.allgasnobrakes/agnb"
-    }
-  },
-  {
-    "id": "ai.allgas/mcp",
-    "name": "ai.allgas/mcp",
-    "title": "allgas",
-    "description": "Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.",
-    "version": "3.1.1",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/allgas-ai/allgas-gemini-extension",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-20T18:35:13.391483Z",
-    "trustScore": 6,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.allgas/mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.allgas/mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.allgas/mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.allgas/mcp"
     }
   },
   {
@@ -4318,14 +4318,14 @@
     "id": "ai.adequata/axolotl-agent-api",
     "name": "ai.adequata/axolotl-agent-api",
     "title": "Axolotl Agent API by ADEQUATA",
-    "description": "Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Advanced+.",
-    "version": "1.0.1",
+    "description": "B2B org MCP; enable in app. OAuth M2M; RFC 9728 discovery on core—not public plug-and-play.",
+    "version": "1.0.2",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-12T01:10:11.227613Z",
+    "publishedAt": "2026-12-25T02:07:49.829159Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5312,13 +5312,13 @@
     "name": "ai.bourdon/bourdon",
     "title": "Bourdon",
     "description": "Recognition-first cross-agent memory federation. One shared memory across all your agents.",
-    "version": "0.32.7",
+    "version": "0.32.9",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-22T08:26:08.099345Z",
+    "publishedAt": "2026-12-23T16:21:18.081668Z",
     "trustScore": 5.3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -6181,6 +6181,38 @@
     }
   },
   {
+    "id": "aero.nerd/data",
+    "name": "aero.nerd/data",
+    "title": "NERD.aero Data",
+    "description": "Aviation data for AI agents: decoded worldwide NOTAMs, airports, weather and flight times",
+    "version": "2.3.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-23T21:13:44.343169Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"aero.nerd/data\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"aero.nerd/data\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"aero.nerd/data\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y aero.nerd/data"
+    }
+  },
+  {
     "id": "ai.agentlookups/overassessed",
     "name": "ai.agentlookups/overassessed",
     "title": "overassessed",
@@ -6210,38 +6242,6 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"overassessed\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentlookups/overassessed\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"overassessed\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentlookups/overassessed\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.agentlookups/overassessed"
-    }
-  },
-  {
-    "id": "ai.augmentev/paseo",
-    "name": "ai.augmentev/paseo",
-    "title": "paseo",
-    "description": "List AugmentEV's agents. API key required; accounts are by request.",
-    "version": "0.1.3",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-11T18:07:42.41747Z",
-    "trustScore": 2.7,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.2,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"paseo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.augmentev/paseo\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"paseo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.augmentev/paseo\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"paseo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.augmentev/paseo\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.augmentev/paseo"
     }
   },
   {
