@@ -181,6 +181,16 @@
       "expiresAt": "2027-01-05T09:12:19.848Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "ai.gradually.mcp/benchmarks",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "Gradually AI Benchmarks — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-25T22:13:49.439Z",
+      "expiresAt": "2027-01-08T22:13:49.439Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
