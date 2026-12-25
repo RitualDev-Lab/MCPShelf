@@ -1,0 +1,7 @@
+{
+  "id": "ai.gradually.mcp/benchmarks",
+  "title": "Gradually AI Benchmarks",
+  "description": "Developers can compare up to five AI models by Gradually Meta-Score or look up GraduallyBench results for image generation, decisions and speech. All four tools are read-only. Connect over Streamable HTTP at https://mcp.gradually.ai/mcp without an account or API key. The server is free. I maintain it for Gradually AI. The public repository below contains the client configurations and setup instructions only. The server code is private. Official documentation: https://mcp.gradually.ai/\n\nRegistry entry: https://registry.modelcontextprotocol.io/v0.1/servers/ai.gradually.mcp%2Fbenchmarks/versions/1.0.1",
+  "repositoryUrl": "https://github.com/blogmojo/gradually-connectors",
+  "category": "developer-tools"
+}

@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798236828656",
+    "serverId": "ai.gradually.mcp/benchmarks",
+    "title": "Gradually AI Benchmarks",
+    "submittedAt": "2026-12-25T22:13:48.656Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "ai-gradually-mcp-benchmarks"
   }
 ]
