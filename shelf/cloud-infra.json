@@ -33,6 +33,38 @@
     }
   },
   {
+    "id": "ai.askmycal/calendar",
+    "name": "ai.askmycal/calendar",
+    "title": "AskMyCal",
+    "description": "Your iCloud, Nextcloud, Fastmail or other CalDAV calendar in Claude, ChatGPT and other AI apps.",
+    "version": "1.0.0",
+    "category": "cloud-infra",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-26T02:13:53.720087Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askmycal/calendar\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askmycal/calendar\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askmycal/calendar\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.askmycal/calendar"
+    }
+  },
+  {
     "id": "ai.askwatch/gsc",
     "name": "ai.askwatch/gsc",
     "title": "AskWatch Google Search Console MCP",

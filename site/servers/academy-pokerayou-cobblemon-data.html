@@ -60,7 +60,7 @@
     "applicationCategory": "DeveloperApplication",
     "applicationSubCategory": "AI Agent Extension",
     "description": "Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network.",
-    "softwareVersion": "1.0.0",
+    "softwareVersion": "1.0.1",
     "url": "https://mcp.ritualdev.in/servers/academy-pokerayou-cobblemon-data.html",
     "offers": {
       "@type": "Offer",
@@ -113,7 +113,7 @@
         "name": "How do I install Cobblemon data in Claude Desktop?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "To install Cobblemon data into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"academy-pokerayou-cobblemon-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb\"\n      ]\n    }\n  }\n}"
+          "text": "To install Cobblemon data into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"academy-pokerayou-cobblemon-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb\"\n      ]\n    }\n  }\n}"
         }
       },
       {
@@ -121,7 +121,7 @@
         "name": "How do I install Cobblemon data in Cursor IDE or Windsurf?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Click the 1-Click Cursor install button or run 'npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb' in your terminal."
+          "text": "Click the 1-Click Cursor install button or run 'npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb' in your terminal."
         }
       },
       {
@@ -212,9 +212,19 @@
 
       <!-- Title & Package Identifier -->
       <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-2">Cobblemon data</h1>
-      <p class="text-xs font-mono text-slate-400 mb-4">academy.pokerayou/cobblemon-data (v1.0.0)</p>
+      <p class="text-xs font-mono text-slate-400 mb-4">academy.pokerayou/cobblemon-data (v1.0.1)</p>
       <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network.</p>
 
+      
+        <div class="mb-6 p-4 rounded-xl bg-rose-950/50 border border-rose-500/40 text-xs" id="registryDriftBanner">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="font-bold text-rose-300 flex items-center gap-1.5">⚠️ Registry Snapshot Drift Warning</span>
+            <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=03_report_broken_server.yml&amp;title=%5BBroken+%2F+Drift%5D%3A+Cobblemon+data&amp;server_id=https%3A%2F%2Fmcp.ritualdev.in%2Fservers%2Facademy-pokerayou-cobblemon-data.html+%28academy.pokerayou%2Fcobblemon-data%29" target="_blank" rel="noopener noreferrer" class="text-[11px] font-mono text-rose-200 underline">🚩 Report / Verify</a>
+          </div>
+          <ul class="space-y-1 text-slate-200 font-mono text-[11px]">
+            <li>• [PACKAGE_RENAME] Package identifier changed from &quot;https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb&quot; to &quot;https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb&quot;</li>
+          </ul>
+        </div>
       
 
       <!-- Safety Badges -->
@@ -356,7 +366,7 @@
           <a href="/boost.html?server=academy.pokerayou%2Fcobblemon-data" data-claim-action="boost_server" data-server-id="academy.pokerayou/cobblemon-data" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 transition shadow-sm">
             <span>🚀 Promote / Boost ($19+)</span>
           </a>
-          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=academy-pokerayou-cobblemon-data.json&value=%7B%0A%20%20%22id%22%3A%20%22academy.pokerayou%2Fcobblemon-data%22%2C%0A%20%20%22name%22%3A%20%22Cobblemon%20data%22%2C%0A%20%20%22description%22%3A%20%22Cobblemon%201.8.4%20facts%3A%20spawns%2C%20evolutions%2C%20drops%2C%20recipes%2C%20TMs%2C%20moves%2C%20add-ons.%20No%20network.%22%2C%0A%20%20%22repo%22%3A%20%22https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%22%2C%0A%20%20%22category%22%3A%20%22developer-tools%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%2Freleases%2Fdownload%2Fv1.0.0%2Fcobblemon-mcp-1.0.0.mcpb%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="academy.pokerayou/cobblemon-data" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
+          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=academy-pokerayou-cobblemon-data.json&value=%7B%0A%20%20%22id%22%3A%20%22academy.pokerayou%2Fcobblemon-data%22%2C%0A%20%20%22name%22%3A%20%22Cobblemon%20data%22%2C%0A%20%20%22description%22%3A%20%22Cobblemon%201.8.4%20facts%3A%20spawns%2C%20evolutions%2C%20drops%2C%20recipes%2C%20TMs%2C%20moves%2C%20add-ons.%20No%20network.%22%2C%0A%20%20%22repo%22%3A%20%22https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%22%2C%0A%20%20%22category%22%3A%20%22developer-tools%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%2Freleases%2Fdownload%2Fv1.0.1%2Fcobblemon-mcp-1.0.1.mcpb%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="academy.pokerayou/cobblemon-data" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
             <span>⚡ Edit 5-Line Drop-In PR</span>
           </a>
           <button type="button" onclick="copyBadgeSnippet('badge-verified-academy-pokerayou-cobblemon-data', this)" data-copy-badge="verified" data-server-id="academy.pokerayou/cobblemon-data" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border border-indigo-500/40 transition">
@@ -433,10 +443,10 @@
               <span>1-Click Configuration for AI Clients</span>
             </h2>
             <div class="flex items-center gap-2">
-              <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=academy-pokerayou-cobblemon-data&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%2Freleases%2Fdownload%2Fv1.0.0%2Fcobblemon-mcp-1.0.0.mcpb%22%0A%20%20%5D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
+              <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=academy-pokerayou-cobblemon-data&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%2Freleases%2Fdownload%2Fv1.0.1%2Fcobblemon-mcp-1.0.1.mcpb%22%0A%20%20%5D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
                 <span>⚡ Install in Cursor</span>
               </a>
-              <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=academy-pokerayou-cobblemon-data&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22academy-pokerayou-cobblemon-data%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%2Freleases%2Fdownload%2Fv1.0.0%2Fcobblemon-mcp-1.0.0.mcpb%22%0A%20%20%20%20%20%20%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
+              <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=academy-pokerayou-cobblemon-data&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22academy-pokerayou-cobblemon-data%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22https%3A%2F%2Fgithub.com%2FNYL3E%2Fcobblemon-mcp%2Freleases%2Fdownload%2Fv1.0.1%2Fcobblemon-mcp-1.0.1.mcpb%22%0A%20%20%20%20%20%20%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
                 <span>⚡ Install in VS Code</span>
               </a>
             </div>
@@ -460,7 +470,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb"
+        "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb"
       ]
     }
   }
@@ -606,7 +616,7 @@
   &quot;prompts&quot;: [],
   &quot;resources&quot;: [],
   &quot;tokenFootprint&quot;: 143,
-  &quot;introspectedAt&quot;: &quot;2026-12-23T08:24:43.302Z&quot;,
+  &quot;introspectedAt&quot;: &quot;2026-12-26T04:12:42.578Z&quot;,
   &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
 }</pre>
         </details>
@@ -677,8 +687,8 @@
     const serverMeta = {
       shortName: "academy-pokerayou-cobblemon-data",
       runtimeCmd: "npx",
-      runtimeArgs: ["-y","https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb"],
-      pkgId: "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb",
+      runtimeArgs: ["-y","https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb"],
+      pkgId: "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb",
       initialEnv: {},
       tools: [{"name":"cobblemon_data_execute","description":"Execute Cobblemon data operations and retrieve structured tool results.","inputSchema":{"type":"object","properties":{"action":{"type":"string","description":"Operation identifier"},"parameters":{"type":"object","description":"Input options and runtime configuration"}},"required":["action"]},"tokenCost":96},{"name":"cobblemon_data_status","description":"Check operational status, connectivity, and cache state for Cobblemon data.","inputSchema":{"type":"object","properties":{}},"tokenCost":47}]
     };
