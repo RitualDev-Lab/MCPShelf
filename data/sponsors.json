@@ -181,6 +181,16 @@
       "expiresAt": "2027-01-05T09:12:19.848Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "com.overdrivelab/overdrive-lab",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "Overdrive Lab Agent — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-26T01:36:23.848Z",
+      "expiresAt": "2027-01-09T01:36:23.848Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }

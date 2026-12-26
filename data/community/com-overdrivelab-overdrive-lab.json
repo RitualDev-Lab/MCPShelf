@@ -1,0 +1,7 @@
+{
+  "id": "com.overdrivelab/overdrive-lab",
+  "title": "Overdrive Lab Agent",
+  "description": "A hosted MCP connector for drafting social posts, reviewing them, scheduling approved posts for connected brand accounts, and viewing available results. It uses Streamable HTTP and OAuth sign-in at https://mcp.overdrivelab.com/mcp. The hosted Agent plan costs $24.99 USD per brand per month after a seven-day trial that requires a card. The repository contains the MIT-licensed client setup kit and examples.\n\nOfficial setup: https://overdrivelab.com/agents",
+  "repositoryUrl": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+  "category": "productivity"
+}

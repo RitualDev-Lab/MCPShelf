@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798248983262",
+    "serverId": "com.overdrivelab/overdrive-lab",
+    "title": "Overdrive Lab Agent",
+    "submittedAt": "2026-12-26T01:36:23.262Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "com-overdrivelab-overdrive-lab"
   }
 ]
