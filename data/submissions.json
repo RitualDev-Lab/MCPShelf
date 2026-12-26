@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798315810020",
+    "serverId": "io.github.haidood/chroma-audio-mcp",
+    "title": "Chroma Audio Suite MCP Server",
+    "submittedAt": "2026-12-26T20:10:10.020Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-haidood-chroma-audio-mcp"
   }
 ]
