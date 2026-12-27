@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798352500356",
+    "serverId": "io.github.andronaft/coatcalc-mcp",
+    "title": "CoatCalc — Paint Coating Calculator & Estimation MCP Server",
+    "submittedAt": "2026-12-27T06:21:40.356Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-andronaft-coatcalc-mcp"
   }
 ]

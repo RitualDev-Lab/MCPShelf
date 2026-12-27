@@ -1,0 +1,8 @@
+{
+  "id": "io.github.andronaft/coatcalc-mcp",
+  "title": "CoatCalc — Paint Coating Calculator & Estimation MCP Server",
+  "description": "CoatCalc exposes four tools for paint and coating estimation: `estimate_coating_material` (surface area × coats ÷ spread rate → required litres and cans), `cheapest_kit_mix` (combines kits/pails to minimise cost), `check_coating_conditions` (temperature, humidity and drying-window checks) and `wet_film_target` (wet vs dry film thickness conversion). Hosted as a remote Streamable-HTTP MCP server at https://mcp.zhukovskyi.space/mcp — no API key required. The free web calculator lives at https://zhukovskyi.space/apps/coatcalc/ and is part of Dre Dev's suite of 87 free browser tools at zhukovskyi.space.",
+  "repositoryUrl": "https://github.com/andronaft/coatcalc-mcp",
+  "category": "productivity",
+  "installCommand": "Remote Streamable-HTTP: https://mcp.zhukovskyi.space/mcp"
+}
