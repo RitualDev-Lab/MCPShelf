@@ -4,13 +4,13 @@
     "name": "io.github.RitualDev-Lab/poly",
     "title": "Poly",
     "description": "Universal polyglot dependency & MCP server for 60 ecosystems (Code, OCI, IaC, Nix, OS).",
-    "version": "0.8.0",
+    "version": "0.8.1",
     "category": "productivity",
     "author": "RitualDev-Lab",
     "repositoryUrl": "https://github.com/RitualDev-Lab/poly",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-19T01:05:36.523468Z",
+    "publishedAt": "2026-12-24T03:55:28.217052Z",
     "trustScore": 9.8,
     "securityRating": "Very High",
     "trustBreakdown": {
@@ -193,6 +193,38 @@
     }
   },
   {
+    "id": "ac.newscience/biotech-catalyst-calendar",
+    "name": "ac.newscience/biotech-catalyst-calendar",
+    "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
+    "description": "2027 biotech catalysts: JPM Healthcare schedule, 295 expected trial readouts, 82 FDA PDUFA dates.",
+    "version": "1.0.0",
+    "category": "productivity",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/founden-bot/expected-trial-results-2027",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-26T22:37:17.968072Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"biotech-catalyst-calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/biotech-catalyst-calendar\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"biotech-catalyst-calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/biotech-catalyst-calendar\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"biotech-catalyst-calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/biotech-catalyst-calendar\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ac.newscience/biotech-catalyst-calendar"
+    }
+  },
+  {
     "id": "ai.blaze.app/blaze",
     "name": "ai.blaze.app/blaze",
     "title": "Blaze",
@@ -350,6 +382,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"emailwarmup\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bobwork/emailwarmup\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"emailwarmup\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bobwork/emailwarmup\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.bobwork/emailwarmup"
+    }
+  },
+  {
+    "id": "ac.newscience/pdufa-calendar",
+    "name": "ac.newscience/pdufa-calendar",
+    "title": "FDA decision dates (PDUFA calendar)",
+    "description": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
+    "version": "1.0.0",
+    "category": "productivity",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/founden-bot/pdufa-calendar",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-26T17:23:35.186059Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"pdufa-calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/pdufa-calendar\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"pdufa-calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/pdufa-calendar\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"pdufa-calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/pdufa-calendar\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ac.newscience/pdufa-calendar"
     }
   },
   {
