@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798336931034",
+    "serverId": "io.github.heming9/agenterm",
+    "title": "Agenterm",
+    "submittedAt": "2026-12-27T02:02:11.034Z",
+    "status": "pending_pr",
+    "trustScore": 7.8,
+    "slug": "io-github-heming9-agenterm"
   }
 ]

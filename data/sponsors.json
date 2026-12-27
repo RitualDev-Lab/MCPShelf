@@ -181,6 +181,16 @@
       "expiresAt": "2027-01-05T09:12:19.848Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "io.github.heming9/agenterm",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "Agenterm — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-27T02:02:11.862Z",
+      "expiresAt": "2027-01-10T02:02:11.862Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
