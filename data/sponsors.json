@@ -181,6 +181,16 @@
       "expiresAt": "2027-01-05T09:12:19.848Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "com.sofia-post/sofia",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "Sofia — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-27T20:09:44.554Z",
+      "expiresAt": "2027-01-10T20:09:44.554Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }

@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798402183723",
+    "serverId": "com.sofia-post/sofia",
+    "title": "Sofia",
+    "submittedAt": "2026-12-27T20:09:43.723Z",
+    "status": "pending_pr",
+    "trustScore": 9,
+    "slug": "com-sofia-post-sofia"
   }
 ]
