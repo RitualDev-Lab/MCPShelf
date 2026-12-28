@@ -1,0 +1,7 @@
+{
+  "id": "com.mouse2agent/mouse2agent",
+  "title": "Mouse2Agent",
+  "description": "View screens, click, type and move files across paired computers through a separately installed free, closed-source desktop app. Control is opt-in per computer and requires X11 on Linux.",
+  "repositoryUrl": "https://github.com/askie/mouse2agent-agents",
+  "category": "productivity"
+}
