@@ -1,0 +1,29 @@
+{
+  "id": "com.aikstockdata/mcp",
+  "title": "AI K-Stock Data",
+  "description": "Free, keyless remote MCP server for Korean equity data: T+1 confirmed closes for 2,774 KOSPI/KOSDAQ/KONEX listings, DART disclosure receipt times, earnings, rankings and market summaries across 12 read-only tools. Streamable HTTP, no install or API key; JSON/CSV endpoints and an OpenAPI 3.1 spec alongside. Operated by SB Co., Ltd. (Seoul).",
+  "repositoryUrl": "https://github.com/na77tech-creator/aikstockdata",
+  "category": "developer-tools",
+  "websiteUrl": "https://aikstockdata.com/en/mcp",
+  "license": "MIT",
+  "author": "SB Co., Ltd.",
+  "version": "2.1.2",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.aikstockdata/mcp",
+    "title": "aikstockdata — Korean Stock Data",
+    "description": "Korean stocks: median price path after each DART filing type, T+1 closes, earnings. 12 tools, no key",
+    "version": "2.1.2",
+    "websiteUrl": "https://aikstockdata.com",
+    "repository": {
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "source": "github"
+    },
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.aikstockdata.com/mcp"
+      }
+    ]
+  }
+}
