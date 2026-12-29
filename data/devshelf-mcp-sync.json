@@ -988,14 +988,14 @@
   },
   {
     "name": "BorealHost",
-    "repo": "https://github.com/alainsvrd/borealhost-mcp",
+    "repo": "https://github.com/alainsvrd/platform",
     "category": "AI Coding & MCP",
     "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
     "language": "Python / uvx",
     "license": "Open Source / FOSS",
     "featured": false,
     "mcpCommand": "uvx borealhost-mcp",
-    "goodFirstIssues": "https://github.com/alainsvrd/borealhost-mcp/issues",
+    "goodFirstIssues": "https://github.com/alainsvrd/platform/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
@@ -1014,7 +1014,7 @@
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
     "featured": true,
-    "mcpCommand": "npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb",
+    "mcpCommand": "npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb",
     "goodFirstIssues": "https://github.com/NYL3E/cobblemon-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
@@ -1214,6 +1214,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-aquex-reasonbook",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Rent a VM",
+    "repo": "https://github.com/agentgates-ai/rent-vm-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Rent a VPS, a confidential VM or a GPU server by the hour, under a spending limit you set.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @agentgates/rent-vm-mcp",
+    "goodFirstIssues": "https://github.com/agentgates-ai/rent-vm-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-agentgates-rent-vm",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
