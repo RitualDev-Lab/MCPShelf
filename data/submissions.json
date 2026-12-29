@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798578780166",
+    "serverId": "io.github.vcorp-labs/hostedagent-x402",
+    "title": "HostedAgent API & MCP Gateway (VCorp Labs)",
+    "submittedAt": "2026-12-29T21:13:00.166Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-vcorp-labs-hostedagent-x402"
   }
 ]
