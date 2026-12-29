@@ -1,0 +1,27 @@
+{
+  "id": "io.github.tengbot/nene-video-mcp",
+  "title": "NENE Video MCP — Zero-Auth 60fps Motion Graphics & Storyboard Server",
+  "description": "Zero-auth, read-only remote Streamable HTTP MCP server (`https://mcp.nene.video/mcp`) for planning 60fps code-rendered motion graphics storyboards, generating self-contained HTML/CSS/JS animation snippets, adapting `VIDEO.md` style specs, and previewing keyframes inside Claude Code, Claude Desktop, ChatGPT, and Cursor without installing Chromium, Node.js, Remotion, or FFmpeg locally.\n\nExposes 5 read-only tools (no API key or sign-up required):\n- `generate_free_preview_image`\n- `preview_motion_storyboard`\n- `generate_motion_snippet`\n- `list_nene_templates`\n- `remake_from_videomd`",
+  "repositoryUrl": "https://github.com/tengbot/nene-video-mcp",
+  "category": "developer-tools",
+  "installCommand": "claude mcp add --transport http nene-video https://mcp.nene.video/mcp",
+  "websiteUrl": "https://nene.video/",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.github.tengbot/nene-video-mcp",
+    "title": "NENE Video — AI Videos, Free Preview Images & 60fps Motion",
+    "description": "Generate AI videos, free preview images & 60fps motion graphics in Claude & ChatGPT — No API key.",
+    "version": "1.3.0",
+    "websiteUrl": "https://nene.video/",
+    "repository": {
+      "url": "https://github.com/tengbot/nene-video-mcp",
+      "source": "github"
+    },
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.nene.video/mcp"
+      }
+    ]
+  }
+}

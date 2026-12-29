@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798513474050",
+    "serverId": "io.github.tengbot/nene-video-mcp",
+    "title": "NENE Video MCP — Zero-Auth 60fps Motion Graphics & Storyboard Server",
+    "submittedAt": "2026-12-29T03:04:34.050Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-tengbot-nene-video-mcp"
   }
 ]
