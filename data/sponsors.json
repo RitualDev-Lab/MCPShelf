@@ -181,6 +181,16 @@
       "expiresAt": "2027-01-05T09:12:19.848Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "io.github.kimjooyoon/wtn-preflight",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "WTN Agent Preflight — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2026-12-29T11:53:38.329Z",
+      "expiresAt": "2027-01-12T11:53:38.329Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }

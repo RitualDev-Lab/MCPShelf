@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798545217390",
+    "serverId": "io.github.kimjooyoon/wtn-preflight",
+    "title": "WTN Agent Preflight",
+    "submittedAt": "2026-12-29T11:53:37.390Z",
+    "status": "pending_pr",
+    "trustScore": 9,
+    "slug": "io-github-kimjooyoon-wtn-preflight"
   }
 ]
