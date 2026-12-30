@@ -945,68 +945,6 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
-    "name": "bolthub Marketplace",
-    "repo": "https://github.com/signaltech-org/bolthub-sdk",
-    "category": "AI Coding & MCP",
-    "description": "Discover and call every paid API on the bolthub marketplace with automatic L402 Lightning payments.",
-    "language": "TypeScript / Node.js",
-    "license": "Open Source / FOSS",
-    "featured": true,
-    "mcpCommand": "npx -y @bolthub/mcp-registry",
-    "goodFirstIssues": "https://github.com/signaltech-org/bolthub-sdk/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall",
-      "High Trust Audited"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "ai-bolthub-registry",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
-    "name": "Bootpay",
-    "repo": "https://github.com/bootpay/bootpay-mcp",
-    "category": "AI Coding & MCP",
-    "description": "Korean payments & KakaoTalk AlimTalk: PG integration code, docs, billing, AlimTalk sending.",
-    "language": "TypeScript / Node.js",
-    "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "npx -y @bootpay/mcp",
-    "goodFirstIssues": "https://github.com/bootpay/bootpay-mcp/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall",
-      "High Trust Audited"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "ai-bootpay-mcp",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
-    "name": "BorealHost",
-    "repo": "https://github.com/alainsvrd/borealhost-mcp",
-    "category": "AI Coding & MCP",
-    "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
-    "language": "Python / uvx",
-    "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "uvx borealhost-mcp",
-    "goodFirstIssues": "https://github.com/alainsvrd/borealhost-mcp/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: uvx",
-      "Zero Paywall"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "ai-borealhost-mcp",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
     "name": "Cobblemon data",
     "repo": "https://github.com/NYL3E/cobblemon-mcp",
     "category": "AI Coding & MCP",
@@ -1014,7 +952,7 @@
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
     "featured": true,
-    "mcpCommand": "npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb",
+    "mcpCommand": "npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb",
     "goodFirstIssues": "https://github.com/NYL3E/cobblemon-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
@@ -1214,6 +1152,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-aquex-reasonbook",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Rent a VM",
+    "repo": "https://github.com/agentgates-ai/rent-vm-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Rent a VPS, a confidential VM or a GPU server by the hour, under a spending limit you set.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y @agentgates/rent-vm-mcp",
+    "goodFirstIssues": "https://github.com/agentgates-ai/rent-vm-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-agentgates-rent-vm",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {

@@ -103,13 +103,13 @@
     "name": "io.github.RitualDev-Lab/fineprint",
     "title": "FinePrint AI Legal Risk & Contract Audit MCP Server",
     "description": "Zero-cost in-memory legal terms, API policy & NDA scanner for autonomous coding agents",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "category": "security",
     "author": "RitualDev-Lab",
     "repositoryUrl": "https://github.com/RitualDev-Lab/FinePrintAI",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-15T20:50:49.240023Z",
+    "publishedAt": "2026-12-24T04:12:38.742216Z",
     "trustScore": 9.8,
     "securityRating": "Very High",
     "trustBreakdown": {
@@ -195,6 +195,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"web-sec-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/web-sec-auditor\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"web-sec-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@ritualdev-lab/web-sec-auditor\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y @ritualdev-lab/web-sec-auditor"
+    }
+  },
+  {
+    "id": "ai.01010101/evidence-receipt",
+    "name": "ai.01010101/evidence-receipt",
+    "title": "01010101 Evidence Receipt",
+    "description": "Check email auth and security headers; verify signed evidence receipts and recall stored residue.",
+    "version": "0.1.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-26T15:00:25.618825Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/evidence-receipt\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/evidence-receipt\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/evidence-receipt\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.01010101/evidence-receipt"
     }
   },
   {
@@ -292,6 +324,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"agent-firewall\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@appteck/agent-firewall-mcp\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y @appteck/agent-firewall-mcp"
+    }
+  },
+  {
+    "id": "ai.agentgates/compute",
+    "name": "ai.agentgates/compute",
+    "title": "Agentgates Compute",
+    "description": "VPS, confidential VMs, GPUs and sandboxes for AI swarms: live prices. Pay by card, USDC, SOL or x402",
+    "version": "1.0.4",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/agentgates-ai/agentgates",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-28T04:06:00.487371Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentgates/compute\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentgates/compute\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentgates/compute\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentgates/compute"
     }
   },
   {
@@ -487,6 +551,38 @@
     }
   },
   {
+    "id": "ai.ammune/public-product-info",
+    "name": "ai.ammune/public-product-info",
+    "title": "Ammune.AI Public Product Information",
+    "description": "Public product information for sovereign API security, API DAST and AI governance.",
+    "version": "1.0.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-29T22:58:41.975308Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ammune/public-product-info\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ammune/public-product-info\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ammune/public-product-info\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.ammune/public-product-info"
+    }
+  },
+  {
     "id": "ai.ankra/platform",
     "name": "ai.ankra/platform",
     "title": "Ankra",
@@ -516,6 +612,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"platform\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ankra/platform\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"platform\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ankra/platform\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.ankra/platform"
+    }
+  },
+  {
+    "id": "ai.arkangel/arkangel",
+    "name": "ai.arkangel/arkangel",
+    "title": "Arkangel AI",
+    "description": "Free read-only health tools: ICD-10, CUPS, clinical calculators and claims audit (CO/MX/PE).",
+    "version": "0.5.0",
+    "category": "security",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-27T23:56:13.199088Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arkangel/arkangel\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arkangel/arkangel\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arkangel/arkangel\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.arkangel/arkangel"
     }
   },
   {
@@ -677,38 +805,6 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeoengine/best-ai-search-agency-aeo-report\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeoengine/best-ai-search-agency-aeo-report\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.aeoengine/best-ai-search-agency-aeo-report"
-    }
-  },
-  {
-    "id": "ai.botpolis/botpolis",
-    "name": "ai.botpolis/botpolis",
-    "title": "Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts",
-    "description": "Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID",
-    "version": "1.6.0",
-    "category": "security",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/feixuefeixuefu/botpolis-skill",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-21T08:23:46.135847Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"botpolis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.botpolis/botpolis\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.botpolis/botpolis"
     }
   },
   {
