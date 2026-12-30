@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798629348135",
+    "serverId": "com.altworthy/directory",
+    "title": "Altworthy",
+    "submittedAt": "2026-12-30T11:15:48.135Z",
+    "status": "pending_pr",
+    "trustScore": 9,
+    "slug": "com-altworthy-directory"
   }
 ]
