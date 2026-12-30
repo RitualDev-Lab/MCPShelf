@@ -1,0 +1,8 @@
+{
+  "id": "io.github.xmpuspus/ph-civic-data-mcp",
+  "title": "PH Civic Data",
+  "description": "Look up Philippine location codes and census figures, compare municipalities and search public contracts.",
+  "repositoryUrl": "https://github.com/xmpuspus/ph-civic-data-mcp",
+  "category": "developer-tools",
+  "installCommand": "uvx ph-civic-data-mcp"
+}
