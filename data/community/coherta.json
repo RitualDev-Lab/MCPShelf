@@ -1,0 +1,22 @@
+{
+  "id": "com.coherta/coherta",
+  "title": "Coherta",
+  "description": "Search public professional profiles. Connect a Coherta Extended workspace with OAuth to review B2B sales campaigns, lead lists and LinkedIn post performance.",
+  "repositoryUrl": "https://github.com/Coherta/cursor",
+  "category": "productivity",
+  "websiteUrl": "https://www.coherta.com/uk/mcp-integration",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.coherta/coherta",
+    "description": "Review B2B sales campaigns, lead lists and LinkedIn post performance in Coherta.",
+    "title": "Coherta",
+    "version": "1.0.0",
+    "websiteUrl": "https://www.coherta.com/uk",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.coherta.com/mcp"
+      }
+    ]
+  }
+}
