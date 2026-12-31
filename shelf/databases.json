@@ -291,38 +291,6 @@
     }
   },
   {
-    "id": "ai.boomlink/boomlink",
-    "name": "ai.boomlink/boomlink",
-    "title": "Boomlink",
-    "description": "Build and host working websites from ChatGPT or Claude, with templates and a built-in database.",
-    "version": "0.0.1",
-    "category": "databases",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-13T11:59:24.517286Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"boomlink\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boomlink/boomlink\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"boomlink\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boomlink/boomlink\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"boomlink\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boomlink/boomlink\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.boomlink/boomlink"
-    }
-  },
-  {
     "id": "ai.argushq/enforcement-database",
     "name": "ai.argushq/enforcement-database",
     "title": "enforcement-database",
