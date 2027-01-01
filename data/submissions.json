@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798835366575",
+    "serverId": "io.filefeed/mcp",
+    "title": "FileFeed: hosted SFTP for client files",
+    "submittedAt": "2027-01-01T20:29:26.575Z",
+    "status": "pending_pr",
+    "trustScore": 8,
+    "slug": "io-filefeed-mcp"
   }
 ]
