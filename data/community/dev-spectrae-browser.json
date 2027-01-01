@@ -1,0 +1,7 @@
+{
+  "id": "dev.spectrae/browser",
+  "title": "Spectrae hosted browser",
+  "description": "Submitting on behalf of Spectrae. Our remote MCP endpoint gives agents a browser to check rendered pages, follow links and capture screenshots. For example, verify that a signup form appears on your own site without submitting it. Tools are open_page, read_page, click, type, screenshot and close.\n\nConnect over Streamable HTTP at https://browser.spectrae.dev/mcp with a Bearer API key. Browser time is metered. [Setup](https://spectrae.dev/workflows?utm_source=mcpshelf&utm_medium=referral&utm_campaign=browser_pilot) \u00b7 [Pricing](https://spectrae.dev/pricing). The repository below contains public integrations and examples. The server is hosted by Spectrae.",
+  "repositoryUrl": "https://github.com/Thornton-Works/spectrae-integrations",
+  "category": "productivity"
+}
