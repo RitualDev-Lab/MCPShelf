@@ -1,0 +1,26 @@
+{
+  "id": "com.whichprogram.www/whichprogram",
+  "title": "whichprogram",
+  "description": "Publishers can use search_affiliate_programs to find offers in a given market, get_affiliate_program to inspect an offer and compare_affiliate_programs to compare two to four offers by commission, payout conditions and cookie window. This free, read-only service uses Streamable HTTP at https://www.whichprogram.com/mcp without authentication. The repository provides client configuration and a registry manifest for the hosted service. The server implementation is private. Official documentation: https://www.whichprogram.com/mcp/help",
+  "repositoryUrl": "https://github.com/blogmojo/whichprogram-connectors",
+  "category": "monetization",
+  "websiteUrl": "https://www.whichprogram.com/en",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.whichprogram.www/whichprogram",
+    "title": "whichprogram",
+    "description": "Find affiliate programs by market and compare commissions, payout terms and cookie windows.",
+    "repository": {
+      "url": "https://github.com/blogmojo/whichprogram-connectors",
+      "source": "github"
+    },
+    "websiteUrl": "https://www.whichprogram.com/en",
+    "version": "1.0.0",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.whichprogram.com/mcp"
+      }
+    ]
+  }
+}
