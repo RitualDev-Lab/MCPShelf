@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:37:13.024Z",
+  "updatedAt": "2027-01-01T04:58:19.551Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -133,6 +133,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.1by/amazon-expert",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.28in28/agent-service-desk",
       "license": "MIT",
       "envKeys": [],
@@ -165,6 +171,12 @@
     },
     {
       "id": "ai.4ai/domains",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.4lines/3d-floor-plans",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -305,6 +317,12 @@
     },
     {
       "id": "ai.adctrl/adctrl",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.adcue/adcue",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -556,13 +574,73 @@
       "shellExec": false
     },
     {
+      "id": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/linkedin-company-b2b-business-profile-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/serp-api",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/agentapigate-mcp",
+      "id": "ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/google-maps-places-business-app-reviews-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/google-trends-seo-keywords-serp-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -574,7 +652,19 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
+      "id": "ai.agentapigate/google-search-serp-web-results-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/polymarket-odds-prediction-market-events-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -592,19 +682,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/google-search-serp-web-results-mcp",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.agentapigate/serp-api",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+      "id": "ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -616,7 +694,25 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/google-maps-places-business-app-reviews-mcp",
+      "id": "ai.agentapigate/google-serp-web-scraping-domain-search-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -628,31 +724,61 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
+      "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/linkedin-company-b2b-business-profile-mcp",
+      "id": "ai.agentapigate/agentapigate-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/google-serp-web-scraping-domain-search-mcp",
+      "id": "ai.agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
+      "id": "ai.agentapihub/google-maps-places-business-app-reviews-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp",
+      "id": "ai.agentapihub/tiktok-instagram-short-video-creator-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapihub/job-postings-company-ats-career-search-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapihub/linkedin-company-b2b-business-profile-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapihub/google-serp-web-scraping-domain-search-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.agentapihub/reddit-hacker-news-forum-posts-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -970,6 +1096,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.aguda/aguda-ai",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.ahel/ahel",
       "license": "MIT",
       "envKeys": [],
@@ -977,6 +1109,12 @@
     },
     {
       "id": "ai.aiadvisorlab/teamops",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.ashrama/ai-ashrama",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -994,7 +1132,19 @@
       "shellExec": false
     },
     {
+      "id": "ai.aimodelrouter/video-api",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.aiphotoanimator/photo-animator",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ac.newscience/scientific-discovery-evaluator",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1200,6 +1350,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.algovex/macro-data",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.alison/alison-mcp",
       "license": "MIT",
       "envKeys": [],
@@ -1207,6 +1363,12 @@
     },
     {
       "id": "ai.allgasnobrakes/agnb",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.blackall.mcp/allmcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1243,6 +1405,12 @@
     },
     {
       "id": "ai.alphacreek/alphacreek-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.alphamomentum/market-data",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1326,7 +1494,19 @@
       "shellExec": false
     },
     {
+      "id": "ai.ammune/public-product-info",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.amz666/amz666-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.analyst/analyst-ai",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1345,6 +1525,12 @@
     },
     {
       "id": "ai.anam/anam",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.animerm/animerm",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1554,6 +1740,13 @@
       "shellExec": false
     },
     {
+      "id": "ai.apstory/apstorymq",
+      "packageIdentifier": "Apstory.Mq.Mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.alphaquantlabs/propertycheck",
       "license": "MIT",
       "envKeys": [],
@@ -1714,6 +1907,12 @@
     },
     {
       "id": "ai.artister/artister",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.artistik/artistik",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -1951,6 +2150,12 @@
     },
     {
       "id": "ai.attorly/attorly",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.atveno/mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2449,6 +2654,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.beyonddot/beyond",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.bezal/local-commerce",
       "license": "MIT",
       "envKeys": [],
@@ -2522,6 +2733,12 @@
     },
     {
       "id": "ac.newscience/biotech-watchlist",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ac.newscience/biotechs-seeking-partners",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2636,161 +2853,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.bluerate/loan-officers",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.blurbly/creative-studio",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bnbgenius/mcp",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boardmark/boardmark",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bobos/dispatcher",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bolobuddy/prices",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boltclaw/boltclaw",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boltclaw/docs",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bolta/bolta",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bolthub/mcp",
-      "packageIdentifier": "@bolthub/mcp",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bolthub/registry",
-      "packageIdentifier": "@bolthub/mcp-registry",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bondren/docs",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bookplease/book-please",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boolsai/directory",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boolsai/grep",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boolsai/scan",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boomlink/boomlink",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boon/boon",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.booqer/booqer",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boostsale/email-checks",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bootkey/bootkey",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bootpay/mcp",
-      "packageIdentifier": "@bootpay/mcp",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.boqo/boqo",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bordet/bordet",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.borealhost/mcp",
-      "packageIdentifier": "borealhost-mcp",
+      "id": "ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2863,6 +2926,12 @@
     },
     {
       "id": "ac.newscience/clinical-trial-failures-2026",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ac.newscience/clinical-trial-leads",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2946,7 +3015,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp",
+      "id": "ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -2965,6 +3034,12 @@
     },
     {
       "id": "ai.alvinsclub.deal/deal",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "agency.ds/ai-market",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3000,7 +3075,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp",
+      "id": "ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3025,12 +3100,6 @@
     },
     {
       "id": "ai.arpi/arpi-mcp",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bobwork/emailwarmup",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3074,7 +3143,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp",
+      "id": "ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3140,7 +3209,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
+      "id": "ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3182,7 +3251,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/google-trends-seo-keywords-serp-search-mcp",
+      "id": "ai.agentapihub/google-trends-seo-keywords-serp-search-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3447,7 +3516,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/polymarket-odds-prediction-market-events-mcp",
+      "id": "ai.agentapihub/polymarket-odds-prediction-market-events-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3540,12 +3609,6 @@
       "shellExec": false
     },
     {
-      "id": "ai.bobwork/sendra",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
       "id": "ai.alvinsclub.studio/seo",
       "license": "MIT",
       "envKeys": [],
@@ -3553,12 +3616,6 @@
     },
     {
       "id": "ai.b77/seo-content-factory",
-      "license": "MIT",
-      "envKeys": [],
-      "shellExec": false
-    },
-    {
-      "id": "ai.bolna.mcp/server",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3572,6 +3629,12 @@
     {
       "id": "agency.shipmate/shipready-mcp",
       "packageIdentifier": "shipready-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.berma.shirli/shirli",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3615,7 +3678,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp",
+      "id": "ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3657,7 +3720,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp",
+      "id": "ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3669,7 +3732,7 @@
       "shellExec": false
     },
     {
-      "id": "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
+      "id": "ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3730,6 +3793,12 @@
       "shellExec": false
     },
     {
+      "id": "agency.tripwire/retainer-calculator",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "africa.ugc/ugc",
       "license": "MIT",
       "envKeys": [],
@@ -3767,6 +3836,12 @@
     },
     {
       "id": "ae.wevalue/wevalue-ai",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ac.newscience/biotech-fund-holdings",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false

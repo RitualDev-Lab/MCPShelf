@@ -339,7 +339,7 @@
     "name": "Agami",
     "repo": "https://github.com/AgamiAI/agami-core",
     "category": "AI Coding & MCP",
-    "description": "Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.",
+    "description": "Governed SQL for AI agents. #2 on BIRD LiveSQLBench Large. Read-only, with a receipt. Runs locally.",
     "language": "Python / uvx",
     "license": "Open Source / FOSS",
     "featured": false,
@@ -921,89 +921,6 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-auten-mcp",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
-    "name": "bolthub",
-    "repo": "https://github.com/signaltech-org/bolthub-sdk",
-    "category": "AI Coding & MCP",
-    "description": "The bolthub API marketplace, L402 gateways, and your other MCP servers, on one Lightning budget.",
-    "language": "TypeScript / Node.js",
-    "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "npx -y @bolthub/mcp",
-    "goodFirstIssues": "https://github.com/signaltech-org/bolthub-sdk/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall",
-      "High Trust Audited"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "ai-bolthub-mcp",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
-    "name": "bolthub Marketplace",
-    "repo": "https://github.com/signaltech-org/bolthub-sdk",
-    "category": "AI Coding & MCP",
-    "description": "Discover and call every paid API on the bolthub marketplace with automatic L402 Lightning payments.",
-    "language": "TypeScript / Node.js",
-    "license": "Open Source / FOSS",
-    "featured": true,
-    "mcpCommand": "npx -y @bolthub/mcp-registry",
-    "goodFirstIssues": "https://github.com/signaltech-org/bolthub-sdk/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall",
-      "High Trust Audited"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "ai-bolthub-registry",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
-    "name": "Bootpay",
-    "repo": "https://github.com/bootpay/bootpay-mcp",
-    "category": "AI Coding & MCP",
-    "description": "Korean payments & KakaoTalk AlimTalk: PG integration code, docs, billing, AlimTalk sending.",
-    "language": "TypeScript / Node.js",
-    "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "npx -y @bootpay/mcp",
-    "goodFirstIssues": "https://github.com/bootpay/bootpay-mcp/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall",
-      "High Trust Audited"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "ai-bootpay-mcp",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
-    "name": "BorealHost",
-    "repo": "https://github.com/alainsvrd/platform",
-    "category": "AI Coding & MCP",
-    "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
-    "language": "Python / uvx",
-    "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "uvx borealhost-mcp",
-    "goodFirstIssues": "https://github.com/alainsvrd/platform/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: uvx",
-      "Zero Paywall"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "ai-borealhost-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {

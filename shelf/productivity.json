@@ -321,70 +321,6 @@
     }
   },
   {
-    "id": "ai.boostsale/email-checks",
-    "name": "ai.boostsale/email-checks",
-    "title": "boostsale.ai email checks",
-    "description": "Free, no sign-in: check a domain's SPF, DKIM, DMARC, MX and blocklists, and check a cold email.",
-    "version": "1.0.0",
-    "category": "productivity",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-07T07:59:36.081451Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"email-checks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boostsale/email-checks\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"email-checks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boostsale/email-checks\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"email-checks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boostsale/email-checks\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.boostsale/email-checks"
-    }
-  },
-  {
-    "id": "ai.bobwork/emailwarmup",
-    "name": "ai.bobwork/emailwarmup",
-    "title": "emailwarmup",
-    "description": "Warm up mailboxes, check the ready-for-outbound gate, run cold email and get checkout links.",
-    "version": "1.0.0",
-    "category": "productivity",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/Agent-Operating-System/emailwarmup-mcp",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-02T13:29:36.928492Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"emailwarmup\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bobwork/emailwarmup\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"emailwarmup\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bobwork/emailwarmup\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"emailwarmup\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bobwork/emailwarmup\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bobwork/emailwarmup"
-    }
-  },
-  {
     "id": "ac.newscience/pdufa-calendar",
     "name": "ac.newscience/pdufa-calendar",
     "title": "FDA decision dates (PDUFA calendar)",
@@ -446,6 +382,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"leads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ad.getle/leads\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"leads\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ad.getle/leads\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ad.getle/leads"
+    }
+  },
+  {
+    "id": "ac.newscience/jpm-healthcare-conference-2027",
+    "name": "ac.newscience/jpm-healthcare-conference-2027",
+    "title": "J.P. Morgan Healthcare Conference 2027 schedule",
+    "description": "JPM 2027 talks and side events in one editable agenda with overlap checks, CSV and calendar files.",
+    "version": "1.1.0",
+    "category": "productivity",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/founden-bot/jpm-healthcare-conference-2027",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-29T07:26:48.012856Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"jpm-healthcare-conference-2027\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/jpm-healthcare-conference-2027\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"jpm-healthcare-conference-2027\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/jpm-healthcare-conference-2027\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"jpm-healthcare-conference-2027\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/jpm-healthcare-conference-2027\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ac.newscience/jpm-healthcare-conference-2027"
     }
   },
   {

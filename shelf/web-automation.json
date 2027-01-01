@@ -32,6 +32,38 @@
     }
   },
   {
+    "id": "ai.1by/amazon-expert",
+    "name": "ai.1by/amazon-expert",
+    "title": "1xAI Amazon Expert",
+    "description": "Free Amazon US expert answers, product search and ASIN lookup, by 1xAI.",
+    "version": "1.0.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T08:57:19.105225Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"amazon-expert\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1by/amazon-expert\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"amazon-expert\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1by/amazon-expert\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"amazon-expert\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.1by/amazon-expert\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.1by/amazon-expert"
+    }
+  },
+  {
     "id": "ai.3drise/studio",
     "name": "ai.3drise/studio",
     "title": "3DRise",
@@ -1091,21 +1123,21 @@
     "id": "ai.beliefstate/investor-research",
     "name": "ai.beliefstate/investor-research",
     "title": "BeliefState",
-    "description": "Stock research by ticker or company name. Check earnings, filings, risks and cited investor views.",
-    "version": "1.2.0",
+    "description": "Analyst research with sources",
+    "version": "1.2.2",
     "category": "web-automation",
     "author": "Community",
     "repositoryUrl": "https://github.com/Antcolombo/beliefstate-agent-integrations",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-08T23:54:44.506094Z",
-    "trustScore": 6.5,
+    "publishedAt": "2026-12-30T19:32:23.51358Z",
+    "trustScore": 5.8,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
       "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
+      "documentationCompliance": 0.8,
       "securityAudit": 1
     },
     "reviewsCount": 0,
@@ -1280,70 +1312,6 @@
     }
   },
   {
-    "id": "ai.boltclaw/docs",
-    "name": "ai.boltclaw/docs",
-    "title": "Bolt Claw documentation",
-    "description": "Search and read the Bolt Claw API documentation. Read-only, and no key needed.",
-    "version": "1.53.0",
-    "category": "web-automation",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-14T18:19:29.288522Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boltclaw/docs\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boltclaw/docs\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boltclaw/docs\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.boltclaw/docs"
-    }
-  },
-  {
-    "id": "ai.bondren/docs",
-    "name": "ai.bondren/docs",
-    "title": "Bondren Documentation",
-    "description": "Search and read Bondren's public product documentation and API reference. No sign-in.",
-    "version": "0.1.0",
-    "category": "web-automation",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-24T23:34:39.050667Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bondren/docs\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bondren/docs\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"docs\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bondren/docs\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bondren/docs"
-    }
-  },
-  {
     "id": "ae.brainy/chef-recipes",
     "name": "ae.brainy/chef-recipes",
     "title": "Brainy Chef Recipes",
@@ -1373,6 +1341,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"chef-recipes\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.brainy/chef-recipes\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"chef-recipes\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ae.brainy/chef-recipes\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ae.brainy/chef-recipes"
+    }
+  },
+  {
+    "id": "ac.newscience/drugs-in-development",
+    "name": "ac.newscience/drugs-in-development",
+    "title": "Drug pipeline search: drugs in development",
+    "description": "Search every drug in company trials by disease, target, phase, company, FDA date or first trial.",
+    "version": "1.2.0",
+    "category": "web-automation",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-29T13:03:47.287201Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"drugs-in-development\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/drugs-in-development\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"drugs-in-development\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/drugs-in-development\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"drugs-in-development\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.newscience/drugs-in-development\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ac.newscience/drugs-in-development"
     }
   },
   {
