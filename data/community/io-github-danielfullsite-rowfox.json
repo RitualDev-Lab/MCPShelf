@@ -1,0 +1,7 @@
+{
+  "id": "io.github.danielfullsite/rowfox",
+  "title": "Rowfox — Local data reconciliation for AI agents",
+  "description": "Read-only stdio server for checking exports against source data. Tools include gate_files, compare_tables, compare_group_totals and check_reviewed_contract. Install the mcp extra from the reviewed source checkout and start rowfox-mcp with --root pointing to a dedicated project folder. Setup and limits are documented in docs/mcp.md.",
+  "repositoryUrl": "https://github.com/danielfullsite/rowfox",
+  "category": "developer-tools"
+}

@@ -191,6 +191,16 @@
       "expiresAt": "2027-01-08T19:16:32.911Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "io.github.danielfullsite/rowfox",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "Rowfox — Local data reconciliation for AI agents — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2027-01-01T21:22:37.349Z",
+      "expiresAt": "2027-01-15T21:22:37.349Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }
