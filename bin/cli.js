@@ -25,7 +25,7 @@ import {
   getServerPageUrl,
   loadCatalog,
 } from './lib/cli-helpers.js';
-import { installServer } from './lib/ide-installer.js';
+import { installServer, remoteEndpoint } from './lib/ide-installer.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -131,7 +131,10 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       process.exit(1);
     }
 
-    if (clientArg === 'terminal') {
+    const remote = remoteEndpoint(s);
+    if (clientArg === 'terminal' && remote) {
+      console.log(jsonOutput ? JSON.stringify({ serverId: s.id, client: 'terminal', manualSetup: remote.manualSetup }) : remote.manualSetup);
+    } else if (clientArg === 'terminal') {
       const cmd = s.installSnippets?.terminal || `npx -y ${s.packageIdentifier || s.id}`;
       if (jsonOutput) {
         console.log(JSON.stringify({ serverId: s.id, client: 'terminal', command: cmd }, null, 2));
@@ -148,10 +151,16 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
         vscode: 'Paste this into your ~/.vscode/mcp.json:',
         claude: 'Paste this into your claude_desktop_config.json:',
       };
-      console.log(snippetHints[target] || snippetHints.claude);
+
       const outcome = installServer(s, { client: target, dryRun: true, workspace });
-      console.log(JSON.stringify(outcome.results[0]?.config || {}, null, 2));
-      console.log(`\n💡 Tip: Run without --client or add --write to auto-inject directly into detected IDE configs.`);
+      const result = outcome.results[0];
+      if (result?.manualSetup) {
+        console.log(result.manualSetup);
+      } else {
+        console.log(snippetHints[target] || snippetHints.claude);
+        console.log(JSON.stringify(result?.config || {}, null, 2));
+        console.log(`\n💡 Tip: Run without --client or add --write to auto-inject directly into detected IDE configs.`);
+      }
     } else {
       const outcome = installServer(s, {
         client: clientArg || 'auto',
@@ -164,13 +173,18 @@ if (command === 'mcp' || command === 'serve' || command === 'stdio') {
       } else if (outcome.noClientsDetected) {
         console.log(`\n⚠️  No local MCP IDE configs detected for "${s.title}".`);
         console.log('Pass --client=claude|cursor|windsurf|zed|vscode|all or --print to output config snippets.');
-        console.log('\nClaude Desktop snippet:\n' + (s.installSnippets?.claudeDesktop || JSON.stringify(installServer(s, { client: 'claude', dryRun: true }).results[0]?.config, null, 2)));
+        if (remote) console.log(remote.manualSetup);
+        else console.log('\nClaude Desktop snippet:\n' + (s.installSnippets?.claudeDesktop || JSON.stringify(installServer(s, { client: 'claude', dryRun: true }).results[0]?.config, null, 2)));
       } else {
-        console.log(`\n⚡ ${dryRun ? '[Dry Run] ' : ''}Installed \x1b[1m${s.title}\x1b[0m (${outcome.serverKey}):\n`);
+        console.log(`\n⚡ ${dryRun ? '[Dry Run] ' : ''}${remote ? 'Setup for' : 'Installed'} \x1b[1m${s.title}\x1b[0m (${outcome.serverKey}):\n`);
         for (const res of outcome.results) {
+          if (res.manualSetup) {
+            console.log(`  ${res.client}: ${res.manualSetup}`);
+            continue;
+          }
           console.log(`  ✓ ${res.client.padEnd(9)} -> ${res.configPath}${res.backupPath ? ` (backup: ${path.basename(res.backupPath)})` : ''}`);
         }
-        if (s.envVars && s.envVars.length > 0) {
+        if (!remote && s.envVars && s.envVars.length > 0) {
           console.log(`\n🔑 Required env placeholders injected: ${s.envVars.map(e => e.name).join(', ')}`);
         }
       }

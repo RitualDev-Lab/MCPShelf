@@ -73,6 +73,27 @@ export function normalizeServerKey(server) {
   return slug || 'mcp-server';
 }
 
+// Remote catalog rows can also carry an explicit local launch command.
+export function remoteEndpoint(server) {
+  const terminal = String(server.installSnippets?.terminal || '').trim();
+  const declared = server.remotes?.[0] ?? server.serverJson?.remotes?.[0];
+  if (server.packageIdentifier && !/^https?:/.test(server.packageIdentifier)) return null;
+  if (/^(npx|uvx|docker)\s/.test(terminal)) return null;
+  if (!declared && server.runtime !== 'remote') return null;
+
+  const url = String(declared?.url || terminal || server.packageIdentifier || '').trim();
+  const type = declared?.type || server.transportType || 'streamable-http';
+  const parsed = URL.canParse(url) ? new URL(url) : null;
+  if (!parsed || parsed.protocol !== 'https:' || parsed.username || parsed.password) {
+    return { manualSetup: 'Check the provider documentation for a valid HTTPS endpoint.' };
+  }
+  const headers = declared?.headers || [];
+  const names = Array.isArray(headers) ? headers.map(header => header?.name).filter(Boolean) : Object.keys(headers);
+  const manualSetup = 'Connect manually to ' + url +
+    (names.length ? ' with headers: ' + names.join(', ') : '') + '. Follow the provider sign-in instructions.';
+  return { url, manualSetup, automatic: type === 'streamable-http' && !names.length && !server.envVars?.length && !server.auth };
+}
+
 /**
  * Derive command/args/env launch payload from a catalog server entry.
  */
@@ -154,11 +175,21 @@ export function installServerToClient({
   }
 
   const serverKey = normalizeServerKey(server);
-  const spec = resolveServerCommandSpec(server, env);
+  const remote = remoteEndpoint(server);
+  if (remote && (!remote.automatic || client === 'claude' || Object.keys(env).length)) {
+    return { client, serverKey, configPath, backupPath: null, written: false,
+      dryRun: Boolean(dryRun), manualSetup: remote.manualSetup };
+  }
+  const spec = remote ? null : resolveServerCommandSpec(server, env);
   const existing = readClientConfig(configPath);
   const nextConfig = { ...existing };
 
-  if (client === 'zed') {
+  if (remote) {
+    const root = client === 'vscode' ? 'servers' : client === 'zed' ? 'context_servers' : 'mcpServers';
+    const entry = client === 'windsurf' ? { serverUrl: remote.url }
+      : client === 'vscode' ? { type: 'http', url: remote.url } : { url: remote.url };
+    nextConfig[root] = { ...existing[root], [serverKey]: entry };
+  } else if (client === 'zed') {
     const contextServers =
       nextConfig.context_servers && typeof nextConfig.context_servers === 'object'
         ? { ...nextConfig.context_servers }
