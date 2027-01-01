@@ -257,7 +257,9 @@ export function generateSandboxBadgeSvg(sandboxScore: number, sandboxTier = 'Saf
 </svg>`;
 }
 
-export function generateAllBadges(): { count: number; outDir: string } {
+export function generateAllBadges(
+  badgesDir = path.resolve(process.cwd(), 'site', 'api', 'v1', 'badges'),
+): { count: number; outDir: string } {
   const dataDir = path.resolve(process.cwd(), 'data');
   const catalogPath = path.join(dataDir, 'catalog.json');
   if (!fs.existsSync(catalogPath)) {
@@ -265,7 +267,6 @@ export function generateAllBadges(): { count: number; outDir: string } {
   }
 
   const catalog = loadMergedCatalog(dataDir);
-  const badgesDir = path.resolve(process.cwd(), 'site', 'api', 'v1', 'badges');
   const verifiedDir = path.join(badgesDir, 'verified');
   const trustDir = path.join(badgesDir, 'trust');
   const tokensDir = path.join(badgesDir, 'tokens');
