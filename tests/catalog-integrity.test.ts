@@ -30,7 +30,13 @@ describe('MCPShelf Catalog & Data Integrity Suite', () => {
       assert.ok(typeof server.trustScore === 'number', `Server ${server.id} must have numeric trustScore`);
       assert.ok(server.trustBreakdown, `Server ${server.id} must have trustBreakdown`);
       assert.ok(typeof server.trustBreakdown.codeProvenance === 'number', `Server ${server.id} trustBreakdown codeProvenance`);
-      assert.ok(server.installSnippets.claudeDesktop, `Server ${server.id} must have claudeDesktop snippet`);
+      if (server.runtime === 'source') {
+        assert.ok(server.setupGuideUrl || server.repositoryUrl, server.id);
+        assert.ok(!server.packageIdentifier, server.id);
+        assert.deepEqual(Object.values(server.installSnippets), ['', '', '', '']);
+      } else {
+        assert.ok(server.installSnippets.claudeDesktop, `Server ${server.id} must have claudeDesktop snippet`);
+      }
     }
   });
 

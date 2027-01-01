@@ -31,7 +31,7 @@ export interface SecurityAnalysis {
   safetyFlags: SafetyFlags;
   riskTier: RiskTier;
   safetyBadges: string[];
-  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote';
+  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote' | 'source';
   transportType: 'stdio' | 'sse' | 'streamable-http';
   envVars: Array<{ name: string; required: boolean; description?: string }>;
   sandboxScore: number;
@@ -39,11 +39,12 @@ export interface SecurityAnalysis {
   sandboxChecks: SandboxChecks;
 }
 
-export function detectRuntime(server: any): 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote' {
+export function detectRuntime(server: any): 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote' | 'source' {
   const pkg = server.packages?.[0];
   if (!pkg && Array.isArray(server.remotes) && server.remotes.length > 0 && !server.installCommand) {
     return 'remote';
   }
+  if (server.runtime === 'source') return 'source';
   if (server.runtime === 'remote') {
     return 'remote';
   }
@@ -130,7 +131,7 @@ export function detectEnvVars(server: any): Array<{ name: string; required: bool
 
 export function evaluateSandboxScore(params: {
   safetyFlags: SafetyFlags;
-  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote';
+  runtime: 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote' | 'source';
   transportType: 'stdio' | 'sse' | 'streamable-http';
   envCount: number;
   trustScore?: number;

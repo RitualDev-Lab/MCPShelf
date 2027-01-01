@@ -207,8 +207,8 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
     raw.description || serverJson?.description || 'Model Context Protocol server for autonomous AI workflows.',
   ).trim();
   const category = normalizeCategorySlug(raw.category || serverJson?.category || 'developer-tools');
-  const repositoryUrl = String(raw.repositoryUrl || serverJson?.repositoryUrl || '').trim();
-  const websiteUrl = String(raw.websiteUrl || serverJson?.websiteUrl || '').trim();
+  const repositoryUrl = String(raw.repositoryUrl || serverJson?.repositoryUrl || serverJson?.repository?.url || '').trim();
+  const websiteUrl = String(raw.websiteUrl || serverJson?.websiteUrl || serverJson?.website || '').trim();
   const author = String(raw.author || extractAuthorFromRepoUrl(repositoryUrl)).trim() || 'Community';
 
   const remotes = Array.isArray(raw.remotes)
@@ -236,15 +236,9 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
   if (!packageId && parsedInstall?.packageIdentifier) {
     packageId = parsedInstall.packageIdentifier;
   }
-  if (!packageId) {
-    packageId = isRemoteOnly
-      ? primaryRemoteUrl
-      : serverId.startsWith('@')
-        ? serverId
-        : serverId.includes('/')
-          ? serverId.split('/').pop()!
-          : serverId;
-  }
+  const sourceOnly = !packageId && !isRemoteOnly && !parsedInstall;
+  const setupGuideUrl = raw.setupGuideUrl || websiteUrl || (sourceOnly ? repositoryUrl : '');
+  if (isRemoteOnly) packageId = primaryRemoteUrl;
 
   const secScan = scanSecurityRisks({
     id: serverId,
@@ -258,10 +252,10 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
     installCommand: raw.installCommand,
     remotes,
     transportType: primaryRemoteType || undefined,
-    runtime: isRemoteOnly ? 'remote' : undefined,
+    runtime: sourceOnly ? 'source' : isRemoteOnly ? 'remote' : undefined,
   });
 
-  const caps = isRemoteOnly
+  const caps = sourceOnly || isRemoteOnly
     ? {
         tools: Array.isArray(raw.capabilities?.tools) ? raw.capabilities.tools : [],
         prompts: Array.isArray(raw.capabilities?.prompts) ? raw.capabilities.prompts : [],
@@ -345,7 +339,9 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
       )
     : '';
 
-  const installSnippets = isRemoteOnly
+  const installSnippets = sourceOnly
+    ? { terminal: '', claudeDesktop: '', cursorMcp: '', windsurf: '' }
+    : isRemoteOnly
     ? {
         claudeDesktop: remoteClientConfig,
         cursorMcp: JSON.stringify({ url: primaryRemoteUrl }, null, 2),
@@ -419,7 +415,7 @@ export function normalizeCommunityDropin(raw: CommunityDropinInput): Record<stri
     runtime: isRemoteOnly ? 'remote' : (parsedInstall?.runtimeCmd || secScan.runtime),
     packageIdentifier: packageId,
     ...(remotes ? { remotes } : {}),
-    ...(websiteUrl ? { setupGuideUrl: websiteUrl } : {}),
+    ...(setupGuideUrl ? { setupGuideUrl } : {}),
     installSnippets,
     communityDropin: true,
   };

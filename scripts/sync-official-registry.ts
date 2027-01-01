@@ -35,6 +35,8 @@ interface RegistryServer {
       source?: string;
     };
     website?: string;
+    websiteUrl?: string;
+    setupGuideUrl?: string;
     packages?: RegistryPackage[];
     remotes?: Array<{
       type: string;
@@ -71,6 +73,9 @@ interface EnrichedServer {
   estimatedInstalls: number;
   transportType: string;
   packageIdentifier?: string;
+  runtime?: string;
+  setupGuideUrl?: string;
+  remotes?: RegistryServer['server']['remotes'];
   installSnippets: {
     claudeDesktop: string;
     cursorMcp: string;
@@ -137,9 +142,15 @@ function categorize(server: RegistryServer['server']): string {
   return 'developer-tools';
 }
 
-function generateInstallSnippets(server: RegistryServer['server']): EnrichedServer['installSnippets'] {
+export function generateInstallSnippets(server: RegistryServer['server']): EnrichedServer['installSnippets'] {
   const pkg = server.packages?.[0];
-  const pkgId = pkg?.identifier || server.name;
+  if (!pkg?.identifier) {
+    const url = server.remotes?.[0]?.url;
+    if (!url) return { claudeDesktop: '', cursorMcp: '', windsurf: '', terminal: '' };
+    const config = JSON.stringify({ mcpServers: { [server.name.split('/').pop()!]: { url } } }, null, 2);
+    return { claudeDesktop: config, cursorMcp: JSON.stringify({ url }), windsurf: config, terminal: url };
+  }
+  const pkgId = pkg.identifier;
   const isPython = pkg?.registryType === 'pypi';
   const binCmd = isPython ? 'uvx' : 'npx';
   const binArgs = isPython ? [pkgId] : ['-y', pkgId];
@@ -251,7 +262,7 @@ async function main() {
       websiteUrl: s.website,
       packageIdentifier: s.packages?.[0]?.identifier,
       hasPackages: Boolean(s.packages && s.packages.length > 0),
-      transportType: s.packages?.[0]?.transport?.type || 'stdio',
+      transportType: s.packages?.[0]?.transport?.type || s.remotes?.[0]?.type || 'stdio',
     });
     const snippets = generateInstallSnippets(s);
     const author = s.name.startsWith('io.github.') ? s.name.split('/')[0].replace('io.github.', '') : 'Community';
@@ -265,7 +276,12 @@ async function main() {
       category,
       author,
       repositoryUrl: s.repository?.url || '',
-      websiteUrl: s.website || '',
+      websiteUrl: s.websiteUrl || s.website || '',
+      ...(!s.packages?.[0]?.identifier ? {
+        runtime: s.remotes?.[0]?.url ? 'remote' : 'source',
+        remotes: s.remotes,
+        setupGuideUrl: s.setupGuideUrl || s.websiteUrl || s.website || s.repository?.url,
+      } : {}),
       isOfficialLatest: true,
       publishedAt: raw._meta?.['io.modelcontextprotocol.registry/official']?.publishedAt || new Date().toISOString(),
       trustScore: score,
@@ -274,7 +290,7 @@ async function main() {
       reviewsCount: 0,
       averageRating: 0,
       estimatedInstalls: 0,
-      transportType: s.packages?.[0]?.transport?.type || 'stdio',
+      transportType: s.packages?.[0]?.transport?.type || s.remotes?.[0]?.type || 'stdio',
       packageIdentifier: s.packages?.[0]?.identifier,
       installSnippets: snippets
     });

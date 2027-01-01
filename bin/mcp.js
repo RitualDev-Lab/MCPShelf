@@ -145,6 +145,9 @@ export function buildInstallConfigForClient(target, client = 'claude') {
   const shortName = String(target.name || target.id?.split('/').pop() || 'mcp-server')
     .toLowerCase()
     .replace(/[^a-z0-9_-]/g, '-');
+  if (target.runtime === 'source') {
+    return { targetPath: 'manual setup', configuration: target.setupGuideUrl || target.repositoryUrl };
+  }
   const pkg = target.packageIdentifier || target.id;
 
   if (client === 'cursor') {
