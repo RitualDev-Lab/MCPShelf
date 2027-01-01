@@ -1,0 +1,10 @@
+{
+  "id": "com.dexpaprika/dexpaprika",
+  "title": "DexPaprika MCP",
+  "description": "Read-only DEX market data for AI assistants: token prices, liquidity pools, candles and technical indicators on 30+ blockchains. Hosted at https://mcp.dexpaprika.com/streamable-http or run it locally over stdio. Most tools work without an API key, a few need a paid plan and your own key. Maintained by CoinPaprika.",
+  "repositoryUrl": "https://github.com/coinpaprika/dexpaprika-mcp",
+  "category": "developer-tools",
+  "installCommand": "npx -y dexpaprika-mcp",
+  "websiteUrl": "https://docs.dexpaprika.com/ai-integration/hosted-mcp-server",
+  "license": "MIT"
+}
