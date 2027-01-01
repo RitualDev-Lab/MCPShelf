@@ -42,7 +42,11 @@ export function loadCatalog(dataDir = path.join(__dirname, '..', '..', 'data')) 
             const remotes = dropin.remotes ?? dropin.serverJson?.remotes;
             const remoteOnly = Array.isArray(remotes) && remotes.length > 0 &&
               !dropin.packageIdentifier && !dropin.serverJson?.packages?.length && !dropin.installCommand;
+            const sourceOnly = !remoteOnly && !dropin.packageIdentifier && !dropin.serverJson?.packages?.[0]?.identifier &&
+              !dropin.installCommand && !dropin.installSnippets?.terminal;
             catalog.push({
+              ...(sourceOnly ? { runtime: 'source', setupGuideUrl: dropin.setupGuideUrl || dropin.websiteUrl ||
+                dropin.serverJson?.websiteUrl || dropin.repositoryUrl || dropin.serverJson?.repository?.url } : {}),
               ...(remoteOnly ? { runtime: 'remote', remotes } : {}),
               id,
               name: id,
@@ -83,6 +87,7 @@ export function getCollectionShareUrl(servers) {
 }
 
 export function getInstallCta(server) {
+  if (server.runtime === 'source') return server.setupGuideUrl || server.repositoryUrl || 'Manual setup required';
   return `npx -y @ritualdev-lab/mcpshelf install ${slugifyServerId(server.id)}`;
 }
 

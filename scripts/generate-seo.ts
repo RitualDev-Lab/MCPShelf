@@ -249,7 +249,7 @@ Description: ${s.description}
 Claude Desktop Snippet:
 ${s.installSnippets?.claudeDesktop || 'N/A'}
 Direct Terminal Run:
-${s.installSnippets?.terminal || `npx -y ${s.packageIdentifier || s.id}`}
+${s.runtime === 'source' ? (s.setupGuideUrl || s.repositoryUrl || 'Manual setup') : s.installSnippets?.terminal || `npx -y ${s.packageIdentifier || s.id}`}
 `;
   }
 

@@ -1,5 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert';
+import os from 'node:os';
 import fs from 'node:fs';
 import path from 'node:path';
 import {
@@ -54,8 +55,10 @@ describe('🏷️ Embeddable SVG Badges Suite', () => {
     assert.strictEqual(slugify('@ritualdev-lab/mcpshelf'), '-ritualdev-lab-mcpshelf');
   });
 
-  it('generateAllBadges creates badge files for every catalog server', () => {
-    const { count, outDir } = generateAllBadges();
+  it('generateAllBadges creates badge files for every catalog server', (t) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mcpshelf-badges-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const { count, outDir } = generateAllBadges(dir);
     assert.ok(count > 800, `Expected > 800 badges, found ${count}`);
     assert.ok(fs.existsSync(path.join(outDir, 'verified.svg')));
     assert.ok(fs.existsSync(path.join(outDir, 'trust-score.svg')));

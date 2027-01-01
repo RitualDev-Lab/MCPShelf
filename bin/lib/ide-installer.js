@@ -75,6 +75,9 @@ export function normalizeServerKey(server) {
 
 // Remote catalog rows can also carry an explicit local launch command.
 export function remoteEndpoint(server) {
+  if (server.runtime === 'source') {
+    return { manualSetup: 'Manual setup required. See ' + (server.setupGuideUrl || server.repositoryUrl || 'the provider documentation') };
+  }
   const terminal = String(server.installSnippets?.terminal || '').trim();
   const declared = server.remotes?.[0] ?? server.serverJson?.remotes?.[0];
   if (server.packageIdentifier && !/^https?:/.test(server.packageIdentifier)) return null;

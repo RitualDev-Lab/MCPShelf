@@ -38,7 +38,7 @@ interface EnrichedServer {
   estimatedInstalls: number;
   transportType: string;
   packageIdentifier?: string;
-  runtime?: 'npx' | 'uvx' | 'docker' | 'python' | 'binary';
+  runtime?: 'npx' | 'uvx' | 'docker' | 'python' | 'binary' | 'remote' | 'source';
   envVars?: Array<{ name: string; required: boolean; description?: string }>;
   safetyFlags?: any;
   safetyBadges?: string[];
@@ -980,28 +980,34 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
               <div class="text-[11px] text-slate-400 flex items-center justify-between mb-3">
                 <span class="flex items-center gap-1">★ ${server.averageRating} <span class="text-slate-400">(${server.reviewsCount})</span></span>
                 <span class="text-slate-400 font-medium">${server.estimatedInstalls.toLocaleString()} installs</span>
-                <span class="font-mono text-[10px] text-slate-400">${server.capabilities?.tools?.length || 2} tools</span>
+                <span class="font-mono text-[10px] text-slate-400">${server.capabilities?.tools?.length ?? 2} tools</span>
               </div>
 
               <div class="flex items-center gap-1.5">
+                ${server.runtime === 'source' ? '' : `
                 <button onclick="openInstallModal('${escapeHtml(server.id)}')" class="flex-1 py-1.5 px-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-1" title="1-Click Client Configuration">
                   <span>⚡</span>
                   <span>Install</span>
                 </button>
+                `}
                 <button onclick="openSchemaDrawer('${escapeHtml(server.id)}')" class="py-1.5 px-2 text-xs font-semibold rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 transition flex items-center gap-1" title="Inspect Exposed Tools, Prompts & Parameters">
                   <span>🛠️</span>
                   <span>Schema</span>
                 </button>
+                ${server.runtime === 'source' ? '' : `
                 <button onclick="toggleStack('${escapeHtml(server.id)}')" id="stack-btn-${escapeHtml(server.id)}" class="stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition flex items-center gap-1" title="Add to Multi-Server Stack">
                   <span>+</span>
                   <span>Stack</span>
                 </button>
+                `}
                 <button onclick="toggleCompare('${escapeHtml(server.id)}')" id="compare-btn-${escapeHtml(server.id)}" class="compare-btn p-1.5 rounded-xl bg-white/[0.04] hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-white/[0.08] transition" title="Compare Side-by-Side (2-4 servers)" aria-label="Compare ${escapeHtml(server.title)}">
                   ⚖️
                 </button>
+                ${server.runtime === 'source' ? '' : `
                 <button onclick="quickCopyTerminal('${escapeHtml(server.installSnippets?.terminal || `npx -y ${server.packageIdentifier || server.id}`)}', event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ${escapeHtml(server.title)}">
                   📋
                 </button>
+                `}
                 <a href="${escapeHtml(buildBrokenServerFlagUrl({ id: server.id, title: server.title, slug }))}" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-rose-500/20 text-slate-400 hover:text-rose-300 border border-white/[0.08] transition" title="Flag Issue / Drift" aria-label="Flag ${escapeHtml(server.title)}">
                   🚩
                 </a>
@@ -1987,7 +1993,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const riskClass = server.riskTier === 'High' ? 'bg-red-500/10 border-red-500/30 text-red-400' : server.riskTier === 'Elevated' ? 'bg-amber-500/10 border-amber-500/30 text-amber-300' : 'bg-emerald-500/10 border-emerald-500/25 text-emerald-300';
       const envCount = server.envVars && server.envVars.length > 0 ? server.envVars.length : 0;
       const envLabel = envCount > 0 ? ('🔑 ' + envCount + ' Key' + (envCount > 1 ? 's' : '')) : '🛡️ 0 Keys';
-      const toolCount = (server.capabilities && server.capabilities.tools && server.capabilities.tools.length) || 2;
+      const toolCount = (server.capabilities && server.capabilities.tools && server.capabilities.tools.length) ?? 2;
       const mGrade = server.maintenanceGrade || 'B';
       const mClass = (mGrade === 'A' || mGrade === 'B')
         ? 'bg-emerald-500/10 border-emerald-500/25 text-emerald-300'
@@ -2048,11 +2054,11 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             '<span class="font-mono text-[10px] text-slate-400">' + toolCount + ' tools</span>' +
           '</div>' +
           '<div class="flex items-center gap-1.5">' +
-            '<button onclick="openInstallModal(&#39;' + safeId + '&#39;)" class="flex-1 py-1.5 px-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-1" title="1-Click Client Configuration"><span>⚡</span><span>Install</span></button>' +
+            (server.runtime === 'source' ? '' : '<button onclick="openInstallModal(&#39;' + safeId + '&#39;)" class="flex-1 py-1.5 px-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition shadow-md shadow-indigo-600/20 flex items-center justify-center gap-1" title="1-Click Client Configuration"><span>⚡</span><span>Install</span></button>') +
             '<button onclick="openSchemaDrawer(&#39;' + safeId + '&#39;)" class="py-1.5 px-2 text-xs font-semibold rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 transition flex items-center gap-1" title="Inspect Exposed Tools, Prompts &amp; Parameters"><span>🛠️</span><span>Schema</span></button>' +
-            '<button onclick="toggleStack(&#39;' + safeId + '&#39;)" id="stack-btn-' + safeId + '" class="' + (inStack ? 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-emerald-500 text-black border border-emerald-400 transition flex items-center gap-1' : 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition flex items-center gap-1') + '" title="Add to Multi-Server Stack">' + (inStack ? '<span>✓</span> <span>In Stack</span>' : '<span>+</span><span>Stack</span>') + '</button>' +
+            (server.runtime === 'source' ? '' : '<button onclick="toggleStack(&#39;' + safeId + '&#39;)" id="stack-btn-' + safeId + '" class="' + (inStack ? 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-emerald-500 text-black border border-emerald-400 transition flex items-center gap-1' : 'stack-btn py-1.5 px-2 text-xs font-semibold rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-300 border border-white/[0.08] hover:text-white transition flex items-center gap-1') + '" title="Add to Multi-Server Stack">' + (inStack ? '<span>✓</span> <span>In Stack</span>' : '<span>+</span><span>Stack</span>') + '</button>') +
             '<button onclick="toggleCompare(&#39;' + safeId + '&#39;)" id="compare-btn-' + safeId + '" class="' + (selectedCompare.includes(server.id) ? 'compare-btn p-1.5 rounded-xl bg-amber-500 text-black border border-amber-400 transition' : 'compare-btn p-1.5 rounded-xl bg-white/[0.04] hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-white/[0.08] transition') + '" title="Compare Side-by-Side (2-4 servers)" aria-label="Compare ' + safeTitle + '">⚖️</button>' +
-            '<button onclick="quickCopyTerminal(&#39;' + escapeHtml(terminalCmd) + '&#39;, event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ' + safeTitle + '">📋</button>' +
+            (server.runtime === 'source' ? '' : '<button onclick="quickCopyTerminal(&#39;' + escapeHtml(terminalCmd) + '&#39;, event)" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-white border border-white/[0.08] transition" title="Copy Direct Terminal Run Command" aria-label="Copy command for ' + safeTitle + '">📋</button>') +
             '<a href="' + escapeHtml(flagUrl) + '" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-xl bg-white/[0.04] hover:bg-rose-500/20 text-slate-400 hover:text-rose-300 border border-white/[0.08] transition" title="Flag Issue / Drift" aria-label="Flag ' + safeTitle + '">🚩</a>' +
             '<a href="/servers/' + slug + '.html" class="p-1.5 text-xs text-slate-400 hover:text-indigo-400 rounded-lg hover:bg-white/[0.04] transition" title="View Full Documentation" aria-label="View documentation for ' + safeTitle + '">&rarr;</a>' +
           '</div>' +
@@ -2168,6 +2174,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const server = CATALOG.find(s => s.id === id);
       if (!server) return;
 
+      if (server.runtime === 'source') return;
       const btn = document.getElementById('stack-btn-' + id);
 
       if (selectedStack.has(id)) {
@@ -2377,7 +2384,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
       const pathBox = document.getElementById('bundleTabPath');
       const diagramBox = document.getElementById('bundleDiagramContainer');
 
-      const tools = Array.from(selectedStack).map(id => CATALOG.find(s => s.id === id)).filter(Boolean);
+      const tools = Array.from(selectedStack).map(id => CATALOG.find(s => s.id === id)).filter(s => s && s.runtime !== 'source');
       if (diagramBox) {
         diagramBox.classList.toggle('hidden', tab !== 'diagram');
       }
@@ -2645,6 +2652,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
             return '<span class="font-mono text-slate-300">' + escapeHtml(d) + '</span>';
           }) +
           metricRow('Actions', function (s) {
+            if (s.runtime === 'source') return 'Manual setup';
             const safeS = escapeHtml(s.id);
             return '<div class="flex flex-wrap gap-1.5">' +
               '<button onclick="toggleStack(&#39;' + safeS + '&#39;)" class="px-2.5 py-1 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 font-semibold">+ Stack</button>' +
@@ -2872,6 +2880,7 @@ function generateIndexHtml(catalog: any[], categories: Category[], activeBoosts:
     function openInstallModal(id) {
       const s = CATALOG.find(x => x.id === id);
       if (!s) return;
+      if (s.runtime === 'source') return;
       currentServer = s;
       document.getElementById('modalTitle').textContent = s.title;
       document.getElementById('modalDocsLink').href = s.repositoryUrl || '#';
@@ -4151,7 +4160,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
         "name": ${JSON.stringify('How do I install ' + server.title + ' in Cursor IDE or Windsurf?')},
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": ${JSON.stringify('Click the 1-Click Cursor install button or run \'' + terminalSnippet + '\' in your terminal.')}
+          "text": ${JSON.stringify(server.runtime === 'source' ? 'Follow the provider setup guide.' : 'Click the 1-Click Cursor install button or run \'' + terminalSnippet + '\' in your terminal.')}
         }
       },
       {
@@ -4478,7 +4487,13 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
       ` : ''}
 
       <!-- Multi-Client Installation Snippets & 1-Click Deep Links -->
-      ${isRemoteOnly ? `
+      ${server.runtime === 'source' ? `
+        <div class="mb-8 p-5 rounded-2xl bg-slate-950/70">
+          <h2>Manual setup</h2>
+          No install package or remote endpoint is declared.
+          ${/^https?:\/\//i.test(setupGuideUrl) ? `<a class="underline" href="${escapeHtml(setupGuideUrl)}">Setup guide</a>` : ''}
+        </div>
+      ` : isRemoteOnly ? `
         <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
             <h2 class="text-base font-bold text-white flex items-center gap-2">
@@ -4585,7 +4600,7 @@ export function generateServerDetailHtml(server: any, categories: Category[], ca
               `;
             }).join('')}
           </div>
-        ` : isRemoteOnly ? `
+        ` : server.runtime === 'source' ? 'No tools declared.' : isRemoteOnly ? `
           <div class="p-4 rounded-xl bg-slate-900/40 border border-slate-800/60 text-xs text-slate-400">
             Remote OAuth endpoint (<code class="text-emerald-300 font-mono">${escapeHtml(remoteUrl)}</code>). Tool schemas are discovered dynamically after signing in with your MCP client; no static fallback tool list is shown.
           </div>

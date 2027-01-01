@@ -165,7 +165,7 @@ describe('Phase 1: IDE Auto-Installer, SkillPrism Token Compaction & Sandbox Sco
     assert.equal(estimateCompactedTokens(35), 20);
   });
 
-  it('generates tokens/<slug>.svg and sandbox/<slug>.svg SVG badges cleanly', () => {
+  it('generates tokens/<slug>.svg and sandbox/<slug>.svg SVG badges cleanly', (t) => {
     const tokenSvg = generateTokenFootprintBadgeSvg(420, 147);
     assert.ok(tokenSvg.startsWith('<svg') && tokenSvg.endsWith('</svg>'));
     assert.ok(tokenSvg.includes('~420 (147 SkillPrism)'));
@@ -175,7 +175,9 @@ describe('Phase 1: IDE Auto-Installer, SkillPrism Token Compaction & Sandbox Sco
     assert.ok(sandboxSvg.includes('Zero-Leak Verified 9.6'));
     assert.ok(sandboxSvg.includes('#10b981'));
 
-    const { count, outDir } = generateAllBadges();
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mcpshelf-badges-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    const { count, outDir } = generateAllBadges(dir);
     assert.ok(count > 1600, `Expected > 1600 total badges, found ${count}`);
     assert.ok(fs.existsSync(path.join(outDir, 'tokens', 'io-github-ritualdev-lab-agentshield.svg')));
     assert.ok(fs.existsSync(path.join(outDir, 'sandbox', 'io-github-ritualdev-lab-agentshield.svg')));
