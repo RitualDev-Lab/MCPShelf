@@ -1,0 +1,11 @@
+{
+  "id": "com.thejobsapi/jobs",
+  "title": "The Jobs API",
+  "description": "Search for jobs by title and city, compare counts across locations and open a posting to read the employer’s requirements and find the application link. Sign in with OAuth and select an active API key. Calls use your plan allowance. The setup guide also links to a separate no-key demo with 500 US postings refreshed daily.",
+  "repositoryUrl": "https://github.com/thejobsapi/mcp-server",
+  "websiteUrl": "https://thejobsapi.com/docs/mcp",
+  "category": "productivity",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://thejobsapi.com/mcp/oauth" }
+  ]
+}
