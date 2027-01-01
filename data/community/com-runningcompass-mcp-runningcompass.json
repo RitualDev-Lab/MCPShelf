@@ -1,0 +1,7 @@
+{
+  "id": "com.runningcompass.mcp/runningcompass",
+  "title": "RunningCompass",
+  "description": "[RunningCompass](https://www.runningcompass.com/) helps people plan race weekends. Use `search_events` to find races by place, date or distance, `get_event` to compare distances and event details, and `search_registration_openings` to check registration dates.\n\nThe hosted server supports Streamable HTTP at https://mcp.runningcompass.com/mcp without authentication. All three tools are read-only. The linked repository contains the official client integrations and setup instructions. The hosted server code is private.\n\n[Official registry record](https://registry.modelcontextprotocol.io/v0.1/servers/com.runningcompass.mcp%2Frunningcompass/versions/1.0.2)",
+  "repositoryUrl": "https://github.com/blogmojo/runningcompass-connectors",
+  "category": "productivity"
+}

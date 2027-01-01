@@ -1,0 +1,7 @@
+{
+  "id": "io.filefeed/mcp",
+  "title": "FileFeed: hosted SFTP for client files",
+  "description": "Creates hosted SFTP logins for clients, reads and shares the files they send, and sets up pipelines that turn recurring files into JSON. 80 tools in groups for connections, files and folders, share links, forwarding, pipelines and webhooks. Some tools write or delete.\n\nIt is a remote server at `https://api.sftpsync.io/mcp` (Streamable HTTP, OAuth sign-in). It needs a FileFeed account, and the free plan is enough. Documentation: https://docs.filefeed.io/mcp-server/overview",
+  "repositoryUrl": "https://github.com/filefeed/filefeed-mcp",
+  "category": "cloud-infra"
+}

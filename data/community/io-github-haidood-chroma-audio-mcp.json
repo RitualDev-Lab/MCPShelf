@@ -1,0 +1,27 @@
+{
+  "id": "io.github.haidood/chroma-audio-mcp",
+  "title": "Chroma Audio Suite MCP Server",
+  "description": "Official MIT-licensed public read-only Streamable HTTP MCP server (v1.1.0) exposing 8 tools covering 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins, mixing and mastering chain recommendations, 5 permanently free zero-signup plugins plus Chroma Pocket, $0/$5/$15 lifetime licensing quotes, and published SHA-256 verification checksums. Zero authentication or API key required.",
+  "repositoryUrl": "https://github.com/haidood/chroma-audio-mcp",
+  "category": "developer-tools",
+  "installCommand": "npx -y mcp-remote https://chroma-cdn.chromaaudio.workers.dev/mcp",
+  "websiteUrl": "https://haidood.github.io/chroma-release/",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "io.github.haidood/chroma-audio-mcp",
+    "title": "Chroma Audio Suite MCP Server",
+    "description": "8-tool MCP server for 38 Win64/macOS VST3/AU plugins, /demo, /bandlab, and $0/$5/$15 licensing.",
+    "version": "1.1.0",
+    "websiteUrl": "https://haidood.github.io/chroma-release/",
+    "repository": {
+      "url": "https://github.com/haidood/chroma-audio-mcp",
+      "source": "github"
+    },
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+      }
+    ]
+  }
+}

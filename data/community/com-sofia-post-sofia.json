@@ -1,0 +1,31 @@
+{
+  "id": "com.sofia-post/sofia",
+  "title": "Sofia",
+  "description": "List businesses with list_establishments, draft and schedule posts, manage media and read engagement. Hosted via Streamable HTTP with OAuth. Repository contains configuration and manifest only.",
+  "repositoryUrl": "https://github.com/badjilounes/sofia-mcp",
+  "category": "productivity",
+  "websiteUrl": "https://www.sofia-post.com/en/ai-agents",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.sofia-post/sofia",
+    "description": "Sofia writes, schedules and publishes social media posts on Instagram, Facebook, X and LinkedIn.",
+    "title": "Sofia",
+    "version": "0.1.1",
+    "websiteUrl": "https://www.sofia-post.com/en/ai-agents",
+    "icons": [
+      {
+        "src": "https://www.sofia-post.com/images/logo-mark.png",
+        "mimeType": "image/png",
+        "sizes": [
+          "144x144"
+        ]
+      }
+    ],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.sofia-post.com"
+      }
+    ]
+  }
+}

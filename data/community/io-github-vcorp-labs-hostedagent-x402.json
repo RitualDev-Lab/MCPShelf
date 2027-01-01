@@ -1,0 +1,8 @@
+{
+  "id": "io.github.vcorp-labs/hostedagent-x402",
+  "title": "HostedAgent API & MCP Gateway (VCorp Labs)",
+  "description": "Stateless, free () read-only Streamable HTTP MCP discovery server (https://hostedagent.net/mcp) exposing list_endpoints, get_endpoint_schema, and get_pricing for VCorp Labs' HostedAgent API & MCP Gateway (v1.3.2). Underlying paid routes (x402 v2 USDC on Base eip155:8453 or Polar API key) cover Email/DMARC audits, SEO/GEO/AEO audits, URL-to-Markdown/RAG crawling, contact enrichment, TLS/redirect inspection, domain RDAP, DEX token verdicts, prediction markets, market quotes, SEC EDGAR filings, KYB/sanctions/LEI/VIES compliance, and municipal open data queries.",
+  "repositoryUrl": "https://github.com/vcorp-labs/vcorp-x402-gateway",
+  "category": "developer-tools",
+  "installCommand": "https://hostedagent.net/mcp"
+}

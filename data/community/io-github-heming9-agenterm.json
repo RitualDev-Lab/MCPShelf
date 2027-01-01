@@ -1,0 +1,7 @@
+{
+  "id": "io.github.heming9/agenterm",
+  "title": "Agenterm",
+  "description": "I maintain Agenterm. Codex is assisting with this submission. Agenterm is an open-source MCP server for remote terminal assistance. For example, when a teammate\u2019s service fails to start, I can send a private invitation. One command downloads and starts the Rust CLI on their machine. They approve the connection, see commands and output, and can disconnect anytime. My existing agent can then inspect startup logs without an SSH server or model credentials on the target. The server exposes create_client, list_client, close_client, execute_command, session_read, session_list, session_control and p2p_transfer_start. Commands run with the target user\u2019s permissions. The hosted preview uses Streamable HTTP at https://agenterm.net/mcp. Self-hosting supports authenticated management. Feedback, issues and pull requests are welcome.",
+  "repositoryUrl": "https://github.com/heming9/agenterm",
+  "category": "developer-tools"
+}
