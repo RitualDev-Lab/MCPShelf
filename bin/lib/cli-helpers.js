@@ -39,7 +39,11 @@ export function loadCatalog(dataDir = path.join(__dirname, '..', '..', 'data')) 
           if (!id || !dropin.title) continue;
           const exists = catalog.some((s) => String(s.id || '').toLowerCase() === id.toLowerCase());
           if (!exists) {
+            const remotes = dropin.remotes ?? dropin.serverJson?.remotes;
+            const remoteOnly = Array.isArray(remotes) && remotes.length > 0 &&
+              !dropin.packageIdentifier && !dropin.serverJson?.packages?.length && !dropin.installCommand;
             catalog.push({
+              ...(remoteOnly ? { runtime: 'remote', remotes } : {}),
               id,
               name: id,
               title: dropin.title,
