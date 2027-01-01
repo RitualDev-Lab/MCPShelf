@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>2kw.ai - Model Context Protocol (MCP) Server Security Audit & Install</title>
-  <meta name="description" content="EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents. Install 2kw.ai into Cursor, Claude Desktop, Windsurf, Cline, and Zed. Verified Trust Score: 5.8/10. Context footprint: ~137 tokens.">
+  <meta name="description" content="AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending. Install 2kw.ai into Cursor, Claude Desktop, Windsurf, Cline, and Zed. Verified Trust Score: 5.8/10. Context footprint: ~137 tokens.">
   <link rel="canonical" href="https://mcp.ritualdev.in/servers/ai-2kw-mcp-server.html">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
@@ -27,7 +27,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://mcp.ritualdev.in/servers/ai-2kw-mcp-server.html">
   <meta property="og:title" content="2kw.ai - MCP Server">
-  <meta property="og:description" content="EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.">
+  <meta property="og:description" content="AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.">
   <meta property="og:image" content="https://mcp.ritualdev.in/og/ai-2kw-mcp-server.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
   <meta name="twitter:site" content="@ritualdev">
   <meta name="twitter:creator" content="@ritualdev">
   <meta name="twitter:title" content="2kw.ai - MCP Server">
-  <meta name="twitter:description" content="EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.">
+  <meta name="twitter:description" content="AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.">
   <meta name="twitter:image" content="https://mcp.ritualdev.in/og/ai-2kw-mcp-server.png">
   <meta name="twitter:image:alt" content="Preview of 2kw.ai on MCPShelf">
 
@@ -59,8 +59,8 @@
     "operatingSystem": "Cross-platform (macOS, Linux, Windows)",
     "applicationCategory": "DeveloperApplication",
     "applicationSubCategory": "AI Agent Extension",
-    "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
-    "softwareVersion": "8.5.3",
+    "description": "AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.",
+    "softwareVersion": "8.11.1",
     "url": "https://mcp.ritualdev.in/servers/ai-2kw-mcp-server.html",
     "offers": {
       "@type": "Offer",
@@ -113,7 +113,7 @@
         "name": "How do I install 2kw.ai in Claude Desktop?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "To install 2kw.ai into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"ai-2kw-mcp-server\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@2kw/ai-mcp-server\"\n      ],\n      \"env\": {\n        \"OPENAI_API_KEY\": \"<INSERT_OPENAI_API_KEY>\"\n      }\n    }\n  }\n}"
+          "text": "To install 2kw.ai into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"ai-2kw-mcp-server\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@2kw/ai-mcp-server\"\n      ]\n    }\n  }\n}"
         }
       },
       {
@@ -129,7 +129,7 @@
         "name": "What is the token overhead and security rating for 2kw.ai?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "2kw.ai consumes approximately ~137 tokens in agent context memory, has a verified Trust Score of 5.8/10, and is classified as Moderate Risk."
+          "text": "2kw.ai consumes approximately ~137 tokens in agent context memory, has a verified Trust Score of 5.8/10, and is classified as Low Risk."
         }
       }
     ]
@@ -194,15 +194,15 @@
             🪙 ~137 tok (48 w/ SkillPrism)
           </span>
           <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-emerald-300 bg-emerald-500/15 border-emerald-500/35">
-            🔒 Zero-Leak Verified (9.4/10)
+            🔒 Zero-Leak Verified (10/10)
           </span>
           <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg border text-amber-300 bg-amber-500/10 border-amber-500/25">
             🩺 Maintenance Grade C
           </span>
         </div>
         <div class="flex items-center gap-2">
-          <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-amber-300 bg-amber-500/10 border-amber-500/25">
-            🛡️ Moderate Risk
+          <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
+            🛡️ Low Risk
           </span>
           <span class="text-xs font-bold text-amber-300 bg-amber-500/10 border-amber-500/25 px-3 py-1 rounded-lg border flex items-center gap-1.5">
             ★ 5.8/10 (Moderate)
@@ -212,8 +212,8 @@
 
       <!-- Title & Package Identifier -->
       <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-2">2kw.ai</h1>
-      <p class="text-xs font-mono text-slate-400 mb-4">ai.2kw/mcp-server (v8.5.3)</p>
-      <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.</p>
+      <p class="text-xs font-mono text-slate-400 mb-4">ai.2kw/mcp-server (v8.11.1)</p>
+      <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.</p>
 
       
 
@@ -230,7 +230,11 @@
             </span>
           
             <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
-              🔑 1 Required Env
+              🛡️ Sandbox Safe
+            </span>
+          
+            <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
+              🔑 Zero Env Keys
             </span>
           
         </div>
@@ -248,7 +252,7 @@
         <div><span class="text-slate-400 block mb-1">Transport</span> <strong class="text-white text-sm font-mono uppercase">stdio</strong></div>
         <div><span class="text-slate-400 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">npx</strong></div>
         <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~137 tok <span class="text-[10px] text-emerald-400">(48 SkillPrism)</span></strong></div>
-        <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm text-amber-400">Moderate</strong></div>
+        <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm text-emerald-400">Low</strong></div>
       </div>
 
       <!-- Maintenance & Bus-Factor Telemetry Panel -->
@@ -261,7 +265,7 @@
           <div><span class="text-slate-400 block">Contributors</span><strong class="text-white">1</strong></div>
           <div><span class="text-slate-400 block">Commit Velocity</span><strong class="text-cyan-300">1 / mo</strong></div>
           <div><span class="text-slate-400 block">Open/Closed Ratio</span><strong class="text-slate-200">0.35</strong></div>
-          <div><span class="text-slate-400 block">Last Synced Push</span><strong class="text-emerald-300">2026-12-02</strong></div>
+          <div><span class="text-slate-400 block">Last Synced Push</span><strong class="text-emerald-300">2026-12-30</strong></div>
         </div>
       </div>
 
@@ -342,7 +346,7 @@
           <a href="/boost.html?server=ai.2kw%2Fmcp-server" data-claim-action="boost_server" data-server-id="ai.2kw/mcp-server" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 transition shadow-sm">
             <span>🚀 Promote / Boost ($19+)</span>
           </a>
-          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=ai-2kw-mcp-server.json&value=%7B%0A%20%20%22id%22%3A%20%22ai.2kw%2Fmcp-server%22%2C%0A%20%20%22name%22%3A%20%222kw.ai%22%2C%0A%20%20%22description%22%3A%20%22EU-hosted%20AI%20platform%3A%20OpenAI-compatible%20LLM%20gateway%2C%20document%20extraction%2C%20transcription%2C%20agents.%22%2C%0A%20%20%22repo%22%3A%20%22%22%2C%0A%20%20%22category%22%3A%20%22ai-agents%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20%402kw%2Fai-mcp-server%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="ai.2kw/mcp-server" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
+          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=ai-2kw-mcp-server.json&value=%7B%0A%20%20%22id%22%3A%20%22ai.2kw%2Fmcp-server%22%2C%0A%20%20%22name%22%3A%20%222kw.ai%22%2C%0A%20%20%22description%22%3A%20%22AI%20platform%20for%20companies%2C%20operated%20in%20the%20EU%3A%20GPT%20and%20Claude%2C%20agents%2C%20approvals%20before%20sending.%22%2C%0A%20%20%22repo%22%3A%20%22%22%2C%0A%20%20%22category%22%3A%20%22ai-agents%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20%402kw%2Fai-mcp-server%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="ai.2kw/mcp-server" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
             <span>⚡ Edit 5-Line Drop-In PR</span>
           </a>
           <button type="button" onclick="copyBadgeSnippet('badge-verified-ai-2kw-mcp-server', this)" data-copy-badge="verified" data-server-id="ai.2kw/mcp-server" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border border-indigo-500/40 transition">
@@ -397,7 +401,7 @@
           <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-semibold text-slate-300">Agent Sandbox Score Badge</span>
-              <img src="/api/v1/badges/sandbox/ai-2kw-mcp-server.svg" alt="Zero-Leak Verified (9.4/10)" class="h-6" />
+              <img src="/api/v1/badges/sandbox/ai-2kw-mcp-server.svg" alt="Zero-Leak Verified (10/10)" class="h-6" />
             </div>
             <div class="relative mt-2">
               <input type="text" readonly aria-label="Agent Sandbox Score badge markdown" value="[![Agent Sandbox: Zero-Leak Verified](https://mcp.ritualdev.in/api/v1/badges/sandbox/ai-2kw-mcp-server.svg)](https://mcp.ritualdev.in/servers/ai-2kw-mcp-server.html)" id="badge-sandbox-ai-2kw-mcp-server" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
@@ -409,36 +413,6 @@
 
       <!-- Environment Variables Setup (If required) -->
       
-        <div class="mb-8 p-5 rounded-2xl bg-indigo-950/20 border border-indigo-500/20">
-          <div class="flex items-center justify-between mb-3">
-            <h3 class="text-sm font-bold text-white flex items-center gap-2">
-              <span>🔑</span>
-              <span>Required Environment Variables</span>
-            </h3>
-            <span class="text-[11px] text-indigo-400 font-mono">1 keys required</span>
-          </div>
-          <p class="text-xs text-slate-400 mb-4">Enter your keys below to dynamically inject them into the 1-Click configurations:</p>
-          <div class="space-y-3">
-            
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                <div class="min-w-0">
-                  <span class="font-mono text-xs font-bold text-indigo-300 block truncate">OPENAI_API_KEY</span>
-                  <span class="text-[10px] text-slate-400">OpenAI Platform API Key</span>
-                </div>
-                <input
-                  type="text"
-                  id="env-input-OPENAI_API_KEY"
-                  data-env-key="OPENAI_API_KEY"
-                  aria-label="OPENAI_API_KEY"
-                  placeholder="Paste OPENAI_API_KEY value"
-                  oninput="updateDetailConfigs()"
-                  class="bg-slate-950 border border-slate-700 text-white rounded-lg px-3 py-1.5 text-xs font-mono focus:border-indigo-500 focus:outline-none w-full sm:w-64"
-                />
-              </div>
-            
-          </div>
-        </div>
-      
 
       <!-- Multi-Client Installation Snippets & 1-Click Deep Links -->
       
@@ -449,10 +423,10 @@
               <span>1-Click Configuration for AI Clients</span>
             </h2>
             <div class="flex items-center gap-2">
-              <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=ai-2kw-mcp-server&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22%402kw%2Fai-mcp-server%22%0A%20%20%5D%2C%0A%20%20%22env%22%3A%20%7B%0A%20%20%20%20%22OPENAI_API_KEY%22%3A%20%22%3CINSERT_OPENAI_API_KEY%3E%22%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
+              <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=ai-2kw-mcp-server&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22%402kw%2Fai-mcp-server%22%0A%20%20%5D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
                 <span>⚡ Install in Cursor</span>
               </a>
-              <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=ai-2kw-mcp-server&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22ai-2kw-mcp-server%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22%402kw%2Fai-mcp-server%22%0A%20%20%20%20%20%20%5D%2C%0A%20%20%20%20%20%20%22env%22%3A%20%7B%0A%20%20%20%20%20%20%20%20%22OPENAI_API_KEY%22%3A%20%22%3CINSERT_OPENAI_API_KEY%3E%22%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
+              <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=ai-2kw-mcp-server&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22ai-2kw-mcp-server%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22%402kw%2Fai-mcp-server%22%0A%20%20%20%20%20%20%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
                 <span>⚡ Install in VS Code</span>
               </a>
             </div>
@@ -477,10 +451,7 @@
       "args": [
         "-y",
         "@2kw/ai-mcp-server"
-      ],
-      "env": {
-        "OPENAI_API_KEY": "<INSERT_OPENAI_API_KEY>"
-      }
+      ]
     }
   }
 }</pre>
@@ -625,7 +596,7 @@
   &quot;prompts&quot;: [],
   &quot;resources&quot;: [],
   &quot;tokenFootprint&quot;: 137,
-  &quot;introspectedAt&quot;: &quot;2026-12-29T05:37:13.580Z&quot;,
+  &quot;introspectedAt&quot;: &quot;2027-01-01T04:58:20.294Z&quot;,
   &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
 }</pre>
         </details>
@@ -698,7 +669,7 @@
       runtimeCmd: "npx",
       runtimeArgs: ["-y","@2kw/ai-mcp-server"],
       pkgId: "@2kw/ai-mcp-server",
-      initialEnv: {"OPENAI_API_KEY":"<INSERT_OPENAI_API_KEY>"},
+      initialEnv: {},
       tools: [{"name":"mcp_server_execute","description":"Execute 2kw.ai operations and retrieve structured tool results.","inputSchema":{"type":"object","properties":{"action":{"type":"string","description":"Operation identifier"},"parameters":{"type":"object","description":"Input options and runtime configuration"}},"required":["action"]},"tokenCost":93},{"name":"mcp_server_status","description":"Check operational status, connectivity, and cache state for 2kw.ai.","inputSchema":{"type":"object","properties":{}},"tokenCost":44}]
     };
 

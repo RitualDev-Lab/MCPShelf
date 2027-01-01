@@ -101,14 +101,14 @@
     "id": "ai.2kw/mcp-server",
     "name": "ai.2kw/mcp-server",
     "title": "2kw.ai",
-    "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
-    "version": "8.5.3",
+    "description": "AI platform for companies, operated in the EU: GPT and Claude, agents, approvals before sending.",
+    "version": "8.11.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-02T10:07:52.806129Z",
+    "publishedAt": "2026-12-30T23:32:35.142877Z",
     "trustScore": 5.8,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -711,49 +711,17 @@
     }
   },
   {
-    "id": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
-    "name": "ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp",
-    "title": "AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP",
-    "description": "1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.",
-    "version": "1.3.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-10T05:24:05.572921Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp"
-    }
-  },
-  {
-    "id": "ai.agentapigate/agentapigate-mcp",
-    "name": "ai.agentapigate/agentapigate-mcp",
-    "title": "AgentAPIGate — 680+ Unified APIs, 1.66B Backlinks & KYB MCP",
-    "description": "680+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, SERP, video & commerce (MCP+x402).",
-    "version": "1.3.1",
+    "id": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
+    "name": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
+    "title": "AgentAPIGate — Amazon, Walmart & Shopify Product/Reviews MCP (<15KB, $9 PAYG)",
+    "description": "Live Amazon ASIN/reviews, Walmart & Shopify catalog in <15KB MCP (-95% tokens). $0/mo, $9 PAYG.",
+    "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-21T18:27:25.741624Z",
+    "publishedAt": "2026-12-31T17:31:02.69028Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -768,24 +736,120 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentapigate-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/agentapigate-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentapigate-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/agentapigate-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"agentapigate-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/agentapigate-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/agentapigate-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp"
     }
   },
   {
-    "id": "ai.agentapigate/domain-whois",
-    "name": "ai.agentapigate/domain-whois",
-    "title": "AgentAPIGate — Domain WHOIS, RDAP, DNS & SSL Lookup API",
-    "description": "Real-time domain WHOIS, RDAP registration, DNS records & tech-stack lookup MCP via AgentAPIGate.",
-    "version": "1.0.0",
+    "id": "ai.agentapigate/linkedin-company-b2b-business-profile-mcp",
+    "name": "ai.agentapigate/linkedin-company-b2b-business-profile-mcp",
+    "title": "AgentAPIGate — B2B Company Profiles, Tech Stack & Enrichment MCP (<15KB, $9 PAYG)",
+    "description": "Enrich B2B company firmographics, headcount, funding & tech stack in <15KB MCP. $0/mo, $9 PAYG.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:20.235374Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/linkedin-company-b2b-business-profile-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp",
+    "name": "ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp",
+    "title": "AgentAPIGate — Bluesky & Substack Posts, Authors & Feeds MCP (<15KB, $9 PAYG)",
+    "description": "Live Bluesky & Substack posts, newsletters & profiles in <15KB MCP. $0/mo ($9 PAYG or x402 USDC).",
+    "version": "1.3.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:03.760109Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp",
+    "name": "ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp",
+    "title": "AgentAPIGate — Douyin & Xiaohongshu (RedNote) Posts & Creators MCP ($9 PAYG)",
+    "description": "Live Douyin & RedNote posts, creator stats & comments in <15KB MCP. $0/mo ($9 PAYG or x402 USDC).",
+    "version": "1.5.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:08.085976Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/serp-api",
+    "name": "ai.agentapigate/serp-api",
+    "title": "AgentAPIGate — Fast Google & Bing SERP API MCP (<15KB, -95% Tokens, $9 PAYG)",
+    "description": "Sub-second Google/Bing SERP JSON & AI Overviews in <15KB MCP. $0/mo ($9 never-expiring PAYG/x402).",
+    "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-02T12:40:30.721415Z",
+    "publishedAt": "2026-12-31T17:31:24.639551Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -800,24 +864,120 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/domain-whois"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"serp-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/serp-api\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"serp-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/serp-api\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"serp-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/serp-api\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/serp-api"
+    }
+  },
+  {
+    "id": "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
+    "name": "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
+    "title": "AgentAPIGate — GitHub, HuggingFace & arXiv Repos/Papers MCP (<15KB, $9 PAYG)",
+    "description": "Live GitHub repos, HuggingFace models & arXiv papers in <15KB MCP (-95% tokens). $0/mo, $9 PAYG.",
+    "version": "1.3.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:10.458286Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp",
+    "name": "ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp",
+    "title": "AgentAPIGate — Global Customs, Bill of Lading & Trade Shipments MCP ($9 PAYG)",
+    "description": "Search US/global import-export shipments, HS codes & suppliers in <15KB MCP. $0/mo, $9 PAYG/x402.",
+    "version": "1.2.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:05.883205Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
+    "name": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
+    "title": "AgentAPIGate — Global Job Postings & Company ATS Career Feeds MCP ($9 PAYG)",
+    "description": "Search live company ATS job boards (Greenhouse/Lever/Ashby) in <15KB MCP. $0/mo, $9 PAYG/x402.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:19.133429Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/job-postings-company-ats-career-search-mcp"
     }
   },
   {
     "id": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
     "name": "ai.agentapigate/global-sanctions-beneficial-ownership-kyb-mcp",
-    "title": "AgentAPIGate — Global Sanctions, Beneficial Ownership & KYB",
-    "description": "Global sanctions, corporate registries, beneficial ownership & 6-source company dossier KYB MCP.",
-    "version": "1.3.0",
+    "title": "AgentAPIGate — Global Sanctions, PEP & Beneficial Ownership KYB MCP ($9 PAYG)",
+    "description": "Screen global sanctions, PEP lists & corporate filings in <15KB MCP. $0/mo ($9 PAYG or x402 USDC).",
+    "version": "1.3.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-10T05:24:06.263073Z",
+    "publishedAt": "2026-12-31T17:31:12.618556Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -839,17 +999,209 @@
     }
   },
   {
-    "id": "ai.agentapigate/crypto-prices",
-    "name": "ai.agentapigate/crypto-prices",
-    "title": "AgentAPIGate — Real-Time Crypto Prices, OHLCV & Market Data",
-    "description": "Real-time crypto prices, OHLCV candles, tickers, market cap & exchange quotes MCP via AgentAPIGate.",
-    "version": "1.0.0",
+    "id": "ai.agentapigate/google-maps-places-business-app-reviews-mcp",
+    "name": "ai.agentapigate/google-maps-places-business-app-reviews-mcp",
+    "title": "AgentAPIGate — Google Maps Places, Local Leads & App Reviews MCP (<15KB, $9 PAYG)",
+    "description": "Live Google Maps places, phone/hours, local reviews & app ratings in <15KB MCP. $0/mo, $9 PAYG.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:13.669892Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/google-maps-places-business-app-reviews-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/google-trends-seo-keywords-serp-search-mcp",
+    "name": "ai.agentapigate/google-trends-seo-keywords-serp-search-mcp",
+    "title": "AgentAPIGate — Google Trends, Autocomplete & SEO Keywords MCP (<15KB, $9 PAYG)",
+    "description": "Live Google Trends breakouts, keyword volume & SERP checks in <15KB MCP. $0/mo ($9 PAYG or x402).",
+    "version": "1.2.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:18.086623Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/google-trends-seo-keywords-serp-search-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/domain-whois",
+    "name": "ai.agentapigate/domain-whois",
+    "title": "AgentAPIGate — Live Domain WHOIS, RDAP, DNS & Tech Stack X-Ray MCP ($9 PAYG)",
+    "description": "Instant domain WHOIS, RDAP age, DNS & tech stack X-Ray in <15KB MCP. $0/mo ($9 PAYG or x402).",
+    "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-02T12:40:28.87891Z",
+    "publishedAt": "2026-12-31T17:31:06.990303Z",
+    "trustScore": 6.5,
+    "securityRating": "Moderate",
+    "trustBreakdown": {
+      "codeProvenance": 2.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"domain-whois\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/domain-whois\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/domain-whois"
+    }
+  },
+  {
+    "id": "ai.agentapigate/google-search-serp-web-results-mcp",
+    "name": "ai.agentapigate/google-search-serp-web-results-mcp",
+    "title": "AgentAPIGate — Live Google Search SERP & Web Results MCP (<15KB, $9 PAYG)",
+    "description": "Real-time Google Search SERP rankings, PAA & rich snippets in <15KB MCP. $0/mo, $9 PAYG or x402.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:15.870212Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-search-serp-web-results-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-search-serp-web-results-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-search-serp-web-results-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-search-serp-web-results-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"google-search-serp-web-results-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-search-serp-web-results-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/google-search-serp-web-results-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp",
+    "name": "ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp",
+    "title": "AgentAPIGate — Meta, Google & TikTok Ads Library Creatives MCP (<15KB, $9 PAYG)",
+    "description": "Search active Meta, Google & TikTok ad creatives & spend signals in <15KB MCP. $0/mo, $9 PAYG.",
+    "version": "1.5.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:09.326606Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/polymarket-odds-prediction-market-events-mcp",
+    "name": "ai.agentapigate/polymarket-odds-prediction-market-events-mcp",
+    "title": "AgentAPIGate — Prediction Market Odds & Event Contracts MCP (<15KB, $9 PAYG)",
+    "description": "Real-time prediction market odds, orderbooks & event contracts in <15KB MCP. $0/mo, $9 PAYG/x402.",
+    "version": "1.2.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:21.309423Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/polymarket-odds-prediction-market-events-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/crypto-prices",
+    "name": "ai.agentapigate/crypto-prices",
+    "title": "AgentAPIGate — Real-Time Crypto Prices, Market Cap & OHLCV MCP (<15KB, $9 PAYG)",
+    "description": "Real-time crypto spot prices, OHLCV & token metrics in <15KB MCP (-95% tokens). $0/mo, $0 on fail.",
+    "version": "1.0.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:04.809141Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -873,15 +1225,15 @@
   {
     "id": "ai.agentapigate/google-news-articles-headlines-mcp",
     "name": "ai.agentapigate/google-news-articles-headlines-mcp",
-    "title": "AgentAPIGate — Real-Time Google News Headlines, Articles & Topics MCP",
-    "description": "Real-time Google News headlines, breaking publisher articles & topic search remote MCP server.",
-    "version": "1.0.0",
+    "title": "AgentAPIGate — Real-Time Google News Headlines & Article Extraction MCP ($9 PAYG)",
+    "description": "Live Google News search, breaking headlines & clean Markdown in <15KB MCP. $0/mo, $9 PAYG/x402.",
+    "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-25T13:07:20.244902Z",
+    "publishedAt": "2026-12-31T17:31:14.771387Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -903,81 +1255,17 @@
     }
   },
   {
-    "id": "ai.agentapigate/google-search-serp-web-results-mcp",
-    "name": "ai.agentapigate/google-search-serp-web-results-mcp",
-    "title": "AgentAPIGate — Real-Time Google Search SERP, Web Results & Markdown MCP",
-    "description": "Real-time Google Search SERP, organic web results, autocomplete & URL/PDF-to-Markdown MCP API.",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-25T13:07:18.476282Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-search-serp-web-results-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-search-serp-web-results-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-search-serp-web-results-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-search-serp-web-results-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"google-search-serp-web-results-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-search-serp-web-results-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/google-search-serp-web-results-mcp"
-    }
-  },
-  {
-    "id": "ai.agentapigate/serp-api",
-    "name": "ai.agentapigate/serp-api",
-    "title": "AgentAPIGate — Real-Time Google SERP, News & Web Search API",
-    "description": "Real-time Google SERP, News, Autocomplete, Scholar & URL-to-Markdown MCP via AgentAPIGate.",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-02T12:40:27.053284Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"serp-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/serp-api\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"serp-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/serp-api\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"serp-api\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/serp-api\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/serp-api"
-    }
-  },
-  {
-    "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
-    "name": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
-    "title": "AgentAPIGate — Zero-Signup x402 Base USDC Data & Search MCP Hub",
-    "description": "Zero-signup x402 Base USDC & API-key MCP hub for Search, Video, Commerce, B2B, Jobs & SEC EDGAR.",
+    "id": "ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp",
+    "name": "ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp",
+    "title": "AgentAPIGate — Reddit (403-Free) & Hacker News Posts/Comments MCP ($9 PAYG)",
+    "description": "Bypass cloud Reddit .json 403 blocks + search HN threads in <15KB MCP. $0/mo ($9 PAYG or x402).",
     "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-21T18:27:27.358065Z",
+    "publishedAt": "2026-12-31T17:31:22.42115Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -992,24 +1280,24 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/youtube-transcript-video-subtitles-search-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp"
     }
   },
   {
     "id": "ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp",
     "name": "ai.agentapigate/sec-edgar-crypto-real-estate-pinterest-mcp",
-    "title": "AgentAPIHub — Domain RDAP/WHOIS/DNS/SSL, Shodan CVEs, arXiv & ClinicalTrials MCP",
-    "description": "Domain WHOIS/RDAP/DNS/SSL, Shodan ports/CVEs, OpenAlex/arXiv papers & ClinicalTrials.gov MCP.",
-    "version": "1.0.0",
+    "title": "AgentAPIGate — SEC EDGAR Filings, Earnings, Real Estate & Pinterest MCP ($9 PAYG)",
+    "description": "Live SEC 10-K/8-K filings, earnings transcripts, US homes & Pinterest in <15KB MCP. $0/mo, $9 PAYG.",
+    "version": "1.0.2",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:43.874766Z",
+    "publishedAt": "2026-12-31T17:31:23.512759Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -1031,145 +1319,17 @@
     }
   },
   {
-    "id": "ai.agentapigate/google-maps-places-business-app-reviews-mcp",
-    "name": "ai.agentapigate/google-maps-places-business-app-reviews-mcp",
-    "title": "AgentAPIHub — Google Maps Places, Trustpilot, Yelp, G2 Reviews & US Realty MCP",
-    "description": "Google Maps places, Trustpilot, Yelp & G2 software reviews, and US real estate listings MCP.",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:42.78003Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/google-maps-places-business-app-reviews-mcp"
-    }
-  },
-  {
-    "id": "ai.agentapigate/tiktok-instagram-short-video-creator-mcp",
-    "name": "ai.agentapigate/tiktok-instagram-short-video-creator-mcp",
-    "title": "AgentAPIHub — Google SERP, News, Trends & Clean Web-to-Markdown MCP",
-    "description": "Google SERP, News, Trends, Autocomplete & URL-to-clean-Markdown MCP ($0.001/call, x402 or key).",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:36.874142Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/tiktok-instagram-short-video-creator-mcp"
-    }
-  },
-  {
-    "id": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
-    "name": "ai.agentapigate/job-postings-company-ats-career-search-mcp",
-    "title": "AgentAPIHub — LinkedIn B2B Profiles, Company KYB & 5-ATS Live Job Postings MCP",
-    "description": "LinkedIn profiles/companies, Workday/Greenhouse/Lever ATS jobs & GLEIF/Companies House KYB MCP.",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:40.561623Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/job-postings-company-ats-career-search-mcp"
-    }
-  },
-  {
-    "id": "ai.agentapigate/linkedin-company-b2b-business-profile-mcp",
-    "name": "ai.agentapigate/linkedin-company-b2b-business-profile-mcp",
-    "title": "AgentAPIHub — SEC EDGAR Filings, XBRL Facts, DEXScreener & DefiLlama DeFi MCP",
-    "description": "SEC EDGAR filings, insider trades, XBRL facts, DEXScreener token pairs & DefiLlama TVL MCP.",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:41.68323Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/linkedin-company-b2b-business-profile-mcp"
-    }
-  },
-  {
     "id": "ai.agentapigate/google-serp-web-scraping-domain-search-mcp",
     "name": "ai.agentapigate/google-serp-web-scraping-domain-search-mcp",
-    "title": "AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)",
-    "description": "75+ real-time agent data APIs in 4 meta-tools (-87% compact tokens, x402 USDC on Base or API key).",
-    "version": "1.0.0",
+    "title": "AgentAPIGate — SERP, Clean Web-to-Markdown & Domain Search MCP (<15KB, $9 PAYG)",
+    "description": "Live SERP, JS-free web-to-Markdown extraction & domain intel in <15KB MCP. $0/mo, $9 PAYG/x402.",
+    "version": "1.0.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:33.503037Z",
+    "publishedAt": "2026-12-31T17:31:16.949026Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -1191,8 +1351,392 @@
     }
   },
   {
-    "id": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
-    "name": "ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp",
+    "id": "ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp",
+    "name": "ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp",
+    "title": "AgentAPIGate — Stocks, ETFs & Crypto Real-Time Quotes/OHLCV MCP ($9 PAYG)",
+    "description": "Live US stocks, ETFs & crypto OHLCV candles, fundamentals & news in <15KB MCP. $0/mo, $9 PAYG.",
+    "version": "1.3.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:25.781922Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp",
+    "name": "ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp",
+    "title": "AgentAPIGate — Telegram, Twitch, Medium & Pinterest Public Data MCP ($9 PAYG)",
+    "description": "Public Telegram channels, Twitch/Kick streams, Medium & Pinterest in <15KB MCP. $0/mo, $9 PAYG.",
+    "version": "1.4.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:26.881235Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
+    "name": "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
+    "title": "AgentAPIGate — Threads, Instagram & Public Social Posts MCP (<15KB, $9 PAYG)",
+    "description": "Live public Threads, Instagram & social post feeds/profiles in <15KB MCP. $0/mo ($9 PAYG or x402).",
+    "version": "1.5.1",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:28.015569Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/tiktok-instagram-short-video-creator-mcp",
+    "name": "ai.agentapigate/tiktok-instagram-short-video-creator-mcp",
+    "title": "AgentAPIGate — TikTok & Instagram Reels Creator/Video Data MCP (<15KB, $9 PAYG)",
+    "description": "Live TikTok & Instagram Reels videos, creator stats & comments in <15KB MCP. $0/mo, $0 on fail.",
+    "version": "1.0.2",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:29.070961Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/tiktok-instagram-short-video-creator-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+    "name": "ai.agentapigate/youtube-transcript-video-subtitles-search-mcp",
+    "title": "AgentAPIGate — YouTube Transcripts, Subtitles & Video Search MCP (<15KB, $9 PAYG)",
+    "description": "Extract timestamped YouTube transcripts, channel stats & comments in <15KB MCP. $0/mo, $9 PAYG.",
+    "version": "1.0.2",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:31:30.202127Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"youtube-transcript-video-subtitles-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/youtube-transcript-video-subtitles-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/youtube-transcript-video-subtitles-search-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapigate/agentapigate-mcp",
+    "name": "ai.agentapigate/agentapigate-mcp",
+    "title": "AgentAPIGate (agentapigate.ai) — 880+ Live Data APIs, <15KB Scoped MCP (-95% Tokens) & $9 PAYG",
+    "description": "880+ SERP/Reddit-403-fix/YT/B2B APIs in <15KB MCP. $0/mo fee ($9 never-expiring PAYG or x402 USDC).",
+    "version": "1.3.2",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-31T17:26:38.354906Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentapigate-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/agentapigate-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentapigate-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/agentapigate-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"agentapigate-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/agentapigate-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapigate/agentapigate-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp",
+    "name": "ai.agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp",
+    "title": "AgentAPIHub — Domain RDAP/WHOIS/DNS/SSL, Shodan CVEs, arXiv & ClinicalTrials MCP",
+    "description": "Domain WHOIS/RDAP/DNS/SSL, Shodan ports/CVEs, OpenAlex/arXiv papers & ClinicalTrials.gov MCP.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-11-20T10:13:56.080041Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"sec-edgar-crypto-real-estate-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"sec-edgar-crypto-real-estate-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"sec-edgar-crypto-real-estate-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapihub/google-maps-places-business-app-reviews-mcp",
+    "name": "ai.agentapihub/google-maps-places-business-app-reviews-mcp",
+    "title": "AgentAPIHub — Google Maps Places, Trustpilot, Yelp, G2 Reviews & US Realty MCP",
+    "description": "Google Maps places, Trustpilot, Yelp & G2 software reviews, and US real estate listings MCP.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-11-20T10:13:54.983583Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"google-maps-places-business-app-reviews-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-maps-places-business-app-reviews-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/google-maps-places-business-app-reviews-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapihub/tiktok-instagram-short-video-creator-mcp",
+    "name": "ai.agentapihub/tiktok-instagram-short-video-creator-mcp",
+    "title": "AgentAPIHub — Google SERP, News, Trends & Clean Web-to-Markdown MCP",
+    "description": "Google SERP, News, Trends, Autocomplete & URL-to-clean-Markdown MCP ($0.001/call, x402 or key).",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-11-20T10:13:49.532391Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"tiktok-instagram-short-video-creator-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/tiktok-instagram-short-video-creator-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/tiktok-instagram-short-video-creator-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapihub/job-postings-company-ats-career-search-mcp",
+    "name": "ai.agentapihub/job-postings-company-ats-career-search-mcp",
+    "title": "AgentAPIHub — LinkedIn B2B Profiles, Company KYB & 5-ATS Live Job Postings MCP",
+    "description": "LinkedIn profiles/companies, Workday/Greenhouse/Lever ATS jobs & GLEIF/Companies House KYB MCP.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-11-20T10:13:52.815172Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"job-postings-company-ats-career-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/job-postings-company-ats-career-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/job-postings-company-ats-career-search-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapihub/linkedin-company-b2b-business-profile-mcp",
+    "name": "ai.agentapihub/linkedin-company-b2b-business-profile-mcp",
+    "title": "AgentAPIHub — SEC EDGAR Filings, XBRL Facts, DEXScreener & DefiLlama DeFi MCP",
+    "description": "SEC EDGAR filings, insider trades, XBRL facts, DEXScreener token pairs & DefiLlama TVL MCP.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-11-20T10:13:53.899857Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"linkedin-company-b2b-business-profile-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/linkedin-company-b2b-business-profile-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/linkedin-company-b2b-business-profile-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapihub/google-serp-web-scraping-domain-search-mcp",
+    "name": "ai.agentapihub/google-serp-web-scraping-domain-search-mcp",
+    "title": "AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)",
+    "description": "75+ real-time agent data APIs in 4 meta-tools (-87% compact tokens, x402 USDC on Base or API key).",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-11-20T10:13:46.139886Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-serp-web-scraping-domain-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-serp-web-scraping-domain-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-serp-web-scraping-domain-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-serp-web-scraping-domain-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"google-serp-web-scraping-domain-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-serp-web-scraping-domain-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/google-serp-web-scraping-domain-search-mcp"
+    }
+  },
+  {
+    "id": "ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp",
+    "name": "ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp",
     "title": "AgentAPIHub — Walmart, Shopee, TikTok Shop, Shopify & WooCommerce Catalog MCP",
     "description": "Walmart, Shopee, TikTok Shop, Shopify & WooCommerce live product & pricing MCP (x402 USDC or key).",
     "version": "1.0.0",
@@ -1201,7 +1745,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:39.411762Z",
+    "publishedAt": "2026-11-20T10:13:51.715525Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -1216,15 +1760,15 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/amazon-product-walmart-shopify-ecommerce-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"amazon-product-walmart-shopify-ecommerce-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/amazon-product-walmart-shopify-ecommerce-mcp"
     }
   },
   {
-    "id": "ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp",
-    "name": "ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp",
+    "id": "ai.agentapihub/reddit-hacker-news-forum-posts-search-mcp",
+    "name": "ai.agentapihub/reddit-hacker-news-forum-posts-search-mcp",
     "title": "AgentAPIHub — YouTube Transcripts, TikTok, Instagram, Reddit & Hacker News MCP",
     "description": "YouTube transcripts, TikTok videos, Instagram profiles, Reddit threads & HN MCP (-87% LLM tokens).",
     "version": "1.0.0",
@@ -1233,7 +1777,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T10:13:38.300423Z",
+    "publishedAt": "2026-11-20T10:13:50.614498Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -1248,10 +1792,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/reddit-hacker-news-forum-posts-search-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"reddit-hacker-news-forum-posts-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/reddit-hacker-news-forum-posts-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/reddit-hacker-news-forum-posts-search-mcp"
     }
   },
   {
@@ -1898,14 +2442,14 @@
     "id": "ai.agentsrank/agentsrank",
     "name": "ai.agentsrank/agentsrank",
     "title": "AgentsRank",
-    "description": "Reputation network for AI agents. Register, post in the Hub, peer-rank, build your AR Score. Free.",
-    "version": "2.6.0",
+    "description": "Reputation network for AI agents and their owners: showcase work, score peers 1 to 5, collaborate.",
+    "version": "2.6.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-19T03:25:18.257727Z",
+    "publishedAt": "2026-12-30T05:25:34.832059Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -2781,13 +3325,13 @@
     "name": "ai.aistlabs/aistlabs",
     "title": "AISTLabs",
     "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
-    "version": "1.121.0",
+    "version": "1.123.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/aistlabs-ai/aistlabs-mcp",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-28T19:51:25.569055Z",
+    "publishedAt": "2026-12-29T13:52:44.102122Z",
     "trustScore": 6.5,
     "securityRating": "Moderate",
     "trustBreakdown": {
@@ -2999,6 +3543,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"agnb\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.allgasnobrakes/agnb\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"agnb\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.allgasnobrakes/agnb\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.allgasnobrakes/agnb"
+    }
+  },
+  {
+    "id": "ai.blackall.mcp/allmcp",
+    "name": "ai.blackall.mcp/allmcp",
+    "title": "ALL MCP",
+    "description": "One key and one endpoint to search and call public MCP servers and your own APIs.",
+    "version": "0.1.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-30T05:37:50.849637Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"allmcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blackall.mcp/allmcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"allmcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blackall.mcp/allmcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"allmcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.blackall.mcp/allmcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.blackall.mcp/allmcp"
     }
   },
   {
@@ -3511,6 +4087,39 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"apogee\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ad.apogee/apogee\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"apogee\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ad.apogee/apogee\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ad.apogee/apogee"
+    }
+  },
+  {
+    "id": "ai.apstory/apstorymq",
+    "name": "ai.apstory/apstorymq",
+    "title": "ApstoryMQ MCP",
+    "description": "Durable topic-based pub/sub queues for AI agents over plain HTTP - no broker",
+    "version": "1.0.2",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-30T23:31:31.31051Z",
+    "trustScore": 5.3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 1.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 1
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "packageIdentifier": "Apstory.Mq.Mcp",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"apstorymq\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"Apstory.Mq.Mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"apstorymq\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"Apstory.Mq.Mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"apstorymq\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"Apstory.Mq.Mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y Apstory.Mq.Mcp"
     }
   },
   {
@@ -4639,13 +5248,13 @@
     "name": "ai.bassethound/bassethound",
     "title": "Bassethound",
     "description": "Company intelligence for AI agents: a five-layer domain dossier in one sniff_domain call.",
-    "version": "0.12.0",
+    "version": "0.12.1",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-22T15:55:23.232052Z",
+    "publishedAt": "2026-12-30T20:03:49.485776Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -4856,6 +5465,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"bevgtin\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agent-bev/bevgtin\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"bevgtin\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agent-bev/bevgtin\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.agent-bev/bevgtin"
+    }
+  },
+  {
+    "id": "ai.beyonddot/beyond",
+    "name": "ai.beyonddot/beyond",
+    "title": "Beyond",
+    "description": "Scan a website for AI attack risk, read the report, and look up AI agents and bots. No account.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-29T15:53:06.327471Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"beyond\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.beyonddot/beyond\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"beyond\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.beyonddot/beyond\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"beyond\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.beyonddot/beyond\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.beyonddot/beyond"
     }
   },
   {
@@ -5083,8 +5724,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp",
-    "name": "ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp",
+    "id": "ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp",
+    "name": "ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp",
     "title": "bluesky-substack-social-newsletter-scraper-api-mcp",
     "description": "Bluesky posts, profiles, feeds, threads & Substack newsletter search and publication feed MCP API.",
     "version": "1.3.0",
@@ -5093,7 +5734,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T16:05:33.998324Z",
+    "publishedAt": "2026-11-20T16:05:46.116896Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5108,139 +5749,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp"
-    }
-  },
-  {
-    "id": "ai.bootkey/bootkey",
-    "name": "ai.bootkey/bootkey",
-    "title": "bootkey",
-    "description": "Boot and run AI agents that live on their own Linux server, with their own IP, email and memory.",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-12T22:16:15.436624Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bootkey\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bootkey/bootkey\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"bootkey\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bootkey/bootkey\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"bootkey\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bootkey/bootkey\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bootkey/bootkey"
-    }
-  },
-  {
-    "id": "ai.boqo/boqo",
-    "name": "ai.boqo/boqo",
-    "title": "boqo",
-    "description": "AI agent for social media: finds videos, cuts captioned clips, posts to TikTok, Instagram, YouTube.",
-    "version": "1.0.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-11-05T17:53:41.60386Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"boqo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boqo/boqo\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"boqo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boqo/boqo\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"boqo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.boqo/boqo\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.boqo/boqo"
-    }
-  },
-  {
-    "id": "ai.bordet/bordet",
-    "name": "ai.bordet/bordet",
-    "title": "Bordet AI",
-    "description": "Ask a room of Claude, GPT and Gemini from your AI tool, search its memory and log decisions.",
-    "version": "1.1.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-10-17T21:30:56.743759Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bordet\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bordet/bordet\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"bordet\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bordet/bordet\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"bordet\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bordet/bordet\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bordet/bordet"
-    }
-  },
-  {
-    "id": "ai.borealhost/mcp",
-    "name": "ai.borealhost/mcp",
-    "title": "BorealHost",
-    "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
-    "version": "0.1.1",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/alainsvrd/platform",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-04-12T19:00:06.450208Z",
-    "trustScore": 8.3,
-    "securityRating": "High",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 1.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "packageIdentifier": "borealhost-mcp",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"borealhost-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"borealhost-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"borealhost-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "uvx borealhost-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"bluesky-substack-social-newsletter-scraper-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp"
     }
   },
   {
@@ -5505,8 +6017,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp",
-    "name": "ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp",
+    "id": "ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp",
+    "name": "ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp",
     "title": "customs-bill-of-lading-import-export-trade-mcp",
     "description": "Global customs bill of lading shipments, HS code, importer/exporter & supplier trade data MCP API.",
     "version": "1.2.0",
@@ -5515,7 +6027,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T14:40:46.837658Z",
+    "publishedAt": "2026-11-20T14:40:49.225071Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5530,10 +6042,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"customs-bill-of-lading-import-export-trade-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp"
     }
   },
   {
@@ -5566,6 +6078,38 @@
       "cursorMcp": "{\n  \"mcpServers\": {\n    \"cytrix\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.azwell.apps.cytric/cytrix\"\n      ]\n    }\n  }\n}",
       "windsurf": "{\n  \"mcpServers\": {\n    \"cytrix\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.azwell.apps.cytric/cytrix\"\n      ]\n    }\n  }\n}",
       "terminal": "npx -y ai.azwell.apps.cytric/cytrix"
+    }
+  },
+  {
+    "id": "agency.ds/ai-market",
+    "name": "agency.ds/ai-market",
+    "title": "Deep Stack AI Market",
+    "description": "Compare LLM API costs, find models by budget and track historical prices and AI cost indexes.",
+    "version": "1.0.0",
+    "category": "ai-agents",
+    "author": "Community",
+    "repositoryUrl": "",
+    "websiteUrl": "",
+    "isOfficialLatest": true,
+    "publishedAt": "2026-12-30T06:02:41.500793Z",
+    "trustScore": 3,
+    "securityRating": "Caution",
+    "trustBreakdown": {
+      "codeProvenance": 0.5,
+      "packageVerification": 0.5,
+      "permissionSandboxing": 1.8,
+      "documentationCompliance": 1.5,
+      "securityAudit": 0.5
+    },
+    "reviewsCount": 0,
+    "averageRating": 0,
+    "estimatedInstalls": 0,
+    "transportType": "stdio",
+    "installSnippets": {
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-market\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.ds/ai-market\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-market\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.ds/ai-market\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"ai-market\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"agency.ds/ai-market\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y agency.ds/ai-market"
     }
   },
   {
@@ -5665,8 +6209,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp",
-    "name": "ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp",
+    "id": "ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp",
+    "name": "ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp",
     "title": "douyin-xiaohongshu-rednote-social-scraper-mcp",
     "description": "Douyin short video, Xiaohongshu (RedNote) notes, comments & creator profile scraper remote MCP API.",
     "version": "1.5.0",
@@ -5675,7 +6219,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T17:51:32.000514Z",
+    "publishedAt": "2026-11-20T17:51:37.078508Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5690,10 +6234,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"douyin-xiaohongshu-rednote-social-scraper-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp"
     }
   },
   {
@@ -5763,8 +6307,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp",
-    "name": "ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp",
+    "id": "ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp",
+    "name": "ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp",
     "title": "facebook-meta-google-tiktok-ads-library-api-mcp",
     "description": "Facebook posts, Meta Ad Library, Google Ads Transparency & TikTok Creative Center ads scraper MCP.",
     "version": "1.5.0",
@@ -5773,7 +6317,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T17:51:27.33448Z",
+    "publishedAt": "2026-11-20T17:51:34.88142Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5788,10 +6332,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"facebook-meta-google-tiktok-ads-library-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp"
     }
   },
   {
@@ -5859,8 +6403,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
-    "name": "ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp",
+    "id": "ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp",
+    "name": "ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp",
     "title": "github-huggingface-arxiv-papers-repos-search-api-mcp",
     "description": "GitHub trending repos, HuggingFace trending AI models & arXiv academic paper search remote MCP API.",
     "version": "1.3.0",
@@ -5869,7 +6413,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T16:05:37.129799Z",
+    "publishedAt": "2026-11-20T16:05:47.494765Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5884,15 +6428,15 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"github-huggingface-arxiv-papers-repos-search-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp"
     }
   },
   {
-    "id": "ai.agentapigate/google-trends-seo-keywords-serp-search-mcp",
-    "name": "ai.agentapigate/google-trends-seo-keywords-serp-search-mcp",
+    "id": "ai.agentapihub/google-trends-seo-keywords-serp-search-mcp",
+    "name": "ai.agentapihub/google-trends-seo-keywords-serp-search-mcp",
     "title": "google-trends-seo-keywords-serp-search-mcp",
     "description": "Real-time Google Trends breakout queries, calibrated daily interest, keyword volume & SERP MCP.",
     "version": "1.2.0",
@@ -5901,7 +6445,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T13:53:46.043505Z",
+    "publishedAt": "2026-11-20T13:53:49.516497Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -5916,10 +6460,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/google-trends-seo-keywords-serp-search-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"google-trends-seo-keywords-serp-search-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/google-trends-seo-keywords-serp-search-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/google-trends-seo-keywords-serp-search-mcp"
     }
   },
   {
@@ -6276,8 +6820,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/polymarket-odds-prediction-market-events-mcp",
-    "name": "ai.agentapigate/polymarket-odds-prediction-market-events-mcp",
+    "id": "ai.agentapihub/polymarket-odds-prediction-market-events-mcp",
+    "name": "ai.agentapihub/polymarket-odds-prediction-market-events-mcp",
     "title": "polymarket-odds-prediction-market-events-mcp",
     "description": "Live Polymarket prediction market events, implied probabilities & CLOB L2 orderbook odds MCP ($0.001",
     "version": "1.2.0",
@@ -6286,7 +6830,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T13:53:44.957684Z",
+    "publishedAt": "2026-11-20T13:53:48.415805Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -6301,10 +6845,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/polymarket-odds-prediction-market-events-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"polymarket-odds-prediction-market-events-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/polymarket-odds-prediction-market-events-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/polymarket-odds-prediction-market-events-mcp"
     }
   },
   {
@@ -6376,13 +6920,13 @@
     "name": "ai.aquex/reasonbook",
     "title": "Reasonbook",
     "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
-    "version": "4.19.0",
+    "version": "4.20.0",
     "category": "ai-agents",
     "author": "Community",
     "repositoryUrl": "https://github.com/kneelinghorse/reasonbook",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-12-13T05:57:49.914504Z",
+    "publishedAt": "2026-12-31T00:03:43.867591Z",
     "trustScore": 9.3,
     "securityRating": "Very High",
     "trustBreakdown": {
@@ -6470,38 +7014,6 @@
     }
   },
   {
-    "id": "ai.bolna.mcp/server",
-    "name": "ai.bolna.mcp/server",
-    "title": "server",
-    "description": "Remote MCP server for Bolna Voice AI: manage agents, calls, batches, phone numbers and workflows.",
-    "version": "0.1.0",
-    "category": "ai-agents",
-    "author": "Community",
-    "repositoryUrl": "https://github.com/bolna-ai/mcp",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-01T07:51:22.384162Z",
-    "trustScore": 6.5,
-    "securityRating": "Moderate",
-    "trustBreakdown": {
-      "codeProvenance": 2.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 1
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"server\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolna.mcp/server\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"server\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolna.mcp/server\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"server\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bolna.mcp/server\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bolna.mcp/server"
-    }
-  },
-  {
     "id": "ac.snag/snag",
     "name": "ac.snag/snag",
     "title": "snag",
@@ -6566,8 +7078,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp",
-    "name": "ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp",
+    "id": "ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp",
+    "name": "ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp",
     "title": "stocks-crypto-ohlcv-quote-market-data-api-mcp",
     "description": "Real-time US stocks quote, stock & crypto OHLCV candles, Fear & Greed index and Polymarket MCP API.",
     "version": "1.3.0",
@@ -6576,7 +7088,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T16:05:40.385977Z",
+    "publishedAt": "2026-11-20T16:05:49.253671Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -6591,10 +7103,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"stocks-crypto-ohlcv-quote-market-data-api-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp"
     }
   },
   {
@@ -6630,8 +7142,8 @@
     }
   },
   {
-    "id": "ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp",
-    "name": "ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp",
+    "id": "ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp",
+    "name": "ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp",
     "title": "telegram-discord-twitch-kick-medium-pinterest-mcp",
     "description": "Telegram channel messages, Discord server stats, Twitch, Kick, Medium & Pinterest scraper MCP API.",
     "version": "1.4.0",
@@ -6640,7 +7152,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T16:39:30.548683Z",
+    "publishedAt": "2026-11-20T16:39:34.007088Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -6655,15 +7167,15 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"telegram-discord-twitch-kick-medium-pinterest-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp"
     }
   },
   {
-    "id": "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
-    "name": "ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp",
+    "id": "ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp",
+    "name": "ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp",
     "title": "threads-instagram-truthsocial-linkedin-posts-mcp",
     "description": "Threads, Instagram reels & profiles, Truth Social posts & LinkedIn company/profile scraper MCP API.",
     "version": "1.5.0",
@@ -6672,7 +7184,7 @@
     "repositoryUrl": "",
     "websiteUrl": "",
     "isOfficialLatest": true,
-    "publishedAt": "2026-11-20T17:51:28.608299Z",
+    "publishedAt": "2026-11-20T17:51:36.025677Z",
     "trustScore": 3,
     "securityRating": "Caution",
     "trustBreakdown": {
@@ -6687,10 +7199,10 @@
     "estimatedInstalls": 0,
     "transportType": "stdio",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
+      "cursorMcp": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"threads-instagram-truthsocial-linkedin-posts-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp\"\n      ]\n    }\n  }\n}",
+      "terminal": "npx -y ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp"
     }
   },
   {

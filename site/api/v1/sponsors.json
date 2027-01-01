@@ -93,46 +93,6 @@
       "verifiedStatus": "audit-passed"
     },
     {
-      "serverId": "io.github.Pocketaigc/seedtopic-mcp",
-      "tier": "spotlight",
-      "badge": "14-Day Free Spotlight",
-      "customCallout": "SeedTopic MCP — Reddit Subreddit Rule Precheck & Compliant Publishing Server — Newly verified on MCPShelf (14-Day Launch Spotlight)",
-      "startedAt": "2026-12-16T12:01:34.676Z",
-      "expiresAt": "2026-12-30T12:01:34.676Z",
-      "verifiedStatus": "trial-14d",
-      "trial": true
-    },
-    {
-      "serverId": "com.packpasseu.einvoice/eu-einvoice-preflight",
-      "tier": "spotlight",
-      "badge": "14-Day Free Spotlight",
-      "customCallout": "EU E-Invoice Pre-Flight Validator & Parser MCP Server — Newly verified on MCPShelf (14-Day Launch Spotlight)",
-      "startedAt": "2026-12-17T08:00:12.276Z",
-      "expiresAt": "2026-12-31T08:00:12.276Z",
-      "verifiedStatus": "trial-14d",
-      "trial": true
-    },
-    {
-      "serverId": "io.github.uniqueopensource/twinfork",
-      "tier": "spotlight",
-      "badge": "14-Day Free Spotlight",
-      "customCallout": "TwinFork — Newly verified on MCPShelf (14-Day Launch Spotlight)",
-      "startedAt": "2026-12-17T08:36:32.516Z",
-      "expiresAt": "2026-12-31T08:36:32.516Z",
-      "verifiedStatus": "trial-14d",
-      "trial": true
-    },
-    {
-      "serverId": "com.techrelis.voltpass/eu-battery-passport",
-      "tier": "spotlight",
-      "badge": "14-Day Free Spotlight",
-      "customCallout": "VoltPass — EU Battery Passport & DIN DKE SPEC 99100 Validator MCP — Newly verified on MCPShelf (14-Day Launch Spotlight)",
-      "startedAt": "2026-12-18T03:40:42.050Z",
-      "expiresAt": "2027-01-01T03:40:42.050Z",
-      "verifiedStatus": "trial-14d",
-      "trial": true
-    },
-    {
       "serverId": "@usex/mikrotik-mcp",
       "tier": "spotlight",
       "badge": "14-Day Free Spotlight",
