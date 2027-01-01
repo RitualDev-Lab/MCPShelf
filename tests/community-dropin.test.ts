@@ -3,7 +3,10 @@ import assert from 'node:assert';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { Ajv2020 } from 'ajv/dist/2020.js';
+import { fullFormats } from 'ajv-formats/dist/formats.js';
 import {
+  type CommunityDropinInput,
   loadMergedCatalog,
   normalizeCommunityDropin,
   parseInstallCommand,
@@ -13,6 +16,24 @@ import { processSubmissionData } from '../scripts/process-submission.js';
 import { generateSubmitHtml } from '../scripts/build-site.js';
 
 describe('🌱 MCPShelf Low-Friction Community Drop-In & Issue Funnel Suite', () => {
+  it('validates the npx, uvx and Docker recipes in the community README', () => {
+    const readme = fs.readFileSync('data/community/README.md', 'utf8');
+    const schema = JSON.parse(fs.readFileSync('schemas/community-submission.schema.json', 'utf8'));
+    const ajv = new Ajv2020({ allErrors: true, formats: fullFormats });
+    const validate = ajv.compile<CommunityDropinInput>(schema);
+
+    const runtimes = [];
+    for (const [, json] of readme.matchAll(/^```json\r?\n([\s\S]*?)^```\s*$/gm)) {
+      const entry = JSON.parse(json);
+      assert.ok(validate(entry), ajv.errorsText(validate.errors));
+      assert.deepStrictEqual(validateCommunityDropin(entry, 'data/community/README.md'), []);
+      const command = parseInstallCommand(entry.installCommand);
+      assert.ok(command?.packageIdentifier, entry.installCommand);
+      runtimes.push(command.runtimeCmd);
+    }
+    assert.deepStrictEqual(runtimes.sort(), ['docker', 'npx', 'uvx']);
+  });
+
   it('validates minimal 5-line JSON drop-ins without requiring serverJson', () => {
     const validEntry = {
       id: 'io.github.example/tiny-mcp',
