@@ -1,0 +1,10 @@
+{
+  "name": "BulkPublish",
+  "title": "BulkPublish",
+  "description": "MCP server for BulkPublish (https://www.bulkpublish.com), a social media management tool. Draft, schedule and publish posts to 15 networks, upload media, read analytics, and handle the inbox and comments. Hosted endpoint: https://mcp.bulkpublish.com/mcp (Streamable HTTP). A BulkPublish account is required; there is a free plan.",
+  "repositoryUrl": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+  "websiteUrl": "https://www.bulkpublish.com",
+  "category": "productivity",
+  "license": "MIT",
+  "author": "BulkPublish"
+}
