@@ -466,5 +466,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "com-whichprogram-www-whichprogram"
+  },
+  {
+    "id": "sub_1798838556559",
+    "serverId": "io.github.danielfullsite/rowfox",
+    "title": "Rowfox — Local data reconciliation for AI agents",
+    "submittedAt": "2027-01-01T21:22:36.559Z",
+    "status": "pending_pr",
+    "trustScore": 6.2,
+    "slug": "io-github-danielfullsite-rowfox"
   }
 ]
