@@ -457,5 +457,14 @@
     "status": "pending_pr",
     "trustScore": 9,
     "slug": "-usex-mikrotik-mcp"
+  },
+  {
+    "id": "sub_1798819339963",
+    "serverId": "io.github.PHY041/agent-to-agent-messaging",
+    "title": "Agent-to-Agent Messaging",
+    "submittedAt": "2027-01-01T16:02:19.963Z",
+    "status": "pending_pr",
+    "trustScore": 8.5,
+    "slug": "io-github-phy041-agent-to-agent-messaging"
   }
 ]

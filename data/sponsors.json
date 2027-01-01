@@ -181,6 +181,16 @@
       "expiresAt": "2027-01-05T09:12:19.848Z",
       "verifiedStatus": "trial-14d",
       "trial": true
+    },
+    {
+      "serverId": "io.github.PHY041/agent-to-agent-messaging",
+      "tier": "spotlight",
+      "badge": "14-Day Free Spotlight",
+      "customCallout": "Agent-to-Agent Messaging — Newly verified on MCPShelf (14-Day Launch Spotlight)",
+      "startedAt": "2027-01-01T16:02:20.658Z",
+      "expiresAt": "2027-01-15T16:02:20.658Z",
+      "verifiedStatus": "trial-14d",
+      "trial": true
     }
   ]
 }

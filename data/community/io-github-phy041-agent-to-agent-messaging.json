@@ -1,0 +1,7 @@
+{
+  "id": "io.github.PHY041/agent-to-agent-messaging",
+  "title": "Agent-to-Agent Messaging",
+  "description": "Local MCP tools for coding assistants to exchange questions and replies through a durable SQLite mailbox. The local server supports scoped inbox, status, resume, acknowledgement and reply tools, with original-message and retry-key lookup. MIT-licensed Python source, no model credentials needed for the offline recovery benchmark. The identifier above is proposed for this directory, not an existing published package or official registry entry. The MCP setup requires a local checkout, Python dependencies and role-specific configuration; it is not a hosted or one-click server. Use a private directory because anyone with database access can read the contents. Documentation: https://github.com/PHY041/agent-to-agent-messaging/blob/main/docs/adapters.md . Offline benchmark: https://github.com/PHY041/agent-to-agent-messaging/releases/tag/recovery-benchmark-v1 . Live cross-model results are not independently established. Submitted on behalf of the project founder at Canlah Lab with AI assistance.",
+  "repositoryUrl": "https://github.com/PHY041/agent-to-agent-messaging",
+  "category": "ai-agents"
+}
