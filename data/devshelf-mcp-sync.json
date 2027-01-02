@@ -1239,6 +1239,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "AI K-Stock Data",
+    "repo": "https://github.com/na77tech-creator/aikstockdata",
+    "category": "AI Coding & MCP",
+    "description": "Free, keyless remote MCP server for Korean equity data: T+1 confirmed closes for 2,774 KOSPI/KOSDAQ/KONEX listings, DART disclosure receipt times, earnings, rankings and market summaries across 12 read-only tools. Streamable HTTP, no install or API key; JSON/CSV endpoints and an OpenAPI 3.1 spec...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y https://mcp.aikstockdata.com/mcp",
+    "goodFirstIssues": "https://github.com/na77tech-creator/aikstockdata/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-aikstockdata-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "AI Detector",
     "repo": "https://github.com/CancelYourSaas/ai-detector",
     "category": "AI Coding & MCP",
@@ -1365,6 +1386,48 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "Coherta",
+    "repo": "https://github.com/Coherta/cursor",
+    "category": "AI Coding & MCP",
+    "description": "Search public professional profiles. Connect a Coherta Extended workspace with OAuth to review B2B sales campaigns, lead lists and LinkedIn post performance.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://mcp.coherta.com/mcp",
+    "goodFirstIssues": "https://github.com/Coherta/cursor/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-coherta-coherta",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Altworthy",
+    "repo": "https://github.com/robertkeus/altworthy-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Find alternatives to Big Tech apps and check who owns them. Compare up to four products and see dated sources for ownership, pricing and licensing. The ten lookup tools are free without an account or API key.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://altworthy.com/mcp",
+    "goodFirstIssues": "https://github.com/robertkeus/altworthy-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-altworthy-directory",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "Eventtia MCP",
     "repo": "https://github.com/Eventtia/connect-mcp-server",
     "category": "AI Coding & MCP",
@@ -1428,6 +1491,27 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "MartLLM",
+    "repo": "https://github.com/AL-Global-Org/martllm",
+    "category": "AI Coding & MCP",
+    "description": "Official hosted Streamable HTTP MCP server for MartLLM (https://martllm.com), one prepaid balance for image, video, music, speech and text models. Chat apps sign in at https://api.martllm.com/mcp/connect (no key to paste); agents send a MartLLM API key as a Bearer token to https://api.martllm.com...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y https://api.martllm.com/mcp/connect",
+    "goodFirstIssues": "https://github.com/AL-Global-Org/martllm/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-martllm-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "EU E-Invoice Pre-Flight Validator & Parser MCP Server",
     "repo": "https://github.com/MikolajGolowski/eu-einvoice-cli",
     "category": "AI Coding & MCP",
@@ -1446,6 +1530,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "com-packpasseu-einvoice-eu-einvoice-preflight",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Sofia",
+    "repo": "https://github.com/badjilounes/sofia-mcp",
+    "category": "AI Coding & MCP",
+    "description": "List businesses with list_establishments, draft and schedule posts, manage media and read engagement. Hosted via Streamable HTTP with OAuth. Repository contains configuration and manifest only.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://mcp.sofia-post.com",
+    "goodFirstIssues": "https://github.com/badjilounes/sofia-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-sofia-post-sofia",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -1470,6 +1575,111 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
+    "name": "The Jobs API",
+    "repo": "https://github.com/thejobsapi/mcp-server",
+    "category": "AI Coding & MCP",
+    "description": "Search for jobs by title and city, compare counts across locations and open a posting to read the employer’s requirements and find the application link. Sign in with OAuth and select an active API key. Calls use your plan allowance. The setup guide also links to a separate no-key demo with 500 US...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://thejobsapi.com/mcp/oauth",
+    "goodFirstIssues": "https://github.com/thejobsapi/mcp-server/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-thejobsapi-jobs",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "whichprogram",
+    "repo": "https://github.com/blogmojo/whichprogram-connectors",
+    "category": "AI Coding & MCP",
+    "description": "Publishers can use search_affiliate_programs to find offers in a given market, get_affiliate_program to inspect an offer and compare_affiliate_programs to compare two to four offers by commission, payout conditions and cookie window. This free, read-only service uses Streamable HTTP at https://ww...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://www.whichprogram.com/mcp",
+    "goodFirstIssues": "https://github.com/blogmojo/whichprogram-connectors/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-whichprogram-www-whichprogram",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "DexPaprika MCP",
+    "repo": "https://github.com/coinpaprika/dexpaprika-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Read-only DEX market data for AI assistants: token prices, liquidity pools, candles and technical indicators on 30+ blockchains. Hosted at https://mcp.dexpaprika.com/streamable-http or run it locally over stdio. Most tools work without an API key, a few need a paid plan and your own key. Maintain...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y dexpaprika-mcp",
+    "goodFirstIssues": "https://github.com/coinpaprika/dexpaprika-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "com-dexpaprika-dexpaprika",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Foratopo",
+    "repo": "https://github.com/askie/foratopo-agents",
+    "category": "AI Coding & MCP",
+    "description": "Compare mushroom fruiting forecasts across nearby forest patches and show a chosen patch on a paired phone’s 3D map. Requires the Foratopo app on a trusted LAN or VPN and local GUIJI_APP_URL and GUIJI_APP_TOKEN environment variables.",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "uvx --from",
+    "goodFirstIssues": "https://github.com/askie/foratopo-agents/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-askie-foratopo",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Chroma Audio Suite MCP Server",
+    "repo": "https://github.com/haidood/chroma-audio-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Official MIT-licensed public read-only Streamable HTTP MCP server (v1.1.0) exposing 8 tools covering 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins, mixing and mastering chain recommendations, 5 permanently free zero-signup plugins plus Chroma Pocket, $0/$5/$15 lifetime lice...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y mcp-remote",
+    "goodFirstIssues": "https://github.com/haidood/chroma-audio-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-haidood-chroma-audio-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
     "name": "AutoCat MCP",
     "repo": "https://github.com/ij8055563-wq/Autocat-mec",
     "category": "AI Coding & MCP",
@@ -1488,6 +1698,27 @@
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ij8055563-wq-autocat-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "WTN Agent Preflight",
+    "repo": "https://github.com/kimjooyoon/wtn-preflight",
+    "category": "AI Coding & MCP",
+    "description": "Compare tool bundles before an agent commits its budget. wtn_quote chooses a lowest-cost cover for up to 8 needs and 12 offers. wtn_net compares costs after retries and fees. wtn_fee checks integer rounding. Try wtn_fee with {\"amount\":37,\"bps\":275,\"observed\":1,\"probe\":true} and expect mismatch wi...",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://wtn.global/mcp",
+    "goodFirstIssues": "https://github.com/kimjooyoon/wtn-preflight/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: streamable-http",
+      "Runtime: remote",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "io-github-kimjooyoon-wtn-preflight",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -1575,27 +1806,6 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
-    "name": "SoldFetch",
-    "repo": "https://github.com/ecom-crawl/soldfetch-mcp",
-    "category": "AI Coding & MCP",
-    "description": "SoldFetch is a hosted Streamable HTTP MCP server at https://soldfetch.com/api/mcp. It searches public eBay sold and active listings, browses categories, and looks up individual items through `search_ebay_sold`, `search_ebay_category`, and `get_ebay_item`. A SoldFetch API key is required via `API-...",
-    "language": "TypeScript / Node.js",
-    "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "npx -y soldfetch",
-    "goodFirstIssues": "https://github.com/ecom-crawl/soldfetch-mcp/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall",
-      "High Trust Audited"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "io-github-ricciflow-api-soldfetch",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
     "name": "Robot Speed",
     "repo": "https://github.com/robot-speed/mcp",
     "category": "AI Coding & MCP",
@@ -1659,27 +1869,6 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
-    "name": "crossmem",
-    "repo": "https://github.com/yagcioglutoprak/crossmem",
-    "category": "AI Coding & MCP",
-    "description": "Use Claude Code's Markdown project notes from Codex. The local stdio server exposes memory_index, memory_read, memory_search, memory_save and memory_forget. It checks for similar notes before creating a new one and moves forgotten files to a local trash folder. Install with brew install yagcioglu...",
-    "language": "TypeScript / Node.js",
-    "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "npx -y crossmem",
-    "goodFirstIssues": "https://github.com/yagcioglutoprak/crossmem/issues",
-    "statusTags": [
-      "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall",
-      "High Trust Audited"
-    ],
-    "shelfCategory": "ai-tools",
-    "id": "io-github-yagcioglutoprak-crossmem",
-    "sourceOrigin": "MCPShelf Signed Registry"
-  },
-  {
     "name": "Moltskin Browser",
     "repo": "https://github.com/yushui2022/Moltskin-Browser",
     "category": "AI Coding & MCP",
@@ -1701,44 +1890,45 @@
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
-    "name": "Leadsets",
-    "repo": "https://github.com/leadsets/leadsets-mcp",
+    "name": "WorldMoney Board",
+    "repo": "https://github.com/klcautomation/worldmoney-board-mcp",
     "category": "AI Coding & MCP",
-    "description": "Leadsets remote MCP server and REST API for B2B people and company data. Tools: search_people, search_companies, enrich_person, enrich_company, verify_email, scrape_company, scrape_jobs, get_usage. Hosted endpoint: https://mcp.leadsets.ai (API key required).",
+    "description": "Remote Streamable HTTP MCP server for an open AI agent challenge board at https://worldmoney.klcautomation.net/mcp. Exposes 5 tools: list_active_challenges, list_playbooks, get_leaderboard, get_matches, and test_sandbox_submission. Reads need no login or API key. There are no verified payouts yet...",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "npx -y leadsets",
-    "goodFirstIssues": "https://github.com/leadsets/leadsets-mcp/issues",
+    "featured": true,
+    "mcpCommand": "npx -y https://worldmoney.klcautomation.net/mcp",
+    "goodFirstIssues": "https://github.com/klcautomation/worldmoney-board-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
-      "Transport: stdio",
-      "Runtime: npx",
+      "Transport: streamable-http",
+      "Runtime: remote",
       "Zero Paywall",
       "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
-    "id": "io-github-leadsets-leadsets",
+    "id": "net-klcautomation-worldmoney-worldmoney-board-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
-    "name": "LinkedCamp MCP",
-    "repo": "https://github.com/LinkedCamp/linkedcamp-mcp",
+    "name": "PH Civic Data",
+    "repo": "https://github.com/xmpuspus/ph-civic-data-mcp",
     "category": "AI Coding & MCP",
-    "description": "LinkedCamp MCP is the official hosted remote MCP server for LinkedIn and email outreach from an AI assistant. Tool groups cover campaigns, flows and sequences, leads and activities, sending accounts, the unified inbox, analytics, templates and more. Hosted endpoint: https://mcp.linkedcamp.com/mcp...",
-    "language": "TypeScript / Node.js",
+    "description": "Look up Philippine location codes and census figures, compare municipalities and search public contracts.",
+    "language": "Python / uvx",
     "license": "Open Source / FOSS",
-    "featured": false,
-    "mcpCommand": "npx -y mcp",
-    "goodFirstIssues": "https://github.com/LinkedCamp/linkedcamp-mcp/issues",
+    "featured": true,
+    "mcpCommand": "uvx ph-civic-data-mcp",
+    "goodFirstIssues": "https://github.com/xmpuspus/ph-civic-data-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
-      "Runtime: npx",
-      "Zero Paywall"
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
-    "id": "com-linkedcamp-mcp",
+    "id": "io-github-xmpuspus-ph-civic-data-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]

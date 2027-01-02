@@ -41,27 +41,35 @@
     "category": "cloud-infra",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://askmycal.com",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://askmycal.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://askmycal.com",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-26T02:13:53.720087Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askmycal/calendar\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askmycal/calendar\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askmycal/calendar\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.askmycal/calendar"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"url\": \"https://askmycal.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://askmycal.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"calendar\": {\n      \"url\": \"https://askmycal.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://askmycal.ai/mcp"
     }
   },
   {
@@ -73,27 +81,43 @@
     "category": "cloud-infra",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://askwatch.ai/free-tools/google-search-console-mcp",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.askwatch.ai/gsc",
+        "headers": [
+          {
+            "description": "Bearer <your AskWatch key>. Free, issued when you connect Google Search Console at https://askwatch.ai/free-tools/google-search-console-mcp. The key also works as a path segment: https://mcp.askwatch.ai/gsc/<key>.",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://askwatch.ai/free-tools/google-search-console-mcp",
     "isOfficialLatest": true,
     "publishedAt": "2026-09-22T17:02:07.800881Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"gsc\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askwatch/gsc\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"gsc\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askwatch/gsc\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"gsc\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.askwatch/gsc\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.askwatch/gsc"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"gsc\": {\n      \"url\": \"https://mcp.askwatch.ai/gsc\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.askwatch.ai/gsc\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"gsc\": {\n      \"url\": \"https://mcp.askwatch.ai/gsc\"\n    }\n  }\n}",
+      "terminal": "https://mcp.askwatch.ai/gsc"
     }
   },
   {
@@ -105,27 +129,35 @@
     "category": "cloud-infra",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://automater.ai/",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.automater.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://automater.ai/",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-17T07:16:21.416588Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automater/automater-cloud\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automater/automater-cloud\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automater/automater-cloud\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.automater/automater-cloud"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"url\": \"https://mcp.automater.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.automater.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"automater-cloud\": {\n      \"url\": \"https://mcp.automater.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://mcp.automater.ai/mcp"
     }
   },
   {
@@ -137,27 +169,35 @@
     "category": "cloud-infra",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://automatio.ai/mcp",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://automatio.ai/api/v1/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://automatio.ai/mcp",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-28T19:19:17.379163Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tools\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automatio/tools\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"tools\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automatio/tools\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"tools\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.automatio/tools\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.automatio/tools"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tools\": {\n      \"url\": \"https://automatio.ai/api/v1/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://automatio.ai/api/v1/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"tools\": {\n      \"url\": \"https://automatio.ai/api/v1/mcp\"\n    }\n  }\n}",
+      "terminal": "https://automatio.ai/api/v1/mcp"
     }
   }
 ]

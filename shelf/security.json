@@ -41,7 +41,7 @@
     "category": "security",
     "author": "RitualDev-Lab",
     "repositoryUrl": "https://github.com/RitualDev-Lab/ctxguard",
-    "websiteUrl": "",
+    "websiteUrl": "https://github.com/RitualDev-Lab/ctxguard",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-18T00:32:00.290277Z",
     "trustScore": 9.8,
@@ -206,27 +206,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://01010101.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://tools.01010101.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://01010101.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-26T15:00:25.618825Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/evidence-receipt\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/evidence-receipt\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/evidence-receipt\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.01010101/evidence-receipt"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"url\": \"https://tools.01010101.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://tools.01010101.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"evidence-receipt\": {\n      \"url\": \"https://tools.01010101.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://tools.01010101.ai/mcp"
     }
   },
   {
@@ -238,27 +246,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/Alter-Ego-Eng/aedis-mcp",
-    "websiteUrl": "",
+    "websiteUrl": "https://mcp.aego.ai/docs",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.aego.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://mcp.aego.ai/docs",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-07T12:25:30.498627Z",
-    "trustScore": 6.5,
+    "trustScore": 6,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aego/aedis\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aego/aedis\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aego/aedis\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.aego/aedis"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"url\": \"https://mcp.aego.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.aego.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"aedis\": {\n      \"url\": \"https://mcp.aego.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://mcp.aego.ai/mcp"
     }
   },
   {
@@ -270,27 +286,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://afg.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://afg.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://afg.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-09-26T00:07:22.148008Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"afg\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.afg/afg\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"afg\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.afg/afg\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"afg\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.afg/afg\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.afg/afg"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"afg\": {\n      \"url\": \"https://afg.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://afg.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"afg\": {\n      \"url\": \"https://afg.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://afg.ai/mcp"
     }
   },
   {
@@ -302,7 +326,7 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/App-Teck/agent-firewall-mcp",
-    "websiteUrl": "",
+    "websiteUrl": "https://appteck.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-10T10:55:59.319574Z",
     "trustScore": 9.3,
@@ -335,27 +359,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/agentapigate-dev/agentapigate-mcp",
-    "websiteUrl": "",
+    "websiteUrl": "https://agentapigate.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.agentapigate.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://agentapigate.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-31T17:31:11.544273Z",
-    "trustScore": 6.5,
+    "trustScore": 6,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentapigate/global-backlinks-subdomains-seo-intel-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"url\": \"https://mcp.agentapigate.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.agentapigate.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"global-backlinks-subdomains-seo-intel-mcp\": {\n      \"url\": \"https://mcp.agentapigate.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://mcp.agentapigate.ai/mcp"
     }
   },
   {
@@ -367,27 +399,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/agentgates-ai/agentgates",
-    "websiteUrl": "",
+    "websiteUrl": "https://agentgates.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.agentgates.ai/compute"
+      }
+    ],
+    "setupGuideUrl": "https://agentgates.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-28T04:06:00.487371Z",
-    "trustScore": 6.5,
+    "trustScore": 6,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentgates/compute\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentgates/compute\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentgates/compute\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentgates/compute"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"url\": \"https://mcp.agentgates.ai/compute\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.agentgates.ai/compute\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"compute\": {\n      \"url\": \"https://mcp.agentgates.ai/compute\"\n    }\n  }\n}",
+      "terminal": "https://mcp.agentgates.ai/compute"
     }
   },
   {
@@ -399,27 +439,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://audit.40rty.ai/developers",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://audit.40rty.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://audit.40rty.ai/developers",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-21T09:30:13.443481Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/audit\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/audit\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.40rty/audit\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.40rty/audit"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"url\": \"https://audit.40rty.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://audit.40rty.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"url\": \"https://audit.40rty.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://audit.40rty.ai/mcp"
     }
   },
   {
@@ -431,27 +479,42 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/matebenyovszky/agentplaybooks",
-    "websiteUrl": "",
+    "websiteUrl": "https://agentplaybooks.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://agentplaybooks.ai/api/mcp/manage",
+        "headers": [
+          {
+            "description": "Optional. OAuth 2.1 with PKCE is the default: an OAuth-capable client gets a 401 with a resource_metadata challenge and signs in through the browser. Set this only for headless use, as a Bearer AgentPlaybooks user API key (for example: Bearer apb_live_...).",
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://agentplaybooks.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-16T09:05:16.506599Z",
-    "trustScore": 6.5,
+    "trustScore": 6,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentplaybooks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentplaybooks/agentplaybooks\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"agentplaybooks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentplaybooks/agentplaybooks\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"agentplaybooks\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agentplaybooks/agentplaybooks\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agentplaybooks/agentplaybooks"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"agentplaybooks\": {\n      \"url\": \"https://agentplaybooks.ai/api/mcp/manage\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://agentplaybooks.ai/api/mcp/manage\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"agentplaybooks\": {\n      \"url\": \"https://agentplaybooks.ai/api/mcp/manage\"\n    }\n  }\n}",
+      "terminal": "https://agentplaybooks.ai/api/mcp/manage"
     }
   },
   {
@@ -463,27 +526,51 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://apify.com/avalonai/ai-search-geo-auditor",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.apify.com?tools=avalonai/ai-search-geo-auditor",
+        "headers": [
+          {
+            "description": "Apify API token as a Bearer token: Bearer <YOUR_APIFY_TOKEN>",
+            "isRequired": true,
+            "value": "Bearer {apify_token}",
+            "isSecret": true,
+            "variables": {
+              "apify_token": {
+                "description": "Your Apify API token (console.apify.com > Settings > API & Integrations)",
+                "isRequired": true,
+                "isSecret": true
+              }
+            },
+            "name": "Authorization"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://apify.com/avalonai/ai-search-geo-auditor",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-14T08:37:01.323607Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/ai-search-geo-auditor\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.avaloncompany/ai-search-geo-auditor"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"url\": \"https://mcp.apify.com?tools=avalonai/ai-search-geo-auditor\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.apify.com?tools=avalonai/ai-search-geo-auditor\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"ai-search-geo-auditor\": {\n      \"url\": \"https://mcp.apify.com?tools=avalonai/ai-search-geo-auditor\"\n    }\n  }\n}",
+      "terminal": "https://mcp.apify.com?tools=avalonai/ai-search-geo-auditor"
     }
   },
   {
@@ -495,27 +582,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://aient.ai/api/v1/advisories/attribution.html",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://aient.ai/mcp/advisories"
+      }
+    ],
+    "setupGuideUrl": "https://aient.ai/api/v1/advisories/attribution.html",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-03T23:14:23.872062Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"advisories\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aient/advisories\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"advisories\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aient/advisories\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"advisories\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aient/advisories\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.aient/advisories"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"advisories\": {\n      \"url\": \"https://aient.ai/mcp/advisories\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://aient.ai/mcp/advisories\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"advisories\": {\n      \"url\": \"https://aient.ai/mcp/advisories\"\n    }\n  }\n}",
+      "terminal": "https://aient.ai/mcp/advisories"
     }
   },
   {
@@ -527,27 +622,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://airpulse.ai/",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://prod-api.airpulse.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://airpulse.ai/",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-12T19:28:17.941236Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"airpulse\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.airpulse/airpulse\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"airpulse\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.airpulse/airpulse\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"airpulse\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.airpulse/airpulse\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.airpulse/airpulse"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"airpulse\": {\n      \"url\": \"https://prod-api.airpulse.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://prod-api.airpulse.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"airpulse\": {\n      \"url\": \"https://prod-api.airpulse.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://prod-api.airpulse.ai/mcp"
     }
   },
   {
@@ -559,27 +662,43 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://api.algofinix.ai/mcp-start",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.algofinix.ai/mcp",
+        "headers": [
+          {
+            "description": "Algofinix API key (af_live_...). Claim 350 free credits at https://api.algofinix.ai/mcp-start",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "X-API-Key"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://api.algofinix.ai/mcp-start",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-29T09:35:00.461736Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"quant-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.algofinix.api/quant-mcp\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"quant-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.algofinix.api/quant-mcp\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"quant-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.algofinix.api/quant-mcp\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.algofinix.api/quant-mcp"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"quant-mcp\": {\n      \"url\": \"https://api.algofinix.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://api.algofinix.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"quant-mcp\": {\n      \"url\": \"https://api.algofinix.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://api.algofinix.ai/mcp"
     }
   },
   {
@@ -591,27 +710,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://ammune.ai/ai-access",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://ammune.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://ammune.ai/ai-access",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-29T22:58:41.975308Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ammune/public-product-info\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ammune/public-product-info\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ammune/public-product-info\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.ammune/public-product-info"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"url\": \"https://ammune.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://ammune.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"public-product-info\": {\n      \"url\": \"https://ammune.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://ammune.ai/mcp"
     }
   },
   {
@@ -623,27 +750,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/ankraio/cursor-plugin",
-    "websiteUrl": "",
+    "websiteUrl": "https://docs.ankra.ai/platform/mcp-server",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://platform.ankra.app/api/v1/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://docs.ankra.ai/platform/mcp-server",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-06T10:52:28.08523Z",
-    "trustScore": 6.5,
+    "trustScore": 6,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"platform\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ankra/platform\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"platform\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ankra/platform\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"platform\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ankra/platform\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.ankra/platform"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"platform\": {\n      \"url\": \"https://platform.ankra.app/api/v1/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://platform.ankra.app/api/v1/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"platform\": {\n      \"url\": \"https://platform.ankra.app/api/v1/mcp\"\n    }\n  }\n}",
+      "terminal": "https://platform.ankra.app/api/v1/mcp"
     }
   },
   {
@@ -655,27 +790,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://arkangel.ai/mcp-server",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://arkangel.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://arkangel.ai/mcp-server",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-27T23:56:13.199088Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arkangel/arkangel\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arkangel/arkangel\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arkangel/arkangel\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.arkangel/arkangel"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"url\": \"https://arkangel.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://arkangel.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"arkangel\": {\n      \"url\": \"https://arkangel.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://arkangel.ai/mcp"
     }
   },
   {
@@ -687,27 +830,45 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://arketo.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://arketo.ai/api/mcp",
+        "headers": [
+          {
+            "description": "Bearer <key>. Free account at https://arketo.ai/signup, then copy the key from your dashboard.",
+            "isRequired": true,
+            "format": "string",
+            "isSecret": true,
+            "placeholder": "Bearer av_...",
+            "name": "Authorization"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://arketo.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-08-05T15:03:17.857696Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arketo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arketo/arketo\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"arketo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arketo/arketo\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"arketo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.arketo/arketo\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.arketo/arketo"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"arketo\": {\n      \"url\": \"https://arketo.ai/api/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://arketo.ai/api/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"arketo\": {\n      \"url\": \"https://arketo.ai/api/mcp\"\n    }\n  }\n}",
+      "terminal": "https://arketo.ai/api/mcp"
     }
   },
   {
@@ -719,7 +880,7 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/arsentev-ai/arsguard",
-    "websiteUrl": "",
+    "websiteUrl": "https://arsentev.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-04T22:15:22.386837Z",
     "trustScore": 8.8,
@@ -752,27 +913,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://beket.ai/guides/using-the-beket-ai-mcp/",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.beket.ai/registry/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://beket.ai/guides/using-the-beket-ai-mcp/",
     "isOfficialLatest": true,
     "publishedAt": "2026-08-06T01:11:42.174388Z",
-    "trustScore": 2.7,
+    "trustScore": 2.2,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.2,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.beket/audit\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.beket/audit\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.beket/audit\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.beket/audit"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"url\": \"https://mcp.beket.ai/registry/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.beket.ai/registry/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"audit\": {\n      \"url\": \"https://mcp.beket.ai/registry/mcp\"\n    }\n  }\n}",
+      "terminal": "https://mcp.beket.ai/registry/mcp"
     }
   },
   {
@@ -784,27 +953,43 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "https://github.com/bakedbot-ai/bakedbot-for-brands",
-    "websiteUrl": "",
+    "websiteUrl": "https://bakedbot.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://bakedbot.ai/api/public/mcp",
+        "headers": [
+          {
+            "description": "OAuth 2.1 access token issued by BakedBot for your organization (format: Bearer <token>), scope openaq:tools:read. Connect through your AI assistant's OAuth sign-in flow; a demo tenant token is available for evaluation.",
+            "isRequired": true,
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://bakedbot.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-22T05:12:59.348888Z",
-    "trustScore": 6.5,
+    "trustScore": 6,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bakedbot-distribution\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bakedbot/bakedbot-distribution\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"bakedbot-distribution\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bakedbot/bakedbot-distribution\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"bakedbot-distribution\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bakedbot/bakedbot-distribution\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bakedbot/bakedbot-distribution"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"bakedbot-distribution\": {\n      \"url\": \"https://bakedbot.ai/api/public/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://bakedbot.ai/api/public/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"bakedbot-distribution\": {\n      \"url\": \"https://bakedbot.ai/api/public/mcp\"\n    }\n  }\n}",
+      "terminal": "https://bakedbot.ai/api/public/mcp"
     }
   },
   {
@@ -816,27 +1001,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://aeoengine.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://aeoengine.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://aeoengine.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-10-27T22:27:06.327377Z",
-    "trustScore": 2.7,
+    "trustScore": 2.2,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.2,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeoengine/best-ai-search-agency-aeo-report\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeoengine/best-ai-search-agency-aeo-report\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeoengine/best-ai-search-agency-aeo-report\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.aeoengine/best-ai-search-agency-aeo-report"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"url\": \"https://aeoengine.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://aeoengine.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"best-ai-search-agency-aeo-report\": {\n      \"url\": \"https://aeoengine.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://aeoengine.ai/mcp"
     }
   },
   {
@@ -848,27 +1041,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://ardyn.ai/kyah/infographic/",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://kyah.ardyn.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://ardyn.ai/kyah/infographic/",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-28T02:35:13.269193Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"kyah\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ardyn/kyah\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"kyah\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ardyn/kyah\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"kyah\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.ardyn/kyah\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.ardyn/kyah"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"kyah\": {\n      \"url\": \"https://kyah.ardyn.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://kyah.ardyn.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"kyah\": {\n      \"url\": \"https://kyah.ardyn.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://kyah.ardyn.ai/mcp"
     }
   },
   {
@@ -880,27 +1081,51 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://apify.com/avalonai/prompt-injection-rag-crawler",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.apify.com?tools=avalonai/prompt-injection-rag-crawler",
+        "headers": [
+          {
+            "description": "Apify API token as a Bearer token: Bearer <YOUR_APIFY_TOKEN>",
+            "isRequired": true,
+            "value": "Bearer {apify_token}",
+            "isSecret": true,
+            "variables": {
+              "apify_token": {
+                "description": "Your Apify API token (console.apify.com > Settings > API & Integrations)",
+                "isRequired": true,
+                "isSecret": true
+              }
+            },
+            "name": "Authorization"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://apify.com/avalonai/prompt-injection-rag-crawler",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-14T08:37:02.039938Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.avaloncompany/prompt-injection-rag-crawler\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.avaloncompany/prompt-injection-rag-crawler"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"url\": \"https://mcp.apify.com?tools=avalonai/prompt-injection-rag-crawler\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://mcp.apify.com?tools=avalonai/prompt-injection-rag-crawler\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"prompt-injection-rag-crawler\": {\n      \"url\": \"https://mcp.apify.com?tools=avalonai/prompt-injection-rag-crawler\"\n    }\n  }\n}",
+      "terminal": "https://mcp.apify.com?tools=avalonai/prompt-injection-rag-crawler"
     }
   },
   {
@@ -912,27 +1137,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://app.aqta.ai/docs/connector",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://app.aqta.ai/api/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://app.aqta.ai/docs/connector",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-16T19:24:55.980077Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"seal\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aqta/seal\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"seal\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aqta/seal\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"seal\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aqta/seal\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.aqta/seal"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"seal\": {\n      \"url\": \"https://app.aqta.ai/api/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://app.aqta.ai/api/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"seal\": {\n      \"url\": \"https://app.aqta.ai/api/mcp\"\n    }\n  }\n}",
+      "terminal": "https://app.aqta.ai/api/mcp"
     }
   },
   {
@@ -944,27 +1177,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://seo.alvinsclub.ai/",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://studio.alvinsclub.ai/seo/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://seo.alvinsclub.ai/",
     "isOfficialLatest": true,
     "publishedAt": "2026-10-30T19:38:33.065561Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"seo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alvinsclub.studio/seo\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"seo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alvinsclub.studio/seo\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"seo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.alvinsclub.studio/seo\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.alvinsclub.studio/seo"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"seo\": {\n      \"url\": \"https://studio.alvinsclub.ai/seo/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://studio.alvinsclub.ai/seo/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"seo\": {\n      \"url\": \"https://studio.alvinsclub.ai/seo/mcp\"\n    }\n  }\n}",
+      "terminal": "https://studio.alvinsclub.ai/seo/mcp"
     }
   },
   {
@@ -1042,27 +1283,35 @@
     "category": "security",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://tools.01010101.ai/",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://tools.01010101.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://tools.01010101.ai/",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-18T14:13:12.791535Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.01010101/tools-capability-map\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.01010101/tools-capability-map"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"url\": \"https://tools.01010101.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://tools.01010101.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"tools-capability-map\": {\n      \"url\": \"https://tools.01010101.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://tools.01010101.ai/mcp"
     }
   }
 ]

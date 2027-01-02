@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Google Search Console - Model Context Protocol (MCP) Server Security Audit & Install</title>
-  <meta name="description" content="Search rankings, clicks, and indexing for your site — in chat. Install Google Search Console into Cursor, Claude Desktop, Windsurf, Cline, and Zed. Verified Trust Score: 2.7/10. Context footprint: ~209 tokens.">
+  <meta name="description" content="Search rankings, clicks, and indexing for your site — in chat. Install Google Search Console into Cursor, Claude Desktop, Windsurf, Cline, and Zed. Verified Trust Score: 2.2/10. Context footprint: ~140 tokens.">
   <link rel="canonical" href="https://mcp.ritualdev.in/servers/ai-b77-google-search-console.html">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" type="image/x-icon" href="/favicon.ico">
@@ -113,7 +113,7 @@
         "name": "How do I install Google Search Console in Claude Desktop?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "To install Google Search Console into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"ai-b77-google-search-console\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/google-search-console\"\n      ]\n    }\n  }\n}"
+          "text": "To install Google Search Console into Claude Desktop, open your claude_desktop_config.json under the mcpServers key and add:\n{\n  \"mcpServers\": {\n    \"ai-b77-google-search-console\": {\n      \"command\": \"remote\",\n      \"args\": []\n    }\n  }\n}"
         }
       },
       {
@@ -121,7 +121,7 @@
         "name": "How do I install Google Search Console in Cursor IDE or Windsurf?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Click the 1-Click Cursor install button or run 'npx -y ai.b77/google-search-console' in your terminal."
+          "text": "Click the 1-Click Cursor install button or run 'https://google-search-console.b77.ai/mcp' in your terminal."
         }
       },
       {
@@ -129,7 +129,7 @@
         "name": "What is the token overhead and security rating for Google Search Console?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Google Search Console consumes approximately ~209 tokens in agent context memory, has a verified Trust Score of 2.7/10, and is classified as Low Risk."
+          "text": "Google Search Console consumes approximately ~140 tokens in agent context memory, has a verified Trust Score of 2.2/10, and is classified as Moderate Risk."
         }
       }
     ]
@@ -188,24 +188,24 @@
             ⚡ stdio
           </span>
           <span class="text-xs font-mono font-medium px-2.5 py-1 rounded-lg bg-slate-800 text-indigo-300 border border-slate-700">
-            📦 npx
+            📦 remote
           </span>
           <span class="text-xs font-mono font-medium px-2.5 py-1 rounded-lg bg-cyan-950/60 text-cyan-300 border border-cyan-800/60">
-            🪙 ~209 tok (73 w/ SkillPrism)
+            🪙 ~140 tok (49 w/ SkillPrism)
           </span>
           <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-emerald-300 bg-emerald-500/15 border-emerald-500/35">
-            🔒 Zero-Leak Verified (10/10)
+            🔒 Zero-Leak Verified (9.3/10)
           </span>
           <span class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg border text-rose-300 bg-rose-500/10 border-rose-500/30">
             🩺 Maintenance Grade D
           </span>
         </div>
         <div class="flex items-center gap-2">
-          <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-emerald-400 bg-emerald-500/10 border-emerald-500/25">
-            🛡️ Low Risk
+          <span class="text-xs font-bold px-3 py-1 rounded-lg border flex items-center gap-1.5 text-amber-300 bg-amber-500/10 border-amber-500/25">
+            🛡️ Moderate Risk
           </span>
           <span class="text-xs font-bold text-amber-300 bg-amber-500/10 border-amber-500/25 px-3 py-1 rounded-lg border flex items-center gap-1.5">
-            ★ 2.7/10 (Caution)
+            ★ 2.2/10 (Caution)
           </span>
         </div>
       </div>
@@ -222,15 +222,15 @@
         <div class="flex flex-wrap gap-2 mb-6">
           
             <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
-              ⚡ Stdio
+              📡 Streamable-HTTP
             </span>
           
             <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
-              📦 npx
+              ☁️ Remote
             </span>
           
             <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
-              🛡️ Sandbox Safe
+              🌐 Outbound Network
             </span>
           
             <span class="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-900/90 border border-slate-800 text-slate-300 flex items-center gap-1.5">
@@ -259,10 +259,10 @@
       <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 p-4 rounded-xl bg-slate-950/60 border border-slate-800 text-xs mb-8">
         <div><span class="text-slate-400 block mb-1">Rating</span> <strong class="text-white text-sm">★ 0 (0)</strong></div>
         <div><span class="text-slate-400 block mb-1">Installs</span> <strong class="text-white text-sm">0</strong></div>
-        <div><span class="text-slate-400 block mb-1">Transport</span> <strong class="text-white text-sm font-mono uppercase">stdio</strong></div>
-        <div><span class="text-slate-400 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">npx</strong></div>
-        <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~209 tok <span class="text-[10px] text-emerald-400">(73 SkillPrism)</span></strong></div>
-        <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm text-emerald-400">Low</strong></div>
+        <div><span class="text-slate-400 block mb-1">Transport</span> <strong class="text-white text-sm font-mono uppercase">streamable-http</strong></div>
+        <div><span class="text-slate-400 block mb-1">Runtime</span> <strong class="text-white text-sm font-mono">remote</strong></div>
+        <div><span class="text-slate-400 block mb-1">Context Size</span> <strong class="text-cyan-400 text-sm font-mono">~140 tok <span class="text-[10px] text-emerald-400">(49 SkillPrism)</span></strong></div>
+        <div><span class="text-slate-400 block mb-1">Risk Tier</span> <strong class="text-sm text-amber-400">Moderate</strong></div>
       </div>
 
       <!-- Maintenance & Bus-Factor Telemetry Panel -->
@@ -312,10 +312,10 @@
           <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/80">
             <div class="flex justify-between text-slate-400 mb-1">
               <span>Permission Sandboxing</span>
-              <strong class="text-white">1.8 / 2.0</strong>
+              <strong class="text-white">1.3 / 2.0</strong>
             </div>
             <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
-              <div class="bg-emerald-400 h-1.5 rounded-full" style="width: 90%"></div>
+              <div class="bg-emerald-400 h-1.5 rounded-full" style="width: 65%"></div>
             </div>
           </div>
           <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/80">
@@ -350,19 +350,19 @@
         </p>
 
         <div class="flex flex-wrap items-center gap-2.5 mb-5">
-          <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml&title=%5BClaim%20%2F%20Update%5D%3A%20Google%20Search%20Console&server_id=ai.b77%2Fgoogle-search-console&requested_updates=Claim%20maintainer%20ownership%20%2F%20update%20install%20snippet%20or%20metadata%20to%20improve%20Trust%20Score%20(currently%202.7%2F10)%20and%20activate%20Free%2014-Day%20Spotlight." target="_blank" rel="noopener noreferrer" data-claim-action="claim_issue" data-server-id="ai.b77/google-search-console" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black transition shadow-sm">
-            <span>🛡️ Claim / Fix Trust Score (2.7/10)</span>
+          <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml&title=%5BClaim%20%2F%20Update%5D%3A%20Google%20Search%20Console&server_id=ai.b77%2Fgoogle-search-console&requested_updates=Claim%20maintainer%20ownership%20%2F%20update%20install%20snippet%20or%20metadata%20to%20improve%20Trust%20Score%20(currently%202.2%2F10)%20and%20activate%20Free%2014-Day%20Spotlight." target="_blank" rel="noopener noreferrer" data-claim-action="claim_issue" data-server-id="ai.b77/google-search-console" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black transition shadow-sm">
+            <span>🛡️ Claim / Fix Trust Score (2.2/10)</span>
           </a>
           <a href="/boost.html?server=ai.b77%2Fgoogle-search-console" data-claim-action="boost_server" data-server-id="ai.b77/google-search-console" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 transition shadow-sm">
             <span>🚀 Promote / Boost ($19+)</span>
           </a>
-          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=ai-b77-google-search-console.json&value=%7B%0A%20%20%22id%22%3A%20%22ai.b77%2Fgoogle-search-console%22%2C%0A%20%20%22name%22%3A%20%22Google%20Search%20Console%22%2C%0A%20%20%22description%22%3A%20%22Search%20rankings%2C%20clicks%2C%20and%20indexing%20for%20your%20site%20%E2%80%94%20in%20chat.%22%2C%0A%20%20%22repo%22%3A%20%22%22%2C%0A%20%20%22category%22%3A%20%22web-automation%22%2C%0A%20%20%22installCommand%22%3A%20%22npx%20-y%20ai.b77%2Fgoogle-search-console%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="ai.b77/google-search-console" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
+          <a href="https://github.com/RitualDev-Lab/MCPShelf/new/main/data/community?filename=ai-b77-google-search-console.json&value=%7B%0A%20%20%22id%22%3A%20%22ai.b77%2Fgoogle-search-console%22%2C%0A%20%20%22name%22%3A%20%22Google%20Search%20Console%22%2C%0A%20%20%22description%22%3A%20%22Search%20rankings%2C%20clicks%2C%20and%20indexing%20for%20your%20site%20%E2%80%94%20in%20chat.%22%2C%0A%20%20%22repo%22%3A%20%22https%3A%2F%2Fb77.ai%2Fapps%2Fgoogle-search-console%22%2C%0A%20%20%22category%22%3A%20%22web-automation%22%2C%0A%20%20%22installCommand%22%3A%20%22https%3A%2F%2Fgoogle-search-console.b77.ai%2Fmcp%22%0A%7D" target="_blank" rel="noopener noreferrer" data-claim-action="dropin_pr" data-server-id="ai.b77/google-search-console" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
             <span>⚡ Edit 5-Line Drop-In PR</span>
           </a>
           <button type="button" onclick="copyBadgeSnippet('badge-verified-ai-b77-google-search-console', this)" data-copy-badge="verified" data-server-id="ai.b77/google-search-console" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-200 border border-indigo-500/40 transition">
             <span>📋 Copy Verified Badge Markdown</span>
           </button>
-          <a href="https://twitter.com/intent/tweet?text=Google%20Search%20Console%20is%20listed%20on%20%40RitualDev's%20MCPShelf%20with%20a%202.7%2F10%20Security%20Trust%20Score%20%26%201-click%20Cursor%2FClaude%20install!&url=https%3A%2F%2Fmcp.ritualdev.in%2Fservers%2Fai-b77-google-search-console.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 text-xs font-semibold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
+          <a href="https://twitter.com/intent/tweet?text=Google%20Search%20Console%20is%20listed%20on%20%40RitualDev's%20MCPShelf%20with%20a%202.2%2F10%20Security%20Trust%20Score%20%26%201-click%20Cursor%2FClaude%20install!&url=https%3A%2F%2Fmcp.ritualdev.in%2Fservers%2Fai-b77-google-search-console.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 text-xs font-semibold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
             <span>𝕏 Share</span>
           </a>
           <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmcp.ritualdev.in%2Fservers%2Fai-b77-google-search-console.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 text-xs font-semibold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
@@ -387,10 +387,10 @@
           <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-semibold text-slate-300">Live Trust Score Badge</span>
-              <img src="/api/v1/badges/trust/ai-b77-google-search-console.svg" alt="Trust Score 2.7/10" class="h-6" />
+              <img src="/api/v1/badges/trust/ai-b77-google-search-console.svg" alt="Trust Score 2.2/10" class="h-6" />
             </div>
             <div class="relative mt-2">
-              <input type="text" readonly aria-label="Live Trust Score badge markdown" value="[![Trust Score: 2.7/10](https://mcp.ritualdev.in/api/v1/badges/trust/ai-b77-google-search-console.svg)](https://mcp.ritualdev.in/servers/ai-b77-google-search-console.html)" id="badge-trust-ai-b77-google-search-console" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <input type="text" readonly aria-label="Live Trust Score badge markdown" value="[![Trust Score: 2.2/10](https://mcp.ritualdev.in/api/v1/badges/trust/ai-b77-google-search-console.svg)](https://mcp.ritualdev.in/servers/ai-b77-google-search-console.html)" id="badge-trust-ai-b77-google-search-console" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
               <button type="button" onclick="copyBadgeSnippet('badge-trust-ai-b77-google-search-console', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
             </div>
           </div>
@@ -399,10 +399,10 @@
           <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-semibold text-slate-300">Context Token Footprint Badge</span>
-              <img src="/api/v1/badges/tokens/ai-b77-google-search-console.svg" alt="Context Footprint ~209 tokens" class="h-6" />
+              <img src="/api/v1/badges/tokens/ai-b77-google-search-console.svg" alt="Context Footprint ~140 tokens" class="h-6" />
             </div>
             <div class="relative mt-2">
-              <input type="text" readonly aria-label="Context Token Footprint badge markdown" value="[![Context Tokens: ~209](https://mcp.ritualdev.in/api/v1/badges/tokens/ai-b77-google-search-console.svg)](https://mcp.ritualdev.in/servers/ai-b77-google-search-console.html)" id="badge-tokens-ai-b77-google-search-console" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
+              <input type="text" readonly aria-label="Context Token Footprint badge markdown" value="[![Context Tokens: ~140](https://mcp.ritualdev.in/api/v1/badges/tokens/ai-b77-google-search-console.svg)](https://mcp.ritualdev.in/servers/ai-b77-google-search-console.html)" id="badge-tokens-ai-b77-google-search-console" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
               <button type="button" onclick="copyBadgeSnippet('badge-tokens-ai-b77-google-search-console', this)" class="absolute right-1.5 top-1.5 px-2.5 py-0.5 text-[11px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy</button>
             </div>
           </div>
@@ -411,7 +411,7 @@
           <div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-semibold text-slate-300">Agent Sandbox Score Badge</span>
-              <img src="/api/v1/badges/sandbox/ai-b77-google-search-console.svg" alt="Zero-Leak Verified (10/10)" class="h-6" />
+              <img src="/api/v1/badges/sandbox/ai-b77-google-search-console.svg" alt="Zero-Leak Verified (9.3/10)" class="h-6" />
             </div>
             <div class="relative mt-2">
               <input type="text" readonly aria-label="Agent Sandbox Score badge markdown" value="[![Agent Sandbox: Zero-Leak Verified](https://mcp.ritualdev.in/api/v1/badges/sandbox/ai-b77-google-search-console.svg)](https://mcp.ritualdev.in/servers/ai-b77-google-search-console.html)" id="badge-sandbox-ai-b77-google-search-console" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-[11px] font-mono text-slate-400 pr-16 select-all focus:outline-none focus:border-emerald-500" />
@@ -426,50 +426,31 @@
 
       <!-- Multi-Client Installation Snippets & 1-Click Deep Links -->
       
-        <div class="mb-8">
+        <div class="mb-8 p-5 rounded-2xl bg-slate-950/70 border border-slate-800">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
             <h2 class="text-base font-bold text-white flex items-center gap-2">
-              <span>⚡</span>
-              <span>1-Click Configuration for AI Clients</span>
+              <span>🌐</span>
+              <span>Remote MCP Connection (streamable-http · OAuth)</span>
             </h2>
-            <div class="flex items-center gap-2">
-              <a id="cursorDeepLinkBtn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=ai-b77-google-search-console&config=%7B%0A%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%22args%22%3A%20%5B%0A%20%20%20%20%22-y%22%2C%0A%20%20%20%20%22ai.b77%2Fgoogle-search-console%22%0A%20%20%5D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
-                <span>⚡ Install in Cursor</span>
+            
+              <a href="https://b77.ai/apps/google-search-console" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/30 transition shadow-sm">
+                <span>Official Client Setup Guide &rarr;</span>
               </a>
-              <a id="vscodeDeepLinkBtn" href="vscode:mcp/install?name=ai-b77-google-search-console&config=%7B%0A%20%20%22mcpServers%22%3A%20%7B%0A%20%20%20%20%22ai-b77-google-search-console%22%3A%20%7B%0A%20%20%20%20%20%20%22command%22%3A%20%22npx%22%2C%0A%20%20%20%20%20%20%22args%22%3A%20%5B%0A%20%20%20%20%20%20%20%20%22-y%22%2C%0A%20%20%20%20%20%20%20%20%22ai.b77%2Fgoogle-search-console%22%0A%20%20%20%20%20%20%5D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition shadow-sm">
-                <span>⚡ Install in VS Code</span>
-              </a>
+            
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed mb-4">
+            This server is hosted remotely over Streamable HTTP and authenticates via OAuth (your MCP client will prompt you to sign in to your workspace—no local <code class="text-emerald-400 font-mono">npx</code> package or personal access token is required).
+          </p>
+          <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-xs mb-3">
+            <span class="text-slate-400 block mb-1">Remote MCP Endpoint</span>
+            <code class="font-mono text-emerald-300 break-all">https://google-search-console.b77.ai/mcp</code>
+          </div>
+          
+            <div class="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-xs">
+              <span class="text-slate-400 block mb-1">Client Setup Guide</span>
+              <a href="https://b77.ai/apps/google-search-console" target="_blank" rel="noopener" class="font-mono text-cyan-300 hover:text-cyan-200 underline break-all">https://b77.ai/apps/google-search-console</a>
             </div>
-          </div>
-
-          <!-- Tabs -->
-          <div class="flex border-b border-slate-800 text-xs font-semibold mb-4 space-x-1 overflow-x-auto">
-            <button onclick="showConfigTab('claude')" id="btn-tab-claude" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Claude Desktop</button>
-            <button onclick="showConfigTab('cursor')" id="btn-tab-cursor" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cursor</button>
-            <button onclick="showConfigTab('windsurf')" id="btn-tab-windsurf" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Windsurf</button>
-            <button onclick="showConfigTab('cline')" id="btn-tab-cline" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Cline</button>
-            <button onclick="showConfigTab('zed')" id="btn-tab-zed" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Zed</button>
-            <button onclick="showConfigTab('vscode')" id="btn-tab-vscode" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">VS Code</button>
-            <button onclick="showConfigTab('cli')" id="btn-tab-cli" class="tab-btn px-3 sm:px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">Terminal CLI</button>
-          </div>
-
-          <div class="relative">
-            <pre id="configBox" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-emerald-300 overflow-x-auto">{
-  "mcpServers": {
-    "ai-b77-google-search-console": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "ai.b77/google-search-console"
-      ]
-    }
-  }
-}</pre>
-            <button onclick="copyCurrentConfig()" id="detailCopyBtn" class="absolute top-3 right-3 px-3 py-1 text-xs font-bold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-black transition shadow">
-              Copy
-            </button>
-          </div>
-          <p id="configHelp" class="text-[11px] text-slate-400 mt-2">Paste into <code class="text-emerald-400 font-mono">claude_desktop_config.json</code> under <code class="text-emerald-400 font-mono">mcpServers</code>.</p>
+          
         </div>
       
 
@@ -481,100 +462,17 @@
             <h3 class="text-sm font-bold text-white tracking-tight">Introspected MCP Capabilities</h3>
           </div>
           <span class="text-xs font-mono text-cyan-400 bg-cyan-950/60 border border-cyan-800/60 px-2.5 py-0.5 rounded">
-            2 Tools | 0 Prompts | 0 Resources
+            0 Tools | 0 Prompts | 0 Resources
           </span>
         </div>
 
         
-          <div class="space-y-3 mb-4">
-            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider">Exposed Tools</h4>
-            
-                <div class="p-3 rounded-xl bg-slate-900/70 border border-slate-800/90 text-xs">
-                  <div class="flex items-center justify-between mb-1">
-                    <span class="font-mono font-bold text-emerald-400">fetch_page_content</span>
-                    <span class="text-[10px] text-slate-400 font-mono">tool</span>
-                  </div>
-                  <p class="text-slate-300 text-xs mb-2 leading-relaxed">Retrieve rendered DOM text and markdown representation of target web URL.</p>
-                  
-                    <div class="bg-slate-950/90 rounded-lg p-2 border border-slate-800/80 text-[11px]">
-                      <span class="text-slate-400 font-mono block mb-1">Parameters:</span>
-                      <div class="flex flex-wrap gap-1.5">
-                        <span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                            url<span class="text-rose-400">*</span>: <span class="text-indigo-300">string</span>
-                          </span><span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                            waitForSelector: <span class="text-indigo-300">string</span>
-                          </span>
-                      </div>
-                    </div>
-                  
-                </div>
-              
-                <div class="p-3 rounded-xl bg-slate-900/70 border border-slate-800/90 text-xs">
-                  <div class="flex items-center justify-between mb-1">
-                    <span class="font-mono font-bold text-emerald-400">execute_browser_action</span>
-                    <span class="text-[10px] text-slate-400 font-mono">tool</span>
-                  </div>
-                  <p class="text-slate-300 text-xs mb-2 leading-relaxed">Execute simulated user click or form input on active browser view.</p>
-                  
-                    <div class="bg-slate-950/90 rounded-lg p-2 border border-slate-800/80 text-[11px]">
-                      <span class="text-slate-400 font-mono block mb-1">Parameters:</span>
-                      <div class="flex flex-wrap gap-1.5">
-                        <span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                            action<span class="text-rose-400">*</span>: <span class="text-indigo-300">string</span>
-                          </span><span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                            selector: <span class="text-indigo-300">string</span>
-                          </span><span class="font-mono px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-300">
-                            value: <span class="text-indigo-300">string</span>
-                          </span>
-                      </div>
-                    </div>
-                  
-                </div>
-              
+          <div class="p-4 rounded-xl bg-slate-900/40 border border-slate-800/60 text-xs text-slate-400">
+            Remote OAuth endpoint (<code class="text-emerald-300 font-mono">https://google-search-console.b77.ai/mcp</code>). Tool schemas are discovered dynamically after signing in with your MCP client; no static fallback tool list is shown.
           </div>
         
 
         <!-- Interactive JSON-RPC 2.0 Schema Payload Tester -->
-        
-          <div class="mt-5 pt-5 border-t border-slate-800/80" id="jsonRpcTester">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <h4 class="text-xs font-bold text-indigo-300 uppercase tracking-wider flex items-center gap-1.5">
-                <span>🧪</span>
-                <span>Interactive JSON-RPC Schema Payload Tester</span>
-              </h4>
-              <span id="rpcValidationBadge" class="text-[11px] font-mono px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">
-                ✓ Schema Valid
-              </span>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div class="space-y-3 bg-slate-900/60 border border-slate-800 rounded-xl p-3.5">
-                <div>
-                  <label for="rpcToolSelect" class="block text-[11px] font-mono text-slate-400 mb-1">Select Tool</label>
-                  <select id="rpcToolSelect" onchange="renderRpcToolForm()" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-mono text-emerald-300">
-                    <option value="0">fetch_page_content</option><option value="1">execute_browser_action</option>
-                  </select>
-                </div>
-                <div id="rpcFormFields" class="space-y-2.5 text-xs"></div>
-                <div id="rpcValidationError" class="hidden text-[11px] font-mono text-rose-300 bg-rose-950/60 border border-rose-500/40 rounded-lg p-2"></div>
-              </div>
-              <div class="space-y-3">
-                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
-                  <div class="flex items-center justify-between mb-1.5">
-                    <span class="text-[11px] font-mono text-slate-400">tools/call JSON-RPC 2.0 Payload</span>
-                    <button type="button" onclick="copyRpcText('rpcPayloadOutput', this)" class="px-2 py-0.5 text-[10px] font-bold rounded bg-indigo-600 hover:bg-indigo-500 text-white transition">Copy JSON</button>
-                  </div>
-                  <pre id="rpcPayloadOutput" class="text-[11px] font-mono text-emerald-300 overflow-x-auto max-h-44"></pre>
-                </div>
-                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
-                  <div class="flex items-center justify-between mb-1.5">
-                    <span class="text-[11px] font-mono text-slate-400">MCP Inspector CLI Command</span>
-                    <button type="button" onclick="copyRpcText('rpcInspectorCmd', this)" class="px-2 py-0.5 text-[10px] font-bold rounded bg-slate-800 hover:bg-slate-700 text-white transition">Copy CLI</button>
-                  </div>
-                  <pre id="rpcInspectorCmd" class="text-[11px] font-mono text-cyan-300 overflow-x-auto whitespace-pre-wrap break-all"></pre>
-                </div>
-              </div>
-            </div>
-          </div>
         
 
         <!-- Accordion for Raw JSON Schema -->
@@ -584,64 +482,10 @@
             <span class="group-open:rotate-180 transition-transform">▼</span>
           </summary>
           <pre class="mt-3 p-3 rounded-xl bg-slate-950 border border-slate-800 text-[11px] font-mono text-slate-300 overflow-x-auto max-h-64">{
-  &quot;tools&quot;: [
-    {
-      &quot;name&quot;: &quot;fetch_page_content&quot;,
-      &quot;description&quot;: &quot;Retrieve rendered DOM text and markdown representation of target web URL.&quot;,
-      &quot;inputSchema&quot;: {
-        &quot;type&quot;: &quot;object&quot;,
-        &quot;properties&quot;: {
-          &quot;url&quot;: {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;Fully qualified HTTP/HTTPS URL&quot;
-          },
-          &quot;waitForSelector&quot;: {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;CSS selector to wait for before extracting text&quot;
-          }
-        },
-        &quot;required&quot;: [
-          &quot;url&quot;
-        ]
-      },
-      &quot;tokenCost&quot;: 101
-    },
-    {
-      &quot;name&quot;: &quot;execute_browser_action&quot;,
-      &quot;description&quot;: &quot;Execute simulated user click or form input on active browser view.&quot;,
-      &quot;inputSchema&quot;: {
-        &quot;type&quot;: &quot;object&quot;,
-        &quot;properties&quot;: {
-          &quot;action&quot;: {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;enum&quot;: [
-              &quot;click&quot;,
-              &quot;type&quot;,
-              &quot;screenshot&quot;,
-              &quot;scroll&quot;
-            ]
-          },
-          &quot;selector&quot;: {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;DOM selector&quot;
-          },
-          &quot;value&quot;: {
-            &quot;type&quot;: &quot;string&quot;,
-            &quot;description&quot;: &quot;Value for typing action&quot;
-          }
-        },
-        &quot;required&quot;: [
-          &quot;action&quot;
-        ]
-      },
-      &quot;tokenCost&quot;: 108
-    }
-  ],
+  &quot;tools&quot;: [],
   &quot;prompts&quot;: [],
   &quot;resources&quot;: [],
-  &quot;tokenFootprint&quot;: 209,
-  &quot;introspectedAt&quot;: &quot;2027-01-01T04:58:20.313Z&quot;,
-  &quot;introspectionMethod&quot;: &quot;synthetic_archetype&quot;
+  &quot;tokenFootprint&quot;: 140
 }</pre>
         </details>
       </div>
@@ -649,7 +493,7 @@
       <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-800">
         
         <a href="/boost.html" class="px-4 py-2 text-xs font-bold rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 border border-amber-500/30 transition">🚀 Boost This Server</a>
-        <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml&title=%5BClaim%20%2F%20Update%5D%3A%20Google%20Search%20Console&server_id=ai.b77%2Fgoogle-search-console&requested_updates=Claim%20maintainer%20ownership%20%2F%20update%20install%20snippet%20or%20metadata%20to%20improve%20Trust%20Score%20(currently%202.7%2F10)%20and%20activate%20Free%2014-Day%20Spotlight." target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">🏷️ Claim / Fix Metadata</a>
+        <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=02_claim_or_update_server.yml&title=%5BClaim%20%2F%20Update%5D%3A%20Google%20Search%20Console&server_id=ai.b77%2Fgoogle-search-console&requested_updates=Claim%20maintainer%20ownership%20%2F%20update%20install%20snippet%20or%20metadata%20to%20improve%20Trust%20Score%20(currently%202.2%2F10)%20and%20activate%20Free%2014-Day%20Spotlight." target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 transition">🏷️ Claim / Fix Metadata</a>
         <a href="https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=03_report_broken_server.yml&amp;title=%5BBroken+%2F+Drift%5D%3A+Google+Search+Console&amp;server_id=https%3A%2F%2Fmcp.ritualdev.in%2Fservers%2Fai-b77-google-search-console.html+%28ai.b77%2Fgoogle-search-console%29" target="_blank" rel="noopener noreferrer" id="flagServerDriftBtn" class="px-4 py-2 text-xs font-bold rounded-xl bg-rose-500/10 hover:bg-rose-500/20 text-rose-300 border border-rose-500/30 transition">🚩 Flag Issue / Drift</a>
       </div>
     </article>
@@ -665,7 +509,7 @@
                 <span class="text-[10px] font-bold text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">
                   web-automation
                 </span>
-                <span class="text-[10px] font-bold text-slate-400">🛡️ 6</span>
+                <span class="text-[10px] font-bold text-slate-400">🛡️ 5.5</span>
               </div>
               <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">1325.AI</h3>
               <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Verified directory of 47,000+ Black-owned U.S. businesses. Search, profiles, maps, rewards.</p>
@@ -676,7 +520,7 @@
                 <span class="text-[10px] font-bold text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">
                   web-automation
                 </span>
-                <span class="text-[10px] font-bold text-slate-400">🛡️ 3</span>
+                <span class="text-[10px] font-bold text-slate-400">🛡️ 2.5</span>
               </div>
               <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">1xAI Amazon Expert</h3>
               <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Free Amazon US expert answers, product search and ASIN lookup, by 1xAI.</p>
@@ -687,7 +531,7 @@
                 <span class="text-[10px] font-bold text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">
                   web-automation
                 </span>
-                <span class="text-[10px] font-bold text-slate-400">🛡️ 3</span>
+                <span class="text-[10px] font-bold text-slate-400">🛡️ 2.5</span>
               </div>
               <h3 class="text-sm font-bold text-white group-hover:text-emerald-400 transition mb-1 truncate">3DRise</h3>
               <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed">Build and edit interactive 3D scenes for the web, live in the 3DRise browser studio.</p>
@@ -710,11 +554,11 @@
   <script>
     const serverMeta = {
       shortName: "ai-b77-google-search-console",
-      runtimeCmd: "npx",
-      runtimeArgs: ["-y","ai.b77/google-search-console"],
+      runtimeCmd: "remote",
+      runtimeArgs: [],
       pkgId: "ai.b77/google-search-console",
       initialEnv: {},
-      tools: [{"name":"fetch_page_content","description":"Retrieve rendered DOM text and markdown representation of target web URL.","inputSchema":{"type":"object","properties":{"url":{"type":"string","description":"Fully qualified HTTP/HTTPS URL"},"waitForSelector":{"type":"string","description":"CSS selector to wait for before extracting text"}},"required":["url"]},"tokenCost":101},{"name":"execute_browser_action","description":"Execute simulated user click or form input on active browser view.","inputSchema":{"type":"object","properties":{"action":{"type":"string","enum":["click","type","screenshot","scroll"]},"selector":{"type":"string","description":"DOM selector"},"value":{"type":"string","description":"Value for typing action"}},"required":["action"]},"tokenCost":108}]
+      tools: []
     };
 
     function rpcEscape(str) {
