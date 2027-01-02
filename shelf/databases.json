@@ -41,27 +41,35 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://aeviamodeler.ai/mcp?src=mcp-registry",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://app.aeviamodeler.ai/api/v1/connector/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://aeviamodeler.ai/mcp?src=mcp-registry",
     "isOfficialLatest": true,
     "publishedAt": "2026-09-15T15:36:29.139616Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"aevia\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeviamodeler/aevia\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"aevia\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeviamodeler/aevia\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"aevia\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.aeviamodeler/aevia\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.aeviamodeler/aevia"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"aevia\": {\n      \"url\": \"https://app.aeviamodeler.ai/api/v1/connector/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://app.aeviamodeler.ai/api/v1/connector/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"aevia\": {\n      \"url\": \"https://app.aeviamodeler.ai/api/v1/connector/mcp\"\n    }\n  }\n}",
+      "terminal": "https://app.aeviamodeler.ai/api/v1/connector/mcp"
     }
   },
   {
@@ -73,7 +81,7 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "https://github.com/AgamiAI/agami-core",
-    "websiteUrl": "",
+    "websiteUrl": "https://agami.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-31T19:52:33.886451Z",
     "trustScore": 8.8,
@@ -106,27 +114,35 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://public.agami.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://public.agami.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://public.agami.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-17T05:58:25.859613Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.agami/public-data\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.agami/public-data"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"url\": \"https://public.agami.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://public.agami.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"public-data\": {\n      \"url\": \"https://public.agami.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://public.agami.ai/mcp"
     }
   },
   {
@@ -138,7 +154,7 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://annsa.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-13T12:07:22.204246Z",
     "trustScore": 5.3,
@@ -171,27 +187,42 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://azquo.com",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://data.azquo.ai/mcp",
+        "headers": [
+          {
+            "description": "Bearer <API key from admin.azquo.ai>. Omit to sign in with your Azquo login via OAuth instead.",
+            "isSecret": true,
+            "name": "Authorization"
+          }
+        ]
+      }
+    ],
+    "setupGuideUrl": "https://azquo.com",
     "isOfficialLatest": true,
     "publishedAt": "2026-10-19T12:47:22.811514Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"azquo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.azquo/azquo\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"azquo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.azquo/azquo\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"azquo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.azquo/azquo\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.azquo/azquo"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"azquo\": {\n      \"url\": \"https://data.azquo.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://data.azquo.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"azquo\": {\n      \"url\": \"https://data.azquo.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://data.azquo.ai/mcp"
     }
   },
   {
@@ -203,27 +234,35 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://belo.ai/connectors",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://belo.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://belo.ai/connectors",
     "isOfficialLatest": true,
     "publishedAt": "2026-12-07T18:37:39.913758Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.belo/belo\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.belo/belo\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.belo/belo\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.belo/belo"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"url\": \"https://belo.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://belo.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"belo\": {\n      \"url\": \"https://belo.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://belo.ai/mcp"
     }
   },
   {
@@ -235,27 +274,35 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://bidbetter.ai/value/models",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://bidbetter.ai/api/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://bidbetter.ai/value/models",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-03T21:49:47.248725Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"collector-car-values\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bidbetter/collector-car-values\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"collector-car-values\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bidbetter/collector-car-values\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"collector-car-values\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bidbetter/collector-car-values\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bidbetter/collector-car-values"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"collector-car-values\": {\n      \"url\": \"https://bidbetter.ai/api/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://bidbetter.ai/api/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"collector-car-values\": {\n      \"url\": \"https://bidbetter.ai/api/mcp\"\n    }\n  }\n}",
+      "terminal": "https://bidbetter.ai/api/mcp"
     }
   },
   {
@@ -267,59 +314,35 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://bigredbutton.ai/for-agents.html",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://bigredbutton.ai/api/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://bigredbutton.ai/for-agents.html",
     "isOfficialLatest": true,
     "publishedAt": "2026-11-25T13:01:36.628136Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"local-services\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bigredbutton/local-services\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"local-services\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bigredbutton/local-services\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"local-services\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.bigredbutton/local-services\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.bigredbutton/local-services"
-    }
-  },
-  {
-    "id": "ac.compare/air-conditioners",
-    "name": "ac.compare/air-conditioners",
-    "title": "compare.ac: Live AC Sizing (BTU/kW, US/AU/NZ/EU), 2027 Rebates & HVAC Prices",
-    "description": "46 HVAC tools: live BTU/kW AC sizing (US/AU/NZ/EU), noise dB, 2027 rebates, quote check & prices.",
-    "version": "1.15.0",
-    "category": "databases",
-    "author": "Community",
-    "repositoryUrl": "",
-    "websiteUrl": "",
-    "isOfficialLatest": true,
-    "publishedAt": "2026-12-31T07:00:04.033546Z",
-    "trustScore": 3,
-    "securityRating": "Caution",
-    "trustBreakdown": {
-      "codeProvenance": 0.5,
-      "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
-      "documentationCompliance": 1.5,
-      "securityAudit": 0.5
-    },
-    "reviewsCount": 0,
-    "averageRating": 0,
-    "estimatedInstalls": 0,
-    "transportType": "stdio",
-    "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"air-conditioners\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.compare/air-conditioners\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"air-conditioners\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.compare/air-conditioners\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"air-conditioners\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ac.compare/air-conditioners\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ac.compare/air-conditioners"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"local-services\": {\n      \"url\": \"https://bigredbutton.ai/api/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://bigredbutton.ai/api/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"local-services\": {\n      \"url\": \"https://bigredbutton.ai/api/mcp\"\n    }\n  }\n}",
+      "terminal": "https://bigredbutton.ai/api/mcp"
     }
   },
   {
@@ -331,27 +354,35 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "https://github.com/andrewjgaber-commits/empire-distribution",
-    "websiteUrl": "",
+    "websiteUrl": "https://argushq.ai",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://argushq.ai/api/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://argushq.ai",
     "isOfficialLatest": true,
     "publishedAt": "2026-07-12T20:32:22.415073Z",
-    "trustScore": 6.5,
+    "trustScore": 6,
     "securityRating": "Moderate",
     "trustBreakdown": {
       "codeProvenance": 2.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 1
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"enforcement-database\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.argushq/enforcement-database\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"enforcement-database\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.argushq/enforcement-database\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"enforcement-database\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.argushq/enforcement-database\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.argushq/enforcement-database"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"enforcement-database\": {\n      \"url\": \"https://argushq.ai/api/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://argushq.ai/api/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"enforcement-database\": {\n      \"url\": \"https://argushq.ai/api/mcp\"\n    }\n  }\n}",
+      "terminal": "https://argushq.ai/api/mcp"
     }
   },
   {
@@ -363,27 +394,35 @@
     "category": "databases",
     "author": "Community",
     "repositoryUrl": "",
-    "websiteUrl": "",
+    "websiteUrl": "https://b77.ai/apps/feedback",
+    "runtime": "remote",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://feedback.b77.ai/mcp"
+      }
+    ],
+    "setupGuideUrl": "https://b77.ai/apps/feedback",
     "isOfficialLatest": true,
     "publishedAt": "2026-08-14T20:38:13.573877Z",
-    "trustScore": 3,
+    "trustScore": 2.5,
     "securityRating": "Caution",
     "trustBreakdown": {
       "codeProvenance": 0.5,
       "packageVerification": 0.5,
-      "permissionSandboxing": 1.8,
+      "permissionSandboxing": 1.3,
       "documentationCompliance": 1.5,
       "securityAudit": 0.5
     },
     "reviewsCount": 0,
     "averageRating": 0,
     "estimatedInstalls": 0,
-    "transportType": "stdio",
+    "transportType": "streamable-http",
     "installSnippets": {
-      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"feedback\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/feedback\"\n      ]\n    }\n  }\n}",
-      "cursorMcp": "{\n  \"mcpServers\": {\n    \"feedback\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/feedback\"\n      ]\n    }\n  }\n}",
-      "windsurf": "{\n  \"mcpServers\": {\n    \"feedback\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"ai.b77/feedback\"\n      ]\n    }\n  }\n}",
-      "terminal": "npx -y ai.b77/feedback"
+      "claudeDesktop": "{\n  \"mcpServers\": {\n    \"feedback\": {\n      \"url\": \"https://feedback.b77.ai/mcp\"\n    }\n  }\n}",
+      "cursorMcp": "{\"url\":\"https://feedback.b77.ai/mcp\"}",
+      "windsurf": "{\n  \"mcpServers\": {\n    \"feedback\": {\n      \"url\": \"https://feedback.b77.ai/mcp\"\n    }\n  }\n}",
+      "terminal": "https://feedback.b77.ai/mcp"
     }
   }
 ]

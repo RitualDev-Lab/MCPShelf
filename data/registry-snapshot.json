@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:58:19.551Z",
+  "updatedAt": "2027-01-02T04:31:17.328Z",
   "servers": [
     {
       "id": "io.github.RitualDev-Lab/agentshield",
@@ -2312,6 +2312,12 @@
       "shellExec": false
     },
     {
+      "id": "ai.avair/avair",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "ai.avalonx/signal",
       "license": "MIT",
       "envKeys": [],
@@ -3342,6 +3348,12 @@
       "shellExec": false
     },
     {
+      "id": "agency.jadehouse/jade-house",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
       "id": "academy.jasonlau/classes",
       "license": "MIT",
       "envKeys": [],
@@ -3385,6 +3397,12 @@
     },
     {
       "id": "ae.lipslay/concierge",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ae.logico/website",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
@@ -3524,6 +3542,12 @@
     {
       "id": "agency.kesey/pretrip",
       "packageIdentifier": "pretrip-mcp",
+      "license": "MIT",
+      "envKeys": [],
+      "shellExec": false
+    },
+    {
+      "id": "ai.apicalculator/prices",
       "license": "MIT",
       "envKeys": [],
       "shellExec": false
