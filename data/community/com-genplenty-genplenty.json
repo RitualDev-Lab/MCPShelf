@@ -1,0 +1,32 @@
+{
+  "id": "com.genplenty/genplenty",
+  "title": "GenPlenty MCP",
+  "description": "Hosted Streamable HTTP service for image and video generation. Use find_models and prepare_generation for a free quote, then authorize a credit-consuming generation and retrieve the output. Sign in via OAuth with PKCE.",
+  "repositoryUrl": "https://github.com/CreativeValue/genplenty-mcp",
+  "category": "ai-agents",
+  "websiteUrl": "https://genplenty.com/",
+  "version": "1.0.0",
+  "serverJson": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.genplenty/genplenty",
+    "title": "GenPlenty",
+    "description": "Generate AI images and videos, check costs, and download files with GenPlenty MCP.",
+    "version": "1.0.0",
+    "websiteUrl": "https://github.com/CreativeValue/genplenty-mcp#readme",
+    "icons": [
+      {
+        "src": "https://genplenty.com/favicon.svg",
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ]
+      }
+    ],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://genplenty.com/api/mcp"
+      }
+    ]
+  }
+}
