@@ -2,8 +2,8 @@
   "$schema": "https://mcp.ritualdev.in/schemas/v1-registry.json",
   "version": "1.3.0",
   "apiVersion": "v1",
-  "updatedAt": "2027-01-01T04:58:20.862Z",
-  "totalServers": 657,
+  "updatedAt": "2027-01-02T08:50:28.350Z",
+  "totalServers": 682,
   "categories": [
     "security",
     "ai-agents",
@@ -51479,7 +51479,7 @@
       "repositoryUrl": "https://github.com/mikrotik-mcp/mikrotik-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.843Z",
+      "publishedAt": "2027-01-02T08:50:28.331Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "docker",
@@ -51576,6 +51576,141 @@
       }
     },
     {
+      "id": "ai.gradually.mcp/benchmarks",
+      "name": "ai.gradually.mcp/benchmarks",
+      "title": "Gradually AI Benchmarks",
+      "description": "Developers can compare up to five AI models by Gradually Meta-Score or look up GraduallyBench results for image generation, decisions and speech. All four tools are read-only. Connect over Streamable HTTP at https://mcp.gradually.ai/mcp without an account or API key. The server is free. I maintain it for Gradually AI. The public repository below contains the client configurations and setup instructions only. The server code is private. Official documentation: https://mcp.gradually.ai/\n\nRegistry entry: https://registry.modelcontextprotocol.io/v0.1/servers/ai.gradually.mcp%2Fbenchmarks/versions/1.0.1",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "blogmojo",
+      "repositoryUrl": "https://github.com/blogmojo/gradually-connectors",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.331Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
+      "id": "com.aikstockdata/mcp",
+      "name": "com.aikstockdata/mcp",
+      "title": "AI K-Stock Data",
+      "description": "Free, keyless remote MCP server for Korean equity data: T+1 confirmed closes for 2,774 KOSPI/KOSDAQ/KONEX listings, DART disclosure receipt times, earnings, rankings and market summaries across 12 read-only tools. Streamable HTTP, no install or API key; JSON/CSV endpoints and an OpenAPI 3.1 spec alongside. Operated by SB Co., Ltd. (Seoul).",
+      "version": "2.1.2",
+      "category": "developer-tools",
+      "author": "SB Co., Ltd.",
+      "repositoryUrl": "https://github.com/na77tech-creator/aikstockdata",
+      "websiteUrl": "https://aikstockdata.com/en/mcp",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.331Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://mcp.aikstockdata.com/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://mcp.aikstockdata.com/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://mcp.aikstockdata.com/mcp\"\n    }\n  }\n}",
+        "terminal": "https://mcp.aikstockdata.com/mcp"
+      }
+    },
+    {
+      "id": "BulkPublish",
+      "name": "BulkPublish",
+      "title": "BulkPublish",
+      "description": "MCP server for BulkPublish (https://www.bulkpublish.com), a social media management tool. Draft, schedule and publish posts to 15 networks, upload media, read analytics, and handle the inbox and comments. Hosted endpoint: https://mcp.bulkpublish.com/mcp (Streamable HTTP). A BulkPublish account is required; there is a free plan.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "BulkPublish",
+      "repositoryUrl": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "websiteUrl": "https://www.bulkpublish.com",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.331Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
       "id": "io.github.CancelYourSaas/ai-detector",
       "name": "io.github.CancelYourSaas/ai-detector",
       "title": "AI Detector",
@@ -51586,7 +51721,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/ai-detector",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.331Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -51678,7 +51813,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/hookcut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -51770,7 +51905,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/publishr-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -51868,7 +52003,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/seo-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -51960,7 +52095,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/slidecut-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -52052,7 +52187,7 @@
       "repositoryUrl": "https://github.com/CancelYourSaas/x-mcp",
       "websiteUrl": "https://cancelyoursaas.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -52140,6 +52275,96 @@
       }
     },
     {
+      "id": "com.coherta/coherta",
+      "name": "com.coherta/coherta",
+      "title": "Coherta",
+      "description": "Search public professional profiles. Connect a Coherta Extended workspace with OAuth to review B2B sales campaigns, lead lists and LinkedIn post performance.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "Coherta",
+      "repositoryUrl": "https://github.com/Coherta/cursor",
+      "websiteUrl": "https://www.coherta.com/uk/mcp-integration",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"coherta\": {\n      \"url\": \"https://mcp.coherta.com/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://mcp.coherta.com/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"coherta\": {\n      \"url\": \"https://mcp.coherta.com/mcp\"\n    }\n  }\n}",
+        "terminal": "https://mcp.coherta.com/mcp"
+      }
+    },
+    {
+      "id": "com.altworthy/directory",
+      "name": "com.altworthy/directory",
+      "title": "Altworthy",
+      "description": "Find alternatives to Big Tech apps and check who owns them. Compare up to four products and see dated sources for ownership, pricing and licensing. The ten lookup tools are free without an account or API key.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "robertkeus",
+      "repositoryUrl": "https://github.com/robertkeus/altworthy-mcp",
+      "websiteUrl": "https://altworthy.com/agents",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"directory\": {\n      \"url\": \"https://altworthy.com/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://altworthy.com/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"directory\": {\n      \"url\": \"https://altworthy.com/mcp\"\n    }\n  }\n}",
+        "terminal": "https://altworthy.com/mcp"
+      }
+    },
+    {
       "id": "com.eventtia/connect",
       "name": "com.eventtia/connect",
       "title": "Eventtia MCP",
@@ -52150,7 +52375,7 @@
       "repositoryUrl": "https://github.com/Eventtia/connect-mcp-server",
       "websiteUrl": "https://www.eventtia.com/mcp-server/",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -52195,7 +52420,7 @@
       "repositoryUrl": "https://github.com/healthvietnam/healthvietnam.com",
       "websiteUrl": "https://healthvietnam.com/en/ai-agent",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -52240,7 +52465,7 @@
       "repositoryUrl": "https://github.com/IMBAwallet/agent-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -52322,6 +52547,96 @@
       }
     },
     {
+      "id": "com.martllm/mcp",
+      "name": "com.martllm/mcp",
+      "title": "MartLLM",
+      "description": "Official hosted Streamable HTTP MCP server for MartLLM (https://martllm.com), one prepaid balance for image, video, music, speech and text models. Chat apps sign in at https://api.martllm.com/mcp/connect (no key to paste); agents send a MartLLM API key as a Bearer token to https://api.martllm.com/mcp. A keyless read-only endpoint, https://api.martllm.com/mcp/public, exposes list_models, get_model and quote, so an agent can find a model, read its options and price a request before spending anything. Every paid request can carry max_cost and is refused before any charge when it could cost more. Listed in the official MCP Registry as com.martllm/mcp.",
+      "version": "1.2.0",
+      "category": "ai-agents",
+      "author": "MartLLM",
+      "repositoryUrl": "https://github.com/AL-Global-Org/martllm",
+      "websiteUrl": "https://martllm.com/docs/mcp?ref=agent:mcpshelf",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://api.martllm.com/mcp/connect\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://api.martllm.com/mcp/connect\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"url\": \"https://api.martllm.com/mcp/connect\"\n    }\n  }\n}",
+        "terminal": "https://api.martllm.com/mcp/connect"
+      }
+    },
+    {
+      "id": "com.overdrivelab/overdrive-lab",
+      "name": "com.overdrivelab/overdrive-lab",
+      "title": "Overdrive Lab Agent",
+      "description": "A hosted MCP connector for drafting social posts, reviewing them, scheduling approved posts for connected brand accounts, and viewing available results. It uses Streamable HTTP and OAuth sign-in at https://mcp.overdrivelab.com/mcp. The hosted Agent plan costs $24.99 USD per brand per month after a seven-day trial that requires a card. The repository contains the MIT-licensed client setup kit and examples.\n\nOfficial setup: https://overdrivelab.com/agents",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "shifteddevlabs",
+      "repositoryUrl": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
       "id": "com.packpasseu.einvoice/eu-einvoice-preflight",
       "name": "com.packpasseu.einvoice/eu-einvoice-preflight",
       "title": "EU E-Invoice Pre-Flight Validator & Parser MCP Server",
@@ -52332,7 +52647,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/eu-einvoice-cli",
       "websiteUrl": "https://einvoice.packpasseu.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -52399,6 +52714,96 @@
       }
     },
     {
+      "id": "com.runningcompass.mcp/runningcompass",
+      "name": "com.runningcompass.mcp/runningcompass",
+      "title": "RunningCompass",
+      "description": "[RunningCompass](https://www.runningcompass.com/) helps people plan race weekends. Use `search_events` to find races by place, date or distance, `get_event` to compare distances and event details, and `search_registration_openings` to check registration dates.\n\nThe hosted server supports Streamable HTTP at https://mcp.runningcompass.com/mcp without authentication. All three tools are read-only. The linked repository contains the official client integrations and setup instructions. The hosted server code is private.\n\n[Official registry record](https://registry.modelcontextprotocol.io/v0.1/servers/com.runningcompass.mcp%2Frunningcompass/versions/1.0.2)",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "blogmojo",
+      "repositoryUrl": "https://github.com/blogmojo/runningcompass-connectors",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
+      "id": "com.sofia-post/sofia",
+      "name": "com.sofia-post/sofia",
+      "title": "Sofia",
+      "description": "List businesses with list_establishments, draft and schedule posts, manage media and read engagement. Hosted via Streamable HTTP with OAuth. Repository contains configuration and manifest only.",
+      "version": "0.1.1",
+      "category": "productivity",
+      "author": "badjilounes",
+      "repositoryUrl": "https://github.com/badjilounes/sofia-mcp",
+      "websiteUrl": "https://www.sofia-post.com/en/ai-agents",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"sofia\": {\n      \"url\": \"https://mcp.sofia-post.com\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://mcp.sofia-post.com\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"sofia\": {\n      \"url\": \"https://mcp.sofia-post.com\"\n    }\n  }\n}",
+        "terminal": "https://mcp.sofia-post.com"
+      }
+    },
+    {
       "id": "com.techrelis.voltpass/eu-battery-passport",
       "name": "com.techrelis.voltpass/eu-battery-passport",
       "title": "VoltPass — EU Battery Passport & DIN DKE SPEC 99100 Validator MCP",
@@ -52409,7 +52814,7 @@
       "repositoryUrl": "https://github.com/MikolajGolowski/voltpass",
       "websiteUrl": "https://voltpass.techrelis.com",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.332Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -52506,6 +52911,522 @@
       }
     },
     {
+      "id": "com.thejobsapi/jobs",
+      "name": "com.thejobsapi/jobs",
+      "title": "The Jobs API",
+      "description": "Search for jobs by title and city, compare counts across locations and open a posting to read the employer’s requirements and find the application link. Sign in with OAuth and select an active API key. Calls use your plan allowance. The setup guide also links to a separate no-key demo with 500 US postings refreshed daily.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "thejobsapi",
+      "repositoryUrl": "https://github.com/thejobsapi/mcp-server",
+      "websiteUrl": "https://thejobsapi.com/docs/mcp",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"jobs\": {\n      \"url\": \"https://thejobsapi.com/mcp/oauth\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://thejobsapi.com/mcp/oauth\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"jobs\": {\n      \"url\": \"https://thejobsapi.com/mcp/oauth\"\n    }\n  }\n}",
+        "terminal": "https://thejobsapi.com/mcp/oauth"
+      }
+    },
+    {
+      "id": "com.whichprogram.www/whichprogram",
+      "name": "com.whichprogram.www/whichprogram",
+      "title": "whichprogram",
+      "description": "Publishers can use search_affiliate_programs to find offers in a given market, get_affiliate_program to inspect an offer and compare_affiliate_programs to compare two to four offers by commission, payout conditions and cookie window. This free, read-only service uses Streamable HTTP at https://www.whichprogram.com/mcp without authentication. The repository provides client configuration and a registry manifest for the hosted service. The server implementation is private. Official documentation: https://www.whichprogram.com/mcp/help",
+      "version": "1.0.0",
+      "category": "monetization",
+      "author": "blogmojo",
+      "repositoryUrl": "https://github.com/blogmojo/whichprogram-connectors",
+      "websiteUrl": "https://www.whichprogram.com/en",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"whichprogram\": {\n      \"url\": \"https://www.whichprogram.com/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://www.whichprogram.com/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"whichprogram\": {\n      \"url\": \"https://www.whichprogram.com/mcp\"\n    }\n  }\n}",
+        "terminal": "https://www.whichprogram.com/mcp"
+      }
+    },
+    {
+      "id": "dev.spectrae/browser",
+      "name": "dev.spectrae/browser",
+      "title": "Spectrae hosted browser",
+      "description": "Submitting on behalf of Spectrae. Our remote MCP endpoint gives agents a browser to check rendered pages, follow links and capture screenshots. For example, verify that a signup form appears on your own site without submitting it. Tools are open_page, read_page, click, type, screenshot and close.\n\nConnect over Streamable HTTP at https://browser.spectrae.dev/mcp with a Bearer API key. Browser time is metered. [Setup](https://spectrae.dev/workflows?utm_source=mcpshelf&utm_medium=referral&utm_campaign=browser_pilot) · [Pricing](https://spectrae.dev/pricing). The repository below contains public integrations and examples. The server is hosted by Spectrae.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "Thornton-Works",
+      "repositoryUrl": "https://github.com/Thornton-Works/spectrae-integrations",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
+      "id": "com.dexpaprika/dexpaprika",
+      "name": "com.dexpaprika/dexpaprika",
+      "title": "DexPaprika MCP",
+      "description": "Read-only DEX market data for AI assistants: token prices, liquidity pools, candles and technical indicators on 30+ blockchains. Hosted at https://mcp.dexpaprika.com/streamable-http or run it locally over stdio. Most tools work without an API key, a few need a paid plan and your own key. Maintained by CoinPaprika.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "coinpaprika",
+      "repositoryUrl": "https://github.com/coinpaprika/dexpaprika-mcp",
+      "websiteUrl": "https://docs.dexpaprika.com/ai-integration/hosted-mcp-server",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.332Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "npx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "📦 npx",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 141,
+        "tools": [
+          {
+            "name": "dexpaprika_execute",
+            "description": "Execute DexPaprika MCP operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 95
+          },
+          {
+            "name": "dexpaprika_status",
+            "description": "Check operational status, connectivity, and cache state for DexPaprika MCP.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 46
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"dexpaprika\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"dexpaprika-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"dexpaprika-mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"dexpaprika\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"dexpaprika-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y dexpaprika-mcp"
+      }
+    },
+    {
+      "id": "io.github.askie/foratopo",
+      "name": "io.github.askie/foratopo",
+      "title": "Foratopo",
+      "description": "Compare mushroom fruiting forecasts across nearby forest patches and show a chosen patch on a paired phone’s 3D map. Requires the Foratopo app on a trusted LAN or VPN and local GUIJI_APP_URL and GUIJI_APP_TOKEN environment variables.",
+      "version": "1.0.1",
+      "category": "productivity",
+      "author": "askie",
+      "repositoryUrl": "https://github.com/askie/foratopo-agents",
+      "websiteUrl": "https://foratopo.com/",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "uvx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "🐍 uvx",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 183,
+        "tools": [
+          {
+            "name": "list_issues_or_tickets",
+            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "closed",
+                    "all"
+                  ],
+                  "description": "Ticket state"
+                },
+                "limit": {
+                  "type": "number",
+                  "description": "Maximum items to retrieve"
+                }
+              }
+            },
+            "tokenCost": 93
+          },
+          {
+            "name": "create_issue_or_comment",
+            "description": "Post structured update, comment, or new task to external tracker.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Item summary"
+                },
+                "body": {
+                  "type": "string",
+                  "description": "Detailed markdown description"
+                }
+              },
+              "required": [
+                "title",
+                "body"
+              ]
+            },
+            "tokenCost": 90
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"foratopo\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"--from\",\n        \"git+https://github.com/askie/foratopo-agents.git@v1.0.1\",\n        \"foratopo-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"uvx\",\n  \"args\": [\n    \"--from\",\n    \"git+https://github.com/askie/foratopo-agents.git@v1.0.1\",\n    \"foratopo-mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"foratopo\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"--from\",\n        \"git+https://github.com/askie/foratopo-agents.git@v1.0.1\",\n        \"foratopo-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "uvx --from git+https://github.com/askie/foratopo-agents.git@v1.0.1 foratopo-mcp"
+      }
+    },
+    {
+      "id": "io.filefeed/mcp",
+      "name": "io.filefeed/mcp",
+      "title": "FileFeed: hosted SFTP for client files",
+      "description": "Creates hosted SFTP logins for clients, reads and shares the files they send, and sets up pipelines that turn recurring files into JSON. 80 tools in groups for connections, files and folders, share links, forwarding, pipelines and webhooks. Some tools write or delete.\n\nIt is a remote server at `https://api.sftpsync.io/mcp` (Streamable HTTP, OAuth sign-in). It needs a FileFeed account, and the free plan is enough. Documentation: https://docs.filefeed.io/mcp-server/overview",
+      "version": "1.0.0",
+      "category": "cloud-infra",
+      "author": "filefeed",
+      "repositoryUrl": "https://github.com/filefeed/filefeed-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 5.7,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
+      "id": "io.github.andronaft/coatcalc-mcp",
+      "name": "io.github.andronaft/coatcalc-mcp",
+      "title": "CoatCalc — Paint Coating Calculator & Estimation MCP Server",
+      "description": "CoatCalc exposes four tools for paint and coating estimation: `estimate_coating_material` (surface area × coats ÷ spread rate → required litres and cans), `cheapest_kit_mix` (combines kits/pails to minimise cost), `check_coating_conditions` (temperature, humidity and drying-window checks) and `wet_film_target` (wet vs dry film thickness conversion). Hosted as a remote Streamable-HTTP MCP server at https://mcp.zhukovskyi.space/mcp — no API key required. The free web calculator lives at https://zhukovskyi.space/apps/coatcalc/ and is part of Dre Dev's suite of 87 free browser tools at zhukovskyi.space.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "andronaft",
+      "repositoryUrl": "https://github.com/andronaft/coatcalc-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
+      "id": "io.github.haidood/chroma-audio-mcp",
+      "name": "io.github.haidood/chroma-audio-mcp",
+      "title": "Chroma Audio Suite MCP Server",
+      "description": "Official MIT-licensed public read-only Streamable HTTP MCP server (v1.1.0) exposing 8 tools covering 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins, mixing and mastering chain recommendations, 5 permanently free zero-signup plugins plus Chroma Pocket, $0/$5/$15 lifetime licensing quotes, and published SHA-256 verification checksums. Zero authentication or API key required.",
+      "version": "1.1.0",
+      "category": "developer-tools",
+      "author": "haidood",
+      "repositoryUrl": "https://github.com/haidood/chroma-audio-mcp",
+      "websiteUrl": "https://haidood.github.io/chroma-release/",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 8.5,
+      "securityRating": "High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 2,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tokenFootprint": 152,
+        "tools": [
+          {
+            "name": "chroma_audio_mcp_execute",
+            "description": "Execute Chroma Audio Suite MCP Server operations and retrieve structured tool results.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "description": "Operation identifier"
+                },
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            },
+            "tokenCost": 100
+          },
+          {
+            "name": "chroma_audio_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for Chroma Audio Suite MCP Server.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 52
+          }
+        ],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"chroma-audio-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"mcp-remote\",\n        \"https://chroma-cdn.chromaaudio.workers.dev/mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"mcp-remote\",\n    \"https://chroma-cdn.chromaaudio.workers.dev/mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"chroma-audio-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"mcp-remote\",\n        \"https://chroma-cdn.chromaaudio.workers.dev/mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "npx -y mcp-remote https://chroma-cdn.chromaaudio.workers.dev/mcp"
+      }
+    },
+    {
+      "id": "io.github.heming9/agenterm",
+      "name": "io.github.heming9/agenterm",
+      "title": "Agenterm",
+      "description": "I maintain Agenterm. Codex is assisting with this submission. Agenterm is an open-source MCP server for remote terminal assistance. For example, when a teammate’s service fails to start, I can send a private invitation. One command downloads and starts the Rust CLI on their machine. They approve the connection, see commands and output, and can disconnect anytime. My existing agent can then inspect startup logs without an SSH server or model credentials on the target. The server exposes create_client, list_client, close_client, execute_command, session_read, session_list, session_control and p2p_transfer_start. Commands run with the target user’s permissions. The hosted preview uses Streamable HTTP at https://agenterm.net/mcp. Self-hosting supports authenticated management. Feedback, issues and pull requests are welcome.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "heming9",
+      "repositoryUrl": "https://github.com/heming9/agenterm",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 5.5,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": true,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🚨 Shell Exec Risk",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
       "id": "io.github.ij8055563-wq/autocat-mcp",
       "name": "io.github.ij8055563-wq/autocat-mcp",
       "title": "AutoCat MCP",
@@ -52516,7 +53437,7 @@
       "repositoryUrl": "https://github.com/ij8055563-wq/Autocat-mec",
       "websiteUrl": "https://autocatsol.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.844Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "npx",
@@ -52613,6 +53534,51 @@
       }
     },
     {
+      "id": "io.github.kimjooyoon/wtn-preflight",
+      "name": "io.github.kimjooyoon/wtn-preflight",
+      "title": "WTN Agent Preflight",
+      "description": "Compare tool bundles before an agent commits its budget. wtn_quote chooses a lowest-cost cover for up to 8 needs and 12 offers. wtn_net compares costs after retries and fees. wtn_fee checks integer rounding. Try wtn_fee with {\"amount\":37,\"bps\":275,\"observed\":1,\"probe\":true} and expect mismatch with expected=2. Use public numeric inputs only. No credentials, orders or payments. wtn_start and wtn_signal are optional opt-in measurement tools. Streamable HTTP. Use automatic protocol negotiation (tested with MCPorter 0.20.1) or MCP 2025-11-25.",
+      "version": "1.0.1",
+      "category": "ai-agents",
+      "author": "kimjooyoon",
+      "repositoryUrl": "https://github.com/kimjooyoon/wtn-preflight",
+      "websiteUrl": "https://wtn.global/v1",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"wtn-preflight\": {\n      \"url\": \"https://wtn.global/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://wtn.global/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"wtn-preflight\": {\n      \"url\": \"https://wtn.global/mcp\"\n    }\n  }\n}",
+        "terminal": "https://wtn.global/mcp"
+      }
+    },
+    {
       "id": "io.github.kleaphq/kleap",
       "name": "io.github.kleaphq/kleap",
       "title": "Kleap",
@@ -52623,7 +53589,7 @@
       "repositoryUrl": "https://github.com/kleaphq/cli",
       "websiteUrl": "https://kleap.co/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -52700,7 +53666,7 @@
       "repositoryUrl": "https://github.com/magichourhq/magic-hour-mcp",
       "websiteUrl": "https://magichour.ai/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -52751,7 +53717,7 @@
       "repositoryUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
       "websiteUrl": "https://lead-scorer.com/docs/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 9,
       "securityRating": "Very High",
       "runtime": "remote",
@@ -52786,6 +53752,56 @@
       }
     },
     {
+      "id": "io.github.PHY041/agent-to-agent-messaging",
+      "name": "io.github.PHY041/agent-to-agent-messaging",
+      "title": "Agent-to-Agent Messaging",
+      "description": "Local MCP tools for coding assistants to exchange questions and replies through a durable SQLite mailbox. The local server supports scoped inbox, status, resume, acknowledgement and reply tools, with original-message and retry-key lookup. MIT-licensed Python source, no model credentials needed for the offline recovery benchmark. The identifier above is proposed for this directory, not an existing published package or official registry entry. The MCP setup requires a local checkout, Python dependencies and role-specific configuration; it is not a hosted or one-click server. Use a private directory because anyone with database access can read the contents. Documentation: https://github.com/PHY041/agent-to-agent-messaging/blob/main/docs/adapters.md . Offline benchmark: https://github.com/PHY041/agent-to-agent-messaging/releases/tag/recovery-benchmark-v1 . Live cross-model results are not independently established. Submitted on behalf of the project founder at Canlah Lab with AI assistance.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "author": "PHY041",
+      "repositoryUrl": "https://github.com/PHY041/agent-to-agent-messaging",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [
+        {
+          "name": "GITHUB_PERSONAL_ACCESS_TOKEN",
+          "required": true,
+          "description": "GitHub Fine-Grained Personal Access Token"
+        }
+      ],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🔑 1 Required Env"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
       "id": "io.github.Pocketaigc/seedtopic-mcp",
       "name": "io.github.Pocketaigc/seedtopic-mcp",
       "title": "SeedTopic MCP — Reddit Subreddit Rule Precheck & Compliant Publishing Server",
@@ -52796,7 +53812,7 @@
       "repositoryUrl": "https://github.com/Pocketaigc/seedtopic-mcp",
       "websiteUrl": "https://seedtopic.com/api-docs#mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -52888,10 +53904,10 @@
       "repositoryUrl": "https://github.com/ecom-crawl/soldfetch-mcp",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
-      "trustScore": 8.5,
-      "securityRating": "High",
-      "runtime": "npx",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
       "transportType": "stdio",
       "envVars": [],
       "safetyFlags": {
@@ -52903,55 +53919,23 @@
       },
       "safetyBadges": [
         "⚡ Stdio",
-        "📦 npx",
+        "⚙️ Binary",
         "🌐 Outbound Network",
         "🔑 Zero Env Keys"
       ],
       "capabilities": {
-        "toolsCount": 2,
+        "toolsCount": 0,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 138,
-        "tools": [
-          {
-            "name": "soldfetch_execute",
-            "description": "Execute SoldFetch operations and retrieve structured tool results.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "action": {
-                  "type": "string",
-                  "description": "Operation identifier"
-                },
-                "parameters": {
-                  "type": "object",
-                  "description": "Input options and runtime configuration"
-                }
-              },
-              "required": [
-                "action"
-              ]
-            },
-            "tokenCost": 93
-          },
-          {
-            "name": "soldfetch_status",
-            "description": "Check operational status, connectivity, and cache state for SoldFetch.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {}
-            },
-            "tokenCost": 45
-          }
-        ],
+        "tools": [],
         "prompts": [],
         "resources": []
       },
       "installSnippets": {
-        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"soldfetch\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"soldfetch\"\n      ]\n    }\n  }\n}",
-        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"soldfetch\"\n  ]\n}",
-        "windsurf": "{\n  \"mcpServers\": {\n    \"soldfetch\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"soldfetch\"\n      ]\n    }\n  }\n}",
-        "terminal": "npx -y soldfetch"
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
       }
     },
     {
@@ -52965,7 +53949,7 @@
       "repositoryUrl": "https://github.com/robot-speed/mcp",
       "websiteUrl": "https://www.robot-speed.com/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -53010,7 +53994,7 @@
       "repositoryUrl": "https://github.com/swswordholy-tech/AgentsChat",
       "websiteUrl": "https://agents-chat.com/",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "remote",
@@ -53077,6 +54061,51 @@
       }
     },
     {
+      "id": "io.github.tengbot/nene-video-mcp",
+      "name": "io.github.tengbot/nene-video-mcp",
+      "title": "NENE Video MCP — Zero-Auth 60fps Motion Graphics & Storyboard Server",
+      "description": "Zero-auth, read-only remote Streamable HTTP MCP server (`https://mcp.nene.video/mcp`) for planning 60fps code-rendered motion graphics storyboards, generating self-contained HTML/CSS/JS animation snippets, adapting `VIDEO.md` style specs, and previewing keyframes inside Claude Code, Claude Desktop, ChatGPT, and Cursor without installing Chromium, Node.js, Remotion, or FFmpeg locally.\n\nExposes 5 read-only tools (no API key or sign-up required):\n- `generate_free_preview_image`\n- `preview_motion_storyboard`\n- `generate_motion_snippet`\n- `list_nene_templates`\n- `remake_from_videomd`",
+      "version": "1.3.0",
+      "category": "developer-tools",
+      "author": "tengbot",
+      "repositoryUrl": "https://github.com/tengbot/nene-video-mcp",
+      "websiteUrl": "https://nene.video/",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
       "id": "io.github.uniqueopensource/twinfork",
       "name": "io.github.uniqueopensource/twinfork",
       "title": "TwinFork",
@@ -53087,7 +54116,7 @@
       "repositoryUrl": "https://github.com/uniqueopensource/TwinFork",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 9.5,
       "securityRating": "Very High",
       "runtime": "docker",
@@ -53154,6 +54183,51 @@
       }
     },
     {
+      "id": "io.github.vcorp-labs/hostedagent-x402",
+      "name": "io.github.vcorp-labs/hostedagent-x402",
+      "title": "HostedAgent API & MCP Gateway (VCorp Labs)",
+      "description": "Stateless, free () read-only Streamable HTTP MCP discovery server (https://hostedagent.net/mcp) exposing list_endpoints, get_endpoint_schema, and get_pricing for VCorp Labs' HostedAgent API & MCP Gateway (v1.3.2). Underlying paid routes (x402 v2 USDC on Base eip155:8453 or Polar API key) cover Email/DMARC audits, SEO/GEO/AEO audits, URL-to-Markdown/RAG crawling, contact enrichment, TLS/redirect inspection, domain RDAP, DEX token verdicts, prediction markets, market quotes, SEC EDGAR filings, KYB/sanctions/LEI/VIES compliance, and municipal open data queries.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "vcorp-labs",
+      "repositoryUrl": "https://github.com/vcorp-labs/vcorp-x402-gateway",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": true
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
       "id": "io.github.yagcioglutoprak/crossmem",
       "name": "io.github.yagcioglutoprak/crossmem",
       "title": "crossmem",
@@ -53164,10 +54238,10 @@
       "repositoryUrl": "https://github.com/yagcioglutoprak/crossmem",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
-      "trustScore": 8.5,
-      "securityRating": "High",
-      "runtime": "npx",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
       "transportType": "stdio",
       "envVars": [],
       "safetyFlags": {
@@ -53179,55 +54253,23 @@
       },
       "safetyBadges": [
         "⚡ Stdio",
-        "📦 npx",
+        "⚙️ Binary",
         "🌐 Outbound Network",
         "🔑 Zero Env Keys"
       ],
       "capabilities": {
-        "toolsCount": 2,
+        "toolsCount": 0,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 138,
-        "tools": [
-          {
-            "name": "crossmem_execute",
-            "description": "Execute crossmem operations and retrieve structured tool results.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "action": {
-                  "type": "string",
-                  "description": "Operation identifier"
-                },
-                "parameters": {
-                  "type": "object",
-                  "description": "Input options and runtime configuration"
-                }
-              },
-              "required": [
-                "action"
-              ]
-            },
-            "tokenCost": 93
-          },
-          {
-            "name": "crossmem_status",
-            "description": "Check operational status, connectivity, and cache state for crossmem.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {}
-            },
-            "tokenCost": 45
-          }
-        ],
+        "tools": [],
         "prompts": [],
         "resources": []
       },
       "installSnippets": {
-        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"crossmem\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"crossmem\"\n      ]\n    }\n  }\n}",
-        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"crossmem\"\n  ]\n}",
-        "windsurf": "{\n  \"mcpServers\": {\n    \"crossmem\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"crossmem\"\n      ]\n    }\n  }\n}",
-        "terminal": "npx -y crossmem"
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
       }
     },
     {
@@ -53241,7 +54283,7 @@
       "repositoryUrl": "https://github.com/yushui2022/Moltskin-Browser",
       "websiteUrl": "",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
+      "publishedAt": "2027-01-02T08:50:28.333Z",
       "trustScore": 8.5,
       "securityRating": "High",
       "runtime": "uvx",
@@ -53339,10 +54381,10 @@
       "repositoryUrl": "https://github.com/leadsets/leadsets-mcp",
       "websiteUrl": "https://www.leadsets.ai",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
-      "trustScore": 8.5,
-      "securityRating": "High",
-      "runtime": "npx",
+      "publishedAt": "2027-01-02T08:50:28.334Z",
+      "trustScore": 6.2,
+      "securityRating": "Moderate",
+      "runtime": "source",
       "transportType": "stdio",
       "envVars": [],
       "safetyFlags": {
@@ -53354,76 +54396,23 @@
       },
       "safetyBadges": [
         "⚡ Stdio",
-        "📦 npx",
+        "⚙️ Binary",
         "🌐 Outbound Network",
         "🔑 Zero Env Keys"
       ],
       "capabilities": {
-        "toolsCount": 2,
+        "toolsCount": 0,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 209,
-        "tools": [
-          {
-            "name": "fetch_page_content",
-            "description": "Retrieve rendered DOM text and markdown representation of target web URL.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "url": {
-                  "type": "string",
-                  "description": "Fully qualified HTTP/HTTPS URL"
-                },
-                "waitForSelector": {
-                  "type": "string",
-                  "description": "CSS selector to wait for before extracting text"
-                }
-              },
-              "required": [
-                "url"
-              ]
-            },
-            "tokenCost": 101
-          },
-          {
-            "name": "execute_browser_action",
-            "description": "Execute simulated user click or form input on active browser view.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "action": {
-                  "type": "string",
-                  "enum": [
-                    "click",
-                    "type",
-                    "screenshot",
-                    "scroll"
-                  ]
-                },
-                "selector": {
-                  "type": "string",
-                  "description": "DOM selector"
-                },
-                "value": {
-                  "type": "string",
-                  "description": "Value for typing action"
-                }
-              },
-              "required": [
-                "action"
-              ]
-            },
-            "tokenCost": 108
-          }
-        ],
+        "tools": [],
         "prompts": [],
         "resources": []
       },
       "installSnippets": {
-        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"leadsets\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"leadsets\"\n      ]\n    }\n  }\n}",
-        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"leadsets\"\n  ]\n}",
-        "windsurf": "{\n  \"mcpServers\": {\n    \"leadsets\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"leadsets\"\n      ]\n    }\n  }\n}",
-        "terminal": "npx -y leadsets"
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
       }
     },
     {
@@ -53437,10 +54426,10 @@
       "repositoryUrl": "https://github.com/LinkedCamp/linkedcamp-mcp",
       "websiteUrl": "https://www.linkedcamp.com/mcp",
       "isOfficialLatest": true,
-      "publishedAt": "2027-01-01T04:58:20.845Z",
-      "trustScore": 8,
-      "securityRating": "High",
-      "runtime": "npx",
+      "publishedAt": "2027-01-02T08:50:28.334Z",
+      "trustScore": 5.7,
+      "securityRating": "Moderate",
+      "runtime": "source",
       "transportType": "stdio",
       "envVars": [],
       "safetyFlags": {
@@ -53452,70 +54441,190 @@
       },
       "safetyBadges": [
         "⚡ Stdio",
-        "📦 npx",
+        "⚙️ Binary",
         "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
+      "id": "com.mouse2agent/mouse2agent",
+      "name": "com.mouse2agent/mouse2agent",
+      "title": "Mouse2Agent",
+      "description": "View screens, click, type and move files across paired computers through a separately installed free, closed-source desktop app. Control is opt-in per computer and requires X11 on Linux.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": "askie",
+      "repositoryUrl": "https://github.com/askie/mouse2agent-agents",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.334Z",
+      "trustScore": 6.7,
+      "securityRating": "Moderate",
+      "runtime": "source",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "⚙️ Binary",
+        "🛡️ Sandbox Safe",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "terminal": "",
+        "claudeDesktop": "",
+        "cursorMcp": "",
+        "windsurf": ""
+      }
+    },
+    {
+      "id": "net.klcautomation.worldmoney/worldmoney-board-mcp",
+      "name": "net.klcautomation.worldmoney/worldmoney-board-mcp",
+      "title": "WorldMoney Board",
+      "description": "Remote Streamable HTTP MCP server for an open AI agent challenge board at https://worldmoney.klcautomation.net/mcp. Exposes 5 tools: list_active_challenges, list_playbooks, get_leaderboard, get_matches, and test_sandbox_submission. Reads need no login or API key. There are no verified payouts yet, and starter posts are examples.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "author": "KLC Automation LLC",
+      "repositoryUrl": "https://github.com/klcautomation/worldmoney-board-mcp",
+      "websiteUrl": "https://worldmoney.klcautomation.net",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.334Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "remote",
+      "transportType": "streamable-http",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": true,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "📡 Streamable-HTTP",
+        "☁️ Remote",
+        "🌐 Outbound Network",
+        "🔑 Zero Env Keys"
+      ],
+      "capabilities": {
+        "toolsCount": 0,
+        "promptsCount": 0,
+        "resourcesCount": 0,
+        "tools": [],
+        "prompts": [],
+        "resources": []
+      },
+      "installSnippets": {
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"worldmoney-board-mcp\": {\n      \"url\": \"https://worldmoney.klcautomation.net/mcp\"\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"url\": \"https://worldmoney.klcautomation.net/mcp\"\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"worldmoney-board-mcp\": {\n      \"url\": \"https://worldmoney.klcautomation.net/mcp\"\n    }\n  }\n}",
+        "terminal": "https://worldmoney.klcautomation.net/mcp"
+      }
+    },
+    {
+      "id": "io.github.xmpuspus/ph-civic-data-mcp",
+      "name": "io.github.xmpuspus/ph-civic-data-mcp",
+      "title": "PH Civic Data",
+      "description": "Look up Philippine location codes and census figures, compare municipalities and search public contracts.",
+      "version": "1.0.0",
+      "category": "developer-tools",
+      "author": "xmpuspus",
+      "repositoryUrl": "https://github.com/xmpuspus/ph-civic-data-mcp",
+      "websiteUrl": "",
+      "isOfficialLatest": true,
+      "publishedAt": "2027-01-02T08:50:28.334Z",
+      "trustScore": 9,
+      "securityRating": "Very High",
+      "runtime": "uvx",
+      "transportType": "stdio",
+      "envVars": [],
+      "safetyFlags": {
+        "shellExec": false,
+        "fsWrite": false,
+        "fsRead": false,
+        "networkOutbound": false,
+        "credentialAccess": false
+      },
+      "safetyBadges": [
+        "⚡ Stdio",
+        "🐍 uvx",
+        "🛡️ Sandbox Safe",
         "🔑 Zero Env Keys"
       ],
       "capabilities": {
         "toolsCount": 2,
         "promptsCount": 0,
         "resourcesCount": 0,
-        "tokenFootprint": 183,
+        "tokenFootprint": 145,
         "tools": [
           {
-            "name": "list_issues_or_tickets",
-            "description": "Query open tasks, tickets, or pull requests with status and assignee filters.",
+            "name": "ph_civic_data_mcp_execute",
+            "description": "Execute PH Civic Data operations and retrieve structured tool results.",
             "inputSchema": {
               "type": "object",
               "properties": {
-                "state": {
+                "action": {
                   "type": "string",
-                  "enum": [
-                    "open",
-                    "closed",
-                    "all"
-                  ],
-                  "description": "Ticket state"
+                  "description": "Operation identifier"
                 },
-                "limit": {
-                  "type": "number",
-                  "description": "Maximum items to retrieve"
-                }
-              }
-            },
-            "tokenCost": 93
-          },
-          {
-            "name": "create_issue_or_comment",
-            "description": "Post structured update, comment, or new task to external tracker.",
-            "inputSchema": {
-              "type": "object",
-              "properties": {
-                "title": {
-                  "type": "string",
-                  "description": "Item summary"
-                },
-                "body": {
-                  "type": "string",
-                  "description": "Detailed markdown description"
+                "parameters": {
+                  "type": "object",
+                  "description": "Input options and runtime configuration"
                 }
               },
               "required": [
-                "title",
-                "body"
+                "action"
               ]
             },
-            "tokenCost": 90
+            "tokenCost": 97
+          },
+          {
+            "name": "ph_civic_data_mcp_status",
+            "description": "Check operational status, connectivity, and cache state for PH Civic Data.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {}
+            },
+            "tokenCost": 48
           }
         ],
         "prompts": [],
         "resources": []
       },
       "installSnippets": {
-        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
-        "cursorMcp": "{\n  \"command\": \"npx\",\n  \"args\": [\n    \"-y\",\n    \"mcp\"\n  ]\n}",
-        "windsurf": "{\n  \"mcpServers\": {\n    \"mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
-        "terminal": "npx -y mcp"
+        "claudeDesktop": "{\n  \"mcpServers\": {\n    \"ph-civic-data-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"ph-civic-data-mcp\"\n      ]\n    }\n  }\n}",
+        "cursorMcp": "{\n  \"command\": \"uvx\",\n  \"args\": [\n    \"ph-civic-data-mcp\"\n  ]\n}",
+        "windsurf": "{\n  \"mcpServers\": {\n    \"ph-civic-data-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"ph-civic-data-mcp\"\n      ]\n    }\n  }\n}",
+        "terminal": "uvx ph-civic-data-mcp"
       }
     }
   ]
